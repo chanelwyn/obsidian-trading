@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 Live Trading/Daily Operating System.md",
+                "file": "02 Setup Card/1 - Bouncy Ball 2-side.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Daily Operating System"
+              "title": "1 - Bouncy Ball 2-side"
             }
           }
         ]
@@ -185,10 +185,10 @@
   },
   "active": "6753c3105ee2832e",
   "lastOpenFiles": [
+    "01 Live Trading/Daily Operating System.md",
     "01 Live Trading/Trade Execution.md",
     "02 Setup Card/1 - Bouncy Ball 2-side.md",
     "01 Live Trading/Review & Improvement.md",
-    "01 Live Trading/Daily Operating System.md",
     "02 Setup Card/6 - Trapped Gap.md",
     "02 Setup Card/5 - Offering Price Anchor.md",
     "02 Setup Card/3 - Daily Bar Turn.md",
