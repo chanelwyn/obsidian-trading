@@ -44,14 +44,20 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 ## D-009 Agent configuration (2026-12-12)
 - 14 project agents in `.claude/agents/` with the requested model and effort (all requested values are supported: models opus/sonnet/haiku, effort low-max). The coordinator runs on Opus 5.5 with effort set to max at the user's request.
 - If project agent types are not loadable in the running session, agents are launched as `general-purpose` with the same model and effort override and told to follow their role file. Launch mechanism is logged per run in `AGENT_ASSIGNMENTS.md`.
+- Update 2026-12-12 21:54Z: the project agent types became loadable after the session restarted. From Phase 4 wave 4 (rerun) onwards agents are launched as their own type (`via = custom`), so model and effort come from the definition files.
+- Usage limits: the account's 5-hour usage limit stopped wave 4 at about 21:03Z (see `ERROR_LOG.jsonl`). Agents write progressively and reruns resume from existing records, so an interruption loses at most the images or blocks in progress.
 
 ## D-010 Documentation conventions (2026-12-12)
 - UK English; YAML front matter; heading levels not skipped; the vault's notation standard (`Project Standards -1/Notation Standard.md`) for abbreviations.
 - Standard relative Markdown links instead of Obsidian wikilinks so pages render on GitHub and in Obsidian. Images are linked, never copied.
 
 ## D-011 Visual inspection unit (2026-12-12)
-- One visual record per unique image (1,449 unique of 1,452 image files). Batches of 20 (review channel) and 15 (student room) images, grouped by channel and month, chronological. Seven images with misleading or missing extensions are included by content type.
-- PDF pages (174 pages, 13 PDFs) are rendered to a git-ignored cache for inspection as documents; the 9.6 s student video is inspected by frames. The 91 s voice message cannot be transcribed (no offline speech model reachable): logged as inaccessible. One MP4 disguised as `.jpg` is truncated and unreadable.
+- One visual record per unique image (1,450 unique of 1,453 image files; updated after FI-01). Batches of 20 (review channel) and 15 (student room) images, grouped by channel and month, chronological. Seven images with misleading or missing extensions are included by content type.
+- PDF pages (174 pages, 13 PDFs) are rendered to a git-ignored cache for inspection as documents; the 9.6 s student video is inspected by frames. The 91 s voice message cannot be transcribed (no offline speech model reachable): logged as inaccessible. A file first classed as a truncated MP4 named `.jpg` is a HEIC photo (found by FI-01); it is rendered to the cache and inspected like the other images.
 
 ## D-012 Pilot month (2026-12-12)
 - Pilot = January 2025 (training): 114 review images, 3 student images, 508 review messages, 80 student-room messages, and the January student playbooks (document batch DB-S-01). Chosen for density of text, charts, reviews and student homework.
+
+## D-013 DAS status line and capture timing (2026-12-12 22:10Z)
+- Many DAS status lines show a time earlier than the last drawn bar, so the status line reflects the bar under the cursor or a selected bar, not necessarily the latest bar. Records made before addendum v3.1 may set `later_than_last_bar: true` on this basis. At merge, `shows_outcome` is kept as recorded (review charts are post-session captures in any case), and the status-line time is not used as capture time. Blind holdout evaluation treats every review-channel chart as post-outcome material.
+- Agents of type `trading-room-analyst` may be refused when writing `.md` files (seen once, TB-S-2024-12-a/2025-07-a/2025-08-a). The coordinator then copies the agent's drafts into place unchanged and notes it in the task history.

@@ -15,3 +15,6 @@ You are the project agent "visual-chart-analyst". Repository root: /home/user/ob
 6. Run `python3 "Oliver Discord Analysis/07_Scripts/validate.py" --batch <BATCH>` and fix until PASS.
 
 Rules: `visible` = only what is on the image. Unknown or illegible stays null / in `uncertainty`. `shows_outcome` "yes"/"partial" whenever price action after the decision point is visible (bars, status line or price tag). Compact records. Keep original-language text in quotes. Non-chart images (memes, photos, settings, news) get a brief record. Stay inside your batch: no other images or records, no holdout material, never open the rulebook, monthly summaries or JSON knowledge base. Final reply: one status line per batch + counts (images, charts, non-charts, unreadable, escalations), under 100 words.
+
+## Addendum v3.1 (2026-12-12 22:10Z, after wave 4)
+- DAS status line: in this archive its time is often earlier than the last drawn bar, so it shows the bar under the cursor (or a selected bar), not necessarily the latest bar. Record its text, but do not use its time as the capture time, and set `later_than_last_bar` only when its time is later than every drawn bar. A status line later than every drawn bar is a leak of later data; one inside the drawn range is not.

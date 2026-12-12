@@ -15,24 +15,91 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | FI-01 | file-indexer | haiku | low | custom | 2026-12-12T18:52 | 2026-12-12T18:52 | PENDING | custom agent type not loadable in running session (created mid-session); relaunching as general-purpose+def per D-009 |
 | FI-01 | file-indexer | haiku | low | general-purpose+def | 2026-12-12T18:52 | 2026-12-12T18:55 | VERIFIED | Counts match manifest; found HEIC mislabelled as .jpg (fixed in manifest + rendered); docx type label fixed |
 | IA-PILOT | independent-auditor | opus | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | PASS WITH FIXES: 56/68 checks passed; fixes folded into prompts v2 |
+| TB-R-2024-08-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| TB-R-2024-09-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| TB-R-2024-10-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| TB-R-2024-10-b | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| TB-R-2024-10-b | journal-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| TB-R-2024-11-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| TB-R-2024-11-a | journal-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| TB-R-2024-11-b | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| TB-R-2024-11-b | journal-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| TB-R-2024-12-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| TB-R-2024-12-a | journal-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
 | TB-R-2025-01-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T19:16 | 2026-12-12T20:04 | COMPLETED | validate PASS; quote_fail 0 |
 | TB-R-2025-01-b | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T19:16 | 2026-12-12T20:04 | COMPLETED | validate PASS; quote_fail 0 |
+| TB-R-2025-02-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| TB-R-2025-02-a | journal-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| TB-R-2025-02-b | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| TB-R-2025-02-b | journal-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| TB-S-2024-07-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| TB-S-2024-09-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| TB-S-2024-10-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| TB-S-2024-12-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| TB-S-2024-12-a | trading-room-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unch |
 | TB-S-2025-01-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T19:16 | 2026-12-12T20:04 | COMPLETED | validate PASS; quote_fail 0 |
+| TB-S-2025-02-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| TB-S-2025-03-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| TB-S-2025-06-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| TB-S-2025-07-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| TB-S-2025-07-a | trading-room-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unch |
+| TB-S-2025-08-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| TB-S-2025-08-a | trading-room-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unch |
 | VB-R-2024-08-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-c | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-10-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
+| VB-R-2024-10-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| VB-R-2024-10-c | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| VB-R-2024-10-d | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| VB-R-2024-10-e | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| VB-R-2024-11-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| VB-R-2024-11-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| VB-R-2024-11-c | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| VB-R-2024-11-d | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
+| VB-R-2024-12-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| VB-R-2024-12-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| VB-R-2024-12-c | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
 | VB-R-2025-01-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T18:56 | 2026-12-12T19:08 | COMPLETED | 20/20 inspected; validate PASS |
 | VB-R-2025-01-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T18:56 | 2026-12-12T19:08 | COMPLETED | 20/20 inspected; validate PASS |
 | VB-R-2025-01-c | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T19:08 | 2026-12-12T19:15 | COMPLETED | validate PASS |
 | VB-R-2025-01-d | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T19:08 | 2026-12-12T19:15 | COMPLETED | validate PASS |
 | VB-R-2025-01-e | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T19:08 | 2026-12-12T19:15 | COMPLETED | validate PASS |
 | VB-R-2025-01-f | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T19:08 | 2026-12-12T19:15 | COMPLETED | validate PASS |
+| VB-R-2025-02-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| VB-R-2025-02-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| VB-R-2025-02-c | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| VB-R-2025-02-d | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| VB-R-2025-03-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-03-a | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-R-2025-03-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-03-b | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-R-2025-03-c | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-03-c | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-R-2025-04-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-04-a | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-R-2025-04-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-04-b | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-R-2025-04-c | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-04-c | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-R-2025-05-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-05-a | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-R-2025-05-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-05-b | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-R-2025-05-c | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-05-c | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-R-2025-05-e | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-05-e | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-R-2025-07-e | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
+| VB-R-2025-07-e | visual-chart-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS (wave 4 rerun, custom agents) |
+| VB-S-2024-12-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
 | VB-S-2025-01-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T19:08 | 2026-12-12T19:15 | COMPLETED | validate PASS |
+| VB-S-2025-07-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| VB-S-2025-08-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
 
 ## Status counts
 
-- COMPLETED: 18
-- PENDING: 132
+- COMPLETED: 65
+- PENDING: 85
 - VERIFIED: 2
