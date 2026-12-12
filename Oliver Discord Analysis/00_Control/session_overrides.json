@@ -1,0 +1,29 @@
+{
+  "description": "Manual corrections applied by 07_Scripts/build_sessions.py to review-block trading dates. Each entry needs a reason and evidence. Header text in the source is never modified.",
+  "overrides": [
+    {
+      "block_id": "RB-20250109-01",
+      "header_text": "8-Jan-2024",
+      "trading_date": "2025-01-08",
+      "reason": "Year typo: header posted 2025-01-09 HKT; 2024-01-08 would be a 367-day review lag. Neighbouring headers are 7-Jan-2025 and 9/10-Jan-2025.",
+      "decided_by": "coordinator",
+      "decision_ref": "DECISIONS.md D-006"
+    },
+    {
+      "block_id": "RB-20260106-01",
+      "header_text": "5-jan-2025",
+      "trading_date": "2026-01-05",
+      "reason": "Year typo: header posted 2026-01-06 HKT; 2025-01-05 was a Sunday and 366 days earlier. 2026-01-05 is a Monday trading day.",
+      "decided_by": "coordinator",
+      "decision_ref": "DECISIONS.md D-006"
+    },
+    {
+      "block_id": "RB-20250116-02",
+      "header_text": "16-Jan-2025",
+      "trading_date": "2025-01-15",
+      "reason": "Header posted 2025-01-16 13:32 HKT, about 9 hours before the 16-Jan US session opened, immediately after the 14-Jan-2025 review; the real 16-Jan-2025 review was posted 2025-01-17. Day typo for 15-Jan-2025.",
+      "decided_by": "coordinator",
+      "decision_ref": "DECISIONS.md D-006"
+    }
+  ]
+}

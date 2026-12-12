@@ -1,0 +1,493 @@
+{
+  "batch_id": "VB-R-2025-02-c",
+  "kind": "visual",
+  "channel": "R",
+  "split": "training",
+  "month": "2025-02",
+  "n_images": 20,
+  "images": [
+    {
+      "img_id": "IMG-414f774619b1",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-2877bb3c76dea467.png",
+      "width": 1901,
+      "height": 1024,
+      "first_message_id": "R-20250219-012",
+      "message_ids": [
+        "R-20250219-012"
+      ],
+      "block_id": "RB-20250219-01",
+      "context_message_ids": [
+        "R-20250219-007",
+        "R-20250219-008",
+        "R-20250219-009",
+        "R-20250219-010",
+        "R-20250219-011",
+        "R-20250219-012",
+        "R-20250219-013",
+        "R-20250219-014",
+        "R-20250219-015",
+        "R-20250219-016",
+        "R-20250219-017"
+      ]
+    },
+    {
+      "img_id": "IMG-2a1f2ba4d5c4",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-934b1111eb336555.png",
+      "width": 1907,
+      "height": 1024,
+      "first_message_id": "R-20250219-013",
+      "message_ids": [
+        "R-20250219-013"
+      ],
+      "block_id": "RB-20250219-01",
+      "context_message_ids": [
+        "R-20250219-008",
+        "R-20250219-009",
+        "R-20250219-010",
+        "R-20250219-011",
+        "R-20250219-012",
+        "R-20250219-013",
+        "R-20250219-014",
+        "R-20250219-015",
+        "R-20250219-016",
+        "R-20250219-017",
+        "R-20250219-018"
+      ]
+    },
+    {
+      "img_id": "IMG-8a008137709e",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-f58e14f1f01878f9.png",
+      "width": 1904,
+      "height": 1006,
+      "first_message_id": "R-20250220-002",
+      "message_ids": [
+        "R-20250220-002"
+      ],
+      "block_id": "RB-20250220-01",
+      "context_message_ids": [
+        "R-20250219-015",
+        "R-20250219-016",
+        "R-20250219-017",
+        "R-20250219-018",
+        "R-20250220-001",
+        "R-20250220-002",
+        "R-20250220-003",
+        "R-20250220-004",
+        "R-20250220-005",
+        "R-20250220-006",
+        "R-20250220-007"
+      ]
+    },
+    {
+      "img_id": "IMG-2e9a05f3d54b",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-e1d5d315461d779d.png",
+      "width": 1911,
+      "height": 1036,
+      "first_message_id": "R-20250220-006",
+      "message_ids": [
+        "R-20250220-006"
+      ],
+      "block_id": "RB-20250220-01",
+      "context_message_ids": [
+        "R-20250220-001",
+        "R-20250220-002",
+        "R-20250220-003",
+        "R-20250220-004",
+        "R-20250220-005",
+        "R-20250220-006",
+        "R-20250220-007",
+        "R-20250220-008",
+        "R-20250220-009",
+        "R-20250220-010",
+        "R-20250220-011"
+      ]
+    },
+    {
+      "img_id": "IMG-af7815c79776",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-3ffa22d5cf72e9d4.png",
+      "width": 1902,
+      "height": 1014,
+      "first_message_id": "R-20250220-008",
+      "message_ids": [
+        "R-20250220-008"
+      ],
+      "block_id": "RB-20250220-01",
+      "context_message_ids": [
+        "R-20250220-003",
+        "R-20250220-004",
+        "R-20250220-005",
+        "R-20250220-006",
+        "R-20250220-007",
+        "R-20250220-008",
+        "R-20250220-009",
+        "R-20250220-010",
+        "R-20250220-011",
+        "R-20250220-012",
+        "R-20250220-013"
+      ]
+    },
+    {
+      "img_id": "IMG-62ad5d28e7e7",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-7e35900e3dcc61eb.png",
+      "width": 1906,
+      "height": 1033,
+      "first_message_id": "R-20250220-012",
+      "message_ids": [
+        "R-20250220-012"
+      ],
+      "block_id": "RB-20250220-01",
+      "context_message_ids": [
+        "R-20250220-007",
+        "R-20250220-008",
+        "R-20250220-009",
+        "R-20250220-010",
+        "R-20250220-011",
+        "R-20250220-012",
+        "R-20250220-013",
+        "R-20250220-014",
+        "R-20250220-015",
+        "R-20250220-016",
+        "R-20250220-017"
+      ]
+    },
+    {
+      "img_id": "IMG-0932cafab757",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-6a2cbb3793d3e4ee.png",
+      "width": 1903,
+      "height": 1039,
+      "first_message_id": "R-20250221-006",
+      "message_ids": [
+        "R-20250221-006"
+      ],
+      "block_id": "RB-20250221-01",
+      "context_message_ids": [
+        "R-20250221-001",
+        "R-20250221-002",
+        "R-20250221-003",
+        "R-20250221-004",
+        "R-20250221-005",
+        "R-20250221-006",
+        "R-20250221-007",
+        "R-20250221-008",
+        "R-20250221-009",
+        "R-20250221-010",
+        "R-20250221-011"
+      ]
+    },
+    {
+      "img_id": "IMG-c6e43f3d3bad",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-356f1b6e8ae8081c.png",
+      "width": 1911,
+      "height": 1031,
+      "first_message_id": "R-20250221-009",
+      "message_ids": [
+        "R-20250221-009"
+      ],
+      "block_id": "RB-20250221-01",
+      "context_message_ids": [
+        "R-20250221-004",
+        "R-20250221-005",
+        "R-20250221-006",
+        "R-20250221-007",
+        "R-20250221-008",
+        "R-20250221-009",
+        "R-20250221-010",
+        "R-20250221-011",
+        "R-20250221-012",
+        "R-20250221-013",
+        "R-20250221-014"
+      ]
+    },
+    {
+      "img_id": "IMG-548ce50fb920",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-6ab71e98cc2ceb86.png",
+      "width": 1917,
+      "height": 1035,
+      "first_message_id": "R-20250221-012",
+      "message_ids": [
+        "R-20250221-012"
+      ],
+      "block_id": "RB-20250221-01",
+      "context_message_ids": [
+        "R-20250221-007",
+        "R-20250221-008",
+        "R-20250221-009",
+        "R-20250221-010",
+        "R-20250221-011",
+        "R-20250221-012",
+        "R-20250221-013",
+        "R-20250221-014",
+        "R-20250221-015",
+        "R-20250221-016",
+        "R-20250221-017"
+      ]
+    },
+    {
+      "img_id": "IMG-21be84580a2a",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-15a580dfd1e50c64.png",
+      "width": 894,
+      "height": 615,
+      "first_message_id": "R-20250221-014",
+      "message_ids": [
+        "R-20250221-014"
+      ],
+      "block_id": "RB-20250221-01",
+      "context_message_ids": [
+        "R-20250221-009",
+        "R-20250221-010",
+        "R-20250221-011",
+        "R-20250221-012",
+        "R-20250221-013",
+        "R-20250221-014",
+        "R-20250221-015",
+        "R-20250221-016",
+        "R-20250221-017",
+        "R-20250221-018",
+        "R-20250221-019"
+      ]
+    },
+    {
+      "img_id": "IMG-203ea9ff4925",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-b7404e83b0672a10.png",
+      "width": 1915,
+      "height": 1015,
+      "first_message_id": "R-20250221-017",
+      "message_ids": [
+        "R-20250221-017"
+      ],
+      "block_id": "RB-20250221-01",
+      "context_message_ids": [
+        "R-20250221-012",
+        "R-20250221-013",
+        "R-20250221-014",
+        "R-20250221-015",
+        "R-20250221-016",
+        "R-20250221-017",
+        "R-20250221-018",
+        "R-20250221-019",
+        "R-20250221-020",
+        "R-20250222-001",
+        "R-20250222-002"
+      ]
+    },
+    {
+      "img_id": "IMG-2f8255cb08f7",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-dbdf0dfbb2c9e3dc.png",
+      "width": 1913,
+      "height": 1021,
+      "first_message_id": "R-20250221-019",
+      "message_ids": [
+        "R-20250221-019"
+      ],
+      "block_id": "RB-20250221-01",
+      "context_message_ids": [
+        "R-20250221-014",
+        "R-20250221-015",
+        "R-20250221-016",
+        "R-20250221-017",
+        "R-20250221-018",
+        "R-20250221-019",
+        "R-20250221-020",
+        "R-20250222-001",
+        "R-20250222-002",
+        "R-20250222-003",
+        "R-20250222-004"
+      ]
+    },
+    {
+      "img_id": "IMG-f3b98217ae6f",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-d45155b24dde6c94.png",
+      "width": 953,
+      "height": 1025,
+      "first_message_id": "R-20250222-010",
+      "message_ids": [
+        "R-20250222-010"
+      ],
+      "block_id": "RB-20250222-01",
+      "context_message_ids": [
+        "R-20250222-005",
+        "R-20250222-006",
+        "R-20250222-007",
+        "R-20250222-008",
+        "R-20250222-009",
+        "R-20250222-010",
+        "R-20250222-011",
+        "R-20250222-012",
+        "R-20250222-013",
+        "R-20250222-014",
+        "R-20250222-015"
+      ]
+    },
+    {
+      "img_id": "IMG-b6827beb92e0",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-3fdeb9c2893b8edc.png",
+      "width": 967,
+      "height": 1028,
+      "first_message_id": "R-20250222-012",
+      "message_ids": [
+        "R-20250222-012"
+      ],
+      "block_id": "RB-20250222-01",
+      "context_message_ids": [
+        "R-20250222-007",
+        "R-20250222-008",
+        "R-20250222-009",
+        "R-20250222-010",
+        "R-20250222-011",
+        "R-20250222-012",
+        "R-20250222-013",
+        "R-20250222-014",
+        "R-20250222-015",
+        "R-20250222-016",
+        "R-20250222-017"
+      ]
+    },
+    {
+      "img_id": "IMG-8aed50b875ec",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-f8b4e984b7811464.png",
+      "width": 951,
+      "height": 1034,
+      "first_message_id": "R-20250222-014",
+      "message_ids": [
+        "R-20250222-014"
+      ],
+      "block_id": "RB-20250222-01",
+      "context_message_ids": [
+        "R-20250222-009",
+        "R-20250222-010",
+        "R-20250222-011",
+        "R-20250222-012",
+        "R-20250222-013",
+        "R-20250222-014",
+        "R-20250222-015",
+        "R-20250222-016",
+        "R-20250222-017",
+        "R-20250222-018",
+        "R-20250222-019"
+      ]
+    },
+    {
+      "img_id": "IMG-db6bed2173ca",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-5cb3baf08758f332.png",
+      "width": 952,
+      "height": 1029,
+      "first_message_id": "R-20250222-015",
+      "message_ids": [
+        "R-20250222-015"
+      ],
+      "block_id": "RB-20250222-01",
+      "context_message_ids": [
+        "R-20250222-010",
+        "R-20250222-011",
+        "R-20250222-012",
+        "R-20250222-013",
+        "R-20250222-014",
+        "R-20250222-015",
+        "R-20250222-016",
+        "R-20250222-017",
+        "R-20250222-018",
+        "R-20250222-019",
+        "R-20250222-020"
+      ]
+    },
+    {
+      "img_id": "IMG-c764d8fea452",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-672521c8b39252b6.png",
+      "width": 1909,
+      "height": 1018,
+      "first_message_id": "R-20250226-002",
+      "message_ids": [
+        "R-20250226-002"
+      ],
+      "block_id": "RB-20250226-01",
+      "context_message_ids": [
+        "R-20250222-021",
+        "R-20250222-022",
+        "R-20250222-023",
+        "R-20250225-001",
+        "R-20250226-001",
+        "R-20250226-002",
+        "R-20250226-003",
+        "R-20250226-004",
+        "R-20250226-005",
+        "R-20250226-006",
+        "R-20250226-007"
+      ]
+    },
+    {
+      "img_id": "IMG-5080077eb5e7",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-2ca6e88b7b24bd4e.png",
+      "width": 1909,
+      "height": 1007,
+      "first_message_id": "R-20250226-004",
+      "message_ids": [
+        "R-20250226-004"
+      ],
+      "block_id": "RB-20250226-01",
+      "context_message_ids": [
+        "R-20250222-023",
+        "R-20250225-001",
+        "R-20250226-001",
+        "R-20250226-002",
+        "R-20250226-003",
+        "R-20250226-004",
+        "R-20250226-005",
+        "R-20250226-006",
+        "R-20250226-007",
+        "R-20250226-008",
+        "R-20250226-009"
+      ]
+    },
+    {
+      "img_id": "IMG-66917db87799",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-62f86d84a58eb902.png",
+      "width": 1912,
+      "height": 1020,
+      "first_message_id": "R-20250226-011",
+      "message_ids": [
+        "R-20250226-011"
+      ],
+      "block_id": "RB-20250226-02",
+      "context_message_ids": [
+        "R-20250226-006",
+        "R-20250226-007",
+        "R-20250226-008",
+        "R-20250226-009",
+        "R-20250226-010",
+        "R-20250226-011",
+        "R-20250226-012",
+        "R-20250226-013",
+        "R-20250226-014",
+        "R-20250226-015",
+        "R-20250226-016"
+      ]
+    },
+    {
+      "img_id": "IMG-ac7f26b97f2f",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-7a3a9bf9b68b9def.png",
+      "width": 1913,
+      "height": 1030,
+      "first_message_id": "R-20250226-012",
+      "message_ids": [
+        "R-20250226-012"
+      ],
+      "block_id": "RB-20250226-02",
+      "context_message_ids": [
+        "R-20250226-007",
+        "R-20250226-008",
+        "R-20250226-009",
+        "R-20250226-010",
+        "R-20250226-011",
+        "R-20250226-012",
+        "R-20250226-013",
+        "R-20250226-014",
+        "R-20250226-015",
+        "R-20250226-016",
+        "R-20250226-017"
+      ]
+    }
+  ],
+  "role": "visual-chart-analyst",
+  "output": "08_Intermediate/Chart_Analysis/VB-R-2025-02-c.jsonl",
+  "report": "08_Intermediate/Agent_Reports/VB-R-2025-02-c.md"
+}

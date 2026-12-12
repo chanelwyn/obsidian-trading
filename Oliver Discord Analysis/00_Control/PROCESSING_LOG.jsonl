@@ -1,0 +1,16 @@
+{"ts": "2026-12-12T18:42:48+00:00", "event": "build_manifest", "files": 1493, "unique": 1490, "head": "474f553f0a8716999701158be59c5b036b40181f"}
+{"ts": "2026-12-12T18:43:31+00:00", "event": "parse_messages", "messages": 7234, "attachments": 1470, "students": 69}
+{"ts": "2026-12-12T18:44:31+00:00", "event": "build_sessions", "review_blocks": 283, "header_blocks": 243, "headerless_blocks": 40, "blocks_with_anomalies": 4, "sessions_total": 282, "sessions_with_review": 242, "sessions_student_live_only": 40}
+{"ts": "2026-12-12T18:44:53+00:00", "event": "build_sessions", "review_blocks": 283, "header_blocks": 243, "headerless_blocks": 40, "blocks_with_anomalies": 3, "sessions_total": 283, "sessions_with_review": 243, "sessions_student_live_only": 40}
+{"ts": "2026-12-12T18:46:03+00:00", "event": "holdout", "start": "2025-12-01", "sessions": 46, "fraction": 0.1893}
+{"ts": "2026-12-12T18:46:40+00:00", "event": "make_batches", "visual:holdout": 18, "visual:training": 72, "text:training": 38, "text:holdout": 14, "document:training": 5, "document:holdout": 1}
+{"ts": "2026-12-12T18:51:02+00:00", "event": "build_manifest", "files": 1504, "unique": 1501, "head": "474f553f0a8716999701158be59c5b036b40181f"}
+{"ts": "2026-12-12T18:51:03+00:00", "event": "parse_messages", "messages": 7234, "attachments": 1470, "students": 69}
+{"ts": "2026-12-12T18:51:03+00:00", "event": "build_sessions", "review_blocks": 283, "header_blocks": 243, "headerless_blocks": 40, "blocks_with_anomalies": 3, "sessions_total": 283, "sessions_with_review": 243, "sessions_student_live_only": 40}
+{"ts": "2026-12-12T18:51:03+00:00", "event": "holdout", "start": "2025-12-01", "sessions": 46, "fraction": 0.1893}
+{"ts": "2026-12-12T18:51:04+00:00", "event": "make_batches", "visual:holdout": 18, "visual:training": 72, "text:training": 38, "text:holdout": 14, "document:training": 5, "document:holdout": 1}
+{"ts": "2026-12-12T18:51:16+00:00", "event": "build_manifest", "files": 1493, "unique": 1490, "head": "474f553f0a8716999701158be59c5b036b40181f"}
+{"ts": "2026-12-12T18:51:17+00:00", "event": "parse_messages", "messages": 7234, "attachments": 1470, "students": 69}
+{"ts": "2026-12-12T18:51:17+00:00", "event": "build_sessions", "review_blocks": 283, "header_blocks": 243, "headerless_blocks": 40, "blocks_with_anomalies": 3, "sessions_total": 283, "sessions_with_review": 243, "sessions_student_live_only": 40}
+{"ts": "2026-12-12T18:51:17+00:00", "event": "holdout", "start": "2025-12-01", "sessions": 46, "fraction": 0.1893}
+{"ts": "2026-12-12T18:51:18+00:00", "event": "make_batches", "visual:holdout": 18, "visual:training": 72, "text:training": 38, "text:holdout": 14, "document:training": 5, "document:holdout": 1}

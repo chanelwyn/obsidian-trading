@@ -1,0 +1,29 @@
+{
+  "batch_id": "DB-S-03",
+  "kind": "document",
+  "channel": "S",
+  "split": "training",
+  "documents": [
+    {
+      "attachment_id": "ATT-deb5f8ea72cc29de",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/VFC_In-play_after_Earnings_Jan_29_2025-deb5f8ea72cc29de.pdf",
+      "content_type": "application/pdf",
+      "pages": 15,
+      "message_id": "S-20250130-001",
+      "author": "STU-001",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-fa3f96f3ff1acfc7",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/FLNC_In-Play_after_Earnings_26-fa3f96f3ff1acfc7.pdf",
+      "content_type": "application/pdf",
+      "pages": 25,
+      "message_id": "S-20250212-001",
+      "author": "STU-001",
+      "split": "training"
+    }
+  ],
+  "role": "trading-room-analyst",
+  "output_dir": "08_Intermediate/Monthly_Analysis/DB-S-03/",
+  "report": "08_Intermediate/Agent_Reports/DB-S-03.md"
+}

@@ -1,0 +1,85 @@
+{
+  "batch_id": "VB-S-2025-01-a",
+  "kind": "visual",
+  "channel": "S",
+  "split": "training",
+  "month": "2025-01",
+  "n_images": 3,
+  "images": [
+    {
+      "img_id": "IMG-d51e6eaedb67",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-3e0e8319fec7f1ec.png",
+      "width": 258,
+      "height": 102,
+      "first_message_id": "S-20250102-002",
+      "message_ids": [
+        "S-20250102-002"
+      ],
+      "block_id": null,
+      "context_message_ids": [
+        "S-20241231-016",
+        "S-20241231-017",
+        "S-20241231-018",
+        "S-20241231-019",
+        "S-20250102-001",
+        "S-20250102-002",
+        "S-20250102-003",
+        "S-20250102-004",
+        "S-20250105-001",
+        "S-20250105-002",
+        "S-20250105-003"
+      ]
+    },
+    {
+      "img_id": "IMG-89b399376c83",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-42cc72a22280b24a.png",
+      "width": 1409,
+      "height": 1395,
+      "first_message_id": "S-20250111-002",
+      "message_ids": [
+        "S-20250111-002"
+      ],
+      "block_id": null,
+      "context_message_ids": [
+        "S-20250106-003",
+        "S-20250106-004",
+        "S-20250106-005",
+        "S-20250106-006",
+        "S-20250111-001",
+        "S-20250111-002",
+        "S-20250111-003",
+        "S-20250111-004",
+        "S-20250111-005",
+        "S-20250113-001",
+        "S-20250113-002"
+      ]
+    },
+    {
+      "img_id": "IMG-d4b7a5802578",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-67a0189b97537b4b.png",
+      "width": 304,
+      "height": 340,
+      "first_message_id": "S-20250113-001",
+      "message_ids": [
+        "S-20250113-001"
+      ],
+      "block_id": null,
+      "context_message_ids": [
+        "S-20250111-001",
+        "S-20250111-002",
+        "S-20250111-003",
+        "S-20250111-004",
+        "S-20250111-005",
+        "S-20250113-001",
+        "S-20250113-002",
+        "S-20250114-001",
+        "S-20250114-002",
+        "S-20250114-003",
+        "S-20250114-004"
+      ]
+    }
+  ],
+  "role": "visual-chart-analyst",
+  "output": "08_Intermediate/Chart_Analysis/VB-S-2025-01-a.jsonl",
+  "report": "08_Intermediate/Agent_Reports/VB-S-2025-01-a.md"
+}

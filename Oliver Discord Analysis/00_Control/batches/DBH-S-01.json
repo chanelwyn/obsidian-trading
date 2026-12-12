@@ -1,0 +1,20 @@
+{
+  "batch_id": "DBH-S-01",
+  "kind": "document",
+  "channel": "S",
+  "split": "holdout",
+  "documents": [
+    {
+      "attachment_id": "ATT-a933500a27e6debb",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/a317f78a2bd480736cde30358914f47b-a933500a27e6debb.jpg",
+      "content_type": "video/mp4",
+      "pages": null,
+      "message_id": "S-20260319-005",
+      "author": "STU-031",
+      "split": "holdout"
+    }
+  ],
+  "role": "trading-room-analyst",
+  "output_dir": "08_Intermediate/Holdout/Monthly_Analysis/DBH-S-01/",
+  "report": "08_Intermediate/Holdout/Agent_Reports/DBH-S-01.md"
+}

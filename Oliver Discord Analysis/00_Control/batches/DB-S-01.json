@@ -1,0 +1,65 @@
+{
+  "batch_id": "DB-S-01",
+  "kind": "document",
+  "channel": "S",
+  "split": "training",
+  "documents": [
+    {
+      "attachment_id": "ATT-b3a6dea5a2b6f6f1",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/share-b3a6dea5a2b6f6f1.pdf",
+      "content_type": "application/pdf",
+      "pages": 7,
+      "message_id": "S-20241214-002",
+      "author": "OLIVER",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-e5ee714ab2a1077a",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/tradeideaoliver-e5ee714ab2a1077a.LTI",
+      "content_type": "text/plain",
+      "pages": null,
+      "message_id": "S-20241231-001",
+      "author": "OLIVER",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-da12e19ae371f56d",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/voice-message-da12e19ae371f56d.ogg",
+      "content_type": "audio/ogg",
+      "pages": null,
+      "message_id": "S-20250105-002",
+      "author": "OLIVER",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-a5cec3ae6e73e9c8",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/RGTI_Daily_Capitulation_Jan_08_2025-a5cec3ae6e73e9c8.pdf",
+      "content_type": "application/pdf",
+      "pages": 10,
+      "message_id": "S-20250115-010",
+      "author": "STU-001",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-dfc71e731e3c699b",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/MRNA_Daily_Capitulation_Jan_13_2025-dfc71e731e3c699b.pdf",
+      "content_type": "application/pdf",
+      "pages": 15,
+      "message_id": "S-20250115-010",
+      "author": "STU-001",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-fedeae7a35367373",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/playbook_QBTS_15JAN-fedeae7a35367373.pdf",
+      "content_type": "application/pdf",
+      "pages": 5,
+      "message_id": "S-20250116-001",
+      "author": "STU-006",
+      "split": "training"
+    }
+  ],
+  "role": "trading-room-analyst",
+  "output_dir": "08_Intermediate/Monthly_Analysis/DB-S-01/",
+  "report": "08_Intermediate/Agent_Reports/DB-S-01.md"
+}

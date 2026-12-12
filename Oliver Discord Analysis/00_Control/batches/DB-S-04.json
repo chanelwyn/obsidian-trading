@@ -1,0 +1,29 @@
+{
+  "batch_id": "DB-S-04",
+  "kind": "document",
+  "channel": "S",
+  "split": "training",
+  "documents": [
+    {
+      "attachment_id": "ATT-b131ae1a7d15fd42",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/LYFT_In-Play_after_earnings-b131ae1a7d15fd42.pdf",
+      "content_type": "application/pdf",
+      "pages": 17,
+      "message_id": "S-20250213-001",
+      "author": "STU-001",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-ffdc7ee44802ab6c",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/HOOD_In-Play_after_Earnings_-42-ffdc7ee44802ab6c.pdf",
+      "content_type": "application/pdf",
+      "pages": 13,
+      "message_id": "S-20250214-001",
+      "author": "STU-001",
+      "split": "training"
+    }
+  ],
+  "role": "trading-room-analyst",
+  "output_dir": "08_Intermediate/Monthly_Analysis/DB-S-04/",
+  "report": "08_Intermediate/Agent_Reports/DB-S-04.md"
+}

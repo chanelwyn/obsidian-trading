@@ -1,0 +1,47 @@
+{
+  "batch_id": "DB-S-05",
+  "kind": "document",
+  "channel": "S",
+  "split": "training",
+  "documents": [
+    {
+      "attachment_id": "ATT-bd2a1ed39fe46585",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/NNOX_In-play_after_Earnings_4.5-bd2a1ed39fe46585.pdf",
+      "content_type": "application/pdf",
+      "pages": 16,
+      "message_id": "S-20250218-001",
+      "author": "STU-001",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-c52e838c17fb4f97",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/VIPS_20_Aug_2024-c52e838c17fb4f97.docx",
+      "content_type": "application/zip",
+      "pages": null,
+      "message_id": "S-20250226-001",
+      "author": "STU-006",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-413f2af9df78208b",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/20250304-0736-01.4447513-413f2af9df78208b.mov",
+      "content_type": "video/quicktime",
+      "pages": null,
+      "message_id": "S-20250304-001",
+      "author": "STU-001",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-fba7d54699967e70",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/RC_In-play_after_earnings_03_March_2025_34-fba7d54699967e70.pdf",
+      "content_type": "application/pdf",
+      "pages": 9,
+      "message_id": "S-20250304-001",
+      "author": "STU-001",
+      "split": "training"
+    }
+  ],
+  "role": "trading-room-analyst",
+  "output_dir": "08_Intermediate/Monthly_Analysis/DB-S-05/",
+  "report": "08_Intermediate/Agent_Reports/DB-S-05.md"
+}

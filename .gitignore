@@ -6,3 +6,7 @@ Thumbs.db
 
 .obsidian/
 
+
+# Oliver research pipeline caches (rebuildable)
+Oliver Discord Analysis/08_Intermediate/_cache/
+__pycache__/

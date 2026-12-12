@@ -1,0 +1,38 @@
+{
+  "batch_id": "DB-S-02",
+  "kind": "document",
+  "channel": "S",
+  "split": "training",
+  "documents": [
+    {
+      "attachment_id": "ATT-0bbe584920c64b65",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/RR_Bid_hold_Homework_from_Oli-0bbe584920c64b65.pdf",
+      "content_type": "application/pdf",
+      "pages": 10,
+      "message_id": "S-20250117-001",
+      "author": "STU-001",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-ddd3e2f4e20d4bd7",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/EDU_In-play_after_Earnings-ddd3e2f4e20d4bd7.pdf",
+      "content_type": "application/pdf",
+      "pages": 12,
+      "message_id": "S-20250122-001",
+      "author": "STU-001",
+      "split": "training"
+    },
+    {
+      "attachment_id": "ATT-482210cd6f24b1ce",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/NEP_In-play_after_Earnings_Jan_28_2025-482210cd6f24b1ce.pdf",
+      "content_type": "application/pdf",
+      "pages": 20,
+      "message_id": "S-20250129-002",
+      "author": "STU-001",
+      "split": "training"
+    }
+  ],
+  "role": "trading-room-analyst",
+  "output_dir": "08_Intermediate/Monthly_Analysis/DB-S-02/",
+  "report": "08_Intermediate/Agent_Reports/DB-S-02.md"
+}

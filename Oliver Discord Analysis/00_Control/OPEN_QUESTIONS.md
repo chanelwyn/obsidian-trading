@@ -1,0 +1,16 @@
+---
+title: Open Questions
+type: control
+status: active
+---
+# Open Questions
+
+Questions that block or weaken conclusions. Each has an owner and the evidence needed to close it.
+
+| ID | Question | Why it matters | Owner | Status |
+|---|---|---|---|---|
+| OQ-001 | Are Discord timestamps HKT? (D-003) | Trading-date assignment for live messages and posting-vs-session timing | data-engineer (DE-01) | OPEN (MEDIUM-HIGH confidence yes) |
+| OQ-002 | What does the 91 s voice message from Oliver (S-20250105, ATT-da12e19ae371f56d) say? | Possible teaching content; cannot be transcribed offline | Chan (manual listen) | OPEN, needs user |
+| OQ-003 | Who authored `Master_Trading_System_Rulebook.md`, from which sources, and when? | Determines how to weigh it in the Phase 7 comparison | coordinator (Phase 7) | OPEN |
+| OQ-004 | Do the 18 monthly Markdown files contain anything not in `Oliver_Review_CLEAN.txt`? | If yes they are partly independent sources | data-engineer | OPEN |
+| OQ-005 | The review channel references Patreon posts and YouTube/Evernote links that are not in the archive. | Some reviews were delivered as video; their content is missing | coordinator | OPEN (documented as limitation) |

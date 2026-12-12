@@ -1,0 +1,55 @@
+---
+title: Decisions
+type: control
+status: active
+---
+# Decisions
+
+Each decision records what was chosen, why, and the evidence. Later decisions may supersede earlier ones; superseded entries stay for history.
+
+## D-001 Source and output locations (2026-12-12)
+- Repository `chanelwyn/obsidian-trading` (an Obsidian vault). The brief's "obsidia-trading/Oliver Discord Archive" resolves to folder `Oliver Discord Achive/` (spelling as committed).
+- SOURCE = `Oliver Discord Achive/`; OUTPUT = `Oliver Discord Analysis/` (sibling folder, so SOURCE and OUTPUT never overlap). Scripts accept `OLIVER_SOURCE_DIR` if the folder is renamed.
+- Initial state: commit `474f553f0a8716999701158be59c5b036b40181f`, clean working tree, SOURCE tree hash `42f680f4f13a4145918362d4f4d87f0d69590d54` (`00_Control/SOURCE_REVISION.json`).
+
+## D-002 Branch and publishing (2026-12-12)
+- All work on `claude/project-thread-et2igl`; incremental commits; pushed to origin; a pull request is opened for review. No merge to `main` without Chan's approval. No force-push or history rewrite.
+
+## D-003 Time zone of Discord timestamps: HKT (UTC+8) (2026-12-12)
+- Evidence: in-person classes were advertised for Saturdays 1:00-4:00 pm in Tsim Sha Tsui (S-20241022-001, S-20241201-002); Oliver's follow-ups "大家覺得今日圖表教學點？" (S-20241207-001, 17:33) and "Today easy right ?" (S-20241214-001, 17:30) fit HKT, not UK time. Review posts cluster 10:00-15:00 local, i.e. after the US close in Hong Kong; live student-room traffic peaks 21:00-03:00 local, i.e. US regular hours in HKT. Oliver states he trades from Hong Kong (R-20240905-001: "呢日唔係香港無trade 到").
+- Confidence: MEDIUM-HIGH. The data-engineer re-tests this with live-call evidence (PILOT task DE-01). If wrong, only `parse_messages.py` constants change and all derived timestamps are regenerated.
+- ET conversion uses `America/New_York` (DST-aware). Session phases: PRE 04:00-09:30, RTH 09:30-16:00, AH 16:00-20:00 ET.
+
+## D-004 Identifier scheme (2026-12-12)
+- Message IDs `{S|R}-YYYYMMDD-NNN` use the HKT posting date and order within that day; they stay stable when new messages are appended. Image IDs use content hashes, so duplicates share one ID and every reference is kept in `Attachments.csv`. Full table in `RESEARCH_SCHEMA.md`.
+
+## D-005 Privacy (2026-12-12)
+- Student handles are replaced with `STU-###` pseudonyms (order of first appearance; reproducible by `parse_messages.py`). The raw mapping is not stored in outputs. Oliver is `OLIVER`. Personal details (family, addresses, account details) are paraphrased or omitted from research and teaching materials.
+
+## D-006 Review header date corrections (2026-12-12)
+- Three header dates are corrected through `00_Control/session_overrides.json` (source text untouched): `8-Jan-2024` -> 2025-01-08 and `5-jan-2025` -> 2026-01-05 (year typos, 366-367 day lags), `16-Jan-2025` posted before the 16 Jan session opened -> 2025-01-15. Reasons are recorded per entry.
+
+## D-007 Holdout reservation (2026-12-12)
+- Holdout = everything with trading date (dated review blocks) or ET posting date (all else) on/after **2025-12-01**: 46 of 243 dated review sessions (18.9%), 1,550 messages (905 review, 645 student room), 283 unique images, 1 document. Training = 5,684 messages, 1,166 unique images.
+- Why this cut: inside the 15-20% target, five months of coverage (Dec 2025 - Apr 2026), and it sits in a natural gap (no dated review session 2025-11-14 to 2025-11-30). Strictly chronological: later student-room teaching is also held out, because it could leak later methodology into the frozen framework.
+- Trade-off: 54% of student-room messages fall after the cut (the room was busiest in 2026). They are processed after the freeze and fully integrated in Phase 7.
+- No duplicate image crosses the boundary. Details: `06_Validation/Holdout_Manifest.json`.
+
+## D-008 Independence from existing summaries (2026-12-12)
+- `Master_Trading_System_Rulebook.md`, `oliver_monthly_kb.json` and `Oliver_Monthly_MD/` are derived material and span the holdout period. They are excluded from research until Phase 7 and never counted as independent evidence. The monthly files were produced from `Oliver_Review_CLEAN.txt` by `run_montly_parser.py` (lineage to be verified by script).
+- The user's own vault notes (setup cards, replay lists) are also excluded until the Phase 7 comparison.
+
+## D-009 Agent configuration (2026-12-12)
+- 14 project agents in `.claude/agents/` with the requested model and effort (all requested values are supported: models opus/sonnet/haiku, effort low-max). The coordinator runs on Opus 5.5 with effort set to max at the user's request.
+- If project agent types are not loadable in the running session, agents are launched as `general-purpose` with the same model and effort override and told to follow their role file. Launch mechanism is logged per run in `AGENT_ASSIGNMENTS.md`.
+
+## D-010 Documentation conventions (2026-12-12)
+- UK English; YAML front matter; heading levels not skipped; the vault's notation standard (`Project Standards -1/Notation Standard.md`) for abbreviations.
+- Standard relative Markdown links instead of Obsidian wikilinks so pages render on GitHub and in Obsidian. Images are linked, never copied.
+
+## D-011 Visual inspection unit (2026-12-12)
+- One visual record per unique image (1,449 unique of 1,452 image files). Batches of 20 (review channel) and 15 (student room) images, grouped by channel and month, chronological. Seven images with misleading or missing extensions are included by content type.
+- PDF pages (174 pages, 13 PDFs) are rendered to a git-ignored cache for inspection as documents; the 9.6 s student video is inspected by frames. The 91 s voice message cannot be transcribed (no offline speech model reachable): logged as inaccessible. One MP4 disguised as `.jpg` is truncated and unreadable.
+
+## D-012 Pilot month (2026-12-12)
+- Pilot = January 2025 (training): 114 review images, 3 student images, 508 review messages, 80 student-room messages, and the January student playbooks (document batch DB-S-01). Chosen for density of text, charts, reviews and student homework.

@@ -1,0 +1,157 @@
+{
+  "batch_id": "VB-R-2025-07-e",
+  "kind": "visual",
+  "channel": "R",
+  "split": "training",
+  "month": "2025-07",
+  "n_images": 6,
+  "images": [
+    {
+      "img_id": "IMG-9406287cb4c8",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-7a5afad46f37bfbd.png",
+      "width": 1918,
+      "height": 1031,
+      "first_message_id": "R-20250728-009",
+      "message_ids": [
+        "R-20250728-009"
+      ],
+      "block_id": "RB-20250728-01",
+      "context_message_ids": [
+        "R-20250728-004",
+        "R-20250728-005",
+        "R-20250728-006",
+        "R-20250728-007",
+        "R-20250728-008",
+        "R-20250728-009",
+        "R-20250728-010",
+        "R-20250728-011",
+        "R-20250728-012",
+        "R-20250728-013",
+        "R-20250728-014"
+      ]
+    },
+    {
+      "img_id": "IMG-852d9921d8a3",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-ccf5ea6346f81c57.png",
+      "width": 448,
+      "height": 816,
+      "first_message_id": "R-20250730-003",
+      "message_ids": [
+        "R-20250730-003"
+      ],
+      "block_id": "RB-20250730-01",
+      "context_message_ids": [
+        "R-20250728-022",
+        "R-20250728-023",
+        "R-20250728-024",
+        "R-20250730-001",
+        "R-20250730-002",
+        "R-20250730-003",
+        "R-20250730-004",
+        "R-20250730-005",
+        "R-20250730-006",
+        "R-20250730-007",
+        "R-20250730-008"
+      ]
+    },
+    {
+      "img_id": "IMG-aed284037d9d",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-7b27763d29f17061.png",
+      "width": 762,
+      "height": 828,
+      "first_message_id": "R-20250730-009",
+      "message_ids": [
+        "R-20250730-009"
+      ],
+      "block_id": "RB-20250730-01",
+      "context_message_ids": [
+        "R-20250730-004",
+        "R-20250730-005",
+        "R-20250730-006",
+        "R-20250730-007",
+        "R-20250730-008",
+        "R-20250730-009",
+        "R-20250730-010",
+        "R-20250730-011",
+        "R-20250730-012",
+        "R-20250730-013",
+        "R-20250730-014"
+      ]
+    },
+    {
+      "img_id": "IMG-1842e1a455aa",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-19690d45a01f9ebe.png",
+      "width": 903,
+      "height": 613,
+      "first_message_id": "R-20250730-012",
+      "message_ids": [
+        "R-20250730-012"
+      ],
+      "block_id": "RB-20250730-01",
+      "context_message_ids": [
+        "R-20250730-007",
+        "R-20250730-008",
+        "R-20250730-009",
+        "R-20250730-010",
+        "R-20250730-011",
+        "R-20250730-012",
+        "R-20250730-013",
+        "R-20250730-014",
+        "R-20250730-015",
+        "R-20250730-016",
+        "R-20250730-017"
+      ]
+    },
+    {
+      "img_id": "IMG-68991aa9ad1b",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-9c402eaa1f056bba.png",
+      "width": 871,
+      "height": 243,
+      "first_message_id": "R-20250730-016",
+      "message_ids": [
+        "R-20250730-016"
+      ],
+      "block_id": "RB-20250730-01",
+      "context_message_ids": [
+        "R-20250730-011",
+        "R-20250730-012",
+        "R-20250730-013",
+        "R-20250730-014",
+        "R-20250730-015",
+        "R-20250730-016",
+        "R-20250730-017",
+        "R-20250730-018",
+        "R-20250805-001",
+        "R-20250805-002",
+        "R-20250805-003"
+      ]
+    },
+    {
+      "img_id": "IMG-ef2aad001a54",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-bd6ec1edf0d9ec86.png",
+      "width": 772,
+      "height": 507,
+      "first_message_id": "R-20250730-017",
+      "message_ids": [
+        "R-20250730-017"
+      ],
+      "block_id": "RB-20250730-01",
+      "context_message_ids": [
+        "R-20250730-012",
+        "R-20250730-013",
+        "R-20250730-014",
+        "R-20250730-015",
+        "R-20250730-016",
+        "R-20250730-017",
+        "R-20250730-018",
+        "R-20250805-001",
+        "R-20250805-002",
+        "R-20250805-003",
+        "R-20250805-004"
+      ]
+    }
+  ],
+  "role": "visual-chart-analyst",
+  "output": "08_Intermediate/Chart_Analysis/VB-R-2025-07-e.jsonl",
+  "report": "08_Intermediate/Agent_Reports/VB-R-2025-07-e.md"
+}

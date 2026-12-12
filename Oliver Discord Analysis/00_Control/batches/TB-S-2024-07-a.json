@@ -1,0 +1,28 @@
+{
+  "batch_id": "TB-S-2024-07-a",
+  "kind": "text",
+  "channel": "S",
+  "split": "training",
+  "month": "2024-07",
+  "role": "trading-room-analyst",
+  "unit_ids": [
+    "CONV-S-20240716-01",
+    "CONV-S-20240717-01",
+    "CONV-S-20240721-01",
+    "CONV-S-20240725-01"
+  ],
+  "message_ids": [
+    "S-20240716-001",
+    "S-20240716-002",
+    "S-20240716-003",
+    "S-20240717-001",
+    "S-20240717-002",
+    "S-20240721-001",
+    "S-20240725-001"
+  ],
+  "n_messages": 7,
+  "context_only_message_ids": [],
+  "image_ids": [],
+  "output_dir": "08_Intermediate/Monthly_Analysis/TB-S-2024-07-a/",
+  "report": "08_Intermediate/Agent_Reports/TB-S-2024-07-a.md"
+}
