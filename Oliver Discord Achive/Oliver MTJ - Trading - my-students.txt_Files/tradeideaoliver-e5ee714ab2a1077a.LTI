@@ -1,0 +1,1029 @@
+<LAYOUT>
+  <WINDOW FORM_TYPE="ALERT_WINDOW" CONFIG="form=1&amp;Sh_TRA=on&amp;QTRA=8&amp;Sh_TRB=on&amp;QTRB=8&amp;MinATR=0.2&amp;MinFloat=20000000&amp;MinPUp1=0.5&amp;MinPrice=1&amp;MinTV=500000&amp;MinVol=1000000&amp;MinVol1=1000&amp;MaxPUp1=-0.5&amp;MaxPrice=300&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Vol+Price+Spike&amp;show0=D_Symbol&amp;show1=D_Time&amp;show2=RV&amp;show3=Float&amp;show4=Price&amp;show5=Vol1&amp;show6=PUp1&amp;show7=&amp;col_ver=1" IS_TOP_PANEL_HIDDEN="True" CONNECTION="" SMALL_BORDERS="False" TEXTHEADERS="True" PINNED="True" SORTING_ENABLED="False" SYMBOL_PLUS_LAYOUT="Off">
+    <BASE Top="0" Left="-388" Height="199" Width="388" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <STREAMING SLOWEST="False" SLOWER="False" NORMAL="True" FAST="False" FASTER="False" FASTEST="False" />
+    <SYMBOL_REPEAT TIME_INTERVAL="1" IS_CHECKED="True" />
+    <COLORS BULLISH_FG="-1" BULLISH_BG="-16744448" BEARISH_FG="-1" BEARISH_BG="-58340" NEUTRAL_FG="-1" NEUTRAL_BG="-16756060" />
+    <ODDSMAKER LONG="True" DAYS_OF_TEST="30" DAYS_TO_SKIP="0" EXIT_TIME_CLOSE_DAYS="1" EXIT_TIME_OPEN_DAYS="1" EXIT_TIME_MINUTES_BEFORE="0" EXIT_TIME_MINUTES_AFTER="30" TXT_ENTRY_HOURS_START="0" TXT_ENTRY_MINUTES_START="30" TXT_ENTRY_HOURS_END="0" TXT_ENTRY_MINUTES_END="0" TXT_EXIT_COND_PERCENT="0.5" TXT_EXIT_COND_BARS="0.5" TXT_PROFIT_TARGET="1" TXT_STOP_LOSS="1" TXT_BY_AT_LEAST_DOLLARS="0.01" TXT_BY_AT_LEAST_PERCENT="0.1" EXIT_CONDITION="" RDO_EXIT_AT_THE_CLOSE="False" RDO_EXIT_TIME_FUTURE_CLOSE="False" RDO_EXIT_TIME_AT_THE_OPEN="False" RDO_BY_AT_LEAST_DOLLAR="True" RDO_BY_AT_LEAST_PERCENT="False" RDO_EXIT_COND_NONE="True" RDO_EXIT_COND_PERCENT="False" RDO_EXIT_COND_BARS="False" RDO_EXIT_TIME_MINUTES_AFTER="True" RDO_EXIT_COND_ANOTHER_ALERT="False" CHK_PROFIT_TARGET="False" USE_PROFIT_TARGET_FILTER="False" PROFIT_TARGET_FILTER="SmartStopD" CHK_STOP_LOSS="False" USE_STOP_LOSS_FILTER="False" STOP_LOSS_FILTER="SmartStopD" CHK_WIGGLE="False" CBO_LOCATION="0" COLUMN_CONFIG="Favorites" IS_NEW="False" />
+    <ACTIONS PLAY_SOUND="True" SHOW_WINDOW="False" VOLUME="75" BALANCE="50" SOUND_TYPE="TextToSpeech" VERBOSE_TEXT_TO_SPEECH="False" VOICE_GENDER="Female" />
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Time" />
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="PUp1" />
+        <COLUMN CODE="Vol1" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Time" WIDTH="64" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Vol1" WIDTH="84" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="PUp1" WIDTH="40" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <GROUP_SORT_BY GROUPTYPE="KeepNewest" SORTTYPE="Ascending" SORTBY="Price" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="Vol1">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="50" AT="-1" ABOVE="-984833" />
+        <ROW VALUE="100" AT="-13658113" />
+        <ROW VALUE="150" AT="-16760704" />
+        <ROW VALUE="500" AT="-16772572" />
+        <ROW VALUE="1000" AT="-16772572" ABOVE="-256" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="Vol5">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="50" AT="-1" ABOVE="-984833" />
+        <ROW VALUE="100" AT="-13658113" />
+        <ROW VALUE="150" AT="-16760704" />
+        <ROW VALUE="500" AT="-16772572" />
+        <ROW VALUE="1000" AT="-16772572" ABOVE="-256" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="FCP">
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="Count">
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="50" AT="-4144960" />
+        <ROW VALUE="100" AT="-9408400" />
+        <ROW VALUE="200" AT="-12829636" />
+        <ROW VALUE="300" AT="-14869219" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxPV&amp;MinFloat=50000000&amp;MinPrice=2&amp;MinRV=2&amp;MinTV=100000&amp;MinVol5D=500000&amp;MaxPrice=1000&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Volume+Leaders+&amp;show0=D_Symbol&amp;show1=Price&amp;show2=FCP&amp;show3=TV&amp;show4=RV&amp;show5=Float&amp;show6=Institution&amp;show7=SFloat&amp;show8=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="TV" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="684" Left="-249" Height="348" Width="249" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="FCP" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="SFloat" />
+        <COLUMN CODE="Institution" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FCP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Institution" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="SFloat" WIDTH="40" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxFCP&amp;MinEarningD=-1.25&amp;MinFloat=50000000&amp;MinPrice=5&amp;MinTV=10000&amp;MinVol5D=1000000&amp;MaxEarningD=0.5&amp;MaxPrice=500&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;EntireUniverse=2&amp;SL_1_5=on&amp;WN=Earning&amp;show0=D_Symbol&amp;show1=Price&amp;show2=FCP&amp;show3=TV&amp;show4=RV&amp;show5=GUP&amp;show6=PV&amp;show7=Float&amp;show8=ATR&amp;show9=Vol5D&amp;show10=RD&amp;show11=SFloat&amp;show12=EarningD&amp;show13=MCap&amp;show14=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="TV" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="16" Left="2464" Height="444" Width="536" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="EarningD" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="Vol5D" />
+        <COLUMN CODE="FCP" />
+        <COLUMN CODE="MCap" />
+        <COLUMN CODE="ATR" />
+        <COLUMN CODE="SFloat" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="PV" />
+        <COLUMN CODE="GUP" />
+        <COLUMN CODE="RD" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RD" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="PV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FCP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="GUP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="ATR" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Vol5D" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="SFloat" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="EarningD" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="MCap" WIDTH="40" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="SINGLE_STOCK_WINDOW" CONFIG="form=1&amp;sort=MaxPrice&amp;count=100&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;X_PINK=on&amp;X_OTCQB=on&amp;X_OTCQX=on&amp;X_BATS=on&amp;X_SMAL=on&amp;X_CAT=on&amp;X_CAV=on&amp;XX=on&amp;EntireUniverse=3&amp;SingleSymbol=MARA&amp;WN=SPY&amp;show0=MCap&amp;show1=Float&amp;show2=SFloat&amp;show3=EarningD&amp;show4=ATR&amp;show5=Vol5D&amp;show6=RV&amp;show7=&amp;omh=0&amp;col_ver=0" SUB_INDUSTRY="" SYMBOL="HOLO" SIMILAR_TAB_CONFIG="form=1&amp;sort=MaxPV&amp;count=35&amp;MinPrice=1&amp;MinVol5D=25000&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;X_OTC=on&amp;X_PINK=on&amp;WN=Single+Stock+Similars&amp;show0=D_Symbol&amp;show1=Price&amp;show2=FCP&amp;show3=RV&amp;show4=EPS&amp;show5=TV&amp;show6=FOP&amp;show7=&amp;omh=0&amp;col_ver=1" SMALL_BORDERS="False" OUTSIDE_MARKET_HOURS="False" LOCALSORTENABLED="False" LOCALSORTCODE="" LOCALSORTTYPE="ServerSort" SYMBOL_LINKING_ENABLED="True" SAVED_WINDOW="True" PINNED="False" IN_BLANK_MODE="False" ACTIVE_TAB="0" VIEW_MODE="Competitor" NEWS_SINGLE_COLUMN="False" PROFILE_COLLAPSED="False" FONT_SIZE="1">
+    <BASE Top="256" Left="-1440" Height="391" Width="268" WindowState="Normal" Visible="True" Docked="False" DockPanelLayout="&lt;?xml version=&quot;1.0&quot; encoding=&quot;us-ascii&quot;?&gt;&#xD;&#xA;&lt;!--DockPanel configuration file. Author: Weifen Luo, all rights reserved.--&gt;&#xD;&#xA;&lt;!--!!! AUTOMATICALLY GENERATED FILE. DO NOT MODIFY !!!--&gt;&#xD;&#xA;&lt;DockPanel FormatVersion=&quot;1.0&quot; DockLeftPortion=&quot;0.25&quot; DockRightPortion=&quot;0.25&quot; DockTopPortion=&quot;0.25&quot; DockBottomPortion=&quot;0.25&quot; ActiveDocumentPane=&quot;0&quot; ActivePane=&quot;-1&quot;&gt;&#xD;&#xA;  &lt;Contents Count=&quot;4&quot;&gt;&#xD;&#xA;    &lt;Content ID=&quot;0&quot; PersistString=&quot;TradeIdeas.TIProGUI.WindowDocumentDock,0,WindowDocumentDock&quot; AutoHidePortion=&quot;0.25&quot; IsHidden=&quot;False&quot; IsFloat=&quot;False&quot; /&gt;&#xD;&#xA;    &lt;Content ID=&quot;1&quot; PersistString=&quot;TradeIdeas.TIProGUI.WindowDocumentDock,1,WindowDocumentDock&quot; AutoHidePortion=&quot;0.25&quot; IsHidden=&quot;False&quot; IsFloat=&quot;False&quot; /&gt;&#xD;&#xA;    &lt;Content ID=&quot;2&quot; PersistString=&quot;TradeIdeas.TIProGUI.WindowDocumentDock,2,WindowDocumentDock&quot; AutoHidePortion=&quot;0.25&quot; IsHidden=&quot;False&quot; IsFloat=&quot;False&quot; /&gt;&#xD;&#xA;    &lt;Content ID=&quot;3&quot; PersistString=&quot;TradeIdeas.TIProGUI.WindowDocumentDock,4,WindowDocumentDock&quot; AutoHidePortion=&quot;0.25&quot; IsHidden=&quot;False&quot; IsFloat=&quot;False&quot; /&gt;&#xD;&#xA;  &lt;/Contents&gt;&#xD;&#xA;  &lt;Panes Count=&quot;1&quot;&gt;&#xD;&#xA;    &lt;Pane ID=&quot;0&quot; DockState=&quot;Document&quot; ActiveContent=&quot;0&quot;&gt;&#xD;&#xA;      &lt;Contents Count=&quot;4&quot;&gt;&#xD;&#xA;        &lt;Content ID=&quot;0&quot; RefID=&quot;0&quot; /&gt;&#xD;&#xA;        &lt;Content ID=&quot;1&quot; RefID=&quot;1&quot; /&gt;&#xD;&#xA;        &lt;Content ID=&quot;2&quot; RefID=&quot;2&quot; /&gt;&#xD;&#xA;        &lt;Content ID=&quot;3&quot; RefID=&quot;3&quot; /&gt;&#xD;&#xA;      &lt;/Contents&gt;&#xD;&#xA;    &lt;/Pane&gt;&#xD;&#xA;  &lt;/Panes&gt;&#xD;&#xA;  &lt;DockWindows&gt;&#xD;&#xA;    &lt;DockWindow ID=&quot;0&quot; DockState=&quot;Document&quot; ZOrderIndex=&quot;1&quot;&gt;&#xD;&#xA;      &lt;NestedPanes Count=&quot;1&quot;&gt;&#xD;&#xA;        &lt;Pane ID=&quot;0&quot; RefID=&quot;0&quot; PrevPane=&quot;-1&quot; Alignment=&quot;Right&quot; Proportion=&quot;0.5&quot; /&gt;&#xD;&#xA;      &lt;/NestedPanes&gt;&#xD;&#xA;    &lt;/DockWindow&gt;&#xD;&#xA;    &lt;DockWindow ID=&quot;1&quot; DockState=&quot;DockLeft&quot; ZOrderIndex=&quot;2&quot;&gt;&#xD;&#xA;      &lt;NestedPanes Count=&quot;0&quot; /&gt;&#xD;&#xA;    &lt;/DockWindow&gt;&#xD;&#xA;    &lt;DockWindow ID=&quot;2&quot; DockState=&quot;DockRight&quot; ZOrderIndex=&quot;3&quot;&gt;&#xD;&#xA;      &lt;NestedPanes Count=&quot;0&quot; /&gt;&#xD;&#xA;    &lt;/DockWindow&gt;&#xD;&#xA;    &lt;DockWindow ID=&quot;3&quot; DockState=&quot;DockTop&quot; ZOrderIndex=&quot;4&quot;&gt;&#xD;&#xA;      &lt;NestedPanes Count=&quot;0&quot; /&gt;&#xD;&#xA;    &lt;/DockWindow&gt;&#xD;&#xA;    &lt;DockWindow ID=&quot;4&quot; DockState=&quot;DockBottom&quot; ZOrderIndex=&quot;5&quot;&gt;&#xD;&#xA;      &lt;NestedPanes Count=&quot;0&quot; /&gt;&#xD;&#xA;    &lt;/DockWindow&gt;&#xD;&#xA;  &lt;/DockWindows&gt;&#xD;&#xA;  &lt;FloatWindows Count=&quot;0&quot; /&gt;&#xD;&#xA;&lt;/DockPanel&gt;" LinkChannel="Link to All" />
+    <SIMILAR_COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="FCP" />
+        <COLUMN CODE="FOP" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="EPS" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="D_Symbol" WIDTH="90" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FCP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FOP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="EPS" WIDTH="56" ISNEW="1" />
+      </STATE>
+    </SIMILAR_COLUMNS>
+    <COLUMNS />
+    <FILTERS />
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxTV&amp;MinFloat=1&amp;MinPrice=1&amp;MinRV=2&amp;MinTV=1000000&amp;MaxFOP=-1&amp;MaxFloat=50000000&amp;MaxPrice=100&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Low+float+downtrend&amp;show0=D_Symbol&amp;show1=Price&amp;show2=TV&amp;show3=Float&amp;show4=Vol5D&amp;show5=FCP&amp;show6=RV&amp;show7=RD&amp;show8=SFloat&amp;show9=FOP&amp;show10=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="TV" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="637" Left="-1920" Height="395" Width="394" WindowState="Minimized" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="FCP" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="SFloat" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="Vol5D" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="FOP" />
+        <COLUMN CODE="RD" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RD" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FCP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Vol5D" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="SFloat" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FOP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="CHART" SYMBOL="HOLO" TIMEFRAME="Daily" SHORTWINDOWNAME="HOLO - MicroCloud Hologram Inc. - Ordinary Shares (D)" SHOW_PREMARKET="True" SHOW_POSTMARKET="True" PINNED="False" ISDARKTHEME="False" SHOWORDERS="True" SHOWORDERSMODE="All" USE_BROWSER_INTERFACE="True" BROWSER_ZOOM_LEVEL="-8" BROWSER_PNP_POSITION="_false" BROWSER_PNP_EXPANDED="False" BROWSER_PNP_TIMEFRAME="Daily" BROWSER_PNP_RANGE="OneMonthRange" SelectedHighchartIndicators="" SingleStockBaseColor="" SingleStockWindowState="true" SelectedChartBackgroundColor="-1" SelectedChartGradientColor="-1" SelectedPriceTextColor="-16777216" SelectedDateTextColor="-16777216" SelectedStatusLineTextColor="-8355712" SelectedUpCandleColor="-16711936" SelectedDownCandleColor="-65536" SelectedOutlineWickColor="-16777216" SelectedDisplayPriorDayCloseColor="-7829368" ColorPickerIsGradientChecked="True" ColorPickerIsGradientAreaColorChecked="True" ColorPickerIsDisplayPriorDayCloseChecked="False" IsWatermarkDarkTheme="True" WatermarkOpacity="34" IsLogarithmicMode="False" ChartType="0" ChartTypeLineWidth.Candlestick="1" ChartTypeLineColor.Candlestick="-7829368" ChartTypeColorMode.Candlestick="False" ComparisonSymbolState.Mode="0" ComparisonSymbolState.PriceModeChartStyle="0" ComparisonSymbolState.PriceModeLineWidth="1" ChartComparisonSymbolsLineWidth="1" ChartComparisonSymbolsAnchorPointStartTime="0" ChartComparisonSymbolsAnchorPointTotalBarBack="0" ChartComparisonSymbolsAnchorPointUseBarBack="False" ChartComparisonSymbols.0.Symbol="" ChartComparisonSymbols.0.IsEnabled="False" ChartComparisonSymbols.0.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.0.SelectedColor="-3922177" ChartComparisonSymbols.1.Symbol="" ChartComparisonSymbols.1.IsEnabled="False" ChartComparisonSymbols.1.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.1.SelectedColor="-2382804" ChartComparisonSymbols.2.Symbol="" ChartComparisonSymbols.2.IsEnabled="False" ChartComparisonSymbols.2.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.2.SelectedColor="-12379649" ChartComparisonSymbols.3.Symbol="" ChartComparisonSymbols.3.IsEnabled="False" ChartComparisonSymbols.3.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.3.SelectedColor="-40385" ChartComparisonSymbols.4.Symbol="" ChartComparisonSymbols.4.IsEnabled="False" ChartComparisonSymbols.4.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.4.SelectedColor="-15899905" SYMBOL_LINKING="True" CROSS_HAIR_SYNC="False" GRID_LINE_ENABLED="True" CROSS_HAIR_ENABLED="False" PIXELS_PER_BAR="2" SMALL_BORDERS="False" SHOW_BAR_DESCRIPTION="True" SHOW_WATERMARK="True" SHOW_AI_TRADES="True" SHOW_INDICATORS="True" SHOW_EXECUTIONS="True" SHOW_SMART_RISK_LEVELS="False" SMART_RISK_LEVELS_IS_LONG="True">
+    <BASE Top="474" Left="951" Height="558" Width="969" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <CHART_AREAS>
+      <CHART_AREA Y="0" HEIGHT="80" NAME="MainChartArea" />
+      <CHART_AREA Y="80" HEIGHT="20" NAME="chartArea2" />
+    </CHART_AREAS>
+    <INDICATORS>
+      <INDICATOR REFERENCE_NAME="VOLUME" DISPLAY_NAME="Volume" ABBREVIATED_NAME="VOLUME" CODE="current(&quot;volume&quot;)" CHART_AREA_NAME="chartArea2" INDICATOR_TYPE="Bar" FORMAT="2" COLOR_TYPE="One" COLOR="-16760704" UP_COLOR="-16711936" DOWN_COLOR="-65536" TOP_COLOR="-16777216" BOTTOM_COLOR="-16777216" TOP_GRADIENT_VALUE="0" BOTTOM_GRADIENT_VALUE="0" USES_OWN_SCALE="False" SHOW_IN_STATUS_LINE="True" CATEGORY="OHLC" ID="1">
+        <PARAMETERS />
+      </INDICATOR>
+      <INDICATOR REFERENCE_NAME="SMA [periods] CLOSE" DISPLAY_NAME="Moving Average - SMA" ABBREVIATED_NAME="SMA ([periods])" CODE="" CHART_AREA_NAME="MainChartArea" INDICATOR_TYPE="Line" FORMAT="2" COLOR_TYPE="One" COLOR="-32768" UP_COLOR="-16777216" DOWN_COLOR="-16777216" TOP_COLOR="-16777216" BOTTOM_COLOR="-16777216" TOP_GRADIENT_VALUE="100" BOTTOM_GRADIENT_VALUE="0" USES_OWN_SCALE="False" SHOW_IN_STATUS_LINE="True" CATEGORY="" ID="2">
+        <PARAMETERS>
+          <PARAMETER NAME="Periods" REFERENCE_ID="periods" DESCRIPTION="Periods for the SMA" FORMAT="0" MINIMUM="1" MAXIMUM="500" DEFAULT_VALUE="20" VALUE="10" />
+        </PARAMETERS>
+      </INDICATOR>
+      <INDICATOR REFERENCE_NAME="EMA [periods] CLOSE" DISPLAY_NAME="Moving Average - EMA" ABBREVIATED_NAME="EMA ([periods])" CODE="" CHART_AREA_NAME="MainChartArea" INDICATOR_TYPE="Line" FORMAT="2" COLOR_TYPE="One" COLOR="-4144960" UP_COLOR="-16777216" DOWN_COLOR="-16777216" TOP_COLOR="-16777216" BOTTOM_COLOR="-16777216" TOP_GRADIENT_VALUE="100" BOTTOM_GRADIENT_VALUE="0" USES_OWN_SCALE="False" SHOW_IN_STATUS_LINE="True" CATEGORY="" ID="3">
+        <PARAMETERS>
+          <PARAMETER NAME="Periods" REFERENCE_ID="periods" DESCRIPTION="Periods for the EMA" FORMAT="0" MINIMUM="1" MAXIMUM="300" DEFAULT_VALUE="30" VALUE="21" />
+        </PARAMETERS>
+      </INDICATOR>
+    </INDICATORS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="CHART" SYMBOL="HOLO" TIMEFRAME="TwoMinute" SHORTWINDOWNAME="HOLO - MicroCloud Hologram Inc. - Ordinary Shares (2) 12/30/2024" SHOW_PREMARKET="True" SHOW_POSTMARKET="True" PINNED="False" ISDARKTHEME="False" SHOWORDERS="True" SHOWORDERSMODE="All" USE_BROWSER_INTERFACE="True" BROWSER_ZOOM_LEVEL="-10" BROWSER_PNP_POSITION="_false" BROWSER_PNP_EXPANDED="False" BROWSER_PNP_TIMEFRAME="Daily" BROWSER_PNP_RANGE="OneMonthRange" SelectedHighchartIndicators="" SingleStockBaseColor="" SingleStockWindowState="true" SelectedChartBackgroundColor="-1" SelectedChartGradientColor="-1" SelectedPriceTextColor="-16777216" SelectedDateTextColor="-16777216" SelectedStatusLineTextColor="-8355712" SelectedUpCandleColor="-16711936" SelectedDownCandleColor="-65536" SelectedOutlineWickColor="-16777216" SelectedDisplayPriorDayCloseColor="-7829368" ColorPickerIsGradientChecked="True" ColorPickerIsGradientAreaColorChecked="True" ColorPickerIsDisplayPriorDayCloseChecked="False" IsWatermarkDarkTheme="True" WatermarkOpacity="34" IsLogarithmicMode="False" ChartType="0" ChartTypeLineWidth.Candlestick="1" ChartTypeLineColor.Candlestick="-7829368" ChartTypeColorMode.Candlestick="False" ComparisonSymbolState.Mode="0" ComparisonSymbolState.PriceModeChartStyle="0" ComparisonSymbolState.PriceModeLineWidth="1" ChartComparisonSymbolsLineWidth="1" ChartComparisonSymbolsAnchorPointStartTime="0" ChartComparisonSymbolsAnchorPointTotalBarBack="0" ChartComparisonSymbolsAnchorPointUseBarBack="False" ChartComparisonSymbols.0.Symbol="" ChartComparisonSymbols.0.IsEnabled="False" ChartComparisonSymbols.0.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.0.SelectedColor="-3922177" ChartComparisonSymbols.1.Symbol="" ChartComparisonSymbols.1.IsEnabled="False" ChartComparisonSymbols.1.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.1.SelectedColor="-2382804" ChartComparisonSymbols.2.Symbol="" ChartComparisonSymbols.2.IsEnabled="False" ChartComparisonSymbols.2.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.2.SelectedColor="-12379649" ChartComparisonSymbols.3.Symbol="" ChartComparisonSymbols.3.IsEnabled="False" ChartComparisonSymbols.3.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.3.SelectedColor="-40385" ChartComparisonSymbols.4.Symbol="" ChartComparisonSymbols.4.IsEnabled="False" ChartComparisonSymbols.4.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.4.SelectedColor="-15899905" SYMBOL_LINKING="True" CROSS_HAIR_SYNC="False" GRID_LINE_ENABLED="True" CROSS_HAIR_ENABLED="False" PIXELS_PER_BAR="3" SMALL_BORDERS="False" SHOW_BAR_DESCRIPTION="True" SHOW_WATERMARK="True" SHOW_AI_TRADES="True" SHOW_INDICATORS="True" SHOW_EXECUTIONS="True" SHOW_SMART_RISK_LEVELS="False" SMART_RISK_LEVELS_IS_LONG="True">
+    <BASE Top="0" Left="951" Height="504" Width="969" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <CHART_AREAS>
+      <CHART_AREA Y="0" HEIGHT="80" NAME="MainChartArea" />
+      <CHART_AREA Y="80" HEIGHT="20" NAME="chartArea2" />
+    </CHART_AREAS>
+    <INDICATORS>
+      <INDICATOR REFERENCE_NAME="VOLUME" DISPLAY_NAME="Volume" ABBREVIATED_NAME="VOLUME" CODE="current(&quot;volume&quot;)" CHART_AREA_NAME="chartArea2" INDICATOR_TYPE="Bar" FORMAT="2" COLOR_TYPE="One" COLOR="-16760704" UP_COLOR="-16711936" DOWN_COLOR="-65536" TOP_COLOR="-16777216" BOTTOM_COLOR="-16777216" TOP_GRADIENT_VALUE="0" BOTTOM_GRADIENT_VALUE="0" USES_OWN_SCALE="False" SHOW_IN_STATUS_LINE="True" CATEGORY="OHLC" ID="1">
+        <PARAMETERS />
+      </INDICATOR>
+      <INDICATOR REFERENCE_NAME="SMA [periods] CLOSE" DISPLAY_NAME="Moving Average - SMA" ABBREVIATED_NAME="SMA ([periods])" CODE="" CHART_AREA_NAME="MainChartArea" INDICATOR_TYPE="Line" FORMAT="2" COLOR_TYPE="One" COLOR="-32768" UP_COLOR="-16777216" DOWN_COLOR="-16777216" TOP_COLOR="-16777216" BOTTOM_COLOR="-16777216" TOP_GRADIENT_VALUE="100" BOTTOM_GRADIENT_VALUE="0" USES_OWN_SCALE="False" SHOW_IN_STATUS_LINE="True" CATEGORY="" ID="2">
+        <PARAMETERS>
+          <PARAMETER NAME="Periods" REFERENCE_ID="periods" DESCRIPTION="Periods for the SMA" FORMAT="0" MINIMUM="1" MAXIMUM="500" DEFAULT_VALUE="20" VALUE="6" />
+        </PARAMETERS>
+      </INDICATOR>
+      <INDICATOR REFERENCE_NAME="VWAP" DISPLAY_NAME="VWAP" ABBREVIATED_NAME="VWAP" CODE="" CHART_AREA_NAME="MainChartArea" INDICATOR_TYPE="Line" FORMAT="2" COLOR_TYPE="One" COLOR="-16777216" UP_COLOR="-16777216" DOWN_COLOR="-16777216" TOP_COLOR="-16777216" BOTTOM_COLOR="-16777216" TOP_GRADIENT_VALUE="100" BOTTOM_GRADIENT_VALUE="0" USES_OWN_SCALE="False" SHOW_IN_STATUS_LINE="True" CATEGORY="" ID="3">
+        <PARAMETERS />
+      </INDICATOR>
+    </INDICATORS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxFCP&amp;MinGUP=3&amp;MinPrice=1&amp;MinTV=500000&amp;MinU0=111&amp;MaxGUP=-3&amp;MaxPrice=50&amp;MaxU0=50000000&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;EntireUniverse=2&amp;SL_1_5=on&amp;WN=Gappers+%3e+4%25+low+float&amp;show0=D_Symbol&amp;show1=Price&amp;show2=TV&amp;show3=RV&amp;show4=GUP&amp;show5=Float&amp;show6=D_Sector&amp;show7=Vol5D&amp;show8=ATR&amp;show9=PV&amp;show10=SFloat&amp;show11=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="TV" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="900" Left="2464" Height="543" Width="536" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="D_Sector" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="SFloat" />
+        <COLUMN CODE="ATR" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="Vol5D" />
+        <COLUMN CODE="GUP" />
+        <COLUMN CODE="PV" />
+        <COLUMN CODE="RV" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="GUP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="42" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Sector" WIDTH="80" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Vol5D" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="ATR" WIDTH="43" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="PV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="SFloat" WIDTH="41" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="SINGLE_STOCK_WINDOW" CONFIG="form=1&amp;sort=MaxPrice&amp;count=100&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;X_PINK=on&amp;X_OTCQB=on&amp;X_OTCQX=on&amp;X_BATS=on&amp;X_SMAL=on&amp;X_CAT=on&amp;X_CAV=on&amp;XX=on&amp;EntireUniverse=3&amp;SingleSymbol=IOVA&amp;WN=SPY&amp;show0=Float&amp;show1=SFloat&amp;show2=EarningD&amp;show3=ATR&amp;show4=Vol5D&amp;show5=&amp;omh=0&amp;col_ver=0" SUB_INDUSTRY="" SYMBOL="HOLO" SIMILAR_TAB_CONFIG="form=1&amp;sort=MaxPV&amp;count=35&amp;MinPrice=1&amp;MinVol5D=25000&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;X_OTC=on&amp;X_PINK=on&amp;WN=Single+Stock+Similars&amp;show0=D_Symbol&amp;show1=Price&amp;show2=FCP&amp;show3=RV&amp;show4=EPS&amp;show5=TV&amp;show6=FOP&amp;show7=&amp;omh=0&amp;col_ver=1" SMALL_BORDERS="False" OUTSIDE_MARKET_HOURS="False" LOCALSORTENABLED="False" LOCALSORTCODE="" LOCALSORTTYPE="ServerSort" SYMBOL_LINKING_ENABLED="True" SAVED_WINDOW="True" PINNED="False" IN_BLANK_MODE="False" ACTIVE_TAB="0" VIEW_MODE="Competitor" NEWS_SINGLE_COLUMN="False" PROFILE_COLLAPSED="False" FONT_SIZE="1">
+    <BASE Top="661" Left="-1865" Height="371" Width="384" WindowState="Minimized" Visible="True" Docked="False" DockPanelLayout="&lt;?xml version=&quot;1.0&quot; encoding=&quot;us-ascii&quot;?&gt;&#xD;&#xA;&lt;!--DockPanel configuration file. Author: Weifen Luo, all rights reserved.--&gt;&#xD;&#xA;&lt;!--!!! AUTOMATICALLY GENERATED FILE. DO NOT MODIFY !!!--&gt;&#xD;&#xA;&lt;DockPanel FormatVersion=&quot;1.0&quot; DockLeftPortion=&quot;0.25&quot; DockRightPortion=&quot;0.25&quot; DockTopPortion=&quot;0.25&quot; DockBottomPortion=&quot;0.25&quot; ActiveDocumentPane=&quot;0&quot; ActivePane=&quot;-1&quot;&gt;&#xD;&#xA;  &lt;Contents Count=&quot;4&quot;&gt;&#xD;&#xA;    &lt;Content ID=&quot;0&quot; PersistString=&quot;TradeIdeas.TIProGUI.WindowDocumentDock,0,WindowDocumentDock&quot; AutoHidePortion=&quot;0.25&quot; IsHidden=&quot;False&quot; IsFloat=&quot;False&quot; /&gt;&#xD;&#xA;    &lt;Content ID=&quot;1&quot; PersistString=&quot;TradeIdeas.TIProGUI.WindowDocumentDock,1,WindowDocumentDock&quot; AutoHidePortion=&quot;0.25&quot; IsHidden=&quot;False&quot; IsFloat=&quot;False&quot; /&gt;&#xD;&#xA;    &lt;Content ID=&quot;2&quot; PersistString=&quot;TradeIdeas.TIProGUI.WindowDocumentDock,2,WindowDocumentDock&quot; AutoHidePortion=&quot;0.25&quot; IsHidden=&quot;False&quot; IsFloat=&quot;False&quot; /&gt;&#xD;&#xA;    &lt;Content ID=&quot;3&quot; PersistString=&quot;TradeIdeas.TIProGUI.WindowDocumentDock,4,WindowDocumentDock&quot; AutoHidePortion=&quot;0.25&quot; IsHidden=&quot;False&quot; IsFloat=&quot;False&quot; /&gt;&#xD;&#xA;  &lt;/Contents&gt;&#xD;&#xA;  &lt;Panes Count=&quot;1&quot;&gt;&#xD;&#xA;    &lt;Pane ID=&quot;0&quot; DockState=&quot;Document&quot; ActiveContent=&quot;0&quot;&gt;&#xD;&#xA;      &lt;Contents Count=&quot;4&quot;&gt;&#xD;&#xA;        &lt;Content ID=&quot;0&quot; RefID=&quot;0&quot; /&gt;&#xD;&#xA;        &lt;Content ID=&quot;1&quot; RefID=&quot;1&quot; /&gt;&#xD;&#xA;        &lt;Content ID=&quot;2&quot; RefID=&quot;2&quot; /&gt;&#xD;&#xA;        &lt;Content ID=&quot;3&quot; RefID=&quot;3&quot; /&gt;&#xD;&#xA;      &lt;/Contents&gt;&#xD;&#xA;    &lt;/Pane&gt;&#xD;&#xA;  &lt;/Panes&gt;&#xD;&#xA;  &lt;DockWindows&gt;&#xD;&#xA;    &lt;DockWindow ID=&quot;0&quot; DockState=&quot;Document&quot; ZOrderIndex=&quot;1&quot;&gt;&#xD;&#xA;      &lt;NestedPanes Count=&quot;1&quot;&gt;&#xD;&#xA;        &lt;Pane ID=&quot;0&quot; RefID=&quot;0&quot; PrevPane=&quot;-1&quot; Alignment=&quot;Right&quot; Proportion=&quot;0.5&quot; /&gt;&#xD;&#xA;      &lt;/NestedPanes&gt;&#xD;&#xA;    &lt;/DockWindow&gt;&#xD;&#xA;    &lt;DockWindow ID=&quot;1&quot; DockState=&quot;DockLeft&quot; ZOrderIndex=&quot;2&quot;&gt;&#xD;&#xA;      &lt;NestedPanes Count=&quot;0&quot; /&gt;&#xD;&#xA;    &lt;/DockWindow&gt;&#xD;&#xA;    &lt;DockWindow ID=&quot;2&quot; DockState=&quot;DockRight&quot; ZOrderIndex=&quot;3&quot;&gt;&#xD;&#xA;      &lt;NestedPanes Count=&quot;0&quot; /&gt;&#xD;&#xA;    &lt;/DockWindow&gt;&#xD;&#xA;    &lt;DockWindow ID=&quot;3&quot; DockState=&quot;DockTop&quot; ZOrderIndex=&quot;4&quot;&gt;&#xD;&#xA;      &lt;NestedPanes Count=&quot;0&quot; /&gt;&#xD;&#xA;    &lt;/DockWindow&gt;&#xD;&#xA;    &lt;DockWindow ID=&quot;4&quot; DockState=&quot;DockBottom&quot; ZOrderIndex=&quot;5&quot;&gt;&#xD;&#xA;      &lt;NestedPanes Count=&quot;0&quot; /&gt;&#xD;&#xA;    &lt;/DockWindow&gt;&#xD;&#xA;  &lt;/DockWindows&gt;&#xD;&#xA;  &lt;FloatWindows Count=&quot;0&quot; /&gt;&#xD;&#xA;&lt;/DockPanel&gt;" LinkChannel="Link to All" />
+    <SIMILAR_COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="FCP" />
+        <COLUMN CODE="FOP" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="EPS" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="D_Symbol" WIDTH="197" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Price" WIDTH="105" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FCP" WIDTH="104" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FOP" WIDTH="104" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="105" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="77" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="EPS" WIDTH="56" ISNEW="1" />
+      </STATE>
+    </SIMILAR_COLUMNS>
+    <COLUMNS />
+    <FILTERS />
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxU20DP&amp;MinFloat=1000000&amp;MinPrice=1&amp;MinU5DP=10&amp;MinVol5D=2000000&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Capitulation+Upside&amp;show0=D_Symbol&amp;show1=Price&amp;show2=RV&amp;show3=TV&amp;show4=Float&amp;show5=U5DP&amp;show6=Vol5D&amp;show7=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="U5DP" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="496" Left="-918" Height="536" Width="366" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="U5DP" />
+        <COLUMN CODE="Vol5D" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="51" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="U5DP" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Vol5D" WIDTH="47" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxPV&amp;MinFloat=10000000&amp;MinPrice=0.5&amp;MinRV=1.5&amp;MinTV=100000&amp;MinVol5D=500000&amp;MaxFCP=-8&amp;MaxPrice=300&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Bouncy+Ball&amp;show0=D_Symbol&amp;show1=Price&amp;show2=FCP&amp;show3=TV&amp;show4=RV&amp;show5=Float&amp;show6=Institution&amp;show7=SFloat&amp;show8=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="TV" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="0" Left="-734" Height="262" Width="346" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="FCP" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="SFloat" />
+        <COLUMN CODE="Institution" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FCP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Institution" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="SFloat" WIDTH="40" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="ALERT_WINDOW" CONFIG="form=1&amp;Sh_NHP=on&amp;Sh_NLP=on&amp;MinFloat=20000000&amp;MinPUp2=3&amp;MinPrice=1&amp;MinRV=2&amp;MinTV=1000000&amp;MinUp2=2&amp;MinVol1=1000&amp;MaxPUp2=-3&amp;MaxPrice=1000&amp;MaxUp2=-2&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Capitulation+Mid+cap&amp;show0=D_Time&amp;show1=D_Symbol&amp;show2=Price&amp;show3=RV&amp;show4=Float&amp;show5=PUp2&amp;show6=&amp;col_ver=1" IS_TOP_PANEL_HIDDEN="True" CONNECTION="" SMALL_BORDERS="False" TEXTHEADERS="True" PINNED="False" SORTING_ENABLED="False" SYMBOL_PLUS_LAYOUT="Off">
+    <BASE Top="262" Left="-734" Height="192" Width="346" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <STREAMING SLOWEST="False" SLOWER="False" NORMAL="True" FAST="False" FASTER="False" FASTEST="False" />
+    <SYMBOL_REPEAT TIME_INTERVAL="1" IS_CHECKED="True" />
+    <COLORS BULLISH_FG="-1" BULLISH_BG="-16744448" BEARISH_FG="-1" BEARISH_BG="-58340" NEUTRAL_FG="-1" NEUTRAL_BG="-16756060" />
+    <ODDSMAKER LONG="True" DAYS_OF_TEST="30" DAYS_TO_SKIP="0" EXIT_TIME_CLOSE_DAYS="1" EXIT_TIME_OPEN_DAYS="1" EXIT_TIME_MINUTES_BEFORE="0" EXIT_TIME_MINUTES_AFTER="30" TXT_ENTRY_HOURS_START="0" TXT_ENTRY_MINUTES_START="30" TXT_ENTRY_HOURS_END="0" TXT_ENTRY_MINUTES_END="0" TXT_EXIT_COND_PERCENT="0.5" TXT_EXIT_COND_BARS="0.5" TXT_PROFIT_TARGET="1" TXT_STOP_LOSS="1" TXT_BY_AT_LEAST_DOLLARS="0.01" TXT_BY_AT_LEAST_PERCENT="0.1" EXIT_CONDITION="" RDO_EXIT_AT_THE_CLOSE="False" RDO_EXIT_TIME_FUTURE_CLOSE="False" RDO_EXIT_TIME_AT_THE_OPEN="False" RDO_BY_AT_LEAST_DOLLAR="True" RDO_BY_AT_LEAST_PERCENT="False" RDO_EXIT_COND_NONE="True" RDO_EXIT_COND_PERCENT="False" RDO_EXIT_COND_BARS="False" RDO_EXIT_TIME_MINUTES_AFTER="True" RDO_EXIT_COND_ANOTHER_ALERT="False" CHK_PROFIT_TARGET="False" USE_PROFIT_TARGET_FILTER="False" PROFIT_TARGET_FILTER="SmartStopD" CHK_STOP_LOSS="False" USE_STOP_LOSS_FILTER="False" STOP_LOSS_FILTER="SmartStopD" CHK_WIGGLE="False" CBO_LOCATION="0" COLUMN_CONFIG="Favorites" IS_NEW="False" />
+    <ACTIONS PLAY_SOUND="True" SHOW_WINDOW="True" VOLUME="20" BALANCE="50" SOUND_FILE="C:\Program Files\Trade-Ideas\Trade-Ideas Pro AI\Sounds\Voice #1\Wow.wav" SOUND_TYPE="Custom" VERBOSE_TEXT_TO_SPEECH="False" VOICE_GENDER="Female" />
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Time" />
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="PUp2" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="RV" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="84" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Time" WIDTH="62" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="PUp2" WIDTH="40" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <GROUP_SORT_BY GROUPTYPE="KeepNewest" SORTTYPE="Ascending" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="Vol1">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="50" AT="-1" ABOVE="-984833" />
+        <ROW VALUE="100" AT="-13658113" />
+        <ROW VALUE="150" AT="-16760704" />
+        <ROW VALUE="500" AT="-16772572" />
+        <ROW VALUE="1000" AT="-16772572" ABOVE="-256" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="Vol5">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="50" AT="-1" ABOVE="-984833" />
+        <ROW VALUE="100" AT="-13658113" />
+        <ROW VALUE="150" AT="-16760704" />
+        <ROW VALUE="500" AT="-16772572" />
+        <ROW VALUE="1000" AT="-16772572" ABOVE="-256" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="FCP">
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="Count">
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="50" AT="-4144960" />
+        <ROW VALUE="100" AT="-9408400" />
+        <ROW VALUE="200" AT="-12829636" />
+        <ROW VALUE="300" AT="-14869219" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxU20DP&amp;MinFloat=10000000&amp;MinPrice=1&amp;MinVol5D=2000000&amp;MaxU5DP=-10&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Capitulation+Downside&amp;show0=D_Symbol&amp;show1=Price&amp;show2=RV&amp;show3=TV&amp;show4=U5DP&amp;show5=Float&amp;show6=Vol5D&amp;show7=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="U5DP" LOCALSORTTYPE="Ascending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="496" Left="-1253" Height="536" Width="335" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="U5DP" />
+        <COLUMN CODE="Vol5D" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="U5DP" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Vol5D" WIDTH="51" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="ALERT_WINDOW" CONFIG="form=1&amp;Sh_NHP=on&amp;MinFloat=10000000&amp;MinPUp10=5&amp;MinPUp2=2&amp;MinPrice=5&amp;MinTV=300000&amp;MinVol5D=1000000&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Small+Capi+upside&amp;show0=D_Time&amp;show1=D_Symbol&amp;show2=Price&amp;show3=RV&amp;show4=TV&amp;show5=PUp2&amp;show6=Float&amp;show7=PUp5&amp;show8=PUp10&amp;show9=&amp;col_ver=1" IS_TOP_PANEL_HIDDEN="True" CONNECTION="" SMALL_BORDERS="False" TEXTHEADERS="True" PINNED="False" SORTING_ENABLED="False" SYMBOL_PLUS_LAYOUT="Off">
+    <BASE Top="162" Left="-388" Height="204" Width="388" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <STREAMING SLOWEST="False" SLOWER="False" NORMAL="True" FAST="False" FASTER="False" FASTEST="False" />
+    <SYMBOL_REPEAT TIME_INTERVAL="1" IS_CHECKED="True" />
+    <COLORS BULLISH_FG="-1" BULLISH_BG="-16744448" BEARISH_FG="-1" BEARISH_BG="-58340" NEUTRAL_FG="-1" NEUTRAL_BG="-16756060" />
+    <ODDSMAKER LONG="True" DAYS_OF_TEST="30" DAYS_TO_SKIP="0" EXIT_TIME_CLOSE_DAYS="1" EXIT_TIME_OPEN_DAYS="1" EXIT_TIME_MINUTES_BEFORE="0" EXIT_TIME_MINUTES_AFTER="30" TXT_ENTRY_HOURS_START="0" TXT_ENTRY_MINUTES_START="30" TXT_ENTRY_HOURS_END="0" TXT_ENTRY_MINUTES_END="0" TXT_EXIT_COND_PERCENT="0.5" TXT_EXIT_COND_BARS="0.5" TXT_PROFIT_TARGET="1" TXT_STOP_LOSS="1" TXT_BY_AT_LEAST_DOLLARS="0.01" TXT_BY_AT_LEAST_PERCENT="0.1" EXIT_CONDITION="" RDO_EXIT_AT_THE_CLOSE="False" RDO_EXIT_TIME_FUTURE_CLOSE="False" RDO_EXIT_TIME_AT_THE_OPEN="False" RDO_BY_AT_LEAST_DOLLAR="True" RDO_BY_AT_LEAST_PERCENT="False" RDO_EXIT_COND_NONE="True" RDO_EXIT_COND_PERCENT="False" RDO_EXIT_COND_BARS="False" RDO_EXIT_TIME_MINUTES_AFTER="True" RDO_EXIT_COND_ANOTHER_ALERT="False" CHK_PROFIT_TARGET="False" USE_PROFIT_TARGET_FILTER="False" PROFIT_TARGET_FILTER="SmartStopD" CHK_STOP_LOSS="False" USE_STOP_LOSS_FILTER="False" STOP_LOSS_FILTER="SmartStopD" CHK_WIGGLE="False" CBO_LOCATION="0" COLUMN_CONFIG="Favorites" IS_NEW="False" />
+    <ACTIONS PLAY_SOUND="True" SHOW_WINDOW="False" VOLUME="75" BALANCE="50" SOUND_FILE="C:\Program Files\Trade-Ideas\Trade-Ideas Pro AI\Sounds\Voice #1\Running Up.wav" SOUND_TYPE="Custom" VERBOSE_TEXT_TO_SPEECH="False" VOICE_GENDER="Male" />
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Time" />
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="PUp10" />
+        <COLUMN CODE="PUp5" />
+        <COLUMN CODE="PUp2" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Time" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="PUp10" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="PUp2" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="PUp5" WIDTH="40" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <GROUP_SORT_BY GROUPTYPE="KeepNewest" SORTTYPE="Ascending" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="Vol1">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="50" AT="-1" ABOVE="-984833" />
+        <ROW VALUE="100" AT="-13658113" />
+        <ROW VALUE="150" AT="-16760704" />
+        <ROW VALUE="500" AT="-16772572" />
+        <ROW VALUE="1000" AT="-16772572" ABOVE="-256" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="Vol5">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="50" AT="-1" ABOVE="-984833" />
+        <ROW VALUE="100" AT="-13658113" />
+        <ROW VALUE="150" AT="-16760704" />
+        <ROW VALUE="500" AT="-16772572" />
+        <ROW VALUE="1000" AT="-16772572" ABOVE="-256" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="FCP">
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="Count">
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="50" AT="-4144960" />
+        <ROW VALUE="100" AT="-9408400" />
+        <ROW VALUE="200" AT="-12829636" />
+        <ROW VALUE="300" AT="-14869219" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="ALERT_WINDOW" CONFIG="form=1&amp;Sh_NLP=on&amp;MinFloat=10000000&amp;MinPrice=5&amp;MinTV=300000&amp;MinVol5D=1000000&amp;MaxPUp10=-5&amp;MaxPUp2=-2&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Small+Capi+downside&amp;show0=D_Time&amp;show1=D_Symbol&amp;show2=Price&amp;show3=RV&amp;show4=TV&amp;show5=PUp10&amp;show6=PUp2&amp;show7=Float&amp;show8=&amp;col_ver=1" IS_TOP_PANEL_HIDDEN="True" CONNECTION="" SMALL_BORDERS="False" TEXTHEADERS="True" PINNED="False" SORTING_ENABLED="False" SYMBOL_PLUS_LAYOUT="Off">
+    <BASE Top="331" Left="-388" Height="173" Width="388" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <STREAMING SLOWEST="False" SLOWER="False" NORMAL="True" FAST="False" FASTER="False" FASTEST="False" />
+    <SYMBOL_REPEAT TIME_INTERVAL="1" IS_CHECKED="True" />
+    <COLORS BULLISH_FG="-1" BULLISH_BG="-16744448" BEARISH_FG="-1" BEARISH_BG="-58340" NEUTRAL_FG="-1" NEUTRAL_BG="-16756060" />
+    <ODDSMAKER LONG="True" DAYS_OF_TEST="30" DAYS_TO_SKIP="0" EXIT_TIME_CLOSE_DAYS="1" EXIT_TIME_OPEN_DAYS="1" EXIT_TIME_MINUTES_BEFORE="0" EXIT_TIME_MINUTES_AFTER="30" TXT_ENTRY_HOURS_START="0" TXT_ENTRY_MINUTES_START="30" TXT_ENTRY_HOURS_END="0" TXT_ENTRY_MINUTES_END="0" TXT_EXIT_COND_PERCENT="0.5" TXT_EXIT_COND_BARS="0.5" TXT_PROFIT_TARGET="1" TXT_STOP_LOSS="1" TXT_BY_AT_LEAST_DOLLARS="0.01" TXT_BY_AT_LEAST_PERCENT="0.1" EXIT_CONDITION="" RDO_EXIT_AT_THE_CLOSE="False" RDO_EXIT_TIME_FUTURE_CLOSE="False" RDO_EXIT_TIME_AT_THE_OPEN="False" RDO_BY_AT_LEAST_DOLLAR="True" RDO_BY_AT_LEAST_PERCENT="False" RDO_EXIT_COND_NONE="True" RDO_EXIT_COND_PERCENT="False" RDO_EXIT_COND_BARS="False" RDO_EXIT_TIME_MINUTES_AFTER="True" RDO_EXIT_COND_ANOTHER_ALERT="False" CHK_PROFIT_TARGET="False" USE_PROFIT_TARGET_FILTER="False" PROFIT_TARGET_FILTER="SmartStopD" CHK_STOP_LOSS="False" USE_STOP_LOSS_FILTER="False" STOP_LOSS_FILTER="SmartStopD" CHK_WIGGLE="False" CBO_LOCATION="0" COLUMN_CONFIG="Favorites" IS_NEW="False" />
+    <ACTIONS PLAY_SOUND="True" SHOW_WINDOW="False" VOLUME="75" BALANCE="50" SOUND_FILE="C:\Program Files\Trade-Ideas\Trade-Ideas Pro AI\Sounds\Voice #1\Running Down.wav" SOUND_TYPE="Custom" VERBOSE_TEXT_TO_SPEECH="False" VOICE_GENDER="Male" />
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Time" />
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="PUp10" />
+        <COLUMN CODE="PUp2" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Time" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="PUp10" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="PUp2" WIDTH="63" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="40" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <GROUP_SORT_BY GROUPTYPE="KeepNewest" SORTTYPE="Ascending" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="Vol1">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="50" AT="-1" ABOVE="-984833" />
+        <ROW VALUE="100" AT="-13658113" />
+        <ROW VALUE="150" AT="-16760704" />
+        <ROW VALUE="500" AT="-16772572" />
+        <ROW VALUE="1000" AT="-16772572" ABOVE="-256" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="Vol5">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="50" AT="-1" ABOVE="-984833" />
+        <ROW VALUE="100" AT="-13658113" />
+        <ROW VALUE="150" AT="-16760704" />
+        <ROW VALUE="500" AT="-16772572" />
+        <ROW VALUE="1000" AT="-16772572" ABOVE="-256" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="FCP">
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLUMN_COLOR>
+      <COLUMN_COLOR COLUMN="Count">
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="50" AT="-4144960" />
+        <ROW VALUE="100" AT="-9408400" />
+        <ROW VALUE="200" AT="-12829636" />
+        <ROW VALUE="300" AT="-14869219" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MinGUP&amp;MinFloat=20000000&amp;MinPrice=1&amp;MinTV=100000&amp;MinVol5D=1000000&amp;MaxFCP=-0.01&amp;MaxGUP=-3&amp;MaxPrice=300&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;EntireUniverse=2&amp;SL_1_5=on&amp;WN=Down+Gappers&amp;show0=D_Symbol&amp;show1=Price&amp;show2=TV&amp;show3=GUP&amp;show4=Vol5D&amp;show5=SFloat&amp;show6=Float&amp;show7=ATR&amp;show8=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="200" CONNECTION="" LOCALSORTENABLED="False" LOCALSORTTYPE="ServerSort" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="0" Left="-1920" Height="410" Width="480" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="Vol5D" />
+        <COLUMN CODE="GUP" />
+        <COLUMN CODE="ATR" />
+        <COLUMN CODE="SFloat" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="80" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="53" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="72" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="GUP" WIDTH="47" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Vol5D" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="SFloat" WIDTH="71" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="41" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="ATR" WIDTH="45" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxPV&amp;MinFloat=20000000&amp;MinGUP=2&amp;MinPrice=1&amp;MinTV=100000&amp;MinVol5D=1000000&amp;MaxPrice=300&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Volume+Leaders+&amp;show0=D_Symbol&amp;show1=Price&amp;show2=TV&amp;show3=GUP&amp;show4=Float&amp;show5=ATR&amp;show6=SFloat&amp;show7=Vol5D&amp;show8=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="GUP" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="410" Left="-1920" Height="410" Width="480" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="Vol5D" />
+        <COLUMN CODE="GUP" />
+        <COLUMN CODE="ATR" />
+        <COLUMN CODE="SFloat" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="55" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="57" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="52" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="GUP" WIDTH="79" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="55" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="ATR" WIDTH="62" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="SFloat" WIDTH="56" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Vol5D" WIDTH="60" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MinGUP&amp;MinFloat=20000000&amp;MinPrice=1&amp;MinTV=100000&amp;MinVol5D=1000000&amp;MinFCP=0.01&amp;MinGUP=3&amp;MaxFCP=-0.01&amp;MaxGUP=-3&amp;MaxPrice=300&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;EntireUniverse=2&amp;SL_1_5=on&amp;WN=Down+Gappers&amp;show0=D_Symbol&amp;show1=Price&amp;show2=TV&amp;show3=GUP&amp;show4=Vol5D&amp;show5=SFloat&amp;show6=Float&amp;show7=ATR&amp;show8=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="200" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="TV" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="460" Left="2464" Height="440" Width="536" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="Vol5D" />
+        <COLUMN CODE="GUP" />
+        <COLUMN CODE="ATR" />
+        <COLUMN CODE="SFloat" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="64" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="64" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="64" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="GUP" WIDTH="64" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Vol5D" WIDTH="67" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="SFloat" WIDTH="61" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="65" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="ATR" WIDTH="66" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxPV&amp;MinFCP=4&amp;MinFloat=10000000&amp;MinPrice=1&amp;MinRD=80&amp;MinRV=2&amp;MinVol5D=3000000&amp;MaxFCP=-4&amp;MaxPrice=500&amp;MaxRD=-20&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Second+Day+Play&amp;show0=D_Symbol&amp;show1=Price&amp;show2=FCP&amp;show3=TV&amp;show4=PV&amp;show5=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="TV" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="496" Left="-552" Height="536" Width="303" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="FCP" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="PV" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="74" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="55" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="PV" WIDTH="75" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FCP" WIDTH="45" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxPV&amp;Min2SmaLa20=0.01&amp;MinPrice=1&amp;MinTV=1000000&amp;MinVWAP=0.01&amp;MaxFloat=20000000&amp;MaxPrice=20&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Volume+Leaders+&amp;show0=D_Symbol&amp;show1=Price&amp;show2=FCP&amp;show3=TV&amp;show4=Float&amp;show5=SFloat&amp;show6=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="TV" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="504" Left="-249" Height="204" Width="249" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="FCP" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="SFloat" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FCP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="SFloat" WIDTH="40" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="TOP_LIST_WINDOW" CONFIG="form=1&amp;sort=MaxFOP&amp;MinFCP=4&amp;MinFOP=3&amp;MinFloat=10000000&amp;MinPrice=0.5&amp;MinRV=1.5&amp;MinTV=300000&amp;MinVol5D=500000&amp;MaxPrice=300&amp;X_NYSE=on&amp;X_ARCA=on&amp;X_AMEX=on&amp;XN=on&amp;WN=Bouncy+Ball&amp;show0=D_Symbol&amp;show1=Price&amp;show2=FCP&amp;show3=TV&amp;show4=RV&amp;show5=Float&amp;show6=FOP&amp;show7=SFloat&amp;show8=&amp;col_ver=1&amp;omh=1" OUTSIDE_MARKET_HOURS="True" MAX_RECORD_COUNT="100" CONNECTION="" LOCALSORTENABLED="True" LOCALSORTCODE="TV" LOCALSORTTYPE="Descending" COLUMN_LOCKED="False" MENU_ITEM_ENABLED="True" SMALL_BORDERS="False" TEXTHEADERS="True" SELECTED_LIVE_ALWAYS="True" PINNED="False" IS_TOP_PANEL_HIDDEN="True" IS_STRATEGIES_COMBO_VISIBLE="False" IS_COLUMNS_COMBO_VISIBLE="False" SCORE_CYLINDER_SHOWN="False" SCORE_CYLINDER_CODE="Price" SCORE_CYLINDER_THRESHOLD="0" SYMBOL_PLUS_LAYOUT="Off" SHOW_TREEMAP_CHART="False">
+    <BASE Top="0" Left="-1106" Height="433" Width="372" WindowState="Normal" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <COLORS COLUMN="FCP">
+      <COLORS>
+        <ROW VALUE="-10" AT="-10092544" />
+        <ROW VALUE="-3" AT="-16449" />
+        <ROW VALUE="0" AT="-1" />
+        <ROW VALUE="3" AT="-8323200" />
+        <ROW VALUE="10" AT="-16760832" />
+      </COLORS>
+    </COLORS>
+    <COLUMNS>
+      <ORDER>
+        <COLUMN CODE="D_Symbol" />
+        <COLUMN CODE="Price" />
+        <COLUMN CODE="RV" />
+        <COLUMN CODE="TV" />
+        <COLUMN CODE="FCP" />
+        <COLUMN CODE="Float" />
+        <COLUMN CODE="SFloat" />
+        <COLUMN CODE="FOP" />
+      </ORDER>
+      <STATE>
+        <COLUMN CODE="Price" WIDTH="49" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="TV" WIDTH="45" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="RV" WIDTH="40" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="D_Symbol" WIDTH="50" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FCP" WIDTH="41" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="Float" WIDTH="42" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="SFloat" WIDTH="44" VISIBLE="1" ISNEW="1" />
+        <COLUMN CODE="FOP" WIDTH="40" VISIBLE="1" ISNEW="1" />
+      </STATE>
+    </COLUMNS>
+    <SYMBOL_LINKING SELECTED_SYMBOL_LINKING_NAME="" />
+    <COLUMN_COLORS>
+      <COLUMN_COLOR COLUMN="RV">
+        <ROW VALUE="0" AT="-128" />
+        <ROW VALUE="1" AT="-1" ABOVE="-2232577" />
+        <ROW VALUE="3" AT="-16745998" />
+        <ROW VALUE="10" AT="-16760704" />
+        <ROW VALUE="100" AT="-16769218" />
+      </COLUMN_COLOR>
+    </COLUMN_COLORS>
+    <ROWDATA_EXTENSIONS>
+      <ROWDATA_LOGGER ENABLED="False" />
+    </ROWDATA_EXTENSIONS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="CHART" SYMBOL="HOLO" TIMEFRAME="SixtyMinute" SHORTWINDOWNAME="HOLO - MicroCloud Hologram Inc. - Ordinary Shares (60) 12/30/2024" SHOW_PREMARKET="True" SHOW_POSTMARKET="True" PINNED="False" ISDARKTHEME="False" SHOWORDERS="True" SHOWORDERSMODE="All" USE_BROWSER_INTERFACE="True" BROWSER_ZOOM_LEVEL="-8" BROWSER_PNP_POSITION="_false" BROWSER_PNP_EXPANDED="False" BROWSER_PNP_TIMEFRAME="Daily" BROWSER_PNP_RANGE="OneMonthRange" SelectedHighchartIndicators="" SingleStockBaseColor="" SingleStockWindowState="true" SelectedChartBackgroundColor="-1" SelectedChartGradientColor="-1" SelectedPriceTextColor="-16777216" SelectedDateTextColor="-16777216" SelectedStatusLineTextColor="-8355712" SelectedUpCandleColor="-16711936" SelectedDownCandleColor="-65536" SelectedOutlineWickColor="-16777216" SelectedDisplayPriorDayCloseColor="-7829368" ColorPickerIsGradientChecked="True" ColorPickerIsGradientAreaColorChecked="True" ColorPickerIsDisplayPriorDayCloseChecked="False" IsWatermarkDarkTheme="True" WatermarkOpacity="34" IsLogarithmicMode="False" ChartType="0" ChartTypeLineWidth.Candlestick="1" ChartTypeLineColor.Candlestick="-7829368" ChartTypeColorMode.Candlestick="False" ComparisonSymbolState.Mode="0" ComparisonSymbolState.PriceModeChartStyle="0" ComparisonSymbolState.PriceModeLineWidth="1" ChartComparisonSymbolsLineWidth="1" ChartComparisonSymbolsAnchorPointStartTime="0" ChartComparisonSymbolsAnchorPointTotalBarBack="0" ChartComparisonSymbolsAnchorPointUseBarBack="False" ChartComparisonSymbols.0.Symbol="" ChartComparisonSymbols.0.IsEnabled="False" ChartComparisonSymbols.0.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.0.SelectedColor="-3922177" ChartComparisonSymbols.1.Symbol="" ChartComparisonSymbols.1.IsEnabled="False" ChartComparisonSymbols.1.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.1.SelectedColor="-2382804" ChartComparisonSymbols.2.Symbol="" ChartComparisonSymbols.2.IsEnabled="False" ChartComparisonSymbols.2.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.2.SelectedColor="-12379649" ChartComparisonSymbols.3.Symbol="" ChartComparisonSymbols.3.IsEnabled="False" ChartComparisonSymbols.3.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.3.SelectedColor="-40385" ChartComparisonSymbols.4.Symbol="" ChartComparisonSymbols.4.IsEnabled="False" ChartComparisonSymbols.4.HasAlreadySelectedCheckbox="False" ChartComparisonSymbols.4.SelectedColor="-15899905" SYMBOL_LINKING="True" CROSS_HAIR_SYNC="False" GRID_LINE_ENABLED="True" CROSS_HAIR_ENABLED="False" PIXELS_PER_BAR="3" SMALL_BORDERS="False" SHOW_BAR_DESCRIPTION="True" SHOW_WATERMARK="True" SHOW_AI_TRADES="True" SHOW_INDICATORS="True" SHOW_EXECUTIONS="True" SHOW_SMART_RISK_LEVELS="False" SMART_RISK_LEVELS_IS_LONG="True">
+    <BASE Top="0" Left="0" Height="1032" Width="951" WindowState="Minimized" Visible="True" Docked="False" LinkChannel="Link to All" />
+    <CHART_AREAS>
+      <CHART_AREA Y="0" HEIGHT="80" NAME="MainChartArea" />
+      <CHART_AREA Y="80" HEIGHT="20" NAME="chartArea2" />
+    </CHART_AREAS>
+    <INDICATORS>
+      <INDICATOR REFERENCE_NAME="VOLUME" DISPLAY_NAME="Volume" ABBREVIATED_NAME="VOLUME" CODE="current(&quot;volume&quot;)" CHART_AREA_NAME="chartArea2" INDICATOR_TYPE="Bar" FORMAT="2" COLOR_TYPE="One" COLOR="-16760704" UP_COLOR="-16711936" DOWN_COLOR="-65536" TOP_COLOR="-16777216" BOTTOM_COLOR="-16777216" TOP_GRADIENT_VALUE="0" BOTTOM_GRADIENT_VALUE="0" USES_OWN_SCALE="False" SHOW_IN_STATUS_LINE="True" CATEGORY="OHLC" ID="1">
+        <PARAMETERS />
+      </INDICATOR>
+      <INDICATOR REFERENCE_NAME="EMA [periods] CLOSE" DISPLAY_NAME="Moving Average - EMA" ABBREVIATED_NAME="EMA ([periods])" CODE="" CHART_AREA_NAME="MainChartArea" INDICATOR_TYPE="Line" FORMAT="2" COLOR_TYPE="One" COLOR="-16776961" UP_COLOR="-16777216" DOWN_COLOR="-16777216" TOP_COLOR="-16777216" BOTTOM_COLOR="-16777216" TOP_GRADIENT_VALUE="100" BOTTOM_GRADIENT_VALUE="0" USES_OWN_SCALE="False" SHOW_IN_STATUS_LINE="True" CATEGORY="" ID="2">
+        <PARAMETERS>
+          <PARAMETER NAME="Periods" REFERENCE_ID="periods" DESCRIPTION="Periods for the EMA" FORMAT="0" MINIMUM="1" MAXIMUM="300" DEFAULT_VALUE="30" VALUE="20" />
+        </PARAMETERS>
+      </INDICATOR>
+    </INDICATORS>
+  </WINDOW>
+  <WINDOW FORM_TYPE="MAIN_FORM" Top="928" Left="-1920" Height="104" Width="1042" WindowState="Normal" />
+  <WINDOW FORM_TYPE="SYMBOL_LIST_WINDOW">
+    <BASE Top="40" Left="215" Height="276" Width="372" WindowState="Normal" Visible="False" Docked="False" />
+  </WINDOW>
+  <WINDOW FORM_TYPE="EXTERNAL_LINKING">
+    <BASE Top="50" Left="-1863" Height="240" Width="906" WindowState="Normal" Visible="False" Docked="False" />
+  </WINDOW>
+</LAYOUT>
