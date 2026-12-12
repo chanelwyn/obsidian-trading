@@ -26,6 +26,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import CONTROL, DATA, log_event, read_json, read_jsonl, write_jsonl  # noqa: E402
 
 GAP_HOURS = 18
+PREAMBLE_MAX = 2
+PREAMBLE_GAP_MIN = 5
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 HEADER_RE = re.compile(
@@ -88,6 +90,23 @@ def main() -> None:
         blocks.append(cur)
 
     by_id = {m["message_id"]: m for m in msgs}
+    # Merge tiny headerless preambles (<= PREAMBLE_MAX messages ending <= PREAMBLE_GAP_MIN before a dated
+    # block) into that dated block, e.g. a lone image posted a minute before "16-Jan-2025" (DE-01 C3.2).
+    merged = []
+    for b in blocks:
+        if merged:
+            prev = merged[-1]
+            gap = (datetime.fromisoformat(by_id[b["message_ids"][0]]["posted_hkt"])
+                   - datetime.fromisoformat(by_id[prev["message_ids"][-1]]["posted_hkt"])).total_seconds() / 60
+            if (b["header_trading_date"] and not prev["header_trading_date"] and len(prev["message_ids"]) <= PREAMBLE_MAX
+                    and gap <= PREAMBLE_GAP_MIN):
+                b["message_ids"] = prev["message_ids"] + b["message_ids"]
+                b["posted_first_hkt"] = prev["posted_first_hkt"]
+                b["merged_preamble_message_ids"] = list(prev["message_ids"])
+                merged[-1] = b
+                continue
+        merged.append(b)
+    blocks = merged
     seq = defaultdict(int)
     for b in blocks:
         d = b["posted_first_hkt"][:10].replace("-", "")
@@ -126,6 +145,9 @@ def main() -> None:
         if o:
             if o.get("header_text") != b["header_text"]:
                 raise SystemExit(f"override mismatch for {b['block_id']}: {b['header_text']!r}")
+            if o.get("set_kind"):
+                b["kind"] = o["set_kind"]
+                b["header_text"] = by_id[b["message_ids"][0]]["text"][:40]
             b["header_trading_date_raw"] = b["header_trading_date"]
             b["header_trading_date"] = o["trading_date"]
             td = date.fromisoformat(o["trading_date"])

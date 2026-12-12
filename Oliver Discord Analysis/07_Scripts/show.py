@@ -103,6 +103,8 @@ def main() -> None:
         if b["kind"] == "visual":
             for k, it in enumerate(b["images"], 1):
                 print(f"\n## {k}. {it['img_id']}  {it['width']}x{it['height']}\nPATH: {it['path']}")
+                if it.get("view_path") and it["view_path"] != it["path"]:
+                    print(f"OPEN THIS RENDER (original has no viewable extension): {it['view_path']}")
                 print(f"first message: {it['first_message_id']}  all refs: {', '.join(it['message_ids'])}  block: {it['block_id']}")
                 for mid in it["context_message_ids"]:
                     m = by_id[mid]

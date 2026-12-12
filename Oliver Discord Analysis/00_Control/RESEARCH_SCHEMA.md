@@ -92,6 +92,18 @@ Setup names: during extraction, record Oliver's own labels verbatim in `setup_la
  "non_chart_note":null,"analyst":"visual-chart-analyst"}
 ```
 
+**Schema v2 for chart records (from batch wave 3 onwards; pilot records are v1 and are corrected by `corrections_ACR-PILOT.jsonl`).** Add `"schema_version": 2` and use these refinements:
+
+- `visible.price_levels`: objects `{"value":"~4.26","what":"red horizontal line next to 'T'","read_method":"printed_label|axis_measured|estimate"}`. Any price that drives an interpretation (drawn level, entry/exit mark, session high/low, open) must be `printed_label` or `axis_measured` (crop between two labelled ticks, or `07_Scripts/chart_measure.py axis|hlines|price`). Otherwise write `estimate` and keep it qualitative.
+- `visible.marks`: literal marks only `{"shape":"circle|arrow|line|box|letter|text","colour":"","position":"bar/time/price where it sits","printed_label":"S"}`. No meanings here. `entry_markers`/`exit_markers`/`stop_markers` only for printed labels whose meaning is defined on the image or by an explicit Oliver legend (cite it, e.g. L/T per R-20250107-024; S/ST/T per R-20250107-047).
+- `interpretation.marker_roles`: `[{"mark":"circled S","role":"entry|exit|stop|target|level|trigger","source":"R-20250107-047 or visible legend","classification":"EXPLICIT|INFERRED"}]`. For each annotated trade say which level is the trigger, which the entry, which the target.
+- `visible.status_line` `{"text":"...","time":"10:14","later_than_last_bar":true}` and `visible.last_price_tag` `{"value":"4.11","matches_last_bar":false}` when present. If either is later than the decision point, `shows_outcome` is at least `partial` and `uncertainty` names the leak.
+- Replace `decision_phase` with `depicted_phase` (`pre|during|post|full_session|unclear`: what the chart covers relative to the marked decision) and `capture_timing` (`intraday|after_close|unknown`).
+- `chart_date` is the date of the last drawn bar; record a different footer/header date in `footer_date`.
+- Bar times: count bars from a labelled time tick; give a range when unsure.
+- Platform recognition: DAS Trader = title like `TICKER--2 Minute` / `--1 Day`, legend `Price (Candle)`, `VWAP (0)`, `Moving Average (Expone@N)`, `Volume (BAR)`, status line with `%PRC`; on DAS intraday charts the second smooth line that starts at the 09:30 bar is VWAP (none on premarket-only charts). Trade Ideas = "trade ideas" watermark. TradingView = TV logo/legend style. Use `web-ohlc-platform` for the unnamed web chart with an O/H/V/C/L/D header. Decide from this image only; never copy from other records.
+- Escalate only when the ambiguity is material (changes a trade reconstruction or setup reading) and careful cropping did not resolve it.
+
 `category` values: `intraday_chart`, `daily_chart`, `multi_timeframe`, `weekly_or_longer`, `level2_or_tape`, `time_and_sales`, `scanner_or_watchlist`, `news_or_catalyst`, `pnl_or_execution_log`, `platform_settings`, `slide_or_document`, `text_screenshot`, `social_media`, `meme_or_reaction`, `photo`, `other`. Never set `inspected: true` unless you opened the image with the Read tool and looked at it.
 
 ### 6.2 Text batch outputs — `08_Intermediate/Monthly_Analysis/<batch>/`

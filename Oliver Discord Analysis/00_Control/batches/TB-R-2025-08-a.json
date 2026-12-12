@@ -7,7 +7,6 @@
   "role": "journal-analyst",
   "unit_ids": [
     "RB-20250805-01",
-    "RB-20250805-02",
     "RB-20250813-01",
     "RB-20250814-01",
     "RB-20250828-01",
@@ -164,6 +163,6 @@
     "IMG-4882ae8ab1fc",
     "IMG-2712c7311167"
   ],
-  "output_dir": "08_Intermediate/Monthly_Analysis/TB-R-2025-08-a/",
-  "report": "08_Intermediate/Agent_Reports/TB-R-2025-08-a.md"
+  "output_dir": "Oliver Discord Analysis/08_Intermediate/Monthly_Analysis/TB-R-2025-08-a/",
+  "report": "Oliver Discord Analysis/08_Intermediate/Agent_Reports/TB-R-2025-08-a.md"
 }

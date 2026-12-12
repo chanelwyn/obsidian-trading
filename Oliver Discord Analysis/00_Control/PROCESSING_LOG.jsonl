@@ -14,3 +14,37 @@
 {"ts": "2026-12-12T18:51:17+00:00", "event": "build_sessions", "review_blocks": 283, "header_blocks": 243, "headerless_blocks": 40, "blocks_with_anomalies": 3, "sessions_total": 283, "sessions_with_review": 243, "sessions_student_live_only": 40}
 {"ts": "2026-12-12T18:51:17+00:00", "event": "holdout", "start": "2025-12-01", "sessions": 46, "fraction": 0.1893}
 {"ts": "2026-12-12T18:51:18+00:00", "event": "make_batches", "visual:holdout": 18, "visual:training": 72, "text:training": 38, "text:holdout": 14, "document:training": 5, "document:holdout": 1}
+{"ts": "2026-12-12T18:52:42+00:00", "event": "task_start", "ids": ["FI-01"], "agent": "file-indexer", "model": "haiku", "effort": "low", "via": "custom"}
+{"ts": "2026-12-12T18:52:55+00:00", "event": "task_set", "ids": ["FI-01"], "status": "PENDING", "note": "custom agent type not loadable in running session (created mid-session); relaunching as general-purpose+def per D-009"}
+{"ts": "2026-12-12T18:52:55+00:00", "event": "task_start", "ids": ["FI-01"], "agent": "file-indexer", "model": "haiku", "effort": "low", "via": "general-purpose+def"}
+{"ts": "2026-12-12T18:52:56+00:00", "event": "agent_config_check", "result": "project agent types in .claude/agents are not loadable in this running session (Agent tool: type not found). Fallback: general-purpose agents with explicit model+effort override and role file instructions (D-009)."}
+{"ts": "2026-12-12T18:54:38+00:00", "event": "build_manifest", "files": 1493, "unique": 1490, "head": "edc64481682fde808318304e3dea5423a93f16e8"}
+{"ts": "2026-12-12T18:54:38+00:00", "event": "parse_messages", "messages": 7234, "attachments": 1470, "students": 69}
+{"ts": "2026-12-12T18:54:38+00:00", "event": "build_sessions", "review_blocks": 283, "header_blocks": 243, "headerless_blocks": 40, "blocks_with_anomalies": 3, "sessions_total": 283, "sessions_with_review": 243, "sessions_student_live_only": 40}
+{"ts": "2026-12-12T18:54:38+00:00", "event": "holdout", "start": "2025-12-01", "sessions": 46, "fraction": 0.1893}
+{"ts": "2026-12-12T18:54:40+00:00", "event": "make_batches", "visual:holdout": 19, "visual:training": 72, "text:training": 38, "text:holdout": 14, "document:training": 5}
+{"ts": "2026-12-12T18:55:13+00:00", "event": "render_media", "renders": 7, "pdf_pages": 174, "docx": 1, "video_frames": 10}
+{"ts": "2026-12-12T18:55:15+00:00", "event": "make_batches", "visual:holdout": 19, "visual:training": 72, "text:training": 38, "text:holdout": 14, "document:training": 5}
+{"ts": "2026-12-12T18:55:51+00:00", "event": "task_set", "ids": ["FI-01"], "status": "VERIFIED", "note": "Counts match manifest; found HEIC mislabelled as .jpg (fixed in manifest + rendered); docx type label fixed"}
+{"ts": "2026-12-12T18:55:57+00:00", "event": "make_batches", "visual:holdout": 19, "visual:training": 72, "text:training": 38, "text:holdout": 14, "document:training": 5}
+{"ts": "2026-12-12T18:56:27+00:00", "event": "task_start", "ids": ["VB-R-2025-01-a", "VB-R-2025-01-b"], "agent": "visual-chart-analyst", "model": "sonnet", "effort": "high", "via": "general-purpose+def"}
+{"ts": "2026-12-12T18:56:27+00:00", "event": "task_start", "ids": ["DB-S-01"], "agent": "trading-room-analyst", "model": "sonnet", "effort": "high", "via": "general-purpose+def"}
+{"ts": "2026-12-12T18:56:27+00:00", "event": "task_start", "ids": ["DE-01"], "agent": "data-engineer", "model": "sonnet", "effort": "medium", "via": "general-purpose+def"}
+{"ts": "2026-12-12T19:08:12+00:00", "event": "build_sessions", "review_blocks": 279, "header_blocks": 244, "headerless_blocks": 35, "blocks_with_anomalies": 4, "sessions_total": 284, "sessions_with_review": 244, "sessions_student_live_only": 40}
+{"ts": "2026-12-12T19:08:13+00:00", "event": "holdout", "start": "2025-12-01", "sessions": 46, "fraction": 0.1885}
+{"ts": "2026-12-12T19:08:14+00:00", "event": "make_batches", "visual:holdout": 19, "visual:training": 72, "text:training": 38, "text:holdout": 14, "document:training": 5}
+{"ts": "2026-12-12T19:08:25+00:00", "event": "make_batches", "visual:holdout": 19, "visual:training": 72, "text:training": 38, "text:holdout": 14, "document:training": 5}
+{"ts": "2026-12-12T19:08:25+00:00", "event": "task_set", "ids": ["VB-R-2025-01-a", "VB-R-2025-01-b"], "status": "COMPLETED", "note": "20/20 inspected; validate PASS"}
+{"ts": "2026-12-12T19:08:25+00:00", "event": "task_set", "ids": ["DB-S-01"], "status": "COMPLETED", "note": "6 docs (voice msg inaccessible), 71 evidence, 26 trades; validate PASS"}
+{"ts": "2026-12-12T19:08:25+00:00", "event": "task_set", "ids": ["DE-01"], "status": "VERIFIED", "note": "HKT confirmed HIGH; derived files are copies of review log; overrides applied (19-Drc typo, preamble merge)"}
+{"ts": "2026-12-12T19:08:47+00:00", "event": "task_start", "ids": ["VB-R-2025-01-c", "VB-R-2025-01-d", "VB-R-2025-01-e", "VB-R-2025-01-f", "VB-S-2025-01-a"], "agent": "visual-chart-analyst", "model": "sonnet", "effort": "high", "via": "general-purpose+def"}
+{"ts": "2026-12-12T19:15:58+00:00", "event": "task_set", "ids": ["VB-R-2025-01-c", "VB-R-2025-01-d", "VB-R-2025-01-e", "VB-R-2025-01-f", "VB-S-2025-01-a"], "status": "COMPLETED", "note": "validate PASS"}
+{"ts": "2026-12-12T19:16:09+00:00", "event": "task_start", "ids": ["TB-R-2025-01-a", "TB-R-2025-01-b"], "agent": "journal-analyst", "model": "sonnet", "effort": "high", "via": "general-purpose+def"}
+{"ts": "2026-12-12T19:16:09+00:00", "event": "task_start", "ids": ["TB-S-2025-01-a"], "agent": "trading-room-analyst", "model": "sonnet", "effort": "high", "via": "general-purpose+def"}
+{"ts": "2026-12-12T19:16:16+00:00", "event": "task_start", "ids": ["ACR-PILOT"], "agent": "advanced-chart-reviewer", "model": "opus", "effort": "max", "via": "general-purpose+def"}
+{"ts": "2026-12-12T20:04:11+00:00", "event": "task_set", "ids": ["TB-R-2025-01-a", "TB-R-2025-01-b", "TB-S-2025-01-a"], "status": "COMPLETED", "note": "validate PASS; quote_fail 0"}
+{"ts": "2026-12-12T20:04:11+00:00", "event": "task_set", "ids": ["ACR-PILOT"], "status": "COMPLETED", "note": "10 escalations: 2 confirmed, 7 corrected, 1 unresolved; QA 15 records: 1 record with material misread, 24 minor"}
+{"ts": "2026-12-12T20:07:32+00:00", "event": "task_start", "ids": ["IA-PILOT"], "agent": "independent-auditor", "model": "opus", "effort": "high", "via": "general-purpose+def"}
+{"ts": "2026-12-12T20:07:32+00:00", "event": "task_start", "ids": ["VB-R-2024-08-a", "VB-R-2024-09-a", "VB-R-2024-09-b", "VB-R-2024-09-c", "VB-R-2024-10-a"], "agent": "visual-chart-analyst", "model": "sonnet", "effort": "high", "via": "general-purpose+def"}
+{"ts": "2026-12-12T20:27:14+00:00", "event": "task_set", "ids": ["VB-R-2024-08-a", "VB-R-2024-09-a", "VB-R-2024-09-b", "VB-R-2024-09-c", "VB-R-2024-10-a"], "status": "COMPLETED", "note": "validate PASS (v3 prompt)"}
+{"ts": "2026-12-12T20:27:14+00:00", "event": "task_set", "ids": ["IA-PILOT"], "status": "COMPLETED", "note": "PASS WITH FIXES: 56/68 checks passed; fixes folded into prompts v2"}

@@ -6,13 +6,14 @@
   "month": "2025-05",
   "role": "journal-analyst",
   "unit_ids": [
-    "RB-20250522-02",
+    "RB-20250522-01",
     "RB-20250523-01",
     "RB-20250524-01",
     "RB-20250528-01",
     "RB-20250530-01"
   ],
   "message_ids": [
+    "R-20250522-001",
     "R-20250522-002",
     "R-20250522-003",
     "R-20250522-004",
@@ -142,16 +143,16 @@
     "R-20250530-023",
     "R-20250530-024"
   ],
-  "n_messages": 128,
+  "n_messages": 129,
   "context_only_message_ids": [
+    "R-20250521-004",
     "R-20250521-005",
     "R-20250521-006",
     "R-20250521-007",
     "R-20250521-008",
     "R-20250521-009",
     "R-20250521-010",
-    "R-20250521-011",
-    "R-20250522-001"
+    "R-20250521-011"
   ],
   "image_ids": [
     "IMG-79dcf1a0a44b",
@@ -181,6 +182,6 @@
     "IMG-0466fb39a219",
     "IMG-2fa045091188"
   ],
-  "output_dir": "08_Intermediate/Monthly_Analysis/TB-R-2025-05-b/",
-  "report": "08_Intermediate/Agent_Reports/TB-R-2025-05-b.md"
+  "output_dir": "Oliver Discord Analysis/08_Intermediate/Monthly_Analysis/TB-R-2025-05-b/",
+  "report": "Oliver Discord Analysis/08_Intermediate/Agent_Reports/TB-R-2025-05-b.md"
 }

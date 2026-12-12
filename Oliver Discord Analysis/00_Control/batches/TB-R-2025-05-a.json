@@ -16,8 +16,7 @@
     "RB-20250516-01",
     "RB-20250517-01",
     "RB-20250520-01",
-    "RB-20250521-01",
-    "RB-20250522-01"
+    "RB-20250521-01"
   ],
   "message_ids": [
     "R-20250502-001",
@@ -304,10 +303,9 @@
     "R-20250521-008",
     "R-20250521-009",
     "R-20250521-010",
-    "R-20250521-011",
-    "R-20250522-001"
+    "R-20250521-011"
   ],
-  "n_messages": 286,
+  "n_messages": 285,
   "context_only_message_ids": [
     "R-20250501-055",
     "R-20250501-056",
@@ -376,6 +374,6 @@
     "IMG-2e616a94b032",
     "IMG-6c40fecd6b27"
   ],
-  "output_dir": "08_Intermediate/Monthly_Analysis/TB-R-2025-05-a/",
-  "report": "08_Intermediate/Agent_Reports/TB-R-2025-05-a.md"
+  "output_dir": "Oliver Discord Analysis/08_Intermediate/Monthly_Analysis/TB-R-2025-05-a/",
+  "report": "Oliver Discord Analysis/08_Intermediate/Agent_Reports/TB-R-2025-05-a.md"
 }

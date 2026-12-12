@@ -1,0 +1,8 @@
+{"block_id": "RB-20250123-01", "block_type": "daily_review", "trading_dates": ["2025-01-22"], "assignment_basis": "header '22-Jan-2025' (posted 23-Jan HKT 11:43, after the 22-Jan US session closed)", "confidence": "HIGH"}
+{"block_id": "RB-20250124-01", "block_type": "daily_review", "trading_dates": ["2025-01-23"], "assignment_basis": "header '23-Jan-2025' (posted 24-Jan HKT 15:49, after the 23-Jan session)", "confidence": "HIGH"}
+{"block_id": "RB-20250128-01", "block_type": "daily_review", "trading_dates": ["2025-01-27"], "assignment_basis": "header '27-Jan-2025' (posted 28-Jan HKT 16:04, after the 27-Jan session)", "confidence": "HIGH"}
+{"block_id": "RB-20250129-01", "block_type": "announcement", "trading_dates": [], "assignment_basis": "headerless single message; text says he lacks time for the review and will catch up later (posted 29-Jan HKT 11:04 = 28-Jan 22:04 ET, before the 28-Jan review posted 30-Jan). No trading date assigned.", "confidence": "HIGH"}
+{"block_id": "RB-20250130-01", "block_type": "daily_review", "trading_dates": ["2025-01-28"], "assignment_basis": "header '28-Jan-2025' (posted 30-Jan HKT 17:22)", "confidence": "HIGH"}
+{"block_id": "RB-20250130-02", "block_type": "daily_review", "trading_dates": ["2025-01-29"], "assignment_basis": "header '29-Jan-2025' (posted 30-Jan HKT 17:31)", "confidence": "HIGH"}
+{"block_id": "RB-20250131-01", "block_type": "daily_review", "trading_dates": ["2025-01-30"], "assignment_basis": "header '30-Jan-2025' (posted 31-Jan HKT 15:23)", "confidence": "HIGH"}
+{"block_id": "RB-20250201-01", "block_type": "daily_review", "trading_dates": ["2025-01-31"], "assignment_basis": "header '31-Jan-2025' (posted 1-Feb HKT 14:32)", "confidence": "HIGH"}

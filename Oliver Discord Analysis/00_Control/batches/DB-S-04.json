@@ -24,6 +24,6 @@
     }
   ],
   "role": "trading-room-analyst",
-  "output_dir": "08_Intermediate/Monthly_Analysis/DB-S-04/",
-  "report": "08_Intermediate/Agent_Reports/DB-S-04.md"
+  "output_dir": "Oliver Discord Analysis/08_Intermediate/Monthly_Analysis/DB-S-04/",
+  "report": "Oliver Discord Analysis/08_Intermediate/Agent_Reports/DB-S-04.md"
 }

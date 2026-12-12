@@ -9,6 +9,7 @@
     {
       "img_id": "IMG-8d3d15a010e6",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-5fc4d107ec9784f6.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-5fc4d107ec9784f6.png",
       "width": 1907,
       "height": 1023,
       "first_message_id": "R-20250429-015",
@@ -33,6 +34,7 @@
     {
       "img_id": "IMG-2af9548a3cc4",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-51f83d4ed1857569.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-51f83d4ed1857569.png",
       "width": 1910,
       "height": 1006,
       "first_message_id": "R-20250429-017",
@@ -57,6 +59,7 @@
     {
       "img_id": "IMG-b07c81557104",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-dcd22d9b2b6916e7.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-dcd22d9b2b6916e7.png",
       "width": 713,
       "height": 520,
       "first_message_id": "R-20250429-019",
@@ -81,6 +84,7 @@
     {
       "img_id": "IMG-04cf95c0ef53",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-c7ffd686ed4fb7d7.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-c7ffd686ed4fb7d7.png",
       "width": 1230,
       "height": 465,
       "first_message_id": "R-20250501-002",
@@ -105,6 +109,7 @@
     {
       "img_id": "IMG-29b4fca9859d",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-105537f10dab8d4d.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-105537f10dab8d4d.png",
       "width": 1912,
       "height": 1018,
       "first_message_id": "R-20250501-010",
@@ -129,6 +134,7 @@
     {
       "img_id": "IMG-da84dab41dec",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-65586e12d4a9324b.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-65586e12d4a9324b.png",
       "width": 1910,
       "height": 1014,
       "first_message_id": "R-20250501-017",
@@ -153,6 +159,7 @@
     {
       "img_id": "IMG-998e581f7ce0",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-0801b1e4987c03a1.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-0801b1e4987c03a1.png",
       "width": 1916,
       "height": 1014,
       "first_message_id": "R-20250501-025",
@@ -177,6 +184,7 @@
     {
       "img_id": "IMG-766aefec696a",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-b9df4f1ed1491f2b.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-b9df4f1ed1491f2b.png",
       "width": 1912,
       "height": 1023,
       "first_message_id": "R-20250501-029",
@@ -201,6 +209,7 @@
     {
       "img_id": "IMG-8639703c52b8",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-fe87ca267c79a36c.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-fe87ca267c79a36c.png",
       "width": 1915,
       "height": 1037,
       "first_message_id": "R-20250501-031",
@@ -225,6 +234,7 @@
     {
       "img_id": "IMG-bb6ac22eb23e",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-4c6e3c3eb6cf8198.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-4c6e3c3eb6cf8198.png",
       "width": 1912,
       "height": 1027,
       "first_message_id": "R-20250501-037",
@@ -249,6 +259,7 @@
     {
       "img_id": "IMG-7e49282732ad",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-6e5c1a64a271b17a.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-6e5c1a64a271b17a.png",
       "width": 1909,
       "height": 1025,
       "first_message_id": "R-20250501-043",
@@ -273,6 +284,7 @@
     {
       "img_id": "IMG-101908324f59",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-76641c5fb0d97406.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - oliver-review.txt_Files/image-76641c5fb0d97406.png",
       "width": 1911,
       "height": 1020,
       "first_message_id": "R-20250501-059",
@@ -296,6 +308,6 @@
     }
   ],
   "role": "visual-chart-analyst",
-  "output": "08_Intermediate/Chart_Analysis/VB-R-2025-04-c.jsonl",
-  "report": "08_Intermediate/Agent_Reports/VB-R-2025-04-c.md"
+  "output": "Oliver Discord Analysis/08_Intermediate/Chart_Analysis/VB-R-2025-04-c.jsonl",
+  "report": "Oliver Discord Analysis/08_Intermediate/Agent_Reports/VB-R-2025-04-c.md"
 }

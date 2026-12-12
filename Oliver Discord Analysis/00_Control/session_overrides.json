@@ -24,6 +24,15 @@
       "reason": "Header posted 2025-01-16 13:32 HKT, about 9 hours before the 16-Jan US session opened, immediately after the 14-Jan-2025 review; the real 16-Jan-2025 review was posted 2025-01-17. Day typo for 15-Jan-2025.",
       "decided_by": "coordinator",
       "decision_ref": "DECISIONS.md D-006"
+    },
+    {
+      "block_id": "RB-20241220-01",
+      "header_text": null,
+      "trading_date": "2024-12-19",
+      "set_kind": "header_review",
+      "reason": "First message is '19-Drc-2024' (month typo 'Drc' not matched by the header pattern). 46-message review posted 2024-12-20 HKT, lag 1 day.",
+      "decided_by": "coordinator after data-engineer DE-01 proposal C3.1",
+      "decision_ref": "DECISIONS.md D-006"
     }
   ]
 }

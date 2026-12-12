@@ -12,7 +12,6 @@
     "RB-20241005-01",
     "RB-20241008-01",
     "RB-20241009-01",
-    "RB-20241009-02",
     "RB-20241010-01",
     "RB-20241011-01",
     "RB-20241015-01",
@@ -415,6 +414,6 @@
     "IMG-69a6d068a77f",
     "IMG-f645d7110fdd"
   ],
-  "output_dir": "08_Intermediate/Monthly_Analysis/TB-R-2024-10-a/",
-  "report": "08_Intermediate/Agent_Reports/TB-R-2024-10-a.md"
+  "output_dir": "Oliver Discord Analysis/08_Intermediate/Monthly_Analysis/TB-R-2024-10-a/",
+  "report": "Oliver Discord Analysis/08_Intermediate/Agent_Reports/TB-R-2024-10-a.md"
 }

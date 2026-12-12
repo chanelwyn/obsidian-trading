@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-12T18:51:17+00:00",
+  "generated_at": "2026-12-12T19:08:13+00:00",
   "generator": "07_Scripts/holdout.py",
   "holdout_start_et_date": "2025-12-01",
   "rule": "Trading date (header review blocks) or ET posting date (everything else) >= holdout_start_et_date. Images/documents inherit the split of the first message that posted them. Headerless review blocks inherit the split of their first message.",
   "justification": "Chronologically last 18.9% of the 243 dated review sessions (46 sessions, 2025-12-01 to 2026-04-23), inside the 15-20% target. The cut sits in a natural gap (no dated review session between 2025-11-14 and 2025-11-30), which limits cross-boundary context, and gives five months of date coverage.",
-  "eligible_review_sessions": 243,
+  "eligible_review_sessions": 244,
   "holdout_review_sessions": 46,
-  "holdout_fraction": 0.1893,
+  "holdout_fraction": 0.1885,
   "counts": {
     "messages_training": 5684,
     "messages_holdout": 1550,
@@ -15,10 +15,10 @@
       "S": 645
     },
     "unique_images_training": 1166,
-    "unique_images_holdout": 283,
+    "unique_images_holdout": 284,
     "review_blocks_holdout": 54,
     "sessions_by_split": {
-      "training": 210,
+      "training": 211,
       "holdout": 73
     }
   },
@@ -1760,6 +1760,7 @@
   },
   "holdout_image_ids": [
     "IMG-0048ce3ea53f",
+    "IMG-00de1a4dbacc",
     "IMG-0199ff0b3e58",
     "IMG-032eb570ae01",
     "IMG-0384cd56ef5e",

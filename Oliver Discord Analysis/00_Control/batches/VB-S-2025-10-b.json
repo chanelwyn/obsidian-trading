@@ -9,6 +9,7 @@
     {
       "img_id": "IMG-e1be0b3dc781",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/maxresdefault-e59118ba56f9dba3.jpg",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/maxresdefault-e59118ba56f9dba3.jpg",
       "width": 1280,
       "height": 720,
       "first_message_id": "S-20251011-001",
@@ -33,6 +34,7 @@
     {
       "img_id": "IMG-1f3c4fe6d692",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/-c0d39abd4c0a7636",
+      "view_path": "Oliver Discord Analysis/08_Intermediate/_cache/renders/IMG-1f3c4fe6d692.png",
       "width": 1200,
       "height": 630,
       "first_message_id": "S-20251014-007",
@@ -57,6 +59,7 @@
     {
       "img_id": "IMG-18b1bc6c1f1b",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-5afa609f8c8dc3a5.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-5afa609f8c8dc3a5.png",
       "width": 1338,
       "height": 721,
       "first_message_id": "S-20251016-002",
@@ -81,6 +84,7 @@
     {
       "img_id": "IMG-157c97ddc969",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-695ff04958fec833.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-695ff04958fec833.png",
       "width": 363,
       "height": 472,
       "first_message_id": "S-20251016-010",
@@ -105,6 +109,7 @@
     {
       "img_id": "IMG-62d4f86b6fe4",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-6752864a89aa6549.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-6752864a89aa6549.png",
       "width": 493,
       "height": 682,
       "first_message_id": "S-20251021-003",
@@ -129,6 +134,7 @@
     {
       "img_id": "IMG-f3ce9245bfd9",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/rn_image_picker_lib_temp_052cb84f-8544-47f-c3b20733a8770b0b.jpg",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/rn_image_picker_lib_temp_052cb84f-8544-47f-c3b20733a8770b0b.jpg",
       "width": 3000,
       "height": 4000,
       "first_message_id": "S-20251022-015",
@@ -152,6 +158,6 @@
     }
   ],
   "role": "visual-chart-analyst",
-  "output": "08_Intermediate/Chart_Analysis/VB-S-2025-10-b.jsonl",
-  "report": "08_Intermediate/Agent_Reports/VB-S-2025-10-b.md"
+  "output": "Oliver Discord Analysis/08_Intermediate/Chart_Analysis/VB-S-2025-10-b.jsonl",
+  "report": "Oliver Discord Analysis/08_Intermediate/Agent_Reports/VB-S-2025-10-b.md"
 }

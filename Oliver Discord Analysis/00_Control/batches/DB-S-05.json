@@ -16,7 +16,7 @@
     {
       "attachment_id": "ATT-c52e838c17fb4f97",
       "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/VIPS_20_Aug_2024-c52e838c17fb4f97.docx",
-      "content_type": "application/zip",
+      "content_type": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
       "pages": null,
       "message_id": "S-20250226-001",
       "author": "STU-006",
@@ -42,6 +42,6 @@
     }
   ],
   "role": "trading-room-analyst",
-  "output_dir": "08_Intermediate/Monthly_Analysis/DB-S-05/",
-  "report": "08_Intermediate/Agent_Reports/DB-S-05.md"
+  "output_dir": "Oliver Discord Analysis/08_Intermediate/Monthly_Analysis/DB-S-05/",
+  "report": "Oliver Discord Analysis/08_Intermediate/Agent_Reports/DB-S-05.md"
 }

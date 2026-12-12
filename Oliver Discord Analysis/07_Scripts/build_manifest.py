@@ -41,11 +41,21 @@ def sniff(path: Path) -> str:
     if head.startswith(b"%PDF"):
         return "application/pdf"
     if head.startswith(b"PK\x03\x04"):
-        return "application/zip"  # docx etc.
+        import zipfile
+        try:
+            with zipfile.ZipFile(path) as z:
+                if any(n.startswith("word/") for n in z.namelist()):
+                    return "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+        except zipfile.BadZipFile:
+            pass
+        return "application/zip"
     if head.startswith(b"OggS"):
         return "audio/ogg"
     if head[4:8] == b"ftyp":
-        return "video/quicktime" if b"qt" in head[8:12] else "video/mp4"
+        brand = head[8:12]
+        if brand in (b"heic", b"heix", b"hevc", b"heim", b"heis", b"mif1", b"msf1", b"avif"):
+            return "image/avif" if brand == b"avif" else "image/heic"
+        return "video/quicktime" if b"qt" in brand else "video/mp4"
     try:
         head.decode("utf-8")
         return "text/plain"
@@ -55,7 +65,7 @@ def sniff(path: Path) -> str:
 
 EXT_EXPECT = {
     ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg", ".pdf": "application/pdf",
-    ".docx": "application/zip", ".ogg": "audio/ogg", ".mov": "video/quicktime",
+    ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document", ".ogg": "audio/ogg", ".mov": "video/quicktime",
     ".txt": "text/plain", ".md": "text/plain", ".json": "text/plain", ".py": "text/plain",
     ".html": "text/plain", ".lti": "text/plain",
 }
@@ -152,11 +162,19 @@ def main() -> None:
                 rec["image_id"] = image_id(rec["sha256"])
                 if Image is not None:
                     try:
+                        if mime == "image/heic":
+                            try:
+                                import pillow_heif  # optional HEIC support
+                                pillow_heif.register_heif_opener()
+                            except ImportError:
+                                rec["readable"] = False
+                                rec["error"] = "HEIC image; install pillow-heif to decode"
+                                raise RuntimeError("no heic decoder")
                         with Image.open(p) as im:
                             rec["width"], rec["height"] = im.size
-                    except Exception as e:  # corrupted image
+                    except Exception as e:  # corrupted image or missing decoder
                         rec["readable"] = False
-                        rec["error"] = f"PIL: {e}"
+                        rec.setdefault("error", f"PIL: {e}")
             if mime == "application/pdf":
                 rec["pdf_pages"] = pdf_pages(p)
             if mime.startswith(("audio/", "video/")):

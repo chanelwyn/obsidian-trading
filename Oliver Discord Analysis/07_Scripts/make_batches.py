@@ -17,7 +17,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import BATCH_DIR, CONTROL, DATA, VALIDATION, log_event, now_iso, read_json, read_jsonl, write_json  # noqa: E402
+from render_media import view_path  # noqa: E402
 
+OUT_PREFIX = "Oliver Discord Analysis/"
 VISUAL_SIZE = {"R": 20, "S": 15}
 TEXT_MAX = {"R": 330, "S": 200}
 CONTEXT_BEFORE, CONTEXT_AFTER = 5, 5
@@ -76,6 +78,7 @@ def main() -> None:
                 vis_items[(c, split[m["message_id"]], month)].append({
                     "img_id": iid,
                     "path": f["path"],
+                    "view_path": view_path(f),
                     "width": f.get("width"),
                     "height": f.get("height"),
                     "first_message_id": m["message_id"],
@@ -93,8 +96,8 @@ def main() -> None:
                 "batch_id": bid, "kind": "visual", "channel": c, "split": sp, "month": month,
                 "n_images": len(part), "images": part,
                 "role": "visual-chart-analyst",
-                "output": f"08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Chart_Analysis/{bid}.jsonl",
-                "report": f"08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Agent_Reports/{bid}.md",
+                "output": f"{OUT_PREFIX}08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Chart_Analysis/{bid}.jsonl",
+                "report": f"{OUT_PREFIX}08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Agent_Reports/{bid}.md",
             })
 
     # ---------- text batches ----------
@@ -129,8 +132,8 @@ def main() -> None:
                     "message_ids": mids, "n_messages": len(mids),
                     "context_only_message_ids": [x for x in ctx if split[x] == sp],
                     "image_ids": img_ids,
-                    "output_dir": f"08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Monthly_Analysis/{bid}/",
-                    "report": f"08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Agent_Reports/{bid}.md",
+                    "output_dir": f"{OUT_PREFIX}08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Monthly_Analysis/{bid}/",
+                    "report": f"{OUT_PREFIX}08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Agent_Reports/{bid}.md",
                 })
 
     # ---------- document batches ----------
@@ -152,11 +155,15 @@ def main() -> None:
             batches.append({
                 "batch_id": bid, "kind": "document", "channel": "S", "split": sp, "documents": part,
                 "role": "trading-room-analyst",
-                "output_dir": f"08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Monthly_Analysis/{bid}/",
-                "report": f"08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Agent_Reports/{bid}.md",
+                "output_dir": f"{OUT_PREFIX}08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Monthly_Analysis/{bid}/",
+                "report": f"{OUT_PREFIX}08_Intermediate/{'Holdout/' if sp == 'holdout' else ''}Agent_Reports/{bid}.md",
             })
 
     BATCH_DIR.mkdir(parents=True, exist_ok=True)
+    current = {b["batch_id"] for b in batches}
+    for old in BATCH_DIR.glob("*.json"):
+        if old.stem not in current:
+            old.unlink()  # stale batch definition from an earlier run
     for b in batches:
         write_json(BATCH_DIR / f"{b['batch_id']}.json", b)
 
@@ -174,6 +181,13 @@ def main() -> None:
         t.update({"kind": b["kind"], "role": b["role"], "split": b["split"], "batch_file": f"00_Control/batches/{tid}.json",
                   "depends_on": deps, "blocked_until": "FRAMEWORK_FREEZE" if b["split"] == "holdout" else None})
         existing[tid] = t
+    for tid, t in list(existing.items()):
+        if t.get("batch_file") and tid not in current:
+            if t["status"] == "PENDING":
+                del existing[tid]
+            else:
+                t["status"] = "BLOCKED"
+                t.setdefault("history", []).append({"ts": now_iso(), "status": "BLOCKED", "note": "batch no longer exists"})
     tq["updated_at"] = now_iso()
     tq["tasks"] = sorted(existing.values(), key=lambda t: t["task_id"])
     write_json(tq_path, tq)

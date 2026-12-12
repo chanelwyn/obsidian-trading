@@ -17,7 +17,7 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 
 ## D-003 Time zone of Discord timestamps: HKT (UTC+8) (2026-12-12)
 - Evidence: in-person classes were advertised for Saturdays 1:00-4:00 pm in Tsim Sha Tsui (S-20241022-001, S-20241201-002); Oliver's follow-ups "大家覺得今日圖表教學點？" (S-20241207-001, 17:33) and "Today easy right ?" (S-20241214-001, 17:30) fit HKT, not UK time. Review posts cluster 10:00-15:00 local, i.e. after the US close in Hong Kong; live student-room traffic peaks 21:00-03:00 local, i.e. US regular hours in HKT. Oliver states he trades from Hong Kong (R-20240905-001: "呢日唔係香港無trade 到").
-- Confidence: MEDIUM-HIGH. The data-engineer re-tests this with live-call evidence (PILOT task DE-01). If wrong, only `parse_messages.py` constants change and all derived timestamps are regenerated.
+- Confidence: HIGH after DE-01 (2026-12-12): 16 independent live-trading episodes quoting ET clock times or the open fit only HKT (e.g. S-20250926-001, S-20251002-002, R-20251023-033); Oliver's scanner remark at S-20241231-004/005 falls inside US regular hours in HKT. If ever disproved, only `parse_messages.py` constants change and all derived timestamps are regenerated.
 - ET conversion uses `America/New_York` (DST-aware). Session phases: PRE 04:00-09:30, RTH 09:30-16:00, AH 16:00-20:00 ET.
 
 ## D-004 Identifier scheme (2026-12-12)
@@ -27,16 +27,18 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 - Student handles are replaced with `STU-###` pseudonyms (order of first appearance; reproducible by `parse_messages.py`). The raw mapping is not stored in outputs. Oliver is `OLIVER`. Personal details (family, addresses, account details) are paraphrased or omitted from research and teaching materials.
 
 ## D-006 Review header date corrections (2026-12-12)
-- Three header dates are corrected through `00_Control/session_overrides.json` (source text untouched): `8-Jan-2024` -> 2025-01-08 and `5-jan-2025` -> 2026-01-05 (year typos, 366-367 day lags), `16-Jan-2025` posted before the 16 Jan session opened -> 2025-01-15. Reasons are recorded per entry.
+- Four header dates are corrected through `00_Control/session_overrides.json` (source text untouched): `8-Jan-2024` -> 2025-01-08 and `5-jan-2025` -> 2026-01-05 (year typos, 366-367 day lags), `16-Jan-2025` posted before the 16 Jan session opened -> 2025-01-15, and `19-Drc-2024` (month typo the header pattern missed) -> 2024-12-19. Reasons are recorded per entry.
+- Preamble rule (DE-01): a headerless block of <= 2 messages that ends <= 5 minutes before a dated block is merged into that block (4 cases, e.g. a lone image posted a minute before `16-Jan-2025`). Other headerless blocks keep their own ID; journal analysts assign their trading dates in `blocks.jsonl` (DE-01 C3 proposals are hints, not decisions).
 
 ## D-007 Holdout reservation (2026-12-12)
-- Holdout = everything with trading date (dated review blocks) or ET posting date (all else) on/after **2025-12-01**: 46 of 243 dated review sessions (18.9%), 1,550 messages (905 review, 645 student room), 283 unique images, 1 document. Training = 5,684 messages, 1,166 unique images.
+- Holdout = everything with trading date (dated review blocks) or ET posting date (all else) on/after **2025-12-01**: 46 of 244 dated review sessions (18.9%), 1,550 messages (905 review, 645 student room), 283 unique images, 1 document. Training = 5,684 messages, 1,166 unique images.
 - Why this cut: inside the 15-20% target, five months of coverage (Dec 2025 - Apr 2026), and it sits in a natural gap (no dated review session 2025-11-14 to 2025-11-30). Strictly chronological: later student-room teaching is also held out, because it could leak later methodology into the frozen framework.
 - Trade-off: 54% of student-room messages fall after the cut (the room was busiest in 2026). They are processed after the freeze and fully integrated in Phase 7.
 - No duplicate image crosses the boundary. Details: `06_Validation/Holdout_Manifest.json`.
 
 ## D-008 Independence from existing summaries (2026-12-12)
-- `Master_Trading_System_Rulebook.md`, `oliver_monthly_kb.json` and `Oliver_Monthly_MD/` are derived material and span the holdout period. They are excluded from research until Phase 7 and never counted as independent evidence. The monthly files were produced from `Oliver_Review_CLEAN.txt` by `run_montly_parser.py` (lineage to be verified by script).
+- `Master_Trading_System_Rulebook.md`, `oliver_monthly_kb.json` and `Oliver_Monthly_MD/` are derived material and span the holdout period. They are excluded from research until Phase 7 and never counted as independent evidence.
+- Lineage verified by script (DE-01): 5,543 of 5,545 monthly-MD blocks and all 6,032 JSON KB entries occur verbatim in `Oliver_Review_CLEAN.txt` (the 2 misses are parser front-matter artefacts). The MD folder lacks November 2024 (487 review entries) and three files were renamed/merged by hand. They add no independent evidence.
 - The user's own vault notes (setup cards, replay lists) are also excluded until the Phase 7 comparison.
 
 ## D-009 Agent configuration (2026-12-12)
