@@ -60,27 +60,93 @@
     },
     {
       "task_id": "DB-S-02",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "document",
       "role": "trading-room-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/DB-S-02.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "DB-S-03",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "document",
       "role": "trading-room-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/DB-S-03.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "DB-S-04",
@@ -683,9 +749,20 @@
     },
     {
       "task_id": "TB-R-2025-03-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -695,13 +772,46 @@
         "VB-R-2025-03-b",
         "VB-R-2025-03-c"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-04-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "outputs complete; agent stopped by usage limit before its report; coordinator assembled report from output files; validate PASS"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -711,7 +821,29 @@
         "VB-R-2025-04-b",
         "VB-R-2025-04-c"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "outputs complete; agent stopped by usage limit before its report; coordinator assembled report from output files; validate PASS"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-05-a",
@@ -2724,15 +2856,48 @@
     },
     {
       "task_id": "VB-R-2025-05-d",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-05-d.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-05-e",
@@ -2781,87 +2946,318 @@
     },
     {
       "task_id": "VB-R-2025-06-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-06-a.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-06-b",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-06-b.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-06-c",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-06-c.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-07-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-07-a.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-07-b",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-07-b.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-07-c",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-07-c.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-07-d",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-07-d.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-07-e",
@@ -2910,27 +3306,93 @@
     },
     {
       "task_id": "VB-R-2025-08-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-08-a.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-08-b",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-08-b.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-09-a",
@@ -2982,15 +3444,48 @@
     },
     {
       "task_id": "VB-R-2025-09-e",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-09-e.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-10-a",
@@ -3090,15 +3585,48 @@
     },
     {
       "task_id": "VB-R-2025-10-i",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "training",
       "batch_file": "00_Control/batches/VB-R-2025-10-i.json",
       "depends_on": [],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2025-11-a",
@@ -3533,5 +4061,5 @@
       "blocked_until": "FRAMEWORK_FREEZE"
     }
   ],
-  "updated_at": "2026-12-12T22:08:34+00:00"
+  "updated_at": "2026-12-13T07:51:43+00:00"
 }

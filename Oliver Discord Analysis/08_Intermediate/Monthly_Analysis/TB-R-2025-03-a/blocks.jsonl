@@ -1,0 +1,7 @@
+{"block_id": "RB-20250305-01", "block_type": "daily_review", "trading_dates": ["2025-03-04"], "assignment_basis": "header '4-Mar-2025'; '琴日' (R-20250305-003) posted 00:08 ET 5 Mar = 4 Mar session", "confidence": "HIGH"}
+{"block_id": "RB-20250307-01", "block_type": "daily_review", "trading_dates": ["2025-03-06"], "assignment_basis": "header '06-Mar-2025'; charts dated 3/6", "confidence": "HIGH"}
+{"block_id": "RB-20250312-01", "block_type": "daily_review", "trading_dates": ["2025-03-11"], "assignment_basis": "header '11-Mar-2025'; TSLA/ASAN charts dated 3/11 (lance example charts undated)", "confidence": "HIGH"}
+{"block_id": "RB-20250320-01", "block_type": "daily_review", "trading_dates": ["2025-03-19"], "assignment_basis": "header '19-Mar-2025'; charts dated 3/19", "confidence": "HIGH"}
+{"block_id": "RB-20250321-01", "block_type": "daily_review", "trading_dates": ["2025-03-20"], "assignment_basis": "header '20-Mar-2025'; charts dated 20 Mar", "confidence": "HIGH"}
+{"block_id": "RB-20250329-01", "block_type": "daily_review", "trading_dates": ["2025-03-28"], "assignment_basis": "header '28-Mar-2025'; ECX/WOLF charts show 3/28 session", "confidence": "HIGH"}
+{"block_id": "RB-20250401-01", "block_type": "daily_review", "trading_dates": ["2025-03-31"], "assignment_basis": "header '31-Mar-2025'; charts dated 3/31", "confidence": "HIGH"}

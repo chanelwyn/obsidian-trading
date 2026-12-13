@@ -1,0 +1,10 @@
+{"block_id": "RB-20250402-01", "block_type": "daily_review", "trading_dates": ["2025-04-01"], "assignment_basis": "header '1-April-2025'", "confidence": "HIGH"}
+{"block_id": "RB-20250403-01", "block_type": "daily_review", "trading_dates": ["2025-04-02"], "assignment_basis": "header '2-April-2025'", "confidence": "HIGH"}
+{"block_id": "RB-20250404-01", "block_type": "external_link_only", "trading_dates": ["2025-04-03"], "assignment_basis": "headerless Patreon link whose title is dated '3-April-2025' (UAA review); only the link and one sentence", "confidence": "MEDIUM"}
+{"block_id": "RB-20250405-01", "block_type": "daily_review", "trading_dates": ["2025-04-04"], "assignment_basis": "header '4-April-2025'; chart dates 4/04", "confidence": "HIGH"}
+{"block_id": "RB-20250408-01", "block_type": "daily_review", "trading_dates": ["2025-04-07"], "assignment_basis": "headerless; Patreon title '7-April-2025', text 'yesterday i can't see the real time chart' posted 8-Apr HKT, chart dates 4/07", "confidence": "HIGH"}
+{"block_id": "RB-20250410-01", "block_type": "daily_review", "trading_dates": ["2025-04-09"], "assignment_basis": "header '09-April-2025'; chart dates 4/09", "confidence": "HIGH"}
+{"block_id": "RB-20250416-01", "block_type": "daily_review", "trading_dates": ["2025-04-15"], "assignment_basis": "header '15-April-2025'; chart dates 4/15", "confidence": "HIGH"}
+{"block_id": "RB-20250426-01", "block_type": "daily_review", "trading_dates": ["2025-04-25"], "assignment_basis": "header '25-April-2025'; chart dates 04-25", "confidence": "HIGH"}
+{"block_id": "RB-20250429-01", "block_type": "daily_review", "trading_dates": ["2025-04-28"], "assignment_basis": "header '28-April-2025'; chart dates 04-28 (R-20250429-019 is a 29-Apr general risk-column post)", "confidence": "HIGH"}
+{"block_id": "RB-20250501-01", "block_type": "daily_review", "trading_dates": ["2025-04-30"], "assignment_basis": "header '30-April-2025'; chart dates 4/30", "confidence": "HIGH"}
