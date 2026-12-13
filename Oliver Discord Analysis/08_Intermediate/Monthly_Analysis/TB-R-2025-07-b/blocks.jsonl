@@ -1,0 +1,5 @@
+{"block_id": "RB-20250722-01", "block_type": "daily_review", "trading_dates": ["2025-07-21"], "assignment_basis": "header '21-July-2025' (posted 2025-07-22 12:25 HKT, after the 21-Jul close)", "confidence": "HIGH"}
+{"block_id": "RB-20250724-01", "block_type": "daily_review", "trading_dates": ["2025-07-23"], "assignment_basis": "header '23-July-2025'; charts show 2025-07-23", "confidence": "HIGH"}
+{"block_id": "RB-20250725-01", "block_type": "case_study", "trading_dates": ["2025-07-24"], "assignment_basis": "header '24-July-2025 ESPR Capitulation'; chart date 2025-07-24", "confidence": "HIGH"}
+{"block_id": "RB-20250728-01", "block_type": "daily_review", "trading_dates": ["2025-07-25"], "assignment_basis": "header '25-July-2025' (posted Monday 2025-07-28 HKT); chart date 2025-07-25", "confidence": "HIGH"}
+{"block_id": "RB-20250730-01", "block_type": "daily_review", "trading_dates": ["2025-07-29"], "assignment_basis": "header '29-July-2025'; chart date 2025-07-29", "confidence": "HIGH"}

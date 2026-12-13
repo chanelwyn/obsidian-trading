@@ -883,9 +883,15 @@
     },
     {
       "task_id": "TB-R-2025-05-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -897,13 +903,31 @@
         "VB-R-2025-05-d",
         "VB-R-2025-05-e"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-05-b",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -915,13 +939,31 @@
         "VB-R-2025-05-d",
         "VB-R-2025-05-e"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-06-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -931,13 +973,31 @@
         "VB-R-2025-06-b",
         "VB-R-2025-06-c"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-07-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -949,13 +1009,31 @@
         "VB-R-2025-07-d",
         "VB-R-2025-07-e"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-07-b",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -967,13 +1045,31 @@
         "VB-R-2025-07-d",
         "VB-R-2025-07-e"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-08-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -982,13 +1078,31 @@
         "VB-R-2025-08-a",
         "VB-R-2025-08-b"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-09-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS; agent's writes of analysis.md and report refused ('subagents must return findings as text'); coordinator wrote both from the agent's returned notes and output files"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -1000,13 +1114,31 @@
         "VB-R-2025-09-d",
         "VB-R-2025-09-e"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS; agent's writes of analysis.md and report refused ('subagents must return findings as text'); coordinator wrote both from the agent's returned notes and output files"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-09-b",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS; agent's writes of analysis.md and report refused ('subagents must return findings as text'); coordinator wrote both from the agent's returned notes and output files"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -1018,13 +1150,31 @@
         "VB-R-2025-09-d",
         "VB-R-2025-09-e"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS; agent's writes of analysis.md and report refused ('subagents must return findings as text'); coordinator wrote both from the agent's returned notes and output files"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-10-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -1040,13 +1190,31 @@
         "VB-R-2025-10-h",
         "VB-R-2025-10-i"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-10-b",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -1062,13 +1230,31 @@
         "VB-R-2025-10-h",
         "VB-R-2025-10-i"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-10-c",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -1084,13 +1270,31 @@
         "VB-R-2025-10-h",
         "VB-R-2025-10-i"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-R-2025-11-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "training",
@@ -1098,7 +1302,19 @@
       "depends_on": [
         "VB-R-2025-11-a"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-S-2024-07-a",
@@ -1455,9 +1671,15 @@
     },
     {
       "task_id": "TB-S-2025-09-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "training",
@@ -1467,13 +1689,31 @@
         "VB-S-2025-09-b",
         "VB-S-2025-09-c"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-S-2025-10-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "training",
@@ -1482,13 +1722,31 @@
         "VB-S-2025-10-a",
         "VB-S-2025-10-b"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TB-S-2025-11-a",
-      "status": "PENDING",
-      "attempts": 0,
-      "history": [],
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "training",
@@ -1496,7 +1754,19 @@
       "depends_on": [
         "VB-S-2025-11-a"
       ],
-      "blocked_until": null
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
     },
     {
       "task_id": "TBH-R-2025-12-a",
@@ -4439,5 +4709,5 @@
       "blocked_until": "FRAMEWORK_FREEZE"
     }
   ],
-  "updated_at": "2026-12-13T12:54:13+00:00"
+  "updated_at": "2026-12-13T13:09:15+00:00"
 }

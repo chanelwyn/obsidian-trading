@@ -1,0 +1,10 @@
+{"block_id": "RB-20250703-01", "block_type": "case_study", "trading_dates": ["2025-06-24"], "assignment_basis": "no header; chart date read from the CRCL daily panel (last candle at the '24' tick Jun 2025, -12.95%, daily high ~300 on 23 Jun) and matching 2m last price 229.34; posting date 2025-07-02 ET is 8 days later; DE-01 hint 2025-07-02 rejected", "confidence": "MEDIUM"}
+{"block_id": "RB-20250708-01", "block_type": "daily_review", "trading_dates": ["2025-07-07"], "assignment_basis": "header '7-July-2025'", "confidence": "HIGH"}
+{"block_id": "RB-20250709-01", "block_type": "daily_review", "trading_dates": ["2025-07-08"], "assignment_basis": "header '8-July-2025'", "confidence": "HIGH"}
+{"block_id": "RB-20250710-01", "block_type": "daily_review", "trading_dates": ["2025-07-09"], "assignment_basis": "header '9-July-2025'", "confidence": "HIGH"}
+{"block_id": "RB-20250711-01", "block_type": "daily_review", "trading_dates": ["2025-07-10"], "assignment_basis": "header '10-July-2025'", "confidence": "HIGH"}
+{"block_id": "RB-20250714-01", "block_type": "daily_review", "trading_dates": ["2025-07-11"], "assignment_basis": "header '11-July-2025' (posted 2025-07-14 HKT, Sunday night ET)", "confidence": "HIGH"}
+{"block_id": "RB-20250715-01", "block_type": "daily_review", "trading_dates": ["2025-07-14"], "assignment_basis": "header '14-July-2025'", "confidence": "HIGH"}
+{"block_id": "RB-20250716-01", "block_type": "daily_review", "trading_dates": ["2025-07-15"], "assignment_basis": "header '15-July-2025'", "confidence": "HIGH"}
+{"block_id": "RB-20250717-01", "block_type": "daily_review", "trading_dates": ["2025-07-16"], "assignment_basis": "header '16-July-2025'", "confidence": "HIGH"}
+{"block_id": "RB-20250718-01", "block_type": "daily_review", "trading_dates": ["2025-07-17"], "assignment_basis": "header '17-July-2025'", "confidence": "HIGH"}

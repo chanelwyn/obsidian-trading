@@ -42,6 +42,18 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | TB-R-2025-03-a | journal-analyst | sonnet | high | custom | 2026-12-13T02:51 | 2026-12-13T07:51 | COMPLETED | validate PASS (wave 5) |
 | TB-R-2025-04-a | journal-analyst | sonnet | high | custom | 2026-12-12T22:09 | 2026-12-13T02:51 | PENDING | interrupted: account usage limit at ~22:10Z within a minute of start; no outputs |
 | TB-R-2025-04-a | journal-analyst | sonnet | high | custom | 2026-12-13T02:51 | 2026-12-13T07:51 | COMPLETED | outputs complete; agent stopped by usage limit before its report; coordinator assembled report from output files; valida |
+| TB-R-2025-05-a | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-R-2025-05-b | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-R-2025-06-a | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-R-2025-07-a | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-R-2025-07-b | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-R-2025-08-a | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-R-2025-09-a | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS; agent's writes of analysis.md and report refused ('subagents must return findings as text'); coordinator  |
+| TB-R-2025-09-b | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS; agent's writes of analysis.md and report refused ('subagents must return findings as text'); coordinator  |
+| TB-R-2025-10-a | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-R-2025-10-b | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-R-2025-10-c | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-R-2025-11-a | journal-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
 | TB-S-2024-07-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
 | TB-S-2024-09-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
 | TB-S-2024-10-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
@@ -55,6 +67,9 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | TB-S-2025-07-a | trading-room-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unch |
 | TB-S-2025-08-a | trading-room-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:56 | 2026-12-12T21:55 | PENDING | interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume |
 | TB-S-2025-08-a | trading-room-analyst | sonnet | high | custom | 2026-12-12T21:55 | 2026-12-12T22:08 | COMPLETED | validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unch |
+| TB-S-2025-09-a | trading-room-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-S-2025-10-a | trading-room-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TB-S-2025-11-a | trading-room-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
 | VB-R-2024-08-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
@@ -153,6 +168,6 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 
 ## Status counts
 
-- COMPLETED: 102
-- PENDING: 48
+- COMPLETED: 117
+- PENDING: 33
 - VERIFIED: 2

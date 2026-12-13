@@ -1,0 +1,6 @@
+{"block_id": "RB-20250805-01", "block_type": "daily_review", "trading_dates": ["2025-08-04", "2025-08-05"], "assignment_basis": "header '4-Aug-2025' (R-20250805-002), with the leading image R-20250805-001 merged as preamble; the final third-party scan items (R-20250805-021 to -027) refer to 5-Aug ('this is what he scan for 5-Aug-2025')", "confidence": "HIGH"}
+{"block_id": "RB-20250813-01", "block_type": "daily_review", "trading_dates": ["2025-08-12"], "assignment_basis": "header '12-Aug-2025'; chart dates 12-Aug (IMG-a0258de12154, IMG-aaf43e9d0c29)", "confidence": "HIGH"}
+{"block_id": "RB-20250814-01", "block_type": "daily_review", "trading_dates": ["2025-08-13"], "assignment_basis": "header '13-Aug-2025'; chart dates 13-Aug", "confidence": "HIGH"}
+{"block_id": "RB-20250828-01", "block_type": "daily_review", "trading_dates": ["2025-08-27"], "assignment_basis": "header '27-Aug-2025'; chart date 27-Aug (IMG-9e0171d2f760)", "confidence": "HIGH"}
+{"block_id": "RB-20250829-01", "block_type": "daily_review", "trading_dates": ["2025-08-28"], "assignment_basis": "header '28-Aug-2025'; chart date 28-Aug (IMG-22572dc2e7d3)", "confidence": "HIGH"}
+{"block_id": "RB-20250830-01", "block_type": "daily_review", "trading_dates": ["2025-08-29"], "assignment_basis": "header '29-Aug-2025'; chart date 29-Aug (IMG-2712c7311167)", "confidence": "HIGH"}

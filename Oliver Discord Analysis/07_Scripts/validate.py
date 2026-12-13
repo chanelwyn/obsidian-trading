@@ -10,6 +10,7 @@ IDs well-formed and existing, quotes found verbatim in the cited messages, no ho
 from __future__ import annotations
 
 import argparse
+from datetime import datetime, timezone
 import glob
 import json
 import re
@@ -184,13 +185,86 @@ def run_batch(bid, ctx):
     return {"batch_id": bid, "ok": not errs, "errors": errs, "warnings": warn, "stats": stats}
 
 
+def coverage_report(ctx) -> Path:
+    """Write 00_Control/COVERAGE_REPORT.md from batch statuses and the merged files in 01_Data."""
+    from collections import Counter
+    data = from_rel("Oliver Discord Analysis/01_Data")
+    msgs = [json.loads(x) for x in (data / "Messages.jsonl").open(encoding="utf-8") if x.strip()]
+    hold = read_json(from_rel("Oliver Discord Analysis/06_Validation/Holdout_Manifest.json"))
+    hset = set(hold["holdout_message_ids"]["R"]) | set(hold["holdout_message_ids"]["S"])
+    tq = read_json(from_rel("Oliver Discord Analysis/00_Control/TASK_QUEUE.json"))
+    status = {t["task_id"]: t["status"] for t in (tq["tasks"] if isinstance(tq, dict) else tq)}
+    done = {"COMPLETED", "VERIFIED"}
+    batches = [read_json(Path(f)) for f in sorted(glob.glob(str(BATCH_DIR / "*.json")))]
+    owned = set()
+    for b in batches:
+        if b.get("kind") == "text" and status.get(b["batch_id"]) in done:
+            owned |= set(b["message_ids"])
+    ev = [json.loads(x) for x in (data / "Evidence.jsonl").open(encoding="utf-8") if x.strip()]
+    cited = {m for e in ev for m in e.get("message_ids") or []}
+    charts = [json.loads(x) for x in (data / "Chart_Records.jsonl").open(encoding="utf-8") if x.strip()]
+    esc = [json.loads(x) for x in (data / "Escalations.jsonl").open(encoding="utf-8") if x.strip()]
+    mlog = read_json(data / "Merge_Log.json")
+    train = [m for m in msgs if m["message_id"] not in hset]
+    def share(sel):
+        sel = list(sel)
+        return (sum(1 for m in sel if m["message_id"] in cited), len(sel))
+    ol_text = [m for m in train if m["author"] == "OLIVER" and (m.get("text") or "").strip()]
+    st_text = [m for m in train if m["author"] != "OLIVER" and (m.get("text") or "").strip()]
+    rows = []
+    kinds = Counter()
+    for b in batches:
+        kinds[(b.get("kind"), b.get("split"), status.get(b["batch_id"]))] += 1
+    lines = ["---", "title: Coverage Report", "type: control", "generated_by: 07_Scripts/validate.py --coverage",
+             f"generated: {datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%MZ')}", "---", "# Coverage Report", "",
+             "## Messages", "| Item | Count |", "|---|---|",
+             f"| Messages (all) | {len(msgs):,} |",
+             f"| Training / holdout (sealed) | {len(train):,} / {len(msgs) - len(train):,} |",
+             f"| Training messages owned by completed text batches | {sum(1 for m in train if m['message_id'] in owned):,} of {len(train):,} |"]
+    a, b_ = share(ol_text)
+    c_, d_ = share(st_text)
+    lines += [f"| Oliver training text messages cited by evidence | {a:,} of {b_:,} ({a / max(b_, 1):.0%}) |",
+              f"| Student training text messages cited by evidence | {c_:,} of {d_:,} ({c_ / max(d_, 1):.0%}) |",
+              "", "Uncited Oliver messages are mostly date headers, emoji, greetings, bare links and logistics (see each batch report).", "",
+              "## Images and documents", "| Item | Count |", "|---|---|",
+              f"| Training unique images with a chart record | {len(charts):,} of {hold['counts']['unique_images_training']:,} |",
+              f"| Records marked visually inspected | {sum(1 for r in charts if r.get('inspected') is True):,} |",
+              f"| Holdout unique images (sealed) | {hold['counts']['unique_images_holdout']:,} |",
+              f"| Document records merged | {mlog.get('counts', {}).get('documents', 0)} |", "",
+              "## Batches", "| Kind | Split | Status | Batches |", "|---|---|---|---|"]
+    for (k, sp, stt), n in sorted(kinds.items(), key=lambda x: tuple(str(v) for v in x[0])):
+        lines.append(f"| {k} | {sp} | {stt} | {n} |")
+    cnt = mlog.get("counts", {})
+    lines += ["", "## Merged records (training)", "| Item | Count |", "|---|---|"]
+    for k in ("chart_records", "evidence", "evidence_superseded", "trades", "sessions", "qa_pairs", "documents", "escalations"):
+        lines.append(f"| {k} | {cnt.get(k, 0):,} |")
+    lines += ["", f"Evidence by classification: {cnt.get('evidence_by_classification')}",
+              f"Evidence by confidence: {cnt.get('evidence_by_confidence')}",
+              f"Evidence by author role: {cnt.get('evidence_by_author_role')}", "",
+              "## Escalations", "| Routed to | Status | Count |", "|---|---|---|"]
+    for (role, stt), n in sorted(Counter((e.get('to_role'), e.get('status')) for e in esc).items(), key=lambda x: (str(x[0][0]), str(x[0][1]))):
+        lines.append(f"| {role} | {stt} | {n} |")
+    lines += ["", "## Corrections", f"- Chart corrections applied: {mlog['corrections']['chart_applied']} (old-value mismatches {mlog['corrections']['chart_old_mismatch']}).",
+              f"- Text corrections applied: {mlog['corrections']['text_applied']}; skipped (free-text analysis notes): {len(mlog['corrections']['text_skipped'])}.",
+              f"- Evidence ID remaps (document batches reusing chat anchors): {sum(len(v) for v in mlog['evidence_id_remaps'].values())}.",
+              f"- Trades with more than one account (review channel primary): {len(mlog['trade_multi_account'])}."]
+    out = from_rel("Oliver Discord Analysis/00_Control/COVERAGE_REPORT.md")
+    out.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--batch", nargs="*")
     ap.add_argument("--all-batches", action="store_true")
     ap.add_argument("--quiet", action="store_true")
+    ap.add_argument("--coverage", action="store_true", help="write 00_Control/COVERAGE_REPORT.md")
     a = ap.parse_args()
     ctx = Ctx()
+    if a.coverage:
+        print("wrote", coverage_report(ctx))
+        if not (a.batch or a.all_batches):
+            return
     ids = a.batch or []
     if a.all_batches:
         for f in sorted(glob.glob(str(BATCH_DIR / "*.json"))):
