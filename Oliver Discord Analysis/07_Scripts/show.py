@@ -107,6 +107,9 @@ def main() -> None:
                     print(f"OPEN THIS RENDER (original has no viewable extension): {it['view_path']}")
                 print(f"first message: {it['first_message_id']}  all refs: {', '.join(it['message_ids'])}  block: {it['block_id']}")
                 for mid in it["context_message_ids"]:
+                    if mid in hset and not a.allow_holdout and mid not in it["message_ids"]:
+                        print("   [holdout message withheld: sealed until the framework freeze]")
+                        continue
                     m = by_id[mid]
                     mark = ">>" if mid in it["message_ids"] else "  "
                     print(mark + " " + fmt(m, None, full=True).replace("\n", "\n   "))
@@ -124,6 +127,8 @@ def main() -> None:
                 m = by_id[d["message_id"]]
                 i = order[m["message_id"]]
                 for x in msgs[max(0, i - 3): i + 6]:
+                    if x["message_id"] in hset and not a.allow_holdout:
+                        continue
                     if x["channel_code"] == m["channel_code"]:
                         print("   " + fmt(x, None).replace("\n", "\n   "))
         return

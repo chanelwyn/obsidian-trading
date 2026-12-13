@@ -15,6 +15,8 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | DB-S-02 | trading-room-analyst | sonnet | high | custom | 2026-12-13T02:51 | 2026-12-13T07:51 | COMPLETED | validate PASS (wave 5) |
 | DB-S-03 | trading-room-analyst | sonnet | high | custom | 2026-12-12T22:09 | 2026-12-13T02:51 | PENDING | interrupted: account usage limit at ~22:10Z within a minute of start; no outputs |
 | DB-S-03 | trading-room-analyst | sonnet | high | custom | 2026-12-13T02:51 | 2026-12-13T07:51 | COMPLETED | validate PASS (wave 5) |
+| DB-S-04 | trading-room-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
+| DB-S-05 | trading-room-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
 | DE-01 | data-engineer | sonnet | medium | general-purpose+def | 2026-12-12T18:56 | 2026-12-12T19:08 | VERIFIED | HKT confirmed HIGH; derived files are copies of review log; overrides applied (19-Drc typo, preamble merge) |
 | FI-01 | file-indexer | haiku | low | custom | 2026-12-12T18:52 | 2026-12-12T18:52 | PENDING | custom agent type not loadable in running session (created mid-session); relaunching as general-purpose+def per D-009 |
 | FI-01 | file-indexer | haiku | low | general-purpose+def | 2026-12-12T18:52 | 2026-12-12T18:55 | VERIFIED | Counts match manifest; found HEIC mislabelled as .jpg (fixed in manifest + rendered); docx type label fixed |
@@ -121,17 +123,36 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | VB-R-2025-08-a | visual-chart-analyst | sonnet | high | custom | 2026-12-13T02:51 | 2026-12-13T07:51 | COMPLETED | validate PASS (wave 5) |
 | VB-R-2025-08-b | visual-chart-analyst | sonnet | high | custom | 2026-12-12T22:09 | 2026-12-13T02:51 | PENDING | interrupted: account usage limit at ~22:10Z within a minute of start; no outputs |
 | VB-R-2025-08-b | visual-chart-analyst | sonnet | high | custom | 2026-12-13T02:51 | 2026-12-13T07:51 | COMPLETED | validate PASS (wave 5) |
+| VB-R-2025-09-a | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
+| VB-R-2025-09-b | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
+| VB-R-2025-09-c | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
+| VB-R-2025-09-d | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
 | VB-R-2025-09-e | visual-chart-analyst | sonnet | high | custom | 2026-12-12T22:09 | 2026-12-13T02:51 | PENDING | interrupted: account usage limit at ~22:10Z within a minute of start; no outputs |
 | VB-R-2025-09-e | visual-chart-analyst | sonnet | high | custom | 2026-12-13T02:51 | 2026-12-13T07:51 | COMPLETED | validate PASS (wave 5) |
+| VB-R-2025-10-a | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
+| VB-R-2025-10-b | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
+| VB-R-2025-10-c | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
+| VB-R-2025-10-d | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
+| VB-R-2025-10-e | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
+| VB-R-2025-10-f | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
+| VB-R-2025-10-g | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
+| VB-R-2025-10-h | visual-chart-analyst | sonnet | high | custom | 2026-12-13T07:52 | 2026-12-13T08:04 | COMPLETED | validate PASS (wave 6) |
 | VB-R-2025-10-i | visual-chart-analyst | sonnet | high | custom | 2026-12-12T22:09 | 2026-12-13T02:51 | PENDING | interrupted: account usage limit at ~22:10Z within a minute of start; no outputs |
 | VB-R-2025-10-i | visual-chart-analyst | sonnet | high | custom | 2026-12-13T02:51 | 2026-12-13T07:51 | COMPLETED | validate PASS (wave 5) |
+| VB-R-2025-11-a | visual-chart-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
 | VB-S-2024-12-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
 | VB-S-2025-01-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T19:08 | 2026-12-12T19:15 | COMPLETED | validate PASS |
 | VB-S-2025-07-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
 | VB-S-2025-08-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
+| VB-S-2025-09-a | visual-chart-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
+| VB-S-2025-09-b | visual-chart-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
+| VB-S-2025-09-c | visual-chart-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
+| VB-S-2025-10-a | visual-chart-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
+| VB-S-2025-10-b | visual-chart-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
+| VB-S-2025-11-a | visual-chart-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
 
 ## Status counts
 
-- COMPLETED: 81
-- PENDING: 69
+- COMPLETED: 102
+- PENDING: 48
 - VERIFIED: 2
