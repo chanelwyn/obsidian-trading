@@ -78,6 +78,7 @@ Contradictions use your CON range: `### CON-041 · title`, then both positions w
 ## 5. Working method
 
 - Keep running notes in `OUT/08_Intermediate/Synthesis/<TASK_ID>/notes.md` (findings with IDs) as you go. If notes or the output already exist when you start, this is a resumed run: continue from them, keep what is there, and do not duplicate KR numbers.
+- Usage budget: the account has a 5-hour usage cap, and every tool call re-sends your whole context. Batch your lookups (one script that prints everything a section needs beats twenty small calls), avoid re-reading large files, and aim for about 40 tool calls in total. Write notes early and often, so that an interruption loses little.
 - Write the final document once your notes are complete; if it is long, write it in parts (create, then append with Edit).
 - If a Write of a `.md` file is refused, write the same content to `/tmp/oliver/<TASK_ID>/<file name>.txt` and say so in your reply; the coordinator will copy it.
 - Final reply to the coordinator: under 150 words — status (COMPLETED / PARTIAL), files written, counts (principles, contradictions, distinct EV IDs cited), the three most important findings, and open issues.

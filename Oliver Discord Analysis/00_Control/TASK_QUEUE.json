@@ -308,6 +308,260 @@
       ]
     },
     {
+      "task_id": "P5-ACR02",
+      "kind": "synthesis",
+      "role": "advanced-chart-reviewer",
+      "status": "PENDING",
+      "depends_on": [],
+      "description": "Open chart escalations + visual QA sample",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-CONTRAST",
+      "kind": "synthesis",
+      "role": "contrastive-analyst",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Comparative cases (03_Visual_Library/Comparative_Cases)",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-CTX",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "Market_Context.md (KR-0100..0199, CON-100..119)",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-13T17:57:12+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-DH",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-CTX",
+        "P5-SEL",
+        "P5-ENTRY",
+        "P5-EXIT",
+        "P5-NOTRADE",
+        "P5-RISK"
+      ],
+      "description": "Decision_Hierarchy.md + Discretionary_Reasoning.md (KR-0900..1099)",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-ENTRY",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Entry_Logic.md (KR-0300..0399, CON-140..159)",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-ESC",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-CTX",
+        "P5-SEL",
+        "P5-ENTRY",
+        "P5-EXIT"
+      ],
+      "description": "Remaining interpretive escalations",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-EVO",
+      "kind": "synthesis",
+      "role": "chronology-analyst",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Strategy_Evolution.md (KR-1100..1199, CON-080..099)",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-EXC",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-DH",
+        "P5-ESC"
+      ],
+      "description": "Exceptions_and_Contradictions.md (consolidates CON records)",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-EXIT",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Exit_Logic.md + Trade_Management.md (KR-0400..0599, CON-160..179)",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-GLOSS",
+      "kind": "synthesis",
+      "role": "chronology-analyst",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Trading_Glossary.md",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-MASTER",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-DH",
+        "P5-EXC"
+      ],
+      "description": "Master_Rulebook.md",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-NOTRADE",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "PENDING",
+      "depends_on": [],
+      "description": "No_Trade_Conditions.md (KR-0700..0799, CON-180..199)",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-PSY",
+      "kind": "synthesis",
+      "role": "risk-and-psychology",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Psychology.md (KR-0800..0899, CON-060..079)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T22:55:13+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave A)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "risk-and-psychology",
+          "model": "opus",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T17:57:12+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T22:55:13+00:00",
+          "note": "check_methodology PASS (wave A)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-RISK",
+      "kind": "synthesis",
+      "role": "risk-and-psychology",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Risk_Management.md (KR-0600..0699, CON-040..059)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T22:55:13+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave A)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "risk-and-psychology",
+          "model": "opus",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T17:57:12+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T22:55:13+00:00",
+          "note": "check_methodology PASS (wave A)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-SEL",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "Stock_Selection.md (KR-0200..0299, CON-120..139)",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-13T17:57:12+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-TAX",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "Setup taxonomy: setup_taxonomy.json + Setup_Taxonomy.md",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-13T17:57:12+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
       "task_id": "TB-R-2024-08-a",
       "status": "COMPLETED",
       "attempts": 1,
@@ -4709,5 +4963,5 @@
       "blocked_until": "FRAMEWORK_FREEZE"
     }
   ],
-  "updated_at": "2026-12-13T13:09:15+00:00"
+  "updated_at": "2026-12-13T22:55:13+00:00"
 }

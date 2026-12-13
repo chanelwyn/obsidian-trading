@@ -21,6 +21,11 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | FI-01 | file-indexer | haiku | low | custom | 2026-12-12T18:52 | 2026-12-12T18:52 | PENDING | custom agent type not loadable in running session (created mid-session); relaunching as general-purpose+def per D-009 |
 | FI-01 | file-indexer | haiku | low | general-purpose+def | 2026-12-12T18:52 | 2026-12-12T18:55 | VERIFIED | Counts match manifest; found HEIC mislabelled as .jpg (fixed in manifest + rendered); docx type label fixed |
 | IA-PILOT | independent-auditor | opus | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | PASS WITH FIXES: 56/68 checks passed; fixes folded into prompts v2 |
+| P5-CTX | methodology-researcher | opus | max | custom | 2026-12-13T17:57 |  | IN_PROGRESS |  |
+| P5-PSY | risk-and-psychology | opus | high | custom | 2026-12-13T17:57 | 2026-12-13T22:55 | COMPLETED | check_methodology PASS (wave A) |
+| P5-RISK | risk-and-psychology | opus | high | custom | 2026-12-13T17:57 | 2026-12-13T22:55 | COMPLETED | check_methodology PASS (wave A) |
+| P5-SEL | methodology-researcher | opus | max | custom | 2026-12-13T17:57 |  | IN_PROGRESS |  |
+| P5-TAX | methodology-researcher | opus | max | custom | 2026-12-13T17:57 |  | IN_PROGRESS |  |
 | TB-R-2024-08-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
 | TB-R-2024-09-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
 | TB-R-2024-10-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
@@ -168,6 +173,7 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 
 ## Status counts
 
-- COMPLETED: 117
-- PENDING: 33
+- COMPLETED: 119
+- IN_PROGRESS: 3
+- PENDING: 44
 - VERIFIED: 2
