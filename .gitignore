@@ -12,3 +12,6 @@ Oliver Discord Analysis/08_Intermediate/_cache/
 __pycache__/
 # Rebuildable retrieval index (07_Scripts/build_index.py)
 Oliver Discord Analysis/01_Data/Knowledge_Index.sqlite
+
+# Rebuildable synthesis digests (07_Scripts/build_digests.py)
+Oliver Discord Analysis/08_Intermediate/Synthesis/*.tsv
