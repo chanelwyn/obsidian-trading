@@ -333,11 +333,17 @@
       "task_id": "P5-CTX",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "Market_Context.md (KR-0100..0199, CON-100..119)",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-17T04:05:58+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
+        }
+      ],
       "runs": [
         {
           "agent": "methodology-researcher",
@@ -345,7 +351,9 @@
           "effort": "max",
           "via": "custom",
           "started": "2026-12-13T17:57:12+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:05:58+00:00",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
         }
       ]
     },
@@ -525,11 +533,17 @@
       "task_id": "P5-SEL",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "Stock_Selection.md (KR-0200..0299, CON-120..139)",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-17T04:05:58+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
+        }
+      ],
       "runs": [
         {
           "agent": "methodology-researcher",
@@ -537,7 +551,9 @@
           "effort": "max",
           "via": "custom",
           "started": "2026-12-13T17:57:12+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:05:58+00:00",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
         }
       ]
     },
@@ -545,11 +561,17 @@
       "task_id": "P5-TAX",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "Setup taxonomy: setup_taxonomy.json + Setup_Taxonomy.md",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-17T04:05:58+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
+        }
+      ],
       "runs": [
         {
           "agent": "methodology-researcher",
@@ -557,7 +579,9 @@
           "effort": "max",
           "via": "custom",
           "started": "2026-12-13T17:57:12+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:05:58+00:00",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
         }
       ]
     },
@@ -4963,5 +4987,5 @@
       "blocked_until": "FRAMEWORK_FREEZE"
     }
   ],
-  "updated_at": "2026-12-13T22:55:13+00:00"
+  "updated_at": "2026-12-17T04:05:58+00:00"
 }

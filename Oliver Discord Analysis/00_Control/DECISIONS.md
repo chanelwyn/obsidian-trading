@@ -61,3 +61,15 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 ## D-013 DAS status line and capture timing (2026-12-12 22:10Z)
 - Many DAS status lines show a time earlier than the last drawn bar, so the status line reflects the bar under the cursor or a selected bar, not necessarily the latest bar. Records made before addendum v3.1 may set `later_than_last_bar: true` on this basis. At merge, `shows_outcome` is kept as recorded (review charts are post-session captures in any case), and the status-line time is not used as capture time. Blind holdout evaluation treats every review-channel chart as post-outcome material.
 - Agents of type `trading-room-analyst` may be refused when writing `.md` files (seen once, TB-S-2024-12-a/2025-07-a/2025-08-a). The coordinator then copies the agent's drafts into place unchanged and notes it in the task history.
+- The same refusal hit `journal-analyst` for TB-R-2025-09-a/b: the coordinator wrote `analysis.md` and the batch reports from the agent's returned notes and output files, marked `report_written_by: coordinator`.
+
+## D-014 Phase 5 synthesis design (2026-12-13)
+- Synthesis agents read compact digests (`08_Intermediate/Synthesis/*.tsv`, built by `07_Scripts/build_digests.py`, git-ignored) and look up records with `07_Scripts/query.py` and original text with `show.py`, instead of loading the raw JSON. Shared rules: `prompts/synthesis_v1.md`.
+- Each document owner gets a fixed KR and CON number range (listed in `TASK_QUEUE.json` task descriptions and `PROJECT_STATE.md`), so IDs stay stable without renumbering. `CON-001..019` belong to the setup taxonomy.
+- Setup encyclopedia: one file per setup under `02_Methodology/Setups/`, with `Setup_Encyclopedia.md` as the index, because 22 setups with 27 fields each would make one unreadable page.
+- Synthesis agents may resolve escalations in their area in `08_Intermediate/Synthesis/<TASK_ID>/escalations.md`; the merge script is to read these verdicts.
+- `07_Scripts/check_methodology.py` checks every methodology document: ID ranges, unknown or superseded evidence IDs, holdout IDs, block completeness.
+
+## D-015 Usage limits and the setup taxonomy assembly (2026-12-17)
+- Observed: a 5-hour window holds about 1M opus subagent tokens (about 2.3M sonnet). The weekly cap was hit on 2026-12-13 at 23:11Z and reset on 2026-12-17 at 04:00Z, so work paused for three days. Phase 5 waves are sized at about 4-5 opus agents, and Chan is asked how to pace the remaining phases against the weekly cap.
+- P5-TAX was cut off by the weekly cap after writing its complete pattern and metadata files but before writing the outputs. The coordinator copied those files into `08_Intermediate/Synthesis/P5-TAX/` and wrote `07_Scripts/build_taxonomy.py`, which computes the counts and renders `setup_taxonomy.json` and `Setup_Taxonomy.md` from them. Definitions, features, key evidence, confidence and contradictions are the agent's; the coordinator added only counts, layout and boilerplate text.

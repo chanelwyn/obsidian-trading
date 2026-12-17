@@ -2,22 +2,20 @@
 title: Project State
 type: control
 status: active
-updated: 2026-12-12T20:30Z
+updated: 2026-12-17T04:30Z
 ---
 # Project State
 
-Single source of truth for resuming work. Update after every completed wave or phase step.
+Single source of truth for resuming work. Update after every completed wave or phase step. Brief requirements for the remaining phases: `BRIEF_REQUIREMENTS.md`.
 
 ## Current phase
-- Phase 4 (full training extraction) in progress. Pilot (Phase 3, January 2025) passed with fixes; fixes are folded into the current prompt files.
-- Current prompt files (`00_Control/prompts/`): visual `visual_v3.md`, review-channel text `journal_v2.md`, student-room text `room_v2.md`, documents `docs_v1.md`. Older versions are kept for provenance.
+- Phase 5 (methodology reconstruction) in progress on training data only. Shared prompt: `00_Control/prompts/synthesis_v1.md`. Inputs: digests in `08_Intermediate/Synthesis/*.tsv` (rebuild with `07_Scripts/build_digests.py`; git-ignored), `07_Scripts/query.py`, `07_Scripts/show.py`. Check every methodology document with `07_Scripts/check_methodology.py <file> --kr <range> --con <range>`.
+- Usage limits (D-015): the account has a 5-hour cap (about 1M opus subagent tokens, or about 2.3M sonnet) and a weekly cap (hit 2026-12-13 23:11Z, reset 2026-12-17 04:00Z). Plan waves of about 4-5 opus agents per window; agents keep notes so a cut-off loses little.
 
 ## Completed
-- Phase 1 discovery: manifest, revision record, message parse, review blocks, session skeleton, holdout (D-007), batches.
-- Phase 2 infrastructure: agent definitions (14) in `.claude/agents/`; schema v2 in `RESEARCH_SCHEMA.md`; decisions D-001..D-012; scripts `common.py`, `build_manifest.py`, `parse_messages.py`, `build_sessions.py`, `holdout.py`, `make_batches.py`, `show.py`, `render_media.py`, `task.py`, `validate.py`, `chart_measure.py`.
-- Discovery checks: FI-01 (file-indexer, VERIFIED), DE-01 (data-engineer: HKT confirmed HIGH, lineage verified; VERIFIED).
-- Pilot: VB-R-2025-01-a..f, VB-S-2025-01-a, DB-S-01, TB-R-2025-01-a/b, TB-S-2025-01-a (all validate PASS); ACR-PILOT (advanced-chart-reviewer: 10 escalations, 15-record QA, corrections in `08_Intermediate/Chart_Analysis/corrections_ACR-PILOT.jsonl`); IA-PILOT (independent-auditor: PASS WITH FIXES, 56/68 checks; corrections in `08_Intermediate/Agent_Reports/IA-PILOT_corrections.jsonl`).
-- Phase 4 wave 1: VB-R-2024-08-a, VB-R-2024-09-a/b/c, VB-R-2024-10-a (validate PASS).
+- Phases 1-4: discovery, infrastructure (14 agents, schema, scripts), pilot (January 2025) and full training extraction: 72/72 visual, 38/38 text, 5/5 document batches, all `validate.py` PASS. Merged into `01_Data` by `merge_extraction.py`; `Knowledge_Index.sqlite` by `build_index.py` (git-ignored, rebuildable); `COVERAGE_REPORT.md` by `validate.py --coverage`.
+- Merged training data: 2,574 evidence records (+5 superseded), 1,166 chart records (all visually inspected), 655 trades, 227 sessions, 57 Q&A pairs, 17 documents, 73 escalations (63 open: 42 interpretive, 20 chart, 1 chronology).
+- Phase 5 done (all pass `check_methodology.py`): `Risk_Management.md` (P5-RISK, KR-0600..0630, CON-040..044), `Psychology.md` (P5-PSY, KR-0800..0829, CON-060..063), `Market_Context.md` (P5-CTX, KR-0100.., CON-100..), `Stock_Selection.md` (P5-SEL, KR-0200.., CON-120..), `Setup_Taxonomy.md` + `setup_taxonomy.json` (P5-TAX: 22 setups, 61 modifiers, 98.3% of label uses mapped; built by `07_Scripts/build_taxonomy.py` from the agent's files in `08_Intermediate/Synthesis/P5-TAX/`).
 
 ## Key counts (from scripts, 2026-12-12)
 | Item | Count |
@@ -34,15 +32,11 @@ Single source of truth for resuming work. Update after every completed wave or p
 | Training / holdout messages | 5,684 / 1,550 |
 | Training / holdout unique images | 1,166 / 284 |
 
-## Batches and progress
-- Visual: 72 training (12 done) + 19 holdout. Text: 38 training (3 done) + 14 holdout. Documents: 5 training (1 done).
-- Live status: `python3 07_Scripts/task.py summary`; run history: `AGENT_ASSIGNMENTS.md`.
-- Agents run as `general-purpose` with the role file and model/effort override (D-009), because project agent types are not loadable in the running session.
-
-## Next steps
-1. Phase 4: remaining training visual batches in chronological waves (about 6 to 8 agents per wave), then each month's text batches (journal/room), then DB-S-02..05. Periodic advanced-chart-reviewer QA samples.
-2. Write `merge_extraction.py` (applies correction files), `build_index.py`, `validate.py --coverage`, `check_links.py`, `incremental_update.py`.
-3. Phase 5 synthesis on training data; Phase 6 audits, framework freeze (hash), holdout extraction and blind evaluation; Phase 7 integration and comparison with the existing rulebook; Phase 8 production; Phase 9 final audit, external audit pack, PR.
+## Phase 5 plan (task IDs in TASK_QUEUE.json, kind `synthesis`)
+- Next: setup encyclopedia (27 fields per setup, one file per setup in `02_Methodology/Setups/`, index in `Setup_Encyclopedia.md`; per-setup digests `08_Intermediate/Synthesis/setup_<SLUG>.tsv`), P5-ENTRY (Entry_Logic, KR-0300..0399, CON-140..159), P5-EXIT (Exit_Logic + Trade_Management, KR-0400..0599, CON-160..179), P5-NOTRADE (KR-0700..0799, CON-180..199), P5-EVO (Strategy_Evolution, KR-1100..1199, CON-080..099), P5-GLOSS (Trading_Glossary), P5-CONTRAST (comparative cases), P5-ACR02 (20 open chart escalations + QA sample).
+- Then P5-ESC (remaining interpretive escalations), P5-DH (Decision_Hierarchy + Discretionary_Reasoning, KR-0900..1099), P5-EXC (Exceptions_and_Contradictions), P5-MASTER (Master_Rulebook).
+- Escalation verdicts written by synthesis tasks: `08_Intermediate/Synthesis/<TASK_ID>/escalations.md` (merge_extraction must be extended to read them).
+- After Phase 5: Phase 6 audit, framework freeze (hash), holdout extraction (19 VBH + 14 TBH batches) and blind evaluation; Phase 7 integration and rulebook comparison; Phase 8 production; Phase 9 final audit, `09_External_Audit/`, PR. Phase 9 to-dos: `check_links.py`, `incremental_update.py`, rename or document `Sessions.jsonl` vs the brief's `Trading_Sessions.jsonl`.
 
 ## How to resume after interruption
 1. `git log --oneline -5` and `git status` on branch `claude/project-thread-et2igl`.
