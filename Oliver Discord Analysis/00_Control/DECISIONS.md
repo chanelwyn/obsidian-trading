@@ -76,3 +76,10 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 
 ## D-016 Chart escalation review moved to Phase 6 (2026-12-17)
 - The 20 open chart escalations and the next visual QA sample (task P5-ACR02, advanced-chart-reviewer) are run with the Phase 6 independent audit instead of in Phase 5, to keep Phase 5 within about half of a weekly usage allowance. Synthesis tasks resolved some chart-related escalations on the way (verdicts in `08_Intermediate/Synthesis/*/escalations.md`).
+
+## D-017 Placeholder support-timing lines (2026-12-17)
+- P5-CTX and P5-SEL were cut off by the weekly cap after writing their documents with `{{T}}` / `{{TIMING}}` placeholders on every "Support timing" line; their notes say these lines were to be computed by script from each block's Evidence line. `07_Scripts/fill_support_timing.py` does exactly that (contemporaneous, retrospective and live-posted counts; period by trading date) and adds a note to each document. `check_methodology.py` now fails on unfilled placeholders.
+
+## D-018 Comparative cases assembled from drafts (2026-12-17)
+- P5-CONTRAST (contrastive-analyst) was cut off by the 5-hour cap after drafting all 28 pairs and the README, with placeholders for links and index tables. The drafts are kept in `08_Intermediate/Synthesis/P5-CONTRAST/drafts/`. `07_Scripts/build_comparative_cases.py` resolves the placeholders (setup entries, methodology documents, original images by relative path, never copies), generates the README counts, category index and summary table, and writes `comparative_cases.jsonl`. All analysis and wording are the agent's.
+- Coordinator corrections from synthesis findings are applied through `08_Intermediate/Agent_Reports/P5-COORD_corrections.jsonl` after checking each against the original messages (re-dated 2024-12-26 student-room exchange to the 2024-12-23 session; corrected two misread summaries).

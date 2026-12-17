@@ -327,13 +327,31 @@
       "task_id": "P5-CONTRAST",
       "kind": "synthesis",
       "role": "contrastive-analyst",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Comparative cases (03_Visual_Library/Comparative_Cases)",
-      "attempts": 0,
-      "history": []
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:20:23+00:00",
+          "status": "COMPLETED",
+          "note": "agent cut off after drafting 28 pairs; assembled by build_comparative_cases.py (D-018)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "contrastive-analyst",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T14:13:10+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:20:23+00:00",
+          "note": "agent cut off after drafting 28 pairs; assembled by build_comparative_cases.py (D-018)"
+        }
+      ]
     },
     {
       "task_id": "P5-CTX",
@@ -594,13 +612,31 @@
       "task_id": "P5-ENTRY",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Entry_Logic.md (KR-0300..0399, CON-140..159)",
-      "attempts": 0,
-      "history": []
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:20:23+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T14:13:10+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:20:23+00:00",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ]
     },
     {
       "task_id": "P5-ESC",
@@ -621,13 +657,31 @@
       "task_id": "P5-EVO",
       "kind": "synthesis",
       "role": "chronology-analyst",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Strategy_Evolution.md (KR-1100..1199, CON-080..099)",
-      "attempts": 0,
-      "history": []
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:20:23+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "chronology-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-17T14:13:10+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:20:23+00:00",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ]
     },
     {
       "task_id": "P5-EXC",
@@ -646,13 +700,31 @@
       "task_id": "P5-EXIT",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Exit_Logic.md + Trade_Management.md (KR-0400..0599, CON-160..179)",
-      "attempts": 0,
-      "history": []
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:20:23+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T14:13:10+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:20:23+00:00",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ]
     },
     {
       "task_id": "P5-GLOSS",
@@ -5221,5 +5293,5 @@
       "blocked_until": "FRAMEWORK_FREEZE"
     }
   ],
-  "updated_at": "2026-12-17T09:33:40+00:00"
+  "updated_at": "2026-12-17T19:20:23+00:00"
 }

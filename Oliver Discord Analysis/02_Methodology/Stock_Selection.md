@@ -128,6 +128,8 @@ The evidence supports this order. The order itself is the researcher's reading; 
 
 ## Principles
 
+> Support timing lines in this document were computed by `07_Scripts/fill_support_timing.py` from each block's Evidence line (contemporaneous = PRE_DECISION or DURING_EXECUTION; retrospective = RETROSPECTIVE or POST_OUTCOME; posted live = posted in the premarket or regular session of the trading day; the period uses trading dates).
+
 ### A. Selection primacy, grading and "in play"
 
 ### KR-0200 · Picking the right stock comes before any setup
@@ -140,7 +142,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - Several statements come from one review that discusses a cited external trader's method (see ESC-TB-R-2025-01-b-01 in the escalations file).
 - **Evidence:** EV-R-20241010-001-a, EV-R-20250130-023-a, EV-R-20250130-027-a, EV-R-20250130-013-a, EV-R-20250401-030-a, EV-R-20250528-020-a, EV-R-20250603-008-a, EV-R-20250728-023-a, EV-S-20241210-003-b, EV-S-20250927-005-a
 - **Counterexamples / exceptions:** EV-R-20250408-013-a (stock choice mattered little on 2025-04-07); EV-R-20240926-011-a (SNOW, not in play, traded for lack of alternatives).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 1, retrospective 9; posted live 0 · **Period:** 2024-10-09 to 2025-09-27
 
 ### KR-0201 · Candidates are graded, and the grade sets aggression
 - **Statement:** Watchlist rows carry Oliver's letter grades (A, B, C; "tier A mean A+++ stock in play") and a session "max stop" row. Grades by situation:
@@ -152,7 +154,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** building and using the watchlist. **Does not apply / limits:** the letters are never fully defined, and no written A/B/C criteria exist. How grade maps to size is covered in [Risk_Management.md](Risk_Management.md).
 - **Evidence:** EV-R-20250522-007-a, EV-R-20250522-004-a, EV-R-20250501-003-a, EV-R-20250805-001-a, EV-S-20250930-013-a, EV-R-20250429-018-a, EV-R-20250307-015-a · **Charts:** IMG-04cf95c0ef53, IMG-13434cc9f874
 - **Counterexamples / exceptions:** none found. Searched watchlist and grading evidence (topic_selection, tools_platform) for a top-graded name dropped without a stated reason.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 2, retrospective 5; posted live 1 · **Period:** 2025-03-06 to 2025-09-30
 
 ### KR-0202 · "In play" means fresh attention, confirmed by relative volume
 - **Statement:** Oliver tests "in play" against today's news and today's relative volume.
@@ -167,7 +169,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - "In play" stays a judgement.
 - **Evidence:** EV-S-20251002-004-a, EV-S-20250925-027-a, EV-S-20250925-024-a, EV-R-20251015-037-a, EV-R-20250626-006-a, EV-R-20241227-002-a, EV-R-20250429-018-a, EV-S-20241231-001-d, EV-S-20241231-001-l
 - **Counterexamples / exceptions:** EV-R-20240926-011-a (SNOW traded although not in play: "nothing special").
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 3, retrospective 6; posted live 5 · **Period:** 2024-12-26 to 2025-10-14
 
 ### KR-0203 · A candidate is dropped when it stops being in play or sits in "no man land"
 - **Statement:** Oliver stops focusing on a name in three situations:
@@ -181,7 +183,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** reviewing the watchlist before and during the session. **Does not apply / limits:** he also records the opposite errors: leaving a name unmonitored (SMMT) and being "too slow to change stock" (KR-0227).
 - **Evidence:** EV-R-20241010-001-c, EV-R-20241227-002-a, EV-R-20250307-035-a, EV-R-20250101-013-a, EV-R-20250109-034-a
 - **Counterexamples / exceptions:** EV-R-20250426-020-a with EV-R-20250426-026-a (SMMT left unmonitored at the open because it did not gap; it broke down at about 11:33 and he called it a miss).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 5; posted live 0 · **Period:** 2024-10-09 to 2025-03-06
 
 ### B. The tradable universe
 
@@ -198,7 +200,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - He presents the liquidity preference as his own style, not a universal rule.
 - **Evidence:** EV-R-20241115-031-a, EV-R-20241115-035-a, EV-R-20250405-017-a, EV-R-20250405-022-a, EV-R-20250408-007-a, EV-R-20250403-009-a, EV-R-20250128-036-a, EV-S-20251016-004-a, EV-R-20241030-025-a, EV-R-20241114-040-a, EV-R-20250523-004-a, EV-R-20250530-004-a, EV-R-20251111-013-a
 - **Counterexamples / exceptions:** EV-R-20250410-010-a (WRD shorted despite low volume and a big spread, small size only); EV-R-20241113-017-a (PGY, his biggest earner that day, despite tough tape, spread and slippage).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 2, retrospective 11; posted live 1 · **Period:** 2024-10-29 to 2025-11-10
 
 ### KR-0205 · Available liquidity sets the size a candidate can carry, and so its value
 - **Statement:** Oliver judges an opportunity partly by the size the market lets him trade.
@@ -212,7 +214,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - Size rules belong to [Risk_Management.md](Risk_Management.md).
 - **Evidence:** EV-R-20240924-005-a, EV-R-20241119-057-a, EV-R-20241226-017-a, EV-R-20250227-023-a, EV-R-20250305-002-a, EV-R-20250305-004-a, EV-R-20250307-015-a, EV-R-20250520-010-a, EV-R-20250930-018-a
 - **Counterexamples / exceptions:** EV-R-20250312-025-a (TSLA was liquid enough for very large size, but "not his sweet playbook": liquidity is necessary, not sufficient).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 9; posted live 0 · **Period:** 2024-09-23 to 2025-09-29
 
 ### KR-0206 · The float-to-price ratio is a character gauge, not a filter
 - **Statement:** In one student-channel exchange Oliver:
@@ -227,7 +229,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - The unit (float in millions divided by price) comes from students' own calculations; Oliver did not confirm it.
 - **Evidence:** EV-S-20250105-006-b, EV-S-20250105-008-b, EV-S-20250105-010-b, EV-S-20250105-012-b, EV-S-20250105-017-b
 - **Counterexamples / exceptions:** EV-S-20250105-001-b (a student asks why he played SES at a ratio near 75; his answer is that the ratio is not pass or fail). Searched every OLIVER message containing "float", "golden", "ratio" or "比例" and found no other statement. ESC-DB-S-01-03 stays UNRESOLVED.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 2, retrospective 3; posted live 0 · **Period:** 2025-01-05 to 2025-01-05
 
 ### KR-0207 · Price and float bands are set per scanner window, not as one universe rule
 - **Statement:** Oliver's Trade Ideas layout, shared on 2024-12-30, sets limits per window:
@@ -243,7 +245,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - He noted that his capitulation filter missed a $0.07 stock.
 - **Evidence:** EV-S-20241231-001-b, EV-S-20241231-001-d, EV-S-20241231-001-e, EV-S-20241231-001-g, EV-S-20241231-001-h, EV-S-20241231-001-j, EV-S-20241231-001-k, EV-S-20241231-001-l, EV-R-20240916-006-a, EV-R-20250621-013-a, EV-R-20250523-004-a
 - **Counterexamples / exceptions:** EV-R-20240913-005-a (PDD near 98, small size); EV-R-20240926-014-a (SNOW 115 breakout, 800 shares). High-priced names were traded small (CON-125).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 8, retrospective 3; posted live 8 · **Period:** 2024-09-13 to 2025-06-20
 
 ### KR-0208 · Low-float stocks form a separate, conditional universe
 - **Statement:** Oliver applies stricter conditions to low-float names:
@@ -258,7 +260,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - He regards low-float sub-$1 names as having "no value" (2025-10-09).
 - **Evidence:** EV-R-20241016-003-a, EV-R-20250401-002-a, EV-R-20250401-010-a, EV-R-20250506-011-a, EV-R-20250506-016-a, EV-R-20250520-010-a, EV-R-20250625-019-a, EV-R-20250722-033-a, EV-R-20250724-041-a, EV-R-20250725-007-a, EV-R-20251010-045-a
 - **Counterexamples / exceptions:** EV-R-20241016-001-a (the DRUG low-float breakout was the day's best opportunity although he "rarely" played the setup); EV-R-20241226-003-a (low-float trading listed among the "harder paths").
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 11; posted live 0 · **Period:** 2024-10-15 to 2025-10-09
 
 ### KR-0209 · Broker constraints remove candidates and shift the direction mix
 - **Statement:** Whether a name can be shorted (broker locate, SSR fills) or traded at all (sub-$1 restrictions) is part of selection.
@@ -272,7 +274,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** short candidates and sub-$1 names. **Does not apply / limits:** the brokers and rules changed during the period. This is an operating constraint, not a market view.
 - **Evidence:** EV-R-20241015-004-a, EV-R-20250703-008-a, EV-R-20250805-001-a, EV-S-20250930-013-a, EV-R-20250830-009-a, EV-R-20250903-009-a, EV-R-20250916-011-a, EV-R-20251010-054-a, EV-S-20250924-010-a, EV-R-20250722-034-a, EV-R-20250722-039-a, EV-R-20250722-040-a
 - **Counterexamples / exceptions:** none found. Searched for shorts taken in names marked not shortable. CRCL (EV-R-20250703-008-a) shows that chart quality and tradability are judged separately: still "a perfect spot", but restricted.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 1, retrospective 11; posted live 2 · **Period:** 2024-10-14 to 2025-10-09
 
 ### KR-0210 · "Easy" stocks are preferred over "tough" ones
 - **Statement:** Oliver sorts stocks by character.
@@ -287,7 +289,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - He describes his own path as moving from "super easy setups" to harder ones.
 - **Evidence:** EV-R-20241010-001-a, EV-R-20250130-027-a, EV-R-20241113-017-a, EV-R-20241115-040-a, EV-R-20241220-041-a, EV-S-20250105-012-b, EV-S-20251003-001-a
 - **Counterexamples / exceptions:** the same PGY item (EV-R-20241113-017-a) shows him trading a tough name; EV-S-20251003-005-a ("too big" at over 100M volume, referent unclear, UNVERIFIED).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 3, retrospective 4; posted live 1 · **Period:** 2024-10-09 to 2025-10-02
 
 ### C. Catalysts and news
 
@@ -304,7 +306,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - Gaps in his news source were a recurring problem (2025-07-10, 2025-07-17).
 - **Evidence:** EV-R-20251031-013-a, EV-R-20250711-027-a, EV-R-20250718-040-a, EV-R-20251029-038-a, EV-R-20250626-006-a, EV-S-20251002-004-a, EV-R-20250611-004-a, EV-R-20251111-007-a, EV-R-20251111-011-a, EV-R-20250711-029-a, EV-R-20250718-043-a, EV-R-20251031-009-a, EV-R-20251005-006-a
 - **Counterexamples / exceptions:** EV-R-20251111-007-a (ZONE short taken without a news check; he graded it a mistake, EV-R-20251111-011-a, and said that with the news "the right side at ~0.5 was long", EV-R-20251111-008-a).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 3, retrospective 10; posted live 1 · **Period:** 2025-06-10 to 2025-11-10
 
 ### KR-0212 · Capitulation candidates: no news is preferred
 - **Statement:** For capitulation ("capi") trades Oliver prefers stocks moving without news.
@@ -319,7 +321,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - He still trades some news capitulations after weighing the news, e.g. bounce value relative to the company's fundamentals.
 - **Evidence:** EV-R-20240909-013-b, EV-R-20240918-001-a, EV-R-20240918-005-a, EV-R-20241107-015-a, EV-R-20241113-033-a, EV-R-20250711-027-a, EV-R-20250725-005-a, EV-R-20250725-009-a
 - **Counterexamples / exceptions:** EV-R-20250212-008-a, EV-R-20250212-037-a (FLNC earnings capitulation, a loss and "a lesson he already knows"); EV-R-20251008-019-a, EV-R-20251008-024-a (HUMA "Tier 1 gap": he liked the capitulation long). See CON-120.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 8; posted live 0 · **Period:** 2024-09-06 to 2025-07-24
 
 ### KR-0213 · Breakout and momentum longs want a real catalyst and a strong daily
 - **Statement:** For breakout longs Oliver lists news alongside four other conditions:
@@ -334,7 +336,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** day-1 and day-2 breakout longs. **Does not apply / limits:** capitulation (KR-0212) and daily-structure names (KR-0220), where news is not required.
 - **Evidence:** EV-R-20241017-006-a, EV-R-20241017-009-a, EV-R-20241111-006-a, EV-R-20241111-015-a, EV-R-20250227-002-a, EV-R-20250227-013-a, EV-R-20250517-011-a, EV-R-20250520-015-a, EV-R-20250626-006-a, EV-R-20240914-004-a, EV-R-20250920-005-a
 - **Counterexamples / exceptions:** EV-R-20241205-004-a (U chosen for a no-news run from 17 to 24, watching the 25 daily break); EV-R-20241120-006-a (no-news "grinders" he could not catch); EV-R-20250814-004-a, EV-R-20250814-005-a (PSKY moved with no news, explained as a short squeeze).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 11; posted live 0 · **Period:** 2024-09-13 to 2025-09-19
 
 ### KR-0214 · Short candidates are weak stocks with "huge potential"
 - **Statement:** Oliver limits simple breakdown shorts to "a weak stock, with a huge potential":
@@ -347,7 +349,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** day-low or support breakdown shorts. **Does not apply / limits:** a strong stock gapping down to support is expected to move "both sides" (NU), and an uptrend background with little short interest kept him out (PONY).
 - **Evidence:** EV-R-20250130-009-a, EV-S-20251001-006-a, EV-R-20240826-004-a, EV-R-20241017-001-a, EV-R-20240821-002-a, EV-R-20241114-026-a, EV-R-20250101-002-a, EV-R-20251031-031-a, EV-R-20251101-021-a
 - **Counterexamples / exceptions:** boundary cases rather than violations. EV-R-20250109-011-a (FUBO refused to fall, so the short was dropped); EV-R-20250429-006-a (PONY); EV-R-20241115-046-a (NU).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 1, retrospective 8; posted live 1 · **Period:** 2024-08-20 to 2025-10-31
 
 ### KR-0215 · How Oliver weighs a news item
 - **Statement:** Oliver judges news on three stated factors: how long ago it came out, how big a move it has already caused, and the daily chart. He adds further tests:
@@ -359,7 +361,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** gap and news names. **Does not apply / limits:** grades such as "super A+ news" (EV-R-20250218-002-a) are defined only by example.
 - **Evidence:** EV-R-20250618-005-a, EV-R-20250212-031-a, EV-R-20250212-034-a, EV-R-20250212-037-a, EV-R-20250218-002-a, EV-R-20250213-002-a, EV-R-20251008-003-a, EV-R-20250624-004-a, EV-R-20250226-011-a, EV-R-20250228-006-a
 - **Counterexamples / exceptions:** none found. Searched topic_selection for news he graded highly and then rejected without comment.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 10; posted live 0 · **Period:** 2025-02-11 to 2025-10-07
 
 ### KR-0216 · Offering headlines are read by type, size and price
 - **Statement:** For offering news Oliver checks three things:
@@ -373,7 +375,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** gap-down names with offering headlines. **Does not apply / limits:** covers October 2025 only.
 - **Evidence:** EV-R-20251007-014-a, EV-R-20251016-084-a, EV-R-20251029-011-a, EV-R-20251029-013-a, EV-R-20251029-014-a, EV-R-20251029-018-a, EV-R-20251029-019-a, EV-R-20251031-022-a, EV-R-20251101-003-a
 - **Counterexamples / exceptions:** CODX, a short toward the offering price (EV-R-20251029-014-a, EV-R-20251029-018-a; TRD-20251028-CODX-01), against LGO's "high probability up" (EV-R-20251016-084-a). See CON-127.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 9; posted live 0 · **Period:** 2025-10-06 to 2025-10-31
 
 ### KR-0217 · Extreme gap-downs become long candidates
 - **Statement:** When a premarket gap down exceeds about 30%, Oliver says he often also considers the long side and asks how much room is left. Related statements:
@@ -388,7 +390,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** large premarket gap-downs. **Does not apply / limits:** this generates candidates only; the trade itself belongs to [Entry_Logic.md](Entry_Logic.md).
 - **Evidence:** EV-R-20250116-029-a, EV-R-20250208-003-a, EV-R-20250905-024-a, EV-R-20250916-005-a, EV-R-20250930-003-a, EV-R-20251111-010-a, EV-R-20251111-008-a
 - **Counterexamples / exceptions:** EV-R-20251031-004-a (FMC was not a long: a first-day gap down on fresh news in a long-term downtrend with bad fundamentals; "do not fight the trend until it is truly capitulating").
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 1, retrospective 6; posted live 0 · **Period:** 2025-01-15 to 2025-11-10
 
 ### KR-0218 · The candidate mix follows the earnings cycle
 - **Statement:** Oliver says the season changes what is available:
@@ -402,7 +404,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** watchlist composition across the year. **Does not apply / limits:** regime effects are in [Market_Context.md](Market_Context.md).
 - **Evidence:** EV-R-20240914-017-a, EV-S-20241231-004-a, EV-R-20241024-012-a, EV-R-20250626-006-a, EV-R-20251101-021-a, EV-S-20241231-001-k
 - **Counterexamples / exceptions:** none found. Searched topic_selection for "earning" season statements.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 2, retrospective 4; posted live 2 · **Period:** 2024-09-13 to 2025-10-31
 
 ### D. The daily chart
 
@@ -415,7 +417,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - He also said premarket "basically cannot tell" which strong stock will run in the first hour (2025-07-09).
 - **Evidence:** EV-R-20250805-005-a, EV-R-20250805-004-a, EV-R-20250805-018-a, EV-R-20251031-013-a, EV-S-20251001-006-a, EV-R-20241205-014-a, EV-R-20250501-003-a, EV-R-20250805-001-a · **Charts:** IMG-4ff0e8a0f523, IMG-04cf95c0ef53, IMG-13434cc9f874
 - **Counterexamples / exceptions:** EV-R-20250830-005-a (OPAD); EV-R-20250710-010-a.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 1, retrospective 7; posted live 1 · **Period:** 2024-12-04 to 2025-10-30
 
 ### KR-0220 · Daily-chart families organise the watchlist
 - **Statement:** Oliver's watchlist sheet has columns for:
@@ -430,7 +432,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** building the multi-day watchlist. **Does not apply / limits:** in September 2025 he said he did not yet know how to handle a list full of daily up-trend over-extended names.
 - **Evidence:** EV-R-20251021-019-a, EV-R-20250101-002-a, EV-S-20241231-009-a, EV-R-20241205-014-a, EV-R-20251005-039-a, EV-R-20251003-013-a, EV-R-20250507-024-a, EV-R-20250507-029-a, EV-R-20250904-008-a, EV-R-20251021-050-a, EV-R-20250515-010-a · **Charts:** IMG-55077d54cbd3, IMG-4ff0e8a0f523
 - **Counterexamples / exceptions:** EV-R-20250925-028-a (unsure how to handle daily up-trend over-extended names).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 2, retrospective 9; posted live 1 · **Period:** 2024-12-04 to 2025-10-20
 
 ### E. Premarket screening and the watchlist
 
@@ -449,7 +451,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - When the afternoon sheet is made, relative to US hours, is not stated.
 - **Evidence:** EV-R-20241008-017-a, EV-R-20241205-014-a, EV-S-20241210-003-a, EV-S-20241210-003-b, EV-R-20241220-002-a, EV-S-20241231-009-a, EV-R-20250410-002-a, EV-R-20250501-003-a, EV-R-20250522-004-a, EV-R-20250805-001-a, EV-S-20250930-013-a, EV-R-20251015-056-a, EV-R-20251021-019-a, EV-R-20251125-036-a · **Charts:** IMG-e538757f667b, IMG-4ff0e8a0f523, IMG-f0d0c453653e, IMG-04cf95c0ef53, IMG-13434cc9f874, IMG-55077d54cbd3
 - **Counterexamples / exceptions:** EV-R-20250402-005-a (CORT traded from an alert, not from the watchlist); EV-S-20241231-004-a (the quantum names came from a month of tracking, not the scanner).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 10, retrospective 4; posted live 2 · **Period:** 2024-10-07 to 2025-11-24
 
 ### KR-0222 · Premarket chart preferences: tight range, steady trend, clear direction
 - **Statement:** Oliver's premarket preferences:
@@ -463,7 +465,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** ranking names for the opening drive. **Does not apply / limits:** these are selection preferences; the entry trigger belongs to [Entry_Logic.md](Entry_Logic.md).
 - **Evidence:** EV-R-20241210-005-a, EV-R-20250107-014-a, EV-R-20250530-010-a, EV-R-20250329-006-a, EV-R-20250530-006-a, EV-S-20241210-001-a, EV-S-20241210-004-a, EV-S-20241210-003-a, EV-R-20250502-012-a, EV-R-20250502-019-a
 - **Counterexamples / exceptions:** EV-R-20250710-010-a (in July 2025 premarket could not show which stock would run).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 2, retrospective 8; posted live 0 · **Period:** 2024-12-09 to 2025-05-29
 
 ### KR-0223 · Premarket over-extension and a missing gap lower a candidate
 - **Statement:** Signals that lower a candidate in premarket:
@@ -478,7 +480,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - The SMMT case shows the no-gap choice can cost a later move.
 - **Evidence:** EV-R-20250106-010-a, EV-R-20250109-002-a, EV-R-20250124-014-a, EV-R-20250124-018-a, EV-R-20250426-020-a, EV-R-20241108-009-a, EV-R-20250502-016-a, EV-R-20250502-017-a
 - **Counterexamples / exceptions:** EV-R-20250426-026-a (SMMT broke down at about 11:33 after being left unmonitored; he called it a miss).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 5, retrospective 3; posted live 0 · **Period:** 2024-11-07 to 2025-05-01
 
 ### KR-0224 · An empty premarket means wait, not force
 - **Statement:** When premarket offers nothing, Oliver:
@@ -492,7 +494,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** the premarket watchlist is empty or graded C. **Does not apply / limits:** no-trade and loss-limit decisions are covered in [Risk_Management.md](Risk_Management.md) and [Market_Context.md](Market_Context.md).
 - **Evidence:** EV-R-20240916-002-a, EV-R-20240916-003-a, EV-R-20240916-011-a, EV-S-20241210-003-b, EV-R-20241212-002-a, EV-R-20241213-002-a, EV-R-20250219-001-a, EV-R-20250402-005-a, EV-R-20250410-002-a, EV-R-20250603-002-a, EV-R-20250603-003-a, EV-S-20250923-009-a, EV-R-20251023-031-a
 - **Counterexamples / exceptions:** EV-R-20250917-002-a (on a dull day the waiting turned into constant switching between stocks, though he never sized big).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 4, retrospective 9; posted live 2 · **Period:** 2024-09-13 to 2025-10-23
 
 ### F. Scanner and intraday discovery
 
@@ -511,7 +513,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - The layout after 2024-12-30 is UNKNOWN.
 - **Evidence:** EV-S-20241231-001-a, EV-S-20241231-001-b, EV-S-20241231-001-c, EV-S-20241231-001-d, EV-S-20241231-001-f, EV-S-20241231-001-g, EV-S-20241231-001-h, EV-S-20241231-001-i, EV-S-20241231-001-j, EV-S-20241231-001-k, EV-S-20241231-001-l, EV-S-20250923-009-a, EV-R-20241029-019-a · **Charts:** IMG-258d6411e60c
 - **Counterexamples / exceptions:** EV-R-20250621-013-a (his capitulation filter missed a $0.07 stock); EV-S-20241231-004-a (the day's names did not come from the scanner).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 11, retrospective 2; posted live 12 · **Period:** 2024-10-28 to 2025-09-23
 
 ### KR-0226 · Intraday discovery: alerts, the 10:30 re-scan and the gap list
 - **Statement:** During the session Oliver finds names in three ways:
@@ -525,7 +527,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** the premarket list is thin or new leaders emerge. **Does not apply / limits:** he called the 10:30 scan a "new playbook" in February 2025; how often he ran it later is not documented.
 - **Evidence:** EV-R-20250214-012-a, EV-R-20250605-005-a, EV-R-20250605-006-a, EV-R-20250530-024-a, EV-S-20250926-009-a, EV-S-20250923-009-a, EV-R-20251023-031-a, EV-R-20241212-002-a, EV-R-20250710-012-a, EV-R-20250710-052-a, EV-R-20250402-005-a
 - **Counterexamples / exceptions:** none found. Searched trade selection rationales mentioning "alert", "scan" or "searched".
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 4, retrospective 7; posted live 3 · **Period:** 2024-12-10 to 2025-10-23
 
 ### KR-0227 · Switch quickly to the moving stock, but do not churn on dull days
 - **Statement:** Oliver's lessons on switching pull in opposite directions:
@@ -539,7 +541,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** managing focus during the session. **Does not apply / limits:** none documented.
 - **Evidence:** EV-R-20250829-004-a, EV-R-20250829-006-a, EV-R-20251015-002-a, EV-R-20250917-002-a, EV-R-20250408-007-a, EV-R-20250410-003-a, EV-R-20250708-010-a
 - **Counterexamples / exceptions:** EV-R-20250917-002-a (that day the switching itself was the fault).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 1, retrospective 6; posted live 0 · **Period:** 2025-04-07 to 2025-10-14
 
 ### G. Relative strength, sectors and themes
 
@@ -555,7 +557,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** sector and theme days. **Does not apply / limits:** index and regime reading itself belongs to [Market_Context.md](Market_Context.md).
 - **Evidence:** EV-R-20241004-019-a, EV-R-20241008-028-a, EV-R-20241108-009-a, EV-R-20241210-002-a, EV-R-20241210-029-a, EV-R-20250128-016-a, EV-R-20250128-022-a, EV-R-20250128-024-a, EV-R-20250128-031-a, EV-R-20250405-004-a, EV-R-20250405-027-a, EV-R-20250405-028-a, EV-R-20251125-029-a
 - **Counterexamples / exceptions:** none found. Searched topic_selection for sector days where he traded against the leader's direction.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 4, retrospective 9; posted live 0 · **Period:** 2024-10-03 to 2025-11-24
 
 ### KR-0229 · Relative strength and weakness pick the name and can overturn the plan
 - **Statement:** Oliver uses relative behaviour in four ways:
@@ -568,7 +570,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** choosing within a group and re-checking the plan at the open. **Does not apply / limits:** a stock holding at the top while its peers fall was read as an exhaustion short in one setting and as strength in another (CON-122).
 - **Evidence:** EV-R-20250109-011-a, EV-R-20241220-010-a, EV-R-20250305-016-a, EV-R-20250305-018-a, EV-R-20250221-006-a, EV-R-20250123-028-a, EV-R-20240927-001-a, EV-R-20240927-005-a, EV-R-20240927-011-a
 - **Counterexamples / exceptions:** EV-R-20240927-011-a (TME held at the top while peers dropped, and he shorted it). See CON-122.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 4, retrospective 5; posted live 0 · **Period:** 2024-09-26 to 2025-03-04
 
 ### KR-0230 · Choosing among peers: spread, extension and protection
 - **Statement:** When a whole group moves together, Oliver:
@@ -582,7 +584,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** sector-wide moves. **Does not apply / limits:** the laggard trade conflicts with his usual strongest-or-weakest pick (CON-126).
 - **Evidence:** EV-R-20250405-017-a, EV-R-20250405-019-a, EV-R-20250405-022-a, EV-R-20250408-007-a, EV-R-20241108-009-a, EV-R-20250708-013-a, EV-S-20250708-004-a
 - **Counterexamples / exceptions:** EV-R-20250708-013-a (the laggard); see CON-126.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 1, retrospective 6; posted live 0 · **Period:** 2024-11-07 to 2025-07-07
 
 ### KR-0231 · Hot themes are tracked for weeks and dropped when they cool
 - **Statement:** Some of Oliver's best periods came from following one theme rather than the scanner.
@@ -594,7 +596,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** a sector is repeatedly in play. **Does not apply / limits:** the strongest documentation is a single theme (quantum, December 2024 to January 2025).
 - **Evidence:** EV-S-20241231-004-a, EV-S-20241231-009-a, EV-R-20241220-002-a, EV-R-20241227-002-a, EV-R-20250101-011-a, EV-R-20250109-034-a, EV-R-20251125-029-a, EV-R-20251125-036-a
 - **Counterexamples / exceptions:** EV-S-20241224-001-a (SOUN, in the same hot group, was not watched for personal reasons).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 5, retrospective 3; posted live 2 · **Period:** 2024-12-19 to 2025-11-24
 
 ### H. Direction and setup
 
@@ -613,7 +615,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** matching a candidate to a setup. **Does not apply / limits:** low-float long conditions are separate (KR-0208).
 - **Evidence:** EV-S-20251001-006-a, EV-R-20251015-022-a, EV-R-20250116-023-a, EV-R-20250402-025-a, EV-R-20241115-046-a, EV-R-20250307-031-a, EV-R-20250211-002-a, EV-R-20250502-005-a, EV-R-20250502-009-a, EV-R-20250123-015-a
 - **Counterexamples / exceptions:** none found. Searched trade selection rationales for a setup taken in a daily context Oliver had excluded.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 10; posted live 1 · **Period:** 2024-11-14 to 2025-10-14
 
 ### KR-0233 · The direction mix: early short bias, later long preference
 - **Statement:** In October 2024 Oliver realised "我是如此short bias" ("I am so short-biased"), because "我pre market 同開市時搵的股票都係做short 既可能性既多" ("the stocks I find in premarket and at the open are mostly short possibilities"). He aimed for something like 60/40 instead of 80/20 and set out to build long-side alerts. Later:
@@ -624,7 +626,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** interpreting what his scans surface. **Does not apply / limits:** this records an evolution, not a fixed rule (CON-123).
 - **Evidence:** EV-R-20241024-003-a, EV-R-20241024-025-a, EV-R-20241029-019-a, EV-R-20250528-022-a, EV-R-20250625-019-a, EV-R-20250830-009-a, EV-S-20250924-010-a
 - **Counterexamples / exceptions:** not applicable (an evolution record).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 7; posted live 1 · **Period:** 2024-10-23 to 2025-09-24
 
 ### I. Timing, rejection, evolution and feedback
 
@@ -644,7 +646,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - The afternoon sheet's time zone is not stated.
 - **Evidence:** EV-R-20251015-056-a, EV-S-20241210-003-a, EV-R-20241205-014-a, EV-R-20250410-002-a, EV-R-20250426-020-a, EV-R-20250214-012-a, EV-R-20250605-005-a, EV-S-20250923-009-a, EV-R-20251023-031-a · **Charts:** IMG-e538757f667b, IMG-4ff0e8a0f523, IMG-f0d0c453653e, IMG-04cf95c0ef53, IMG-13434cc9f874
 - **Counterexamples / exceptions:** EV-R-20250710-010-a and EV-R-20250710-012-a (in July 2025 he said premarket could not tell which stock would run, and he simply watched what was up most in the day).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 5, retrospective 4; posted live 2 · **Period:** 2024-12-04 to 2025-10-23
 
 ### KR-0235 · Rejection reasons are specific, not a single filter
 - **Statement:** Oliver's recorded reasons for rejecting or ignoring a named stock fall into recurring groups:
@@ -661,7 +663,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** see the table below. **Does not apply / limits:** rejections recorded after the session may be shaped by the outcome.
 - **Evidence:** EV-R-20240909-013-b, EV-R-20241010-001-c, EV-R-20241108-009-a, EV-S-20241224-001-a, EV-R-20241227-002-a, EV-R-20250109-002-a, EV-R-20250109-011-a, EV-R-20250123-015-a, EV-R-20250124-018-a, EV-R-20250307-035-a, EV-R-20250429-006-a, EV-R-20250501-008-a, EV-R-20250502-005-a, EV-R-20250520-010-a, EV-R-20250805-001-a, EV-S-20251003-001-a, EV-R-20251031-004-a, EV-R-20251031-022-a
 - **Counterexamples / exceptions:** EV-S-20241224-001-a (the SOUN rejection is "purely personal"; he says the stock itself is fine).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 7, retrospective 11; posted live 2 · **Period:** 2024-09-06 to 2025-10-30
 
 | Ticker (trading date) | Reason recorded | Evidence |
 |---|---|---|
@@ -697,7 +699,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** periodic review of what to watch. **Does not apply / limits:** regime classification itself is in [Market_Context.md](Market_Context.md).
 - **Evidence:** EV-R-20250904-008-a, EV-R-20250904-009-a, EV-R-20240914-017-a, EV-R-20250109-034-a, EV-R-20251021-050-a, EV-R-20251015-002-a, EV-R-20250722-040-a
 - **Counterexamples / exceptions:** none found.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 7; posted live 0 · **Period:** 2024-09-13 to 2025-10-20
 
 ### KR-0237 · Outside idea sources are occasional leads
 - **Statement:** A few candidates came from outside Oliver's own scans:
@@ -711,7 +713,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** as leads only. **Does not apply / limits:** he does not describe outside calls as a selection rule.
 - **Evidence:** EV-R-20241227-015-a, EV-R-20250611-004-a, EV-R-20250611-006-a, EV-R-20250909-016-a, EV-R-20250909-020-a, EV-R-20250710-052-a
 - **Counterexamples / exceptions:** EV-R-20250912-017-a (he did not follow the room's NIO long because he was watching another name).
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 1, retrospective 5; posted live 0 · **Period:** 2024-12-26 to 2025-09-08
 
 ### KR-0238 · Misses feed back into selection tools
 - **Statement:** Oliver asks after sessions why he missed a move, what change would prevent the miss, and what scanner setting would surface it first. Misses led to four changes:
@@ -724,7 +726,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Applies when:** post-session review. **Does not apply / limits:** none documented.
 - **Evidence:** EV-R-20250728-024-a, EV-R-20250214-012-a, EV-R-20250507-024-a, EV-R-20250507-029-a, EV-R-20250515-010-a, EV-R-20251015-056-a, EV-R-20251021-050-a, EV-R-20250625-024-a
 - **Counterexamples / exceptions:** none found.
-- **Support timing:** {{TIMING}}
+- **Support timing:** contemporaneous 0, retrospective 8; posted live 0 · **Period:** 2025-02-13 to 2025-10-20
 
 ## Contradictions
 

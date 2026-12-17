@@ -2,7 +2,7 @@
 title: Project State
 type: control
 status: active
-updated: 2026-12-17T09:45Z
+updated: 2026-12-17T19:45Z
 ---
 # Project State
 
@@ -17,6 +17,8 @@ Single source of truth for resuming work. Update after every completed wave or p
 - Merged training data: 2,574 evidence records (+5 superseded), 1,166 chart records (all visually inspected), 655 trades, 227 sessions, 57 Q&A pairs, 17 documents, 73 escalations (63 open: 42 interpretive, 20 chart, 1 chronology).
 - Phase 5 done (all pass `check_methodology.py`): `Risk_Management.md` (P5-RISK, KR-0600..0630, CON-040..044), `Psychology.md` (P5-PSY, KR-0800..0829, CON-060..063), `Market_Context.md` (P5-CTX, KR-0100.., CON-100..), `Stock_Selection.md` (P5-SEL, KR-0200.., CON-120..), `Setup_Taxonomy.md` + `setup_taxonomy.json` (P5-TAX: 22 setups, 61 modifiers, 98.3% of label uses mapped; built by `07_Scripts/build_taxonomy.py` from the agent's files in `08_Intermediate/Synthesis/P5-TAX/`).
 - Setup encyclopedia: all 22 entries in `02_Methodology/Setups/` (P5-ENC-A..F, CON-200..277), index `Setup_Encyclopedia.md` rendered by `07_Scripts/build_encyclopedia_index.py`. `No_Trade_Conditions.md` (P5-NOTRADE, KR-0700..0720, CON-180..182). Escalations: synthesis verdicts merged (`merge_extraction.py` reads `Synthesis/*/escalations.md`). Links: `07_Scripts/check_links.py --pending-ok` (0 broken).
+- Wave D: `Entry_Logic.md` (P5-ENTRY, KR-0300..0325, CON-140..142), `Exit_Logic.md` + `Trade_Management.md` (P5-EXIT, KR-0400..0416 and KR-0500..0514, CON-160..164), `Strategy_Evolution.md` (P5-EVO, KR-1100..1126, CON-080..087), `03_Visual_Library/Comparative_Cases/` (P5-CONTRAST: 28 pairs CC-001..028 in 8 categories, CON-284..287; assembled by `07_Scripts/build_comparative_cases.py` from the agent's drafts, D-018). Totals: 236 principles, 103 contradiction blocks (61 explained, 42 open). Working digests: `07_Scripts/extract_principles.py` writes `08_Intermediate/Synthesis/principles_index.md`, `principles_digest.md`, `contradictions_digest.md` (git-ignored).
+- Coordinator corrections: `08_Intermediate/Agent_Reports/P5-COORD_corrections.jsonl` (9 field corrections checked in the original messages); `P5-ENC-C1_corrections.jsonl` (3 trade directions).
 
 ## Key counts (from scripts, 2026-12-12)
 | Item | Count |
@@ -34,10 +36,10 @@ Single source of truth for resuming work. Update after every completed wave or p
 | Training / holdout unique images | 1,166 / 284 |
 
 ## Phase 5 plan (task IDs in TASK_QUEUE.json, kind `synthesis`)
-- Next: P5-ENTRY (Entry_Logic, KR-0300..0399, CON-140..159), P5-EXIT (Exit_Logic + Trade_Management, KR-0400..0599, CON-160..179), P5-EVO (Strategy_Evolution, KR-1100..1199, CON-080..099), P5-GLOSS (Trading_Glossary), P5-CONTRAST (comparative cases). P5-ACR02 (open chart escalations + QA sample) is deferred to the Phase 6 audit (D-016).
-- Then P5-ESC (remaining interpretive escalations), P5-DH (Decision_Hierarchy + Discretionary_Reasoning, KR-0900..1099), P5-EXC (Exceptions_and_Contradictions), P5-MASTER (Master_Rulebook).
-- Escalation verdicts written by synthesis tasks: `08_Intermediate/Synthesis/<TASK_ID>/escalations.md` (merge_extraction must be extended to read them).
-- After Phase 5: Phase 6 audit, framework freeze (hash), holdout extraction (19 VBH + 14 TBH batches) and blind evaluation; Phase 7 integration and rulebook comparison; Phase 8 production; Phase 9 final audit, `09_External_Audit/`, PR. Phase 9 to-dos: `check_links.py`, `incremental_update.py`, rename or document `Sessions.jsonl` vs the brief's `Trading_Sessions.jsonl`.
+- Pacing: Chan was asked on 2026-12-17 (decision card) how to pace against the weekly limit; no answer yet. Following the recommended option: finish Phase 5, then pause for Chan's review before Phase 6. Chan's earlier choice (2026-12-13) was "Full speed".
+- Wave E (started 2026-12-17 ~19:50Z): P5-DH (Decision_Hierarchy.md + Discretionary_Reasoning.md, KR-0900..1099, CON-020..039), P5-EXC (Exceptions_and_Contradictions.md, consolidates all CON blocks and answers the 12 open interpretive escalations, KR-1200..1299 if needed), P5-GLOSS (Trading_Glossary.md).
+- Then P5-MASTER (Master_Rulebook.md, KR-0001..0099) once DH and EXC are done. P5-ESC is folded into P5-EXC. P5-ACR02 (11 open and 8 unresolved chart escalations) runs with the Phase 6 audit (D-016).
+- After Phase 5: Phase 6 audit, framework freeze (hash), holdout extraction (19 VBH + 14 TBH batches) and blind evaluation; Phase 7 integration and rulebook comparison; Phase 8 production; Phase 9 final audit, `09_External_Audit/`, PR. Phase 9 to-dos: `incremental_update.py`, rename or document `Sessions.jsonl` vs the brief's `Trading_Sessions.jsonl`.
 
 ## How to resume after interruption
 1. `git log --oneline -5` and `git status` on branch `claude/project-thread-et2igl`.

@@ -66,6 +66,9 @@ def check(path, ref, kr_range=None, con_range=None):
     errors, warnings = [], []
     if not text.startswith("---"):
         warnings.append("no YAML front matter")
+    holes = sorted(set(re.findall(r"\{\{[^}\n]{0,40}\}\}", text)))
+    if holes:
+        errors.append(f"unfilled template placeholders: {holes[:5]} ({text.count('{{')} occurrences)")
     krs = KR_HEAD.findall(text)
     cons = CON_HEAD.findall(text)
     for name, ids, r in (("KR", krs, kr_range), ("CON", cons, con_range)):

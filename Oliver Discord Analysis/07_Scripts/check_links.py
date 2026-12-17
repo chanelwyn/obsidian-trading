@@ -2,13 +2,15 @@
 """Check relative Markdown links in the research output and CLAUDE.md.
 
 Usage: python3 check_links.py [--pending-ok] [paths...]
-Default scope: every .md file under "Oliver Discord Analysis/" (except 08_Intermediate/_cache) plus CLAUDE.md.
+Default scope: every .md file under "Oliver Discord Analysis/" plus CLAUDE.md, except git-ignored working files
+(caches, synthesis digests) and agent drafts in folders named "drafts".
 A link is broken when its target file does not exist (case-sensitive, as on Linux and GitHub) or its
 #anchor matches no heading in the target. With --pending-ok, links to files that are planned but not yet
 written (listed in PENDING below) are reported as pending instead of broken. Exit code 1 on broken links.
 """
 import argparse
 import re
+import subprocess
 import sys
 import unicodedata
 from pathlib import Path
@@ -59,8 +61,13 @@ def main():
     ap.add_argument("paths", nargs="*")
     ap.add_argument("--pending-ok", action="store_true")
     a = ap.parse_args()
-    files = [Path(p).resolve() for p in a.paths] or (
-        [f for f in sorted(OUTPUT_DIR.rglob("*.md")) if "_cache" not in f.parts] + [REPO / "CLAUDE.md"])
+    if a.paths:
+        files = [Path(p).resolve() for p in a.paths]
+    else:
+        cand = [f for f in sorted(OUTPUT_DIR.rglob("*.md")) if "_cache" not in f.parts and "drafts" not in f.parts]
+        ignored = set(subprocess.run(["git", "-C", str(REPO), "check-ignore", "--stdin"], input="\n".join(
+            str(f.relative_to(REPO)) for f in cand), capture_output=True, text=True).stdout.splitlines())
+        files = [f for f in cand if str(f.relative_to(REPO)) not in ignored] + [REPO / "CLAUDE.md"]
     broken, pending, checked = [], [], 0
     for f in files:
         text = f.read_text(encoding="utf-8", errors="replace")
