@@ -504,37 +504,91 @@
       "task_id": "P5-ENC-D",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Setups: BREAKOUT-LONG, RANGE-AT-TOP-BREAKOUT (CON-248..259)",
-      "attempts": 0,
-      "history": []
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T09:33:40+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:33:23+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T09:33:40+00:00",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ]
     },
     {
       "task_id": "P5-ENC-E",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Setups: PULLBACK-LONG, SUPPORT-LONG, MULTIDAY-BREAKOUT, SECOND-DAY-PLAY (CON-260..271)",
-      "attempts": 0,
-      "history": []
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T09:33:40+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:33:23+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T09:33:40+00:00",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ]
     },
     {
       "task_id": "P5-ENC-F",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Setups: OPENING-DRIVE, OPENING-DRIVE-FAILED, OPENING-RANGE-BREAK, RANGE-SCALP (CON-272..283)",
-      "attempts": 0,
-      "history": []
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T09:33:40+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:33:23+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T09:33:40+00:00",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ]
     },
     {
       "task_id": "P5-ENTRY",
@@ -629,11 +683,29 @@
       "task_id": "P5-NOTRADE",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "No_Trade_Conditions.md (KR-0700..0799, CON-180..199)",
-      "attempts": 0,
-      "history": []
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T09:33:40+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:33:23+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T09:33:40+00:00",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ]
     },
     {
       "task_id": "P5-PSY",
@@ -5149,5 +5221,5 @@
       "blocked_until": "FRAMEWORK_FREEZE"
     }
   ],
-  "updated_at": "2026-12-17T04:33:11+00:00"
+  "updated_at": "2026-12-17T09:33:40+00:00"
 }

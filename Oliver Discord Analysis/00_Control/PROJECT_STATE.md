@@ -2,7 +2,7 @@
 title: Project State
 type: control
 status: active
-updated: 2026-12-17T04:30Z
+updated: 2026-12-17T09:45Z
 ---
 # Project State
 
@@ -16,6 +16,7 @@ Single source of truth for resuming work. Update after every completed wave or p
 - Phases 1-4: discovery, infrastructure (14 agents, schema, scripts), pilot (January 2025) and full training extraction: 72/72 visual, 38/38 text, 5/5 document batches, all `validate.py` PASS. Merged into `01_Data` by `merge_extraction.py`; `Knowledge_Index.sqlite` by `build_index.py` (git-ignored, rebuildable); `COVERAGE_REPORT.md` by `validate.py --coverage`.
 - Merged training data: 2,574 evidence records (+5 superseded), 1,166 chart records (all visually inspected), 655 trades, 227 sessions, 57 Q&A pairs, 17 documents, 73 escalations (63 open: 42 interpretive, 20 chart, 1 chronology).
 - Phase 5 done (all pass `check_methodology.py`): `Risk_Management.md` (P5-RISK, KR-0600..0630, CON-040..044), `Psychology.md` (P5-PSY, KR-0800..0829, CON-060..063), `Market_Context.md` (P5-CTX, KR-0100.., CON-100..), `Stock_Selection.md` (P5-SEL, KR-0200.., CON-120..), `Setup_Taxonomy.md` + `setup_taxonomy.json` (P5-TAX: 22 setups, 61 modifiers, 98.3% of label uses mapped; built by `07_Scripts/build_taxonomy.py` from the agent's files in `08_Intermediate/Synthesis/P5-TAX/`).
+- Setup encyclopedia: all 22 entries in `02_Methodology/Setups/` (P5-ENC-A..F, CON-200..277), index `Setup_Encyclopedia.md` rendered by `07_Scripts/build_encyclopedia_index.py`. `No_Trade_Conditions.md` (P5-NOTRADE, KR-0700..0720, CON-180..182). Escalations: synthesis verdicts merged (`merge_extraction.py` reads `Synthesis/*/escalations.md`). Links: `07_Scripts/check_links.py --pending-ok` (0 broken).
 
 ## Key counts (from scripts, 2026-12-12)
 | Item | Count |
@@ -33,7 +34,7 @@ Single source of truth for resuming work. Update after every completed wave or p
 | Training / holdout unique images | 1,166 / 284 |
 
 ## Phase 5 plan (task IDs in TASK_QUEUE.json, kind `synthesis`)
-- Next: setup encyclopedia (27 fields per setup, one file per setup in `02_Methodology/Setups/`, index in `Setup_Encyclopedia.md`; per-setup digests `08_Intermediate/Synthesis/setup_<SLUG>.tsv`), P5-ENTRY (Entry_Logic, KR-0300..0399, CON-140..159), P5-EXIT (Exit_Logic + Trade_Management, KR-0400..0599, CON-160..179), P5-NOTRADE (KR-0700..0799, CON-180..199), P5-EVO (Strategy_Evolution, KR-1100..1199, CON-080..099), P5-GLOSS (Trading_Glossary), P5-CONTRAST (comparative cases), P5-ACR02 (20 open chart escalations + QA sample).
+- Next: P5-ENTRY (Entry_Logic, KR-0300..0399, CON-140..159), P5-EXIT (Exit_Logic + Trade_Management, KR-0400..0599, CON-160..179), P5-EVO (Strategy_Evolution, KR-1100..1199, CON-080..099), P5-GLOSS (Trading_Glossary), P5-CONTRAST (comparative cases). P5-ACR02 (open chart escalations + QA sample) is deferred to the Phase 6 audit (D-016).
 - Then P5-ESC (remaining interpretive escalations), P5-DH (Decision_Hierarchy + Discretionary_Reasoning, KR-0900..1099), P5-EXC (Exceptions_and_Contradictions), P5-MASTER (Master_Rulebook).
 - Escalation verdicts written by synthesis tasks: `08_Intermediate/Synthesis/<TASK_ID>/escalations.md` (merge_extraction must be extended to read them).
 - After Phase 5: Phase 6 audit, framework freeze (hash), holdout extraction (19 VBH + 14 TBH batches) and blind evaluation; Phase 7 integration and rulebook comparison; Phase 8 production; Phase 9 final audit, `09_External_Audit/`, PR. Phase 9 to-dos: `check_links.py`, `incremental_update.py`, rename or document `Sessions.jsonl` vs the brief's `Trading_Sessions.jsonl`.

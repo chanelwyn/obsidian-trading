@@ -21,8 +21,11 @@ if hasattr(sys.stdout, "reconfigure"):
 
 REPO = OUTPUT_DIR.parent
 LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)|!\[[^\]]*\]\(([^)\s]+)\)")
-PENDING_DIRS = ("02_Methodology", "03_Visual_Library", "04_Manual_Mastery", "05_AI_Assistant", "06_Validation",
-                "09_External_Audit")
+PENDING_DIRS = ("03_Visual_Library", "04_Manual_Mastery", "05_AI_Assistant", "06_Validation", "09_External_Audit")
+PENDING_FILES = {"Master_Rulebook.md", "Entry_Logic.md", "Exit_Logic.md", "Trade_Management.md",
+                 "Discretionary_Reasoning.md", "Decision_Hierarchy.md", "Strategy_Evolution.md",
+                 "Exceptions_and_Contradictions.md", "Trading_Glossary.md", "README.md", "EXECUTIVE_SUMMARY.md",
+                 "CHANGELOG.md"}
 
 
 def slug(h):
@@ -56,7 +59,7 @@ def main():
     ap.add_argument("paths", nargs="*")
     ap.add_argument("--pending-ok", action="store_true")
     a = ap.parse_args()
-    files = [Path(p) for p in a.paths] or (
+    files = [Path(p).resolve() for p in a.paths] or (
         [f for f in sorted(OUTPUT_DIR.rglob("*.md")) if "_cache" not in f.parts] + [REPO / "CLAUDE.md"])
     broken, pending, checked = [], [], 0
     for f in files:
@@ -72,7 +75,7 @@ def main():
             dest = f if not path_part else (f.parent / unquote(path_part))
             if path_part and not exists_case_sensitive(dest):
                 rel = dest.resolve().relative_to(REPO.resolve()) if dest.resolve().is_relative_to(REPO.resolve()) else dest
-                if a.pending_ok and any(d in str(rel) for d in PENDING_DIRS):
+                if a.pending_ok and (any(d in str(rel) for d in PENDING_DIRS) or dest.name in PENDING_FILES):
                     pending.append((f, target))
                 else:
                     broken.append((f, target, "missing file"))

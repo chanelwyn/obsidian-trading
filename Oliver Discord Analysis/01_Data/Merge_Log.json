@@ -511,9 +511,9 @@
   "documents": 17,
   "escalations": 73,
   "escalations_by_status": {
-   "OPEN": 41,
-   "UNRESOLVED": 12,
-   "RESOLVED": 20
+   "OPEN": 32,
+   "UNRESOLVED": 15,
+   "RESOLVED": 26
   },
   "evidence_by_classification": {
    "EXPLICIT": 2091,

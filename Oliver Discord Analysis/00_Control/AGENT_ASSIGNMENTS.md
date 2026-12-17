@@ -26,6 +26,10 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | P5-ENC-B | methodology-researcher | opus | max | custom | 2026-12-17T04:08 | 2026-12-17T04:33 | COMPLETED | check_methodology PASS (wave B) |
 | P5-ENC-C1 | methodology-researcher | opus | max | custom | 2026-12-17T04:08 | 2026-12-17T04:33 | COMPLETED | check_methodology PASS (wave B) |
 | P5-ENC-C2 | methodology-researcher | opus | max | custom | 2026-12-17T04:08 | 2026-12-17T04:33 | COMPLETED | check_methodology PASS (wave B) |
+| P5-ENC-D | methodology-researcher | opus | max | custom | 2026-12-17T04:33 | 2026-12-17T09:33 | COMPLETED | check_methodology PASS (wave C) |
+| P5-ENC-E | methodology-researcher | opus | max | custom | 2026-12-17T04:33 | 2026-12-17T09:33 | COMPLETED | check_methodology PASS (wave C) |
+| P5-ENC-F | methodology-researcher | opus | max | custom | 2026-12-17T04:33 | 2026-12-17T09:33 | COMPLETED | check_methodology PASS (wave C) |
+| P5-NOTRADE | methodology-researcher | opus | max | custom | 2026-12-17T04:33 | 2026-12-17T09:33 | COMPLETED | check_methodology PASS (wave C) |
 | P5-PSY | risk-and-psychology | opus | high | custom | 2026-12-13T17:57 | 2026-12-13T22:55 | COMPLETED | check_methodology PASS (wave A) |
 | P5-RISK | risk-and-psychology | opus | high | custom | 2026-12-13T17:57 | 2026-12-13T22:55 | COMPLETED | check_methodology PASS (wave A) |
 | P5-SEL | methodology-researcher | opus | max | custom | 2026-12-13T17:57 | 2026-12-17T04:05 | COMPLETED | check_methodology PASS; TAX assembled by build_taxonomy.py |
@@ -178,6 +182,6 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 ## Status counts
 
 - BLOCKED: 1
-- COMPLETED: 126
-- PENDING: 46
+- COMPLETED: 130
+- PENDING: 42
 - VERIFIED: 2
