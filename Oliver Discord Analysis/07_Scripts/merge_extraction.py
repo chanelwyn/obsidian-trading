@@ -103,16 +103,26 @@ def batch_priority(batch_id: str) -> int:
 
 
 def acr_verdicts() -> dict:
-    """Parse '| ESC-... | images | VERDICT | ...' rows from advanced-chart-reviewer reports."""
-    out = {}
-    for rep in sorted(glob.glob(str(INTERMEDIATE / "Agent_Reports" / "ACR-*.md"))):
-        name = Path(rep).stem
-        for line in Path(rep).read_text(encoding="utf-8").splitlines():
+    """Parse '| ESC-... | refs | VERDICT | ... |' rows from advanced-chart-reviewer reports
+    (Agent_Reports/ACR-*.md) and Phase 5 synthesis tasks (Synthesis/<TASK_ID>/escalations.md).
+    A resolving verdict (RESOLVED, CONFIRMED, CORRECTED) from any source wins over UNRESOLVED."""
+    found = {}
+    sources = [(Path(r), "advanced-chart-reviewer ({})".format(Path(r).stem))
+               for r in sorted(glob.glob(str(INTERMEDIATE / "Agent_Reports" / "ACR-*.md")))]
+    sources += [(Path(r), "{} (synthesis)".format(Path(r).parent.name))
+                for r in sorted(glob.glob(str(INTERMEDIATE / "Synthesis" / "*" / "escalations.md")))]
+    for rep, who in sources:
+        for line in rep.read_text(encoding="utf-8").splitlines():
             m = re.match(r"\|\s*(ESC-\S+?-\d\d)(?=[\s|(])[^|]*\|[^|]*\|\s*([A-Z]+)", line)
             if m:
                 cells = [c.strip() for c in line.strip().strip("|").split("|")]
-                out[m.group(1)] = {"verdict": m.group(2), "report": name,
-                                   "resolution": cells[-1][:1500] if cells else None}
+                found.setdefault(m.group(1), []).append(
+                    {"verdict": m.group(2), "report": rep.stem, "by": who,
+                     "resolution": cells[-1][:1500] if cells else None})
+    out = {}
+    for esc_id, vs in found.items():
+        good = [v for v in vs if v["verdict"] in ("RESOLVED", "CONFIRMED", "CORRECTED")]
+        out[esc_id] = dict(good[0] if good else vs[-1], all_verdicts=[(v["by"], v["verdict"]) for v in vs])
     return out
 
 
@@ -332,7 +342,9 @@ def main() -> None:
                 if v:
                     e["status"] = "RESOLVED" if v["verdict"] in ("CONFIRMED", "CORRECTED") else v["verdict"]
                     e["resolution"] = v["resolution"]
-                    e["resolved_by"] = f"advanced-chart-reviewer ({v['report']})"
+                    e["resolved_by"] = v["by"]
+                    if len(v["all_verdicts"]) > 1:
+                        e["verdict_sources"] = v["all_verdicts"]
                 esc.append(e)
         wjl(DATA / f"Escalations{suffix}.jsonl", esc)
 

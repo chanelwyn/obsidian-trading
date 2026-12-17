@@ -844,5 +844,4 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - [Exit_Logic.md](Exit_Logic.md): exits and targets.
 - [Risk_Management.md](Risk_Management.md): position size, stops and daily limits (including how grade and liquidity set size).
 - [Psychology.md](Psychology.md): discipline and review habits.
-- [Escalation verdicts for this task](../08_Intermediate/Synthesis/P5-SEL/escalations.md).
 - [Working notes for this task](../08_Intermediate/Synthesis/P5-SEL/notes.md).

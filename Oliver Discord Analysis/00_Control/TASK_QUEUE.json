@@ -384,13 +384,19 @@
       "task_id": "P5-ENC-A",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Setups: CAPITULATION, CAPITULATION-SHORT, CAPITULATION-LONG (CON-200..211)",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-17T04:33:11+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ],
       "runs": [
         {
           "agent": "methodology-researcher",
@@ -398,7 +404,9 @@
           "effort": "max",
           "via": "custom",
           "started": "2026-12-17T04:08:08+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:33:11+00:00",
+          "note": "check_methodology PASS (wave B)"
         }
       ]
     },
@@ -406,13 +414,19 @@
       "task_id": "P5-ENC-B",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Setups: DAILY-OVEREXTENDED-TURN, ANTI, BOUNCE-SHORT, REVERSAL-PATTERN (CON-212..223)",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-17T04:33:11+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ],
       "runs": [
         {
           "agent": "methodology-researcher",
@@ -420,7 +434,9 @@
           "effort": "max",
           "via": "custom",
           "started": "2026-12-17T04:08:08+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:33:11+00:00",
+          "note": "check_methodology PASS (wave B)"
         }
       ]
     },
@@ -428,13 +444,19 @@
       "task_id": "P5-ENC-C1",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Setups: BOUNCY-BALL, BOUNCY-BALL-SHORT, BOUNCY-BALL-LONG (CON-224..235)",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-17T04:33:11+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ],
       "runs": [
         {
           "agent": "methodology-researcher",
@@ -442,7 +464,9 @@
           "effort": "max",
           "via": "custom",
           "started": "2026-12-17T04:08:08+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:33:11+00:00",
+          "note": "check_methodology PASS (wave B)"
         }
       ]
     },
@@ -450,13 +474,19 @@
       "task_id": "P5-ENC-C2",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-TAX"
       ],
       "description": "Setups: BREAKDOWN-SHORT, DAY-LOW-BREAKDOWN (CON-236..247)",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-17T04:33:11+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ],
       "runs": [
         {
           "agent": "methodology-researcher",
@@ -464,7 +494,9 @@
           "effort": "max",
           "via": "custom",
           "started": "2026-12-17T04:08:08+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:33:11+00:00",
+          "note": "check_methodology PASS (wave B)"
         }
       ]
     },
@@ -5117,5 +5149,5 @@
       "blocked_until": "FRAMEWORK_FREEZE"
     }
   ],
-  "updated_at": "2026-12-17T04:08:08+00:00"
+  "updated_at": "2026-12-17T04:33:11+00:00"
 }
