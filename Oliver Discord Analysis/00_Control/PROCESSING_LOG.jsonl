@@ -90,3 +90,5 @@
 {"ts": "2026-12-13T17:57:12+00:00", "event": "task_start", "ids": ["P5-RISK", "P5-PSY"], "agent": "risk-and-psychology", "model": "opus", "effort": "high", "via": "custom"}
 {"ts": "2026-12-13T22:55:13+00:00", "event": "task_set", "ids": ["P5-RISK", "P5-PSY"], "status": "COMPLETED", "note": "check_methodology PASS (wave A)"}
 {"ts": "2026-12-17T04:05:58+00:00", "event": "task_set", "ids": ["P5-TAX", "P5-CTX", "P5-SEL"], "status": "COMPLETED", "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"}
+{"ts": "2026-12-17T04:08:08+00:00", "event": "task_set", "ids": ["P5-ACR02"], "status": "BLOCKED", "note": "deferred to Phase 6 audit stage to save opus budget (D-016)"}
+{"ts": "2026-12-17T04:08:08+00:00", "event": "task_start", "ids": ["P5-ENC-A", "P5-ENC-B", "P5-ENC-C1", "P5-ENC-C2"], "agent": "methodology-researcher", "model": "opus", "effort": "max", "via": "custom"}

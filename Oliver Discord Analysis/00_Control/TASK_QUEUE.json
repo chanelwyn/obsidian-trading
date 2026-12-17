@@ -311,11 +311,17 @@
       "task_id": "P5-ACR02",
       "kind": "synthesis",
       "role": "advanced-chart-reviewer",
-      "status": "PENDING",
+      "status": "BLOCKED",
       "depends_on": [],
       "description": "Open chart escalations + visual QA sample",
       "attempts": 0,
-      "history": []
+      "history": [
+        {
+          "ts": "2026-12-17T04:08:08+00:00",
+          "status": "BLOCKED",
+          "note": "deferred to Phase 6 audit stage to save opus budget (D-016)"
+        }
+      ]
     },
     {
       "task_id": "P5-CONTRAST",
@@ -371,6 +377,130 @@
         "P5-RISK"
       ],
       "description": "Decision_Hierarchy.md + Discretionary_Reasoning.md (KR-0900..1099)",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-ENC-A",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "IN_PROGRESS",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: CAPITULATION, CAPITULATION-SHORT, CAPITULATION-LONG (CON-200..211)",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:08:08+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-B",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "IN_PROGRESS",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: DAILY-OVEREXTENDED-TURN, ANTI, BOUNCE-SHORT, REVERSAL-PATTERN (CON-212..223)",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:08:08+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-C1",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "IN_PROGRESS",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: BOUNCY-BALL, BOUNCY-BALL-SHORT, BOUNCY-BALL-LONG (CON-224..235)",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:08:08+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-C2",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "IN_PROGRESS",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: BREAKDOWN-SHORT, DAY-LOW-BREAKDOWN (CON-236..247)",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:08:08+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-D",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: BREAKOUT-LONG, RANGE-AT-TOP-BREAKOUT (CON-248..259)",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-ENC-E",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: PULLBACK-LONG, SUPPORT-LONG, MULTIDAY-BREAKOUT, SECOND-DAY-PLAY (CON-260..271)",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P5-ENC-F",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "PENDING",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: OPENING-DRIVE, OPENING-DRIVE-FAILED, OPENING-RANGE-BREAK, RANGE-SCALP (CON-272..283)",
       "attempts": 0,
       "history": []
     },
@@ -4987,5 +5117,5 @@
       "blocked_until": "FRAMEWORK_FREEZE"
     }
   ],
-  "updated_at": "2026-12-17T04:05:58+00:00"
+  "updated_at": "2026-12-17T04:08:08+00:00"
 }
