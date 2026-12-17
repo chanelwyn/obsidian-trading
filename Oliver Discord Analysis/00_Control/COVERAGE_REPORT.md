@@ -2,7 +2,7 @@
 title: Coverage Report
 type: control
 generated_by: 07_Scripts/validate.py --coverage
-generated: 2026-12-17T19:19Z
+generated: 2026-12-17T19:46Z
 ---
 # Coverage Report
 
@@ -57,12 +57,11 @@ Evidence by author role: {'oliver': 2310, 'student': 264}
 | advanced-chart-reviewer | RESOLVED | 11 |
 | advanced-chart-reviewer | UNRESOLVED | 8 |
 | chronology-analyst | RESOLVED | 1 |
-| methodology-researcher | OPEN | 12 |
-| methodology-researcher | RESOLVED | 21 |
-| methodology-researcher | UNRESOLVED | 9 |
+| methodology-researcher | RESOLVED | 30 |
+| methodology-researcher | UNRESOLVED | 12 |
 
 ## Corrections
-- Chart corrections applied: 89 (old-value mismatches 0).
-- Text corrections applied: 40; skipped (free-text analysis notes): 10.
+- Chart corrections applied: 91 (old-value mismatches 0).
+- Text corrections applied: 48; skipped (free-text analysis notes): 10.
 - Evidence ID remaps (document batches reusing chat anchors): 4.
 - Trades with more than one account (review channel primary): 18.

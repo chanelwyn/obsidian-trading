@@ -106,3 +106,10 @@
 {"ts": "2026-12-17T19:19:39+00:00", "event": "build_index", "include_holdout": false, "counts": {"messages": 5684, "charts": 1166, "evidence": 2574, "trades": 655, "sessions": 227, "qa": 57, "escalations": 73}}
 {"ts": "2026-12-17T19:20:23+00:00", "event": "task_set", "ids": ["P5-ENTRY", "P5-EXIT", "P5-EVO"], "status": "COMPLETED", "note": "check_methodology PASS (wave D)"}
 {"ts": "2026-12-17T19:20:23+00:00", "event": "task_set", "ids": ["P5-CONTRAST"], "status": "COMPLETED", "note": "agent cut off after drafting 28 pairs; assembled by build_comparative_cases.py (D-018)"}
+{"ts": "2026-12-17T19:20:45+00:00", "event": "task_start", "ids": ["P5-DH", "P5-EXC"], "agent": "methodology-researcher", "model": "opus", "effort": "max", "via": "custom"}
+{"ts": "2026-12-17T19:20:45+00:00", "event": "task_start", "ids": ["P5-GLOSS"], "agent": "chronology-analyst", "model": "sonnet", "effort": "high", "via": "custom"}
+{"ts": "2026-12-17T19:46:35+00:00", "event": "task_set", "ids": ["P5-DH"], "status": "COMPLETED", "note": ""}
+{"ts": "2026-12-17T19:46:35+00:00", "event": "task_set", "ids": ["P5-EXC"], "status": "COMPLETED", "note": ""}
+{"ts": "2026-12-17T19:46:35+00:00", "event": "task_set", "ids": ["P5-GLOSS"], "status": "COMPLETED", "note": ""}
+{"ts": "2026-12-17T19:46:38+00:00", "event": "merge_extraction", "splits": ["training"], "counts": {"batches_merged": 115, "chart_records": 1166, "evidence": 2574, "evidence_superseded": 5, "trades": 655, "sessions": 227, "qa_pairs": 57, "documents": 17, "escalations": 73, "escalations_by_status": {"UNRESOLVED": 20, "RESOLVED": 42, "OPEN": 11}, "evidence_by_classification": {"EXPLICIT": 2091, "OBSERVED": 122, "UNVERIFIED": 297, "INFERRED": 35, "CONTEXT_DEPENDENT": 28, "CONTRADICTED": 1}, "evidence_by_confidence": {"MEDIUM": 1885, "LOW": 259, "HIGH": 430}, "evidence_by_author_role": {"oliver": 2310, "student": 264}}}
+{"ts": "2026-12-17T19:46:39+00:00", "event": "build_index", "include_holdout": false, "counts": {"messages": 5684, "charts": 1166, "evidence": 2574, "trades": 655, "sessions": 227, "qa": 57, "escalations": 73}}

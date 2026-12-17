@@ -23,6 +23,7 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | IA-PILOT | independent-auditor | opus | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | PASS WITH FIXES: 56/68 checks passed; fixes folded into prompts v2 |
 | P5-CONTRAST | contrastive-analyst | opus | max | custom | 2026-12-17T14:13 | 2026-12-17T19:20 | COMPLETED | agent cut off after drafting 28 pairs; assembled by build_comparative_cases.py (D-018) |
 | P5-CTX | methodology-researcher | opus | max | custom | 2026-12-13T17:57 | 2026-12-17T04:05 | COMPLETED | check_methodology PASS; TAX assembled by build_taxonomy.py |
+| P5-DH | methodology-researcher | opus | max | custom | 2026-12-17T19:20 | 2026-12-17T19:46 | COMPLETED |  |
 | P5-ENC-A | methodology-researcher | opus | max | custom | 2026-12-17T04:08 | 2026-12-17T04:33 | COMPLETED | check_methodology PASS (wave B) |
 | P5-ENC-B | methodology-researcher | opus | max | custom | 2026-12-17T04:08 | 2026-12-17T04:33 | COMPLETED | check_methodology PASS (wave B) |
 | P5-ENC-C1 | methodology-researcher | opus | max | custom | 2026-12-17T04:08 | 2026-12-17T04:33 | COMPLETED | check_methodology PASS (wave B) |
@@ -32,7 +33,9 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | P5-ENC-F | methodology-researcher | opus | max | custom | 2026-12-17T04:33 | 2026-12-17T09:33 | COMPLETED | check_methodology PASS (wave C) |
 | P5-ENTRY | methodology-researcher | opus | max | custom | 2026-12-17T14:13 | 2026-12-17T19:20 | COMPLETED | check_methodology PASS (wave D) |
 | P5-EVO | chronology-analyst | sonnet | high | custom | 2026-12-17T14:13 | 2026-12-17T19:20 | COMPLETED | check_methodology PASS (wave D) |
+| P5-EXC | methodology-researcher | opus | max | custom | 2026-12-17T19:20 | 2026-12-17T19:46 | COMPLETED |  |
 | P5-EXIT | methodology-researcher | opus | max | custom | 2026-12-17T14:13 | 2026-12-17T19:20 | COMPLETED | check_methodology PASS (wave D) |
+| P5-GLOSS | chronology-analyst | sonnet | high | custom | 2026-12-17T19:20 | 2026-12-17T19:46 | COMPLETED |  |
 | P5-NOTRADE | methodology-researcher | opus | max | custom | 2026-12-17T04:33 | 2026-12-17T09:33 | COMPLETED | check_methodology PASS (wave C) |
 | P5-PSY | risk-and-psychology | opus | high | custom | 2026-12-13T17:57 | 2026-12-13T22:55 | COMPLETED | check_methodology PASS (wave A) |
 | P5-RISK | risk-and-psychology | opus | high | custom | 2026-12-13T17:57 | 2026-12-13T22:55 | COMPLETED | check_methodology PASS (wave A) |
@@ -186,6 +189,6 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 ## Status counts
 
 - BLOCKED: 1
-- COMPLETED: 134
-- PENDING: 38
+- COMPLETED: 138
+- PENDING: 34
 - VERIFIED: 2
