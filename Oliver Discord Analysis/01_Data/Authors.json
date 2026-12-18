@@ -1,0 +1,372 @@
+{
+  "note": "Student handles are replaced by STU-### pseudonyms assigned in order of first appearance in My_Students_CLEAN.txt. Re-running this script reproduces the same mapping.",
+  "messages_total": 7234,
+  "messages_by_channel": {
+    "my-students": 1202,
+    "oliver-review": 6032
+  },
+  "messages_by_role": {
+    "student": 596,
+    "oliver": 6638
+  },
+  "students_distinct": 69,
+  "messages_per_author": [
+    {
+      "author": "OLIVER",
+      "channel": "oliver-review",
+      "messages": 6032
+    },
+    {
+      "author": "OLIVER",
+      "channel": "my-students",
+      "messages": 606
+    },
+    {
+      "author": "STU-031",
+      "channel": "my-students",
+      "messages": 103
+    },
+    {
+      "author": "STU-006",
+      "channel": "my-students",
+      "messages": 32
+    },
+    {
+      "author": "STU-044",
+      "channel": "my-students",
+      "messages": 31
+    },
+    {
+      "author": "STU-001",
+      "channel": "my-students",
+      "messages": 30
+    },
+    {
+      "author": "STU-019",
+      "channel": "my-students",
+      "messages": 29
+    },
+    {
+      "author": "STU-013",
+      "channel": "my-students",
+      "messages": 27
+    },
+    {
+      "author": "STU-021",
+      "channel": "my-students",
+      "messages": 25
+    },
+    {
+      "author": "STU-047",
+      "channel": "my-students",
+      "messages": 25
+    },
+    {
+      "author": "STU-022",
+      "channel": "my-students",
+      "messages": 23
+    },
+    {
+      "author": "STU-009",
+      "channel": "my-students",
+      "messages": 19
+    },
+    {
+      "author": "STU-025",
+      "channel": "my-students",
+      "messages": 16
+    },
+    {
+      "author": "STU-010",
+      "channel": "my-students",
+      "messages": 15
+    },
+    {
+      "author": "STU-007",
+      "channel": "my-students",
+      "messages": 14
+    },
+    {
+      "author": "STU-017",
+      "channel": "my-students",
+      "messages": 13
+    },
+    {
+      "author": "STU-061",
+      "channel": "my-students",
+      "messages": 12
+    },
+    {
+      "author": "STU-048",
+      "channel": "my-students",
+      "messages": 11
+    },
+    {
+      "author": "STU-027",
+      "channel": "my-students",
+      "messages": 10
+    },
+    {
+      "author": "STU-035",
+      "channel": "my-students",
+      "messages": 10
+    },
+    {
+      "author": "STU-049",
+      "channel": "my-students",
+      "messages": 9
+    },
+    {
+      "author": "STU-020",
+      "channel": "my-students",
+      "messages": 8
+    },
+    {
+      "author": "STU-036",
+      "channel": "my-students",
+      "messages": 8
+    },
+    {
+      "author": "STU-014",
+      "channel": "my-students",
+      "messages": 7
+    },
+    {
+      "author": "STU-026",
+      "channel": "my-students",
+      "messages": 7
+    },
+    {
+      "author": "STU-038",
+      "channel": "my-students",
+      "messages": 7
+    },
+    {
+      "author": "STU-040",
+      "channel": "my-students",
+      "messages": 7
+    },
+    {
+      "author": "STU-032",
+      "channel": "my-students",
+      "messages": 6
+    },
+    {
+      "author": "STU-062",
+      "channel": "my-students",
+      "messages": 6
+    },
+    {
+      "author": "STU-012",
+      "channel": "my-students",
+      "messages": 5
+    },
+    {
+      "author": "STU-016",
+      "channel": "my-students",
+      "messages": 5
+    },
+    {
+      "author": "STU-041",
+      "channel": "my-students",
+      "messages": 5
+    },
+    {
+      "author": "STU-003",
+      "channel": "my-students",
+      "messages": 4
+    },
+    {
+      "author": "STU-045",
+      "channel": "my-students",
+      "messages": 4
+    },
+    {
+      "author": "STU-054",
+      "channel": "my-students",
+      "messages": 4
+    },
+    {
+      "author": "STU-002",
+      "channel": "my-students",
+      "messages": 3
+    },
+    {
+      "author": "STU-015",
+      "channel": "my-students",
+      "messages": 3
+    },
+    {
+      "author": "STU-018",
+      "channel": "my-students",
+      "messages": 3
+    },
+    {
+      "author": "STU-024",
+      "channel": "my-students",
+      "messages": 3
+    },
+    {
+      "author": "STU-028",
+      "channel": "my-students",
+      "messages": 3
+    },
+    {
+      "author": "STU-037",
+      "channel": "my-students",
+      "messages": 3
+    },
+    {
+      "author": "STU-042",
+      "channel": "my-students",
+      "messages": 3
+    },
+    {
+      "author": "STU-004",
+      "channel": "my-students",
+      "messages": 2
+    },
+    {
+      "author": "STU-039",
+      "channel": "my-students",
+      "messages": 2
+    },
+    {
+      "author": "STU-043",
+      "channel": "my-students",
+      "messages": 2
+    },
+    {
+      "author": "STU-046",
+      "channel": "my-students",
+      "messages": 2
+    },
+    {
+      "author": "STU-052",
+      "channel": "my-students",
+      "messages": 2
+    },
+    {
+      "author": "STU-059",
+      "channel": "my-students",
+      "messages": 2
+    },
+    {
+      "author": "STU-064",
+      "channel": "my-students",
+      "messages": 2
+    },
+    {
+      "author": "STU-067",
+      "channel": "my-students",
+      "messages": 2
+    },
+    {
+      "author": "STU-068",
+      "channel": "my-students",
+      "messages": 2
+    },
+    {
+      "author": "STU-005",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-008",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-011",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-023",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-029",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-030",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-033",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-034",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-050",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-051",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-053",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-055",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-056",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-057",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-058",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-060",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-063",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-065",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-066",
+      "channel": "my-students",
+      "messages": 1
+    },
+    {
+      "author": "STU-069",
+      "channel": "my-students",
+      "messages": 1
+    }
+  ],
+  "attachment_refs": 1470,
+  "attachment_refs_missing": 0
+}

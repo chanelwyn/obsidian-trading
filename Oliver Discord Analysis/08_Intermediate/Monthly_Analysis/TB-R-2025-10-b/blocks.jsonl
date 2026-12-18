@@ -1,0 +1,9 @@
+{"block_id": "RB-20251015-01", "block_type": "daily_review", "trading_dates": ["2025-10-14"], "assignment_basis": "header '14-Oct-2025'; chart dates 10/13-10/14", "confidence": "HIGH"}
+{"block_id": "RB-20251016-01", "block_type": "daily_review", "trading_dates": ["2025-10-15"], "assignment_basis": "header '15-Oct-2025'; chart dates 10/15", "confidence": "HIGH"}
+{"block_id": "RB-20251017-01", "block_type": "external_link_only", "trading_dates": ["2025-10-16", "2025-10-17"], "assignment_basis": "header '16-Oct-2025' ('Today No Review' plus video link); tail messages posted 17-Oct 10:35 ET (link, 'take long side today') and 18-Oct weekend note about the Friday review", "confidence": "MEDIUM"}
+{"block_id": "RB-20251020-01", "block_type": "daily_review", "trading_dates": ["2025-10-17"], "assignment_basis": "header '17-Oct-2025'; chart dates 10/17", "confidence": "HIGH"}
+{"block_id": "RB-20251021-01", "block_type": "daily_review", "trading_dates": ["2025-10-20"], "assignment_basis": "header '20-Oct-2025'; chart dates 10/20", "confidence": "HIGH"}
+{"block_id": "RB-20251022-01", "block_type": "daily_review", "trading_dates": ["2025-10-21"], "assignment_basis": "header '21-Oct-2025'; chart dates 10/21", "confidence": "HIGH"}
+{"block_id": "RB-20251023-01", "block_type": "daily_review", "trading_dates": ["2025-10-22", "2025-10-23"], "assignment_basis": "header '22-Oct-2025'; chart dates 10/22; tail (TNGX, posted 22:57 HKT = 10:57 ET) is about 23-Oct", "confidence": "HIGH"}
+{"block_id": "RB-20251024-01", "block_type": "announcement", "trading_dates": ["2025-10-23"], "assignment_basis": "header '23-oct-2025'; Oliver says the review text was posted by mistake in the watchlist channel and shows a screenshot", "confidence": "MEDIUM"}
+{"block_id": "RB-20251028-01", "block_type": "daily_review", "trading_dates": ["2025-10-27"], "assignment_basis": "header '27-Oct-2025 No good trade for me'", "confidence": "HIGH"}

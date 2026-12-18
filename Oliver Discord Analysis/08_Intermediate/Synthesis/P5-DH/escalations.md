@@ -1,0 +1,8 @@
+# P5-DH escalation answers
+
+Escalations in `01_Data/Escalations.jsonl` that this task's evidence bears on. Searches covered Oliver's own messages in the training period only.
+
+| ESC-ID | evidence | VERDICT | resolution |
+|---|---|---|---|
+| ESC-TB-R-2025-03-a-02 | R-20250307-015, R-20250321-015, R-20250401-013, R-20250305-022, R-20250429-018, R-20250522-007, R-20250603-002, R-20250621-005, R-20241119-033, R-20250226-030; EV-R-20250307-015-a, EV-R-20250429-018-a, EV-R-20250401-013-a, EV-R-20241119-033-a, EV-R-20250226-029-a | RESOLVED | Oliver's scale (49 messages on 37 dates, 2024-08-21 to 2025-11-01) runs A+++, A++, A+, A, B-, C, plus "easy, but not A+" and "nothing special". The A+ standard is "can I Size very aggressively and hold longer" (2025-03-06). A "C setup" or "grade C scalp" is a low-grade, small-size scalp, typically in a stock that is "not very inplay" (2025-04-28); on 2025-03-20 his 1.2k came from "所有C setup 慢慢加埋" (all the C setups slowly adding up). Grades attach separately to opportunities, days, daily charts, news, stocks, conduct, and to idea versus management, and are kept against the result. Written up as KR-1004 in `02_Methodology/Discretionary_Reasoning.md`. |
+| ESC-DB-S-01-01 | grade vocabulary search over Oliver's messages (patterns: letter with + or -, "grade X", "X grade", "tier X"); EV-R-20250307-015-a | UNRESOLVED | Partial: Oliver's own messages use A+++ to C and B-; no D, F or C++ grade was found with these patterns, so the student template's A+/B/C++/D/F scale is not confirmed as his. The template itself was not searched for in Oliver-authored class material in this task. |

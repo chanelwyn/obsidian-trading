@@ -1,0 +1,26 @@
+{
+  "recorded_at": "2026-12-12T18:51:16+00:00",
+  "repository": "chanelwyn/obsidian-trading",
+  "branch": "claude/project-thread-et2igl",
+  "initial_commit": "474f553f0a8716999701158be59c5b036b40181f",
+  "source_dir": "Oliver Discord Achive",
+  "source_tree_hash": "42f680f4f13a4145918362d4f4d87f0d69590d54",
+  "source_dir_clean": true,
+  "source_file_count": 1493,
+  "manifest_content_hash": "7cfb170daac0bdafe7a634f087ced47ba5fdbda0",
+  "history": [
+    {
+      "recorded_at": "2026-12-12T18:42:48+00:00",
+      "initial_commit": "474f553f0a8716999701158be59c5b036b40181f",
+      "source_tree_hash": "42f680f4f13a4145918362d4f4d87f0d69590d54",
+      "manifest_content_hash": "7cfb170daac0bdafe7a634f087ced47ba5fdbda0"
+    },
+    {
+      "recorded_at": "2026-12-12T18:51:02+00:00",
+      "initial_commit": "474f553f0a8716999701158be59c5b036b40181f",
+      "source_tree_hash": "42f680f4f13a4145918362d4f4d87f0d69590d54",
+      "manifest_content_hash": "5d91c4d7c86e80c15a9b6f331d53eb9dbb446227"
+    }
+  ],
+  "current_commit": "474f553f0a8716999701158be59c5b036b40181f"
+}

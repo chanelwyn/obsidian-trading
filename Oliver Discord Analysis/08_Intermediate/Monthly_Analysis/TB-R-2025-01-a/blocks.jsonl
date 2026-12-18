@@ -1,0 +1,13 @@
+{"block_id": "RB-20250101-01", "block_type": "general_commentary", "trading_dates": ["2024-12-31"], "assignment_basis": "headerless; text cue '琴日呢隻係例子' (posted 2025-01-01 12:04 HKT = 12-31 23:04 ET) + QSI chart dated 12/31/2024; US holiday on 2025-01-01", "confidence": "MEDIUM"}
+{"block_id": "RB-20250106-01", "block_type": "daily_review", "trading_dates": ["2025-01-02"], "assignment_basis": "header '2-Jan-2025'", "confidence": "HIGH"}
+{"block_id": "RB-20250106-02", "block_type": "daily_review", "trading_dates": ["2025-01-03"], "assignment_basis": "header '3-Jan-2025'; charts dated 01-03", "confidence": "HIGH"}
+{"block_id": "RB-20250107-01", "block_type": "daily_review", "trading_dates": ["2025-01-06"], "assignment_basis": "header '6-Jan-2025'; QSI charts dated 1/06/2025", "confidence": "HIGH"}
+{"block_id": "RB-20250108-01", "block_type": "daily_review", "trading_dates": ["2025-01-07"], "assignment_basis": "header '7-Jan-2025'; charts dated 01-07", "confidence": "HIGH"}
+{"block_id": "RB-20250109-01", "block_type": "daily_review", "trading_dates": ["2025-01-08"], "assignment_basis": "header '8-Jan-2024' is a year typo corrected to 2025-01-08 (DECISIONS D-006); charts dated 1/08/2025", "confidence": "HIGH"}
+{"block_id": "RB-20250111-01", "block_type": "daily_review", "trading_dates": ["2025-01-10"], "assignment_basis": "header '10-Jan-2025'; charts dated 01-10", "confidence": "HIGH"}
+{"block_id": "RB-20250114-01", "block_type": "daily_review", "trading_dates": ["2025-01-13"], "assignment_basis": "header '13-Jan-2025'; text cue '琴日' (posted 14 Jan 14:03 HKT)", "confidence": "HIGH"}
+{"block_id": "RB-20250116-01", "block_type": "daily_review", "trading_dates": ["2025-01-14"], "assignment_basis": "header '14-Jan-2025'; SERV and RR charts dated 1/14/2025", "confidence": "HIGH"}
+{"block_id": "RB-20250116-02", "block_type": "daily_review", "trading_dates": ["2025-01-15"], "assignment_basis": "header '16-Jan-2025' corrected to 2025-01-15 (DECISIONS D-006: posted 16 Jan 13:32 HKT, before the 16 Jan session); LICY, LAES and PCG charts dated 15 Jan", "confidence": "HIGH"}
+{"block_id": "RB-20250117-01", "block_type": "daily_review", "trading_dates": ["2025-01-16"], "assignment_basis": "header '16-Jan-2025' (posted 17 Jan 13:44 HKT, after the 16 Jan session); preamble image R-20250117-001 merged; BMRA/DATS/HOLO charts dated 16 Jan", "confidence": "HIGH"}
+{"block_id": "RB-20250120-01", "block_type": "daily_review", "trading_dates": ["2025-01-17"], "assignment_basis": "header '17-Jan-2025'; LAES charts dated 17 Jan", "confidence": "HIGH"}
+{"block_id": "RB-20250122-01", "block_type": "daily_review", "trading_dates": ["2025-01-21"], "assignment_basis": "header '21-Jan-2025'; EDU, RGTI, WBA charts dated 1/21/2025", "confidence": "HIGH"}

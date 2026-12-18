@@ -1,0 +1,5377 @@
+{
+  "tasks": [
+    {
+      "task_id": "ACR-PILOT",
+      "kind": "qa",
+      "role": "advanced-chart-reviewer",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Resolve pilot chart escalations + blind QA sample of pilot chart records",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:04:11+00:00",
+          "status": "COMPLETED",
+          "note": "10 escalations: 2 confirmed, 7 corrected, 1 unresolved; QA 15 records: 1 record with material misread, 24 minor"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "advanced-chart-reviewer",
+          "model": "opus",
+          "effort": "max",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T19:16:16+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:04:11+00:00",
+          "note": "10 escalations: 2 confirmed, 7 corrected, 1 unresolved; QA 15 records: 1 record with material misread, 24 minor"
+        }
+      ]
+    },
+    {
+      "task_id": "DB-S-01",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T19:08:25+00:00",
+          "status": "COMPLETED",
+          "note": "6 docs (voice msg inaccessible), 71 evidence, 26 trades; validate PASS"
+        }
+      ],
+      "kind": "document",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/DB-S-01.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T18:56:27+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T19:08:25+00:00",
+          "note": "6 docs (voice msg inaccessible), 71 evidence, 26 trades; validate PASS"
+        }
+      ]
+    },
+    {
+      "task_id": "DB-S-02",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "document",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/DB-S-02.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "DB-S-03",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "document",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/DB-S-03.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "DB-S-04",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T12:54:13+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 7)"
+        }
+      ],
+      "kind": "document",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/DB-S-04.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T12:54:13+00:00",
+          "note": "validate PASS (wave 7)"
+        }
+      ]
+    },
+    {
+      "task_id": "DB-S-05",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T12:54:13+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 7)"
+        }
+      ],
+      "kind": "document",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/DB-S-05.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T12:54:13+00:00",
+          "note": "validate PASS (wave 7)"
+        }
+      ]
+    },
+    {
+      "task_id": "DE-01",
+      "kind": "discovery",
+      "role": "data-engineer",
+      "status": "VERIFIED",
+      "depends_on": [],
+      "description": "Time-zone verification, segmentation checks, monthly-MD lineage check",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T19:08:25+00:00",
+          "status": "VERIFIED",
+          "note": "HKT confirmed HIGH; derived files are copies of review log; overrides applied (19-Drc typo, preamble merge)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "data-engineer",
+          "model": "sonnet",
+          "effort": "medium",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T18:56:27+00:00",
+          "status": "VERIFIED",
+          "finished": "2026-12-12T19:08:25+00:00",
+          "note": "HKT confirmed HIGH; derived files are copies of review log; overrides applied (19-Drc typo, preamble merge)"
+        }
+      ]
+    },
+    {
+      "task_id": "FI-01",
+      "kind": "discovery",
+      "role": "file-indexer",
+      "status": "VERIFIED",
+      "depends_on": [],
+      "description": "Independent verification of SOURCE inventory and non-image file classification",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T18:52:55+00:00",
+          "status": "PENDING",
+          "note": "custom agent type not loadable in running session (created mid-session); relaunching as general-purpose+def per D-009"
+        },
+        {
+          "ts": "2026-12-12T18:55:51+00:00",
+          "status": "VERIFIED",
+          "note": "Counts match manifest; found HEIC mislabelled as .jpg (fixed in manifest + rendered); docx type label fixed"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "file-indexer",
+          "model": "haiku",
+          "effort": "low",
+          "via": "custom",
+          "started": "2026-12-12T18:52:42+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T18:52:55+00:00",
+          "note": "custom agent type not loadable in running session (created mid-session); relaunching as general-purpose+def per D-009"
+        },
+        {
+          "agent": "file-indexer",
+          "model": "haiku",
+          "effort": "low",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T18:52:55+00:00",
+          "status": "VERIFIED",
+          "finished": "2026-12-12T18:55:51+00:00",
+          "note": "Counts match manifest; found HEIC mislabelled as .jpg (fixed in manifest + rendered); docx type label fixed"
+        }
+      ]
+    },
+    {
+      "task_id": "IA-PILOT",
+      "kind": "qa",
+      "role": "independent-auditor",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Audit pilot text extraction against original messages and charts",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:27:14+00:00",
+          "status": "COMPLETED",
+          "note": "PASS WITH FIXES: 56/68 checks passed; fixes folded into prompts v2"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "independent-auditor",
+          "model": "opus",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:07:32+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:27:14+00:00",
+          "note": "PASS WITH FIXES: 56/68 checks passed; fixes folded into prompts v2"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ACR02",
+      "kind": "synthesis",
+      "role": "advanced-chart-reviewer",
+      "status": "BLOCKED",
+      "depends_on": [],
+      "description": "Open chart escalations + visual QA sample",
+      "attempts": 0,
+      "history": [
+        {
+          "ts": "2026-12-17T04:08:08+00:00",
+          "status": "BLOCKED",
+          "note": "deferred to Phase 6 audit stage to save opus budget (D-016)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-CONTRAST",
+      "kind": "synthesis",
+      "role": "contrastive-analyst",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Comparative cases (03_Visual_Library/Comparative_Cases)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:20:23+00:00",
+          "status": "COMPLETED",
+          "note": "agent cut off after drafting 28 pairs; assembled by build_comparative_cases.py (D-018)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "contrastive-analyst",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T14:13:10+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:20:23+00:00",
+          "note": "agent cut off after drafting 28 pairs; assembled by build_comparative_cases.py (D-018)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-CTX",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Market_Context.md (KR-0100..0199, CON-100..119)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T04:05:58+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-13T17:57:12+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:05:58+00:00",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-DH",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-CTX",
+        "P5-SEL",
+        "P5-ENTRY",
+        "P5-EXIT",
+        "P5-NOTRADE",
+        "P5-RISK"
+      ],
+      "description": "Decision_Hierarchy.md + Discretionary_Reasoning.md (KR-0900..1099, CON-020..039)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:46:35+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T19:20:45+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:46:35+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-A",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: CAPITULATION, CAPITULATION-SHORT, CAPITULATION-LONG (CON-200..211)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T04:33:11+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:08:08+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:33:11+00:00",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-B",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: DAILY-OVEREXTENDED-TURN, ANTI, BOUNCE-SHORT, REVERSAL-PATTERN (CON-212..223)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T04:33:11+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:08:08+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:33:11+00:00",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-C1",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: BOUNCY-BALL, BOUNCY-BALL-SHORT, BOUNCY-BALL-LONG (CON-224..235)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T04:33:11+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:08:08+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:33:11+00:00",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-C2",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: BREAKDOWN-SHORT, DAY-LOW-BREAKDOWN (CON-236..247)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T04:33:11+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:08:08+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:33:11+00:00",
+          "note": "check_methodology PASS (wave B)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-D",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: BREAKOUT-LONG, RANGE-AT-TOP-BREAKOUT (CON-248..259)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T09:33:40+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:33:23+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T09:33:40+00:00",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-E",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: PULLBACK-LONG, SUPPORT-LONG, MULTIDAY-BREAKOUT, SECOND-DAY-PLAY (CON-260..271)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T09:33:40+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:33:23+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T09:33:40+00:00",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENC-F",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Setups: OPENING-DRIVE, OPENING-DRIVE-FAILED, OPENING-RANGE-BREAK, RANGE-SCALP (CON-272..283)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T09:33:40+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:33:23+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T09:33:40+00:00",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ENTRY",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Entry_Logic.md (KR-0300..0399, CON-140..159)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:20:23+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T14:13:10+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:20:23+00:00",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-ESC",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-CTX",
+        "P5-SEL",
+        "P5-ENTRY",
+        "P5-EXIT"
+      ],
+      "description": "Remaining interpretive escalations",
+      "attempts": 0,
+      "history": [
+        {
+          "status": "COMPLETED",
+          "note": "folded into P5-EXC"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-EVO",
+      "kind": "synthesis",
+      "role": "chronology-analyst",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Strategy_Evolution.md (KR-1100..1199, CON-080..099)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:20:23+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "chronology-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-17T14:13:10+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:20:23+00:00",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-EXC",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-DH",
+        "P5-ESC"
+      ],
+      "description": "Exceptions_and_Contradictions.md (register of all CON blocks, KR-1200..1299, CON-300..319) + the open interpretive escalations (P5-ESC folded in)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:46:35+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "deps": [
+        "P5-CONTRAST"
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T19:20:45+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:46:35+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P5-EXIT",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Exit_Logic.md + Trade_Management.md (KR-0400..0599, CON-160..179)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:20:23+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T14:13:10+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:20:23+00:00",
+          "note": "check_methodology PASS (wave D)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-GLOSS",
+      "kind": "synthesis",
+      "role": "chronology-analyst",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-TAX"
+      ],
+      "description": "Trading_Glossary.md (CON-320..329 for terminology conflicts)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T19:46:35+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "chronology-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-17T19:20:45+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T19:46:35+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P5-MASTER",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P5-DH",
+        "P5-EXC"
+      ],
+      "description": "Master_Rulebook.md (KR-0001..0099)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T20:14:23+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS; 60 master rules; CON-330..331"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T19:47:38+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T20:14:23+00:00",
+          "note": "check_methodology PASS; 60 master rules; CON-330..331"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-NOTRADE",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "No_Trade_Conditions.md (KR-0700..0799, CON-180..199)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T09:33:40+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T04:33:23+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T09:33:40+00:00",
+          "note": "check_methodology PASS (wave C)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-PSY",
+      "kind": "synthesis",
+      "role": "risk-and-psychology",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Psychology.md (KR-0800..0899, CON-060..079)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T22:55:13+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave A)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "risk-and-psychology",
+          "model": "opus",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T17:57:12+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T22:55:13+00:00",
+          "note": "check_methodology PASS (wave A)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-RISK",
+      "kind": "synthesis",
+      "role": "risk-and-psychology",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Risk_Management.md (KR-0600..0699, CON-040..059)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T22:55:13+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS (wave A)"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "risk-and-psychology",
+          "model": "opus",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T17:57:12+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T22:55:13+00:00",
+          "note": "check_methodology PASS (wave A)"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-SEL",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Stock_Selection.md (KR-0200..0299, CON-120..139)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T04:05:58+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-13T17:57:12+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:05:58+00:00",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
+        }
+      ]
+    },
+    {
+      "task_id": "P5-TAX",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Setup taxonomy: setup_taxonomy.json + Setup_Taxonomy.md",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T04:05:58+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-13T17:57:12+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T04:05:58+00:00",
+          "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2024-08-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2024-08-a.json",
+      "depends_on": [
+        "VB-R-2024-08-a"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2024-09-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2024-09-a.json",
+      "depends_on": [
+        "VB-R-2024-09-a",
+        "VB-R-2024-09-b",
+        "VB-R-2024-09-c"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2024-10-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2024-10-a.json",
+      "depends_on": [
+        "VB-R-2024-10-a",
+        "VB-R-2024-10-b",
+        "VB-R-2024-10-c",
+        "VB-R-2024-10-d",
+        "VB-R-2024-10-e"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2024-10-b",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2024-10-b.json",
+      "depends_on": [
+        "VB-R-2024-10-a",
+        "VB-R-2024-10-b",
+        "VB-R-2024-10-c",
+        "VB-R-2024-10-d",
+        "VB-R-2024-10-e"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2024-11-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2024-11-a.json",
+      "depends_on": [
+        "VB-R-2024-11-a",
+        "VB-R-2024-11-b",
+        "VB-R-2024-11-c",
+        "VB-R-2024-11-d"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2024-11-b",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2024-11-b.json",
+      "depends_on": [
+        "VB-R-2024-11-a",
+        "VB-R-2024-11-b",
+        "VB-R-2024-11-c",
+        "VB-R-2024-11-d"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2024-12-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2024-12-a.json",
+      "depends_on": [
+        "VB-R-2024-12-a",
+        "VB-R-2024-12-b",
+        "VB-R-2024-12-c"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-01-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:04:11+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS; quote_fail 0"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-01-a.json",
+      "depends_on": [
+        "VB-R-2025-01-a",
+        "VB-R-2025-01-b",
+        "VB-R-2025-01-c",
+        "VB-R-2025-01-d",
+        "VB-R-2025-01-e",
+        "VB-R-2025-01-f"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T19:16:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:04:11+00:00",
+          "note": "validate PASS; quote_fail 0"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-01-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:04:11+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS; quote_fail 0"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-01-b.json",
+      "depends_on": [
+        "VB-R-2025-01-a",
+        "VB-R-2025-01-b",
+        "VB-R-2025-01-c",
+        "VB-R-2025-01-d",
+        "VB-R-2025-01-e",
+        "VB-R-2025-01-f"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T19:16:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:04:11+00:00",
+          "note": "validate PASS; quote_fail 0"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-02-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-02-a.json",
+      "depends_on": [
+        "VB-R-2025-02-a",
+        "VB-R-2025-02-b",
+        "VB-R-2025-02-c",
+        "VB-R-2025-02-d"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-02-b",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-02-b.json",
+      "depends_on": [
+        "VB-R-2025-02-a",
+        "VB-R-2025-02-b",
+        "VB-R-2025-02-c",
+        "VB-R-2025-02-d"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-03-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-03-a.json",
+      "depends_on": [
+        "VB-R-2025-03-a",
+        "VB-R-2025-03-b",
+        "VB-R-2025-03-c"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-04-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "outputs complete; agent stopped by usage limit before its report; coordinator assembled report from output files; validate PASS"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-04-a.json",
+      "depends_on": [
+        "VB-R-2025-04-a",
+        "VB-R-2025-04-b",
+        "VB-R-2025-04-c"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "outputs complete; agent stopped by usage limit before its report; coordinator assembled report from output files; validate PASS"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-05-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-05-a.json",
+      "depends_on": [
+        "VB-R-2025-05-a",
+        "VB-R-2025-05-b",
+        "VB-R-2025-05-c",
+        "VB-R-2025-05-d",
+        "VB-R-2025-05-e"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-05-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-05-b.json",
+      "depends_on": [
+        "VB-R-2025-05-a",
+        "VB-R-2025-05-b",
+        "VB-R-2025-05-c",
+        "VB-R-2025-05-d",
+        "VB-R-2025-05-e"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-06-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-06-a.json",
+      "depends_on": [
+        "VB-R-2025-06-a",
+        "VB-R-2025-06-b",
+        "VB-R-2025-06-c"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-07-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-07-a.json",
+      "depends_on": [
+        "VB-R-2025-07-a",
+        "VB-R-2025-07-b",
+        "VB-R-2025-07-c",
+        "VB-R-2025-07-d",
+        "VB-R-2025-07-e"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-07-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-07-b.json",
+      "depends_on": [
+        "VB-R-2025-07-a",
+        "VB-R-2025-07-b",
+        "VB-R-2025-07-c",
+        "VB-R-2025-07-d",
+        "VB-R-2025-07-e"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-08-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-08-a.json",
+      "depends_on": [
+        "VB-R-2025-08-a",
+        "VB-R-2025-08-b"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-09-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS; agent's writes of analysis.md and report refused ('subagents must return findings as text'); coordinator wrote both from the agent's returned notes and output files"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-09-a.json",
+      "depends_on": [
+        "VB-R-2025-09-a",
+        "VB-R-2025-09-b",
+        "VB-R-2025-09-c",
+        "VB-R-2025-09-d",
+        "VB-R-2025-09-e"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS; agent's writes of analysis.md and report refused ('subagents must return findings as text'); coordinator wrote both from the agent's returned notes and output files"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-09-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS; agent's writes of analysis.md and report refused ('subagents must return findings as text'); coordinator wrote both from the agent's returned notes and output files"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-09-b.json",
+      "depends_on": [
+        "VB-R-2025-09-a",
+        "VB-R-2025-09-b",
+        "VB-R-2025-09-c",
+        "VB-R-2025-09-d",
+        "VB-R-2025-09-e"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS; agent's writes of analysis.md and report refused ('subagents must return findings as text'); coordinator wrote both from the agent's returned notes and output files"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-10-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-10-a.json",
+      "depends_on": [
+        "VB-R-2025-10-a",
+        "VB-R-2025-10-b",
+        "VB-R-2025-10-c",
+        "VB-R-2025-10-d",
+        "VB-R-2025-10-e",
+        "VB-R-2025-10-f",
+        "VB-R-2025-10-g",
+        "VB-R-2025-10-h",
+        "VB-R-2025-10-i"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-10-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-10-b.json",
+      "depends_on": [
+        "VB-R-2025-10-a",
+        "VB-R-2025-10-b",
+        "VB-R-2025-10-c",
+        "VB-R-2025-10-d",
+        "VB-R-2025-10-e",
+        "VB-R-2025-10-f",
+        "VB-R-2025-10-g",
+        "VB-R-2025-10-h",
+        "VB-R-2025-10-i"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-10-c",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-10-c.json",
+      "depends_on": [
+        "VB-R-2025-10-a",
+        "VB-R-2025-10-b",
+        "VB-R-2025-10-c",
+        "VB-R-2025-10-d",
+        "VB-R-2025-10-e",
+        "VB-R-2025-10-f",
+        "VB-R-2025-10-g",
+        "VB-R-2025-10-h",
+        "VB-R-2025-10-i"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-R-2025-11-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-R-2025-11-a.json",
+      "depends_on": [
+        "VB-R-2025-11-a"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2024-07-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2024-07-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2024-09-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2024-09-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2024-10-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2024-10-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2024-12-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unchanged"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2024-12-a.json",
+      "depends_on": [
+        "VB-S-2024-12-a"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unchanged"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2025-01-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:04:11+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS; quote_fail 0"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2025-01-a.json",
+      "depends_on": [
+        "VB-S-2025-01-a"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T19:16:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:04:11+00:00",
+          "note": "validate PASS; quote_fail 0"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2025-02-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2025-02-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2025-03-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2025-03-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2025-06-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2025-06-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2025-07-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unchanged"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2025-07-a.json",
+      "depends_on": [
+        "VB-S-2025-07-a"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unchanged"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2025-08-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unchanged"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2025-08-a.json",
+      "depends_on": [
+        "VB-S-2025-08-a"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS; agent's Write tool refused .md files, coordinator copied its drafts (analysis.md, report) into place unchanged"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2025-09-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2025-09-a.json",
+      "depends_on": [
+        "VB-S-2025-09-a",
+        "VB-S-2025-09-b",
+        "VB-S-2025-09-c"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2025-10-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2025-10-a.json",
+      "depends_on": [
+        "VB-S-2025-10-a",
+        "VB-S-2025-10-b"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TB-S-2025-11-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T13:09:15+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 8)"
+        }
+      ],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/TB-S-2025-11-a.json",
+      "depends_on": [
+        "VB-S-2025-11-a"
+      ],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T12:54:17+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T13:09:15+00:00",
+          "note": "validate PASS (wave 8)"
+        }
+      ]
+    },
+    {
+      "task_id": "TBH-R-2025-12-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-R-2025-12-a.json",
+      "depends_on": [
+        "VBH-R-2025-12-a",
+        "VBH-R-2025-12-b",
+        "VBH-R-2025-12-c",
+        "VBH-R-2025-12-d"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-R-2025-12-b",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-R-2025-12-b.json",
+      "depends_on": [
+        "VBH-R-2025-12-a",
+        "VBH-R-2025-12-b",
+        "VBH-R-2025-12-c",
+        "VBH-R-2025-12-d"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-R-2026-01-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-R-2026-01-a.json",
+      "depends_on": [
+        "VBH-R-2026-01-a",
+        "VBH-R-2026-01-b"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-R-2026-02-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-R-2026-02-a.json",
+      "depends_on": [
+        "VBH-R-2026-02-a"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-R-2026-03-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-R-2026-03-a.json",
+      "depends_on": [
+        "VBH-R-2026-03-a",
+        "VBH-R-2026-03-b",
+        "VBH-R-2026-03-c"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-R-2026-04-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "journal-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-R-2026-04-a.json",
+      "depends_on": [
+        "VBH-R-2026-04-a"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-S-2025-12-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-S-2025-12-a.json",
+      "depends_on": [
+        "VBH-S-2025-12-a"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-S-2026-01-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-S-2026-01-a.json",
+      "depends_on": [
+        "VBH-S-2026-01-a"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-S-2026-02-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-S-2026-02-a.json",
+      "depends_on": [
+        "VBH-S-2026-02-a"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-S-2026-03-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-S-2026-03-a.json",
+      "depends_on": [
+        "VBH-S-2026-03-a",
+        "VBH-S-2026-03-b",
+        "VBH-S-2026-03-c"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-S-2026-03-b",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-S-2026-03-b.json",
+      "depends_on": [
+        "VBH-S-2026-03-a",
+        "VBH-S-2026-03-b",
+        "VBH-S-2026-03-c"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-S-2026-04-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-S-2026-04-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-S-2026-05-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-S-2026-05-a.json",
+      "depends_on": [
+        "VBH-S-2026-05-a"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "TBH-S-2026-06-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "text",
+      "role": "trading-room-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/TBH-S-2026-06-a.json",
+      "depends_on": [
+        "VBH-S-2026-06-a"
+      ],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VB-R-2024-08-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:27:14+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (v3 prompt)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-08-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:07:32+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:27:14+00:00",
+          "note": "validate PASS (v3 prompt)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-09-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:27:14+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (v3 prompt)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-09-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:07:32+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:27:14+00:00",
+          "note": "validate PASS (v3 prompt)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-09-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:27:14+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (v3 prompt)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-09-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:07:32+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:27:14+00:00",
+          "note": "validate PASS (v3 prompt)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-09-c",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:27:14+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (v3 prompt)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-09-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:07:32+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:27:14+00:00",
+          "note": "validate PASS (v3 prompt)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-10-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:27:14+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (v3 prompt)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-10-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:07:32+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:27:14+00:00",
+          "note": "validate PASS (v3 prompt)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-10-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-10-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-10-c",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-10-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-10-d",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-10-d.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-10-e",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-10-e.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-11-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-11-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-11-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-11-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-11-c",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-11-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-11-d",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-11-d.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-12-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-12-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-12-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-12-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2024-12-c",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:42:18+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 2)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2024-12-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:31:31+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:42:18+00:00",
+          "note": "validate PASS (wave 2)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-01-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T19:08:25+00:00",
+          "status": "COMPLETED",
+          "note": "20/20 inspected; validate PASS"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-01-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T18:56:27+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T19:08:25+00:00",
+          "note": "20/20 inspected; validate PASS"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-01-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T19:08:25+00:00",
+          "status": "COMPLETED",
+          "note": "20/20 inspected; validate PASS"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-01-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T18:56:27+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T19:08:25+00:00",
+          "note": "20/20 inspected; validate PASS"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-01-c",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T19:15:58+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-01-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T19:08:47+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T19:15:58+00:00",
+          "note": "validate PASS"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-01-d",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T19:15:58+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-01-d.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T19:08:47+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T19:15:58+00:00",
+          "note": "validate PASS"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-01-e",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T19:15:58+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-01-e.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T19:08:47+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T19:15:58+00:00",
+          "note": "validate PASS"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-01-f",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T19:15:58+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-01-f.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T19:08:47+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T19:15:58+00:00",
+          "note": "validate PASS"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-02-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-02-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-02-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-02-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-02-c",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-02-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-02-d",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-02-d.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-03-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-03-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-03-b",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-03-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-03-c",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-03-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-04-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-04-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-04-b",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-04-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-04-c",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-04-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-05-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-05-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-05-b",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-05-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-05-c",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-05-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-05-d",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-05-d.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-05-e",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-05-e.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-06-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-06-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-06-b",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-06-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-06-c",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-06-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-07-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-07-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-07-b",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-07-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-07-c",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-07-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-07-d",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-07-d.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-07-e",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-12T21:55:14+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "ts": "2026-12-12T22:08:34+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-07-e.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:56:20+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-12T21:55:14+00:00",
+          "note": "interrupted: account usage limit at ~21:03Z; partial records kept (03-a 5, 03-b 5, 04-a 10) for resume"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T21:55:40+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T22:08:34+00:00",
+          "note": "validate PASS (wave 4 rerun, custom agents)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-08-a",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-08-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-08-b",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-08-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-09-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-09-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-09-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-09-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-09-c",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-09-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-09-d",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-09-d.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-09-e",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-09-e.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-10-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-10-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-10-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-10-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-10-c",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-10-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-10-d",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-10-d.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-10-e",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-10-e.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-10-f",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-10-f.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-10-g",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-10-g.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-10-h",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 6)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-10-h.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T07:52:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T08:04:42+00:00",
+          "note": "validate PASS (wave 6)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-10-i",
+      "status": "COMPLETED",
+      "attempts": 2,
+      "history": [
+        {
+          "ts": "2026-12-13T02:51:44+00:00",
+          "status": "PENDING",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "ts": "2026-12-13T07:51:43+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 5)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-10-i.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-12T22:09:02+00:00",
+          "status": "PENDING",
+          "finished": "2026-12-13T02:51:44+00:00",
+          "note": "interrupted: account usage limit at ~22:10Z within a minute of start; no outputs"
+        },
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T02:51:44+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T07:51:43+00:00",
+          "note": "validate PASS (wave 5)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-R-2025-11-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T12:54:13+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 7)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-R-2025-11-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T12:54:13+00:00",
+          "note": "validate PASS (wave 7)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-S-2024-12-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-S-2024-12-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-S-2025-01-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T19:15:58+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-S-2025-01-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T19:08:47+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T19:15:58+00:00",
+          "note": "validate PASS"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-S-2025-07-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-S-2025-07-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-S-2025-08-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-12T20:56:07+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 3)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-S-2025-08-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "general-purpose+def",
+          "started": "2026-12-12T20:42:28+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-12T20:56:07+00:00",
+          "note": "validate PASS (wave 3)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-S-2025-09-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T12:54:13+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 7)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-S-2025-09-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T12:54:13+00:00",
+          "note": "validate PASS (wave 7)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-S-2025-09-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T12:54:13+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 7)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-S-2025-09-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T12:54:13+00:00",
+          "note": "validate PASS (wave 7)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-S-2025-09-c",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T12:54:13+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 7)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-S-2025-09-c.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T12:54:13+00:00",
+          "note": "validate PASS (wave 7)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-S-2025-10-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T12:54:13+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 7)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-S-2025-10-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T12:54:13+00:00",
+          "note": "validate PASS (wave 7)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-S-2025-10-b",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T12:54:13+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 7)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-S-2025-10-b.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T12:54:13+00:00",
+          "note": "validate PASS (wave 7)"
+        }
+      ]
+    },
+    {
+      "task_id": "VB-S-2025-11-a",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-13T12:54:13+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (wave 7)"
+        }
+      ],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "training",
+      "batch_file": "00_Control/batches/VB-S-2025-11-a.json",
+      "depends_on": [],
+      "blocked_until": null,
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-13T08:04:42+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-13T12:54:13+00:00",
+          "note": "validate PASS (wave 7)"
+        }
+      ]
+    },
+    {
+      "task_id": "VBH-R-2025-12-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2025-12-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-R-2025-12-b",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2025-12-b.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-R-2025-12-c",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2025-12-c.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-R-2025-12-d",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2025-12-d.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-R-2026-01-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2026-01-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-R-2026-01-b",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2026-01-b.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-R-2026-02-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2026-02-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-R-2026-03-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2026-03-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-R-2026-03-b",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2026-03-b.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-R-2026-03-c",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2026-03-c.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-R-2026-04-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-R-2026-04-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-S-2025-12-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-S-2025-12-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-S-2026-01-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-S-2026-01-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-S-2026-02-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-S-2026-02-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-S-2026-03-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-S-2026-03-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-S-2026-03-b",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-S-2026-03-b.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-S-2026-03-c",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-S-2026-03-c.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-S-2026-05-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-S-2026-05-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    },
+    {
+      "task_id": "VBH-S-2026-06-a",
+      "status": "PENDING",
+      "attempts": 0,
+      "history": [],
+      "kind": "visual",
+      "role": "visual-chart-analyst",
+      "split": "holdout",
+      "batch_file": "00_Control/batches/VBH-S-2026-06-a.json",
+      "depends_on": [],
+      "blocked_until": "FRAMEWORK_FREEZE"
+    }
+  ],
+  "updated_at": "2026-12-17T20:14:23+00:00"
+}
