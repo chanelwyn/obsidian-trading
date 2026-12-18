@@ -36,6 +36,7 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | P5-EXC | methodology-researcher | opus | max | custom | 2026-12-17T19:20 | 2026-12-17T19:46 | COMPLETED |  |
 | P5-EXIT | methodology-researcher | opus | max | custom | 2026-12-17T14:13 | 2026-12-17T19:20 | COMPLETED | check_methodology PASS (wave D) |
 | P5-GLOSS | chronology-analyst | sonnet | high | custom | 2026-12-17T19:20 | 2026-12-17T19:46 | COMPLETED |  |
+| P5-MASTER | methodology-researcher | opus | max | custom | 2026-12-17T19:47 | 2026-12-17T20:14 | COMPLETED | check_methodology PASS; 60 master rules; CON-330..331 |
 | P5-NOTRADE | methodology-researcher | opus | max | custom | 2026-12-17T04:33 | 2026-12-17T09:33 | COMPLETED | check_methodology PASS (wave C) |
 | P5-PSY | risk-and-psychology | opus | high | custom | 2026-12-13T17:57 | 2026-12-13T22:55 | COMPLETED | check_methodology PASS (wave A) |
 | P5-RISK | risk-and-psychology | opus | high | custom | 2026-12-13T17:57 | 2026-12-13T22:55 | COMPLETED | check_methodology PASS (wave A) |
@@ -189,6 +190,6 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 ## Status counts
 
 - BLOCKED: 1
-- COMPLETED: 138
-- PENDING: 34
+- COMPLETED: 139
+- PENDING: 33
 - VERIFIED: 2

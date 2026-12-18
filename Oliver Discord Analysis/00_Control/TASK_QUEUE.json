@@ -804,14 +804,32 @@
       "task_id": "P5-MASTER",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "depends_on": [
         "P5-DH",
         "P5-EXC"
       ],
       "description": "Master_Rulebook.md (KR-0001..0099)",
-      "attempts": 0,
-      "history": []
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-17T20:14:23+00:00",
+          "status": "COMPLETED",
+          "note": "check_methodology PASS; 60 master rules; CON-330..331"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-17T19:47:38+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-17T20:14:23+00:00",
+          "note": "check_methodology PASS; 60 master rules; CON-330..331"
+        }
+      ]
     },
     {
       "task_id": "P5-NOTRADE",
@@ -5355,5 +5373,5 @@
       "blocked_until": "FRAMEWORK_FREEZE"
     }
   ],
-  "updated_at": "2026-12-17T19:46:35+00:00"
+  "updated_at": "2026-12-17T20:14:23+00:00"
 }

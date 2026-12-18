@@ -58,6 +58,8 @@ How to read an entry:
 
 Counts come from the taxonomy's label matching (a parent's counts include its children). 13 of 594 entry fields are UNKNOWN.
 
+Period runs from the first to the last trading date of the matched evidence and trades. The Discord messages start on 2024-08-19; earlier dates are 12 historical example trades from slides Oliver shared (S-20241214-002: his own May 2024 examples and 2019 examples he credits to another trader; TRD-20191001-AXSM-01 to TRD-20240531-SMMT-01), not sessions in the archive.
+
 ## Summaries
 
 ### Reversal

@@ -337,7 +337,7 @@ Each principle carries a **Change class** line where it describes a change: *new
 - **Support timing:** contemporaneous 0, retrospective 6 (of 6 cited) · **Period:** 2024-10-29 to 2025-09-25
 
 ### KR-1117 · The review question shifts to "which setup is easiest now", and the stage model and news database are begun
-- **Statement:** On 2025-03-04: "rather than reviewing which trades made money, I think it is more effective to watch which setup currently makes money most easily". On 2025-10-23 a watchlist post says the market cycles through stages 1-2-3-4, each with its own playbook (strong stage 2: breakout or pullback long; over-extended: front-side short he "still cannot do" or back-side), and on 2025-10-29 he is building "slowly" a database of news that moves a stock for the whole day.
+- **Statement:** On 2025-03-04: "rather than reviewing which trades made money, I think it is more effective to watch which setup currently makes money most easily". On 2025-10-23 a watchlist post says the market cycles through stages 1-2-3-4, each with its own playbook (strong stage 2: breakout or pullback long; over-extended: front-side short that he 仲係做唔到 ("still cannot do", translated) or back-side), and on 2025-10-29 he is building "slowly" a database of news that moves a stock for the whole day.
 - **Type:** practice
 - **Classification:** EXPLICIT · **Confidence:** LOW — three single statements; the stage-model post is known only through an extraction summary of a screenshot (no direct quote).
 - **Change class:** new practice, thin evidence. The stage model, if confirmed by further evidence, may bear on the decision hierarchy; flagged to the coordinator.
@@ -505,7 +505,7 @@ Contradictions already recorded elsewhere and not repeated: CON-100 (bouncy-ball
 ### CON-080 · Daily over-extended: "outside my playbook", then central, then "don't know how to handle"
 - **Position A (2024-09-13, 2024-10-22):** "this is outside my playbook, But Im building it into my playbook"; OKLO is "outside my normal easy money playbook" (EV-R-20240914-007-a, EV-R-20241023-011-a).
 - **Position B (2024-12-31, 2025-01-02):** "第一日break prior bar low 係最好既attack day"; the daily turn on a prior-bar-low break (EV-R-20250101-002-a, EV-R-20250106-001-a).
-- **Position C (2025-09-25, 2025-10-07):** "我唔係好識點樣handle 佢地, 仲要諗緊" about daily up-trend over-extended names (BITF, WOLF, RR); front-side short "still cannot do" (EV-R-20250925-028-a, EV-R-20251024-004-a).
+- **Position C (2025-09-25, 2025-10-07):** "我唔係好識點樣handle 佢地, 仲要諗緊" about daily up-trend over-extended names (BITF, WOLF, RR); front-side short 仲係做唔到 ("still cannot do", translated) (EV-R-20250925-028-a, EV-R-20251024-004-a).
 - **Possible explanation:** evolution (A to B, learning from Lance) and a setup difference (B is the back side after the daily bar breaks; C is the still-rising front side). Consistent with his statement that he plays the back side.
 - **Status:** EXPLAINED (setup difference and evolution; confidence MEDIUM).
 

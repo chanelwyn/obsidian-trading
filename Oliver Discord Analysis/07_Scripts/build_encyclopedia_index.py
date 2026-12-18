@@ -8,7 +8,7 @@ import json
 import re
 from collections import defaultdict
 
-from common import METHOD
+from common import DATA, METHOD
 
 SRC_REV = "42f680f4f13a4145918362d4f4d87f0d69590d54"
 FIELDS = ["Setup name", "Alternative terminology", "Underlying trading thesis", "Suitable market environment",
@@ -116,8 +116,18 @@ def main():
                      f"{e['fm'].get('confidence', '-')} | {s['evidence_count']} ({s['oliver_evidence_count']}) | "
                      f"{s['trade_count']} | {s['first_seen']} to {s['last_seen']} | {len(e['unknown'])} | "
                      f"{len(e['cons'])} |")
+    early_tr = [t for t in map(json.loads, (DATA / "Trades.jsonl").read_text(encoding="utf-8").splitlines())
+                if (t.get("trading_date") or "9") < "2024-08-19"]
+    early = sorted(t["trade_id"] for t in early_tr)
+    early_msgs = ", ".join(sorted({m for t in early_tr for m in t.get("message_ids") or []}))
     L += ["", f"Counts come from the taxonomy's label matching (a parent's counts include its children). "
-          f"{n_unknown} of {27 * len(entries)} entry fields are UNKNOWN.", "", "## Summaries", ""]
+          f"{n_unknown} of {27 * len(entries)} entry fields are UNKNOWN.", "",
+          f"Period runs from the first to the last trading date of the matched evidence and trades. The Discord "
+          f"messages start on 2024-08-19; earlier dates are {len(early)} historical example trades from slides "
+          f"Oliver shared ({early_msgs}: his own May 2024 examples and 2019 examples he credits to another "
+          f"trader; {early[0]} to {early[-1]}), not sessions in the archive." if early else
+          "Period runs from the first to the last trading date of the matched evidence and trades.",
+          "", "## Summaries", ""]
     for f, items in fam.items():
         L += [f"### {f.replace('_', ' ').capitalize()}", ""]
         for s in items:
