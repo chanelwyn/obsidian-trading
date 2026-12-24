@@ -1,0 +1,45 @@
+{
+ "note": "Messages that the export shows under Oliver's account although a student wrote the text (whole) or a student's question is quoted before his answer (part). The export's author field stays as it is; parse_messages.py adds student_text to these messages. Found in P7-ESCH, 24 December 2026.",
+ "messages": {
+  "S-20260131-001": {
+   "extent": "whole",
+   "reason": "addresses Oliver as teacher and asks about his habits; quoted and answered in S-20260131-028"
+  },
+  "S-20260301-001": {
+   "extent": "whole",
+   "reason": "phone screenshot with a student's own marks, described in the next message"
+  },
+  "S-20260301-002": {
+   "extent": "whole",
+   "reason": "greets Oliver and describes the writer's own trades"
+  },
+  "S-20260301-003": {
+   "extent": "whole",
+   "reason": "asks whether the writer's stop was too tight"
+  },
+  "S-20260301-004": {
+   "extent": "whole",
+   "reason": "asks whether the writer's approach is right"
+  },
+  "S-20260319-045": {
+   "extent": "whole",
+   "reason": "pasted with a Q: prefix from STU-031's S-20260318-005"
+  },
+  "S-20260131-028": {
+   "extent": "part",
+   "reason": "repeats questions from S-20260131-001, then answers"
+  },
+  "S-20260131-036": {
+   "extent": "part",
+   "reason": "repeats a question from S-20260131-007, then answers"
+  },
+  "S-20260319-065": {
+   "extent": "part",
+   "reason": "repeats S-20260319-045, then answers"
+  },
+  "S-20260319-066": {
+   "extent": "part",
+   "reason": "quotes a question after Q:, then answers"
+  }
+ }
+}

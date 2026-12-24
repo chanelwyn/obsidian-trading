@@ -80,7 +80,7 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--batch")
     ap.add_argument("--ids", nargs=2)
-    ap.add_argument("--msg")
+    ap.add_argument("--msg", nargs="+")
     ap.add_argument("--img")
     ap.add_argument("--search")
     ap.add_argument("--channel", choices=["R", "S"])
@@ -142,12 +142,15 @@ def main() -> None:
         return
 
     if a.msg:
-        i = order[a.msg]
-        ch = by_id[a.msg]["channel_code"]
-        sel = [m for m in msgs[max(0, i - a.context): i + a.context + 1] if m["channel_code"] == ch]
-        guard([m["message_id"] for m in sel], hset, a.allow_holdout)
-        for m in sel:
-            print(("=> " if m["message_id"] == a.msg else "   ") + fmt(m, charts).replace("\n", "\n   "))
+        for n, mid in enumerate(a.msg):
+            i = order[mid]
+            ch = by_id[mid]["channel_code"]
+            sel = [m for m in msgs[max(0, i - a.context): i + a.context + 1] if m["channel_code"] == ch]
+            guard([m["message_id"] for m in sel], hset, a.allow_holdout)
+            if n:
+                print("-----")
+            for m in sel:
+                print(("=> " if m["message_id"] == mid else "   ") + fmt(m, charts).replace("\n", "\n   "))
         return
 
     if a.img:
@@ -166,7 +169,7 @@ def main() -> None:
         for m in msgs:
             if a.channel and m["channel_code"] != a.channel:
                 continue
-            if a.author and m["author"] != a.author:
+            if a.author and (m["author"] != a.author or (a.author == "OLIVER" and m.get("student_text") == "whole")):
                 continue
             if m["message_id"] in hset and not a.allow_holdout:
                 continue

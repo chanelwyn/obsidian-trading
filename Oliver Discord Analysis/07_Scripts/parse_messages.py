@@ -154,6 +154,14 @@ def main() -> None:
         all_msgs += msgs
         all_atts += atts
 
+    # student text posted under Oliver's account (00_Control/author_overrides.json)
+    override_file = CONTROL / "author_overrides.json"
+    if override_file.exists():
+        overrides = read_json(override_file)["messages"]
+        for r in all_msgs:
+            if r["message_id"] in overrides:
+                r["student_text"] = overrides[r["message_id"]]["extent"]  # "whole" or "part"
+
     # @mentions of room members inside message text: replace the handle with the pseudonym.
     # content_sha1 stays the hash of the original text; mentions_masked marks the changed messages.
     masks = [(re.compile(rf"@{re.escape(h)}(?![A-Za-z0-9_])", re.I), f"@{p}")

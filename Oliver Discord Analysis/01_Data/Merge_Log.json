@@ -152,7 +152,7 @@
  "corrections": {
   "chart_applied": 199,
   "chart_old_mismatch": 0,
-  "text_applied": 81,
+  "text_applied": 85,
   "text_skipped": [
    {
     "record": "TB-R-2025-01-b analysis.md line 6",
@@ -686,7 +686,8 @@
   "documents": 0,
   "escalations": 29,
   "escalations_by_status": {
-   "OPEN": 29
+   "RESOLVED": 11,
+   "UNRESOLVED": 18
   },
   "evidence_by_classification": {
    "EXPLICIT": 425,
