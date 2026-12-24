@@ -40,7 +40,7 @@ Pairs in which the same setup, or the same chart picture, ended differently. Eac
 - **What invalidated the thesis:** For ARVN, buyers defended the 6.01 daily level before the open, and the planned trigger ($6) never broke at his entry.
 - **Recognisable beforehand:** YES — the daily charts, the premarket structure and the $6 level were all visible before the open; only the outcome came later.
 - **Classification:** EXPLICIT · **Confidence:** HIGH — Oliver drew the contrast himself point by point (one review, 2025-05-02), and the same criteria (gap through daily support, weak premarket near the low, short the premarket-support break) are his "ideal case" on a separate date (EV-R-20240922-001-b, APLS 2024-09-20).
-- **Support timing:** retrospective 7, post-outcome 1 (one review posted after the session); contemporaneous 0.
+- **Support timing:** retrospective 7, post-outcome 1 (one review posted after the session); decision-time accounts 0.
 
 ### CC-002 · HIMS versus ZONE: shorting an opening drive up into premarket resistance after a gap down
 - **Setups:** [SET-OPENING-DRIVE-FAILED](../../02_Methodology/Setups/SET-OPENING-DRIVE-FAILED.md), [SET-BOUNCE-SHORT](../../02_Methodology/Setups/SET-BOUNCE-SHORT.md)
@@ -59,7 +59,7 @@ Pairs in which the same setup, or the same chart picture, ended differently. Eac
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — the ZONE explanation is Oliver's own (one review); the HIMS side is a one-line grade with no catalyst data, so the pairing (logged as CON-274 in the setup entry) rests mainly on gap size and the news check.
 - **Support timing:** HIMS retrospective 1; ZONE retrospective 6 and pre-decision 1 (an after-the-fact admission about his information state).
 
-### CC-003 · ENVX versus TDOC and VTRS: gap-down names read as "short every bouncy ball"
+### CC-003 · ENVX versus TDOC and VTRS: gap-down names read as ‘short every bouncy ball’
 - **Setups:** [SET-BOUNCY-BALL-SHORT](../../02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md), [SET-BREAKDOWN-SHORT](../../02_Methodology/Setups/SET-BREAKDOWN-SHORT.md), [SET-SUPPORT-LONG](../../02_Methodology/Setups/SET-SUPPORT-LONG.md)
 - **Case A — ENVX, trading date 2024-10-31 (short, taken, win stated):** TRD-20241031-ENVX-01 · Evidence: EV-R-20241101-003-a, EV-R-20241101-005-a, EV-R-20241101-007-a · Charts: [ENVX daily · IMG-4ddeba1fc785](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-5cf78339ce1b3de7.png), [ENVX 2-minute · IMG-d75ac0d09e2d](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-03737018a7e077a1.png)
   - *Decision-time:* The daily gapped through the 10.05 line with the September lows (a lower line near 8.2) well below: "because when i consider the daily, i think it can go down to 8.2-8.5 area ... so for every bouncy ball , I just try short it".
@@ -74,7 +74,7 @@ Pairs in which the same setup, or the same chart picture, ended differently. Eac
 - **What invalidated the thesis:** For TDOC and VTRS the gap-down short premise failed at daily support: the opening flush was bought and never revisited.
 - **Recognisable beforehand:** YES — both daily pictures existed before the open; the recovery is post-outcome information.
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — each side is Oliver's explanation, but the pairing is researcher-made; TDOC and VTRS were not traded, so this contrasts patterns rather than trades, and the ENVX result carries his own "luckily".
-- **Support timing:** retrospective 3, post-outcome 1; contemporaneous 0.
+- **Support timing:** retrospective 3, post-outcome 1; decision-time accounts 0.
 
 ### CC-004 · QBTS versus RR Day 3: bounce shorts after a daily turn
 - **Setups:** [SET-BOUNCE-SHORT](../../02_Methodology/Setups/SET-BOUNCE-SHORT.md), [SET-DAILY-OVEREXTENDED-TURN](../../02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md), [SET-ANTI](../../02_Methodology/Setups/SET-ANTI.md) (RR's membership in ANTI is disputed: CON-006, CON-215)
@@ -114,7 +114,7 @@ Pairs in which the same setup, or the same chart picture, ended differently. Eac
 
 - HIMS 2024-10-03: catalyst and execution status are not documented (CC-002).
 - TDOC and VTRS have trade records (status unclear, labelled long) but the evidence shows only an observation; no execution exists to compare with ENVX (CC-003).
-- The Day-3 limit on backside shorts is stated on one date; where "short every setup" ends is open (CON-286 in [README.md](README.md#contradictions)).
+- The Day-3 limit on backside shorts is stated on one date; where ‘short every setup’ ends is open (CON-286 in [README.md](README.md#contradictions)).
 
 ## Related documents
 

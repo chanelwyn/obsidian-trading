@@ -20,12 +20,12 @@ Conventions:
 
 - Training material only (US Eastern trading dates before 2025-12-01). Classification and confidence follow `00_Control/RESEARCH_SCHEMA.md`. Original wording is kept in quotes, with English glosses for Cantonese.
 - **Support timing** counts the cited evidence records by temporal class:
-  - *contemporaneous* = `PRE_DECISION` or `DURING_EXECUTION`;
-  - *retrospective* = `POST_OUTCOME` or `RETROSPECTIVE`.
+  - *decision-time accounts* = `PRE_DECISION` or `DURING_EXECUTION`;
+  - *after the fact* = `POST_OUTCOME` or `RETROSPECTIVE`.
 
-  Almost every contemporaneous record is Oliver's account, in the next day's review, of what he saw or did at the time. A third count, "posted during the session", gives the records of either class whose message was posted during the US session it discusses (the live room or a same-session post).
+  Almost every decision-time account is Oliver's own description, in the next day's review, of what he saw or did at the time. *Posted live* counts the records of either class whose message was posted in the premarket or regular session it discusses (the live room or a same-session post). The lines are computed by `07_Scripts/fill_support_timing.py`.
 - Data limits:
-  - Of 282 taken trades in `01_Data/Trades.jsonl`, 219 have at least one entry record, 120 have an entry price, 33 have a first-entry time (most read approximately from charts) and 24 have more than one entry.
+  - Of 287 taken trades in `01_Data/Trades.jsonl`, 219 have at least one entry record, 120 have an entry price, 33 have a first-entry time (most read approximately from charts) and 24 have more than one entry.
   - Order types are stated for a handful of trades only.
   - Counts below always give their denominator.
 - This is research into a documented method, not advice.
@@ -70,10 +70,10 @@ Conventions:
   - The chart need not be a minute chart. At a daily support he can "直接睇盤" (read the tape directly) without the minute chart, because "tape is tape ... 當中唔涉及圖表timeframe" (it does not involve a chart timeframe).
 - **Type:** mandatory condition (practice)
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — stated on 2025-09-25 and 2025-10-04 in answers to students and shown in one live-room sequence (2025-09-26); his diagnosis of overtrading from the tape (2025-04-02) agrees. All are 2025 statements.
-- **Applies when:** any entry; **Does not apply / limits:** the "chart" can be the daily chart and a daily level, and nothing says how much structure is enough. Related: KR-0801 in [Psychology.md](Psychology.md); KR-0708 ("no defined level, no trade") in [No_Trade_Conditions.md](No_Trade_Conditions.md).
+- **Applies when:** any entry; **Does not apply / limits:** the "chart" can be the daily chart and a daily level, and nothing says how much structure is enough. Related: KR-0801 in [Psychology.md](Psychology.md); KR-0708 (‘no defined level, no trade’) in [No_Trade_Conditions.md](No_Trade_Conditions.md).
 - **Evidence:** EV-S-20250925-016-a, EV-S-20250925-019-a, EV-S-20250926-009-a, EV-S-20251005-002-a, EV-S-20251005-004-a, EV-R-20250403-003-a
 - **Counterexamples / exceptions:** none found (searched Oliver's text for "tape" near "chart", "no chart" and "only tape"). Impulsive entries without a planned level exist, and he presents them as mistakes: SMR "雙底我無諗, 沖左入去" (double bottom, I didn't think, just rushed in; EV-R-20250128-012-a).
-- **Support timing:** contemporaneous 0, retrospective 6; posted during the session 1 · **Period:** 2025-04-02 to 2025-10-05
+- **Support timing:** decision-time accounts 0, after the fact 6, posted live 1, on 4 dates · **Period:** 2025-04-02 to 2025-10-05
 
 ### KR-0301 · Four trigger families: level break, bar break, tape event, fill at the level
 - **Statement:** Across the setup entries, the entry itself is one of four events. Most setups have one primary trigger and one alternative (section 4).
@@ -88,7 +88,7 @@ Conventions:
 - **Counterexamples / exceptions:** entries with no named trigger:
   - the SMR double bottom (EV-R-20250128-012-a);
   - an SES capitulation scalp he called "明顯唔係D 咩good setup" (clearly not a good setup; EV-R-20250708-016-a).
-- **Support timing:** contemporaneous 5, retrospective 6; posted during the session 0 · **Period:** 2024-10-07 to 2025-09-27
+- **Support timing:** decision-time accounts 5, after the fact 6, posted live 0, on 11 dates · **Period:** 2024-10-07 to 2025-09-27
 
 ### KR-0302 · Tape and the bar break are two ways to time the same turn
 - **Statement:** For turns after a capitulation or over-extension, Oliver presents tape reading and the bar break as alternatives.
@@ -103,7 +103,7 @@ Conventions:
   - For level breaks, the level is the trigger and tape sets size and holding.
 - **Evidence:** EV-R-20241114-036-a, EV-R-20241114-048-a, EV-R-20251030-005-a, EV-R-20241218-018-a, EV-R-20241113-004-a, EV-R-20241115-006-a, EV-R-20241227-009-a
 - **Counterexamples / exceptions:** CON-140. Also CON-206 and CON-208 in [SET-CAPITULATION-SHORT](Setups/SET-CAPITULATION-SHORT.md) and [SET-CAPITULATION-LONG](Setups/SET-CAPITULATION-LONG.md): tape entries at the extreme versus waiting for the right side of the V.
-- **Support timing:** contemporaneous 2, retrospective 5; posted during the session 0 · **Period:** 2024-11-12 to 2025-10-29
+- **Support timing:** decision-time accounts 2, after the fact 5, posted live 0, on 6 dates · **Period:** 2024-11-12 to 2025-10-29
 
 ### KR-0303 · The trigger bar is a 1- or 2-minute bar, and no stated rule chooses between them
 - **Statement:** Of 68 training-period Oliver messages that name a 1- or 2-minute bar (searched with `show.py`), 45 name the 2-minute bar and 23 the 1-minute bar. Both are used for entries and for stops.
@@ -123,7 +123,7 @@ Conventions:
 - **Applies when:** bar-break triggers; **Does not apply / limits:** trailing stops on 1- or 2-minute bars are a separate question (CON-041 in [Risk_Management.md](Risk_Management.md)).
 - **Evidence:** EV-R-20241113-004-a, EV-R-20241114-036-a, EV-R-20250912-014-a, EV-R-20250522-037-a, EV-R-20241119-008-a, EV-R-20250107-027-a, EV-R-20250402-018-a, EV-R-20250828-008-a, EV-R-20250708-014-a, EV-R-20250605-007-a
 - **Counterexamples / exceptions:** CON-142.
-- **Support timing:** contemporaneous 4, retrospective 6; posted during the session 0 · **Period:** 2024-11-12 to 2025-09-11
+- **Support timing:** decision-time accounts 4, after the fact 6, posted live 0, on 10 dates · **Period:** 2024-11-12 to 2025-09-11
 
 ### KR-0304 · Volume is a dial whose setting depends on the setup family
 - **Statement:** Volume confirmation is not one rule.
@@ -142,7 +142,7 @@ Conventions:
 - **Counterexamples / exceptions:** the first x2 bar can be early:
   - NAK: "capi vol, 總會來到" (the real capitulation volume always comes later; EV-R-20250718-026-a);
   - GPUS: "vol 再x2" (volume doubled again), which cost about 1k in a second (EV-R-20251010-020-a).
-- **Support timing:** contemporaneous 1, retrospective 9; posted during the session 1 · **Period:** 2024-11-26 to 2025-10-14
+- **Support timing:** decision-time accounts 1, after the fact 9, posted live 1, on 8 dates · **Period:** 2024-11-26 to 2025-10-14
 
 ### KR-0305 · VWAP and moving averages at entry: reference lines, rarely triggers
 - **Statement:** At entry, VWAP and the 10 and 20 EMAs mostly measure distance and set the first target: "far away from ema vwap" is one of the points of a good capitulation, and "long the 2 min bar high break and target ema" is a typical plan.
@@ -158,7 +158,7 @@ Conventions:
 - **Applies when:** pullback longs, capitulation targets, short filters above VWAP; **Does not apply / limits:** no entry on a moving-average cross is documented, and no EMA lengths other than 10 and 20.
 - **Evidence:** EV-R-20250725-005-a, EV-R-20250708-014-a, EV-R-20250213-013-a, EV-R-20251020-012-a, EV-R-20250912-029-a, EV-R-20250722-006-a, EV-R-20250401-010-a
 - **Counterexamples / exceptions:** none found (searched "vwap", "ema" and "moving average" in the entry and reading digests).
-- **Support timing:** contemporaneous 2, retrospective 5; posted during the session 0 · **Period:** 2025-02-12 to 2025-10-17
+- **Support timing:** decision-time accounts 2, after the fact 5, posted live 0, on 7 dates · **Period:** 2025-02-12 to 2025-10-17
 
 ### KR-0306 · The index or group leader confirms the entry and can stand in for tape
 - **Statement:** A move in the index or the group leader serves as confirmation and timing:
@@ -172,7 +172,7 @@ Conventions:
 - **Applies when:** index-driven days and groups with a clear leader; **Does not apply / limits:** stocks moving on their own news. How far the index can override the stock's own chart is not stated.
 - **Evidence:** EV-R-20250128-016-a, EV-R-20241210-029-a, EV-R-20250507-007-a, EV-R-20250123-029-a, EV-R-20250507-008-a, EV-R-20250507-012-a, EV-R-20250405-008-a
 - **Counterexamples / exceptions:** none found (searched "spy", "nvda", "fxi" and "index" in the entry and reading digests).
-- **Support timing:** contemporaneous 3, retrospective 4; posted during the session 0 · **Period:** 2024-12-09 to 2025-05-06
+- **Support timing:** decision-time accounts 3, after the fact 4, posted live 0, on 5 dates · **Period:** 2024-12-09 to 2025-05-06
 
 ### KR-0307 · Conflicting signals: the daily permits, the level locates, live price and tape decide, volume and tape size
 - **Statement:** In the documented conflicts the signals do different jobs, in this order:
@@ -190,7 +190,7 @@ Conventions:
 - **Applies when:** a planned setup meets a contrary signal; **Does not apply / limits:** news shocks and halts are not covered. For index shocks overriding a stock's own daily, see CON-104 in [Market_Context.md](Market_Context.md).
 - **Evidence:** EV-R-20250502-021-a, EV-R-20251021-031-a, EV-R-20250307-011-a, EV-R-20250917-038-a, EV-R-20240926-007-a, EV-R-20250501-053-a, EV-R-20250107-041-a
 - **Counterexamples / exceptions:** on VSAT, CRML and BITF a strong daily short bias led him to chase at the open, away from the level; he called these mistakes (EV-R-20251016-020-a; KR-0629 in [Risk_Management.md](Risk_Management.md)).
-- **Support timing:** contemporaneous 3, retrospective 4; posted during the session 0 · **Period:** 2024-09-25 to 2025-10-20
+- **Support timing:** decision-time accounts 3, after the fact 4, posted live 0, on 7 dates · **Period:** 2024-09-25 to 2025-10-20
 
 ### KR-0308 · When price does not do what the plan expects, the plan yields, and sometimes flips
 - **Statement:** The strongest override in the training material is price at the level failing to do what the setup predicts, read together with the tape.
@@ -205,7 +205,7 @@ Conventions:
 - **Counterexamples / exceptions:**
   - SFIX: the tape agreed with his short and the trade still failed (EV-R-20240926-007-a).
   - KSS: the big-volume breakdown bar pointed the wrong way (EV-R-20241127-022-a).
-- **Support timing:** contemporaneous 6, retrospective 3; posted during the session 0 · **Period:** 2024-11-26 to 2025-04-30
+- **Support timing:** decision-time accounts 6, after the fact 3, posted live 0, on 4 dates · **Period:** 2024-11-26 to 2025-04-30
 
 ### KR-0309 · Tape can deceive, so it confirms rather than carries a trade
 - **Statement:** Oliver documents two ways the tape misleads:
@@ -213,12 +213,12 @@ Conventions:
   - **A genuine read can still fail:** SFIX 2.45 (KR-0307).
 
   Together with KR-0300, this explains why tape works as confirmation and size inside a chart setup, not as a stand-alone reason. That link is inference.
-- **Type:** disqualifier (of tape-only entries)
+- **Type:** caution (that it rules out tape-only entries is researcher inference)
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — two dates (2024-09-25 and 2025-01-13); originals R-20250114-007/008/013/014 and R-20240926-007/008 opened.
 - **Applies when:** Level 2 reading in thin or manipulated names; **Does not apply / limits:** no rule for recognising fake quotes is given beyond naming the venue (ACB).
 - **Evidence:** EV-R-20250114-003-a, EV-R-20250114-007-a, EV-R-20250114-008-a, EV-R-20250114-013-a, EV-R-20240926-007-a
 - **Counterexamples / exceptions:** none found (searched "fake", "假", "ACB" and "ecn").
-- **Support timing:** contemporaneous 0, retrospective 5; posted during the session 0 · **Period:** 2024-09-25 to 2025-01-13
+- **Support timing:** decision-time accounts 0, after the fact 5, posted live 0, on 2 dates · **Period:** 2024-09-25 to 2025-01-13
 
 ### KR-0310 · "Hold bid" and "hold ask": lean on the held order with a one-tick stop, or trade its break
 - **Statement:** A "hold bid" or "hold ask" is a price where a large or refreshing order keeps absorbing prints. Oliver trades it two ways.
@@ -240,7 +240,7 @@ Conventions:
 - **Counterexamples / exceptions:**
   - RR 2.78: by the same screenshot he tried many shorts against the held bid and was stopped at 2.80 many times (EV-R-20250117-001-b).
   - NAKA: "好多次個big bid 會drop 一野落0.05" (many times the big bid would drop 0.05 at once; EV-R-20250917-033-a). A held bid can vanish.
-- **Support timing:** contemporaneous 2, retrospective 9; posted during the session 3 · **Period:** 2024-09-13 to 2025-09-26
+- **Support timing:** decision-time accounts 2, after the fact 9, posted live 3, on 8 dates · **Period:** 2024-09-13 to 2025-09-26
 
 ### 2. Entry timing
 
@@ -260,7 +260,7 @@ Conventions:
   - Premarket watchlists and chart preferences: KR-0221 and KR-0222 in [Stock_Selection.md](Stock_Selection.md); the premarket read through the daily: KR-0120 in [Market_Context.md](Market_Context.md).
 - **Evidence:** EV-R-20250106-014-a, EV-R-20241210-005-a, EV-R-20251021-031-a, EV-R-20250928-010-a, EV-R-20250329-006-a, EV-R-20250321-002-a
 - **Counterexamples / exceptions:** none found in the search described.
-- **Support timing:** contemporaneous 3, retrospective 3; posted during the session 0 · **Period:** 2024-12-09 to 2025-10-20
+- **Support timing:** decision-time accounts 3, after the fact 3, posted live 0, on 6 dates · **Period:** 2024-12-09 to 2025-10-20
 
 ### KR-0312 · The open: fresh breaks of premarket levels are taken fast, but only at the level
 - **Statement:** At 09:30 the plan's first trigger is usually a premarket level:
@@ -282,10 +282,10 @@ Conventions:
   - The first-bar condition is a third-party tactic he was studying.
 - **Evidence:** EV-R-20250131-008-a, EV-R-20251005-061-a, EV-R-20250502-021-a, EV-R-20250502-022-a, EV-R-20250912-014-a, EV-R-20251016-008-a, EV-R-20250226-017-a, EV-R-20241210-009-a
 - **Counterexamples / exceptions:** CRML and BITF (2025-10-15). With a daily short bias he chased the low of day at the open and lost 700, "on9 trade" (a daft trade; EV-R-20251016-020-a).
-- **Support timing:** contemporaneous 2, retrospective 6; posted during the session 0 · **Period:** 2024-12-09 to 2025-10-15
+- **Support timing:** decision-time accounts 2, after the fact 6, posted live 0, on 7 dates · **Period:** 2024-12-09 to 2025-10-15
 
 ### KR-0313 · Where the documented entry times fall
-- **Statement:** Of 282 taken trades, 33 have a recorded first-entry time, most read approximately from chart marks. Their distribution:
+- **Statement:** Of 287 taken trades, 33 have a recorded first-entry time, most read approximately from chart marks. Their distribution:
   - 1 at about 09:29;
   - 12 at 09:30-09:39;
   - 7 at 09:40-09:59;
@@ -295,11 +295,11 @@ Conventions:
 
   So 19 of the 33 came in the first 30 minutes and 26 before 10:30. This agrees with his stated session shape (an opening window, then a 10:30 scan; KR-0123 in [Market_Context.md](Market_Context.md)) and with the chart times in the setup entries.
 - **Type:** practice (descriptive count)
-- **Classification:** OBSERVED · **Confidence:** LOW — 33 of 282 is a small, non-random sample. Times are recorded where a chart or a message gives them, which favours charted opening trades.
+- **Classification:** OBSERVED · **Confidence:** LOW — 33 of 287 is a small, non-random sample. Times are recorded where a chart or a message gives them, which favours charted opening trades.
 - **Applies when:** describing when he enters; **Does not apply / limits:** the sample says nothing about which hours work better.
 - **Evidence:** EV-R-20250912-020-a, EV-R-20241227-009-a, EV-R-20250607-009-a, EV-R-20250708-014-a · **Trades:** TRD-20250911-RZLV-01 (09:37), TRD-20241226-KULR-01 (09:43:51), TRD-20250707-WULF-01 (about 09:42), TRD-20250606-RXRX-01 (10:56:04), TRD-20241107-NIO-03 (12:24)
 - **Counterexamples / exceptions:** not applicable.
-- **Support timing:** contemporaneous 3, retrospective 1; posted during the session 0 · **Period:** 2024-12-26 to 2025-09-11
+- **Support timing:** decision-time accounts 3, after the fact 1, posted live 0, on 4 dates · **Period:** 2024-12-26 to 2025-09-11
 
 ### KR-0314 · After 10:30: alerts at levels, range-at-top forms and re-shorts after a flush
 - **Statement:** Later entries come from four sources:
@@ -314,7 +314,7 @@ Conventions:
 - **Applies when:** strong stocks basing at the high, multi-day levels, digested flushes; **Does not apply / limits:** opening setups.
 - **Evidence:** EV-R-20250607-009-a, EV-R-20250507-032-a, EV-R-20250520-016-a, EV-R-20251016-076-a, EV-R-20250714-009-a
 - **Counterexamples / exceptions:** on 2024-10-14 he switched off around 11:00 and missed two easy trades (EV-R-20241015-002-a).
-- **Support timing:** contemporaneous 1, retrospective 4; posted during the session 0 · **Period:** 2025-05-06 to 2025-10-15
+- **Support timing:** decision-time accounts 1, after the fact 4, posted live 0, on 5 dates · **Period:** 2025-05-06 to 2025-10-15
 
 ### KR-0315 · Waiting for the trigger is the default
 - **Statement:** The documented default is to name the trigger in advance and wait for it to print:
@@ -330,12 +330,12 @@ Conventions:
   - the GPUS bottom buys of 2025-10-09, after which he restated Lance's "right side of the V".
 
   How a wait is written down (named trigger plus alert) is KR-0714, and the "too early" cases are KR-0713, both in [No_Trade_Conditions.md](No_Trade_Conditions.md).
-- **Type:** mandatory condition (default)
+- **Type:** practice (strong default, with the anticipation exceptions of KR-0316)
 - **Classification:** EXPLICIT · **Confidence:** HIGH — stated on more than six dates from 2024-09-30 to 2025-10-09, including one live answer (AIIO, 10:26 ET). Originals S-20250924-015, R-20241001-014/015, R-20241113-004/005 and R-20250402-026/027 opened.
 - **Applies when:** every setup with a defined trigger; **Does not apply / limits:** the variants in KR-0316.
 - **Evidence:** EV-S-20250924-015-a, EV-R-20250109-014-a, EV-R-20250814-025-a, EV-R-20241119-008-a, EV-R-20241113-012-a, EV-R-20250402-026-a, EV-R-20241001-014-a, EV-R-20251010-025-a
 - **Counterexamples / exceptions:** KR-0316 and CON-141.
-- **Support timing:** contemporaneous 3, retrospective 5; posted during the session 1 · **Period:** 2024-09-30 to 2025-10-09
+- **Support timing:** decision-time accounts 3, after the fact 5, posted live 1, on 8 dates · **Period:** 2024-09-30 to 2025-10-09
 
 ### KR-0316 · Entering before the break: a documented variant with recognisable conditions
 - **Statement:** Oliver sometimes enters before the trigger prints. Every documented case has at least one of four conditions:
@@ -357,7 +357,7 @@ Conventions:
   - PONY's 15.00 did not break at once ("15.00 meet the seller").
 - **Evidence:** EV-R-20250107-027-a, EV-R-20250528-010-a, EV-R-20250717-031-a, EV-R-20250507-008-a, EV-R-20250507-012-a, EV-R-20241213-013-a, EV-R-20250508-011-a, EV-R-20241226-011-a, EV-R-20251005-063-a
 - **Counterexamples / exceptions:** the losses from entering before the trigger in KR-0315; CON-141.
-- **Support timing:** contemporaneous 2, retrospective 7; posted during the session 0 · **Period:** 2024-12-12 to 2025-09-16
+- **Support timing:** decision-time accounts 2, after the fact 7, posted live 0, on 8 dates · **Period:** 2024-12-12 to 2025-09-16
 
 ### KR-0317 · Speed: the best entry lasts seconds; lateness costs size, and a stretched move costs the trade
 - **Statement:** He describes good entries as brief:
@@ -375,7 +375,7 @@ Conventions:
 - **Applies when:** fast stocks and fresh breaks; **Does not apply / limits:** slow, tight names. RXRX was "又慢 ... 又無spread 又無slippage ... 唔需要快撚到錯過一秒個價就已經走撚錯" (slow ... no spread, no slippage ... you do not need to be so fast that missing one second means the price is gone).
 - **Evidence:** EV-R-20250718-021-a, EV-R-20250718-031-a, EV-R-20241105-006-a, EV-R-20250829-004-a, EV-R-20250917-016-a, EV-R-20250930-016-a
 - **Counterexamples / exceptions:** RXRX (EV-R-20250607-014-a), as above.
-- **Support timing:** contemporaneous 0, retrospective 6; posted during the session 0 · **Period:** 2024-11-04 to 2025-09-29
+- **Support timing:** decision-time accounts 0, after the fact 6, posted live 0, on 5 dates · **Period:** 2024-11-04 to 2025-09-29
 
 ### 3. Entry mechanics
 
@@ -397,8 +397,8 @@ Conventions:
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — prices in his own trade accounts on seven dates; order types on three dates only.
 - **Applies when:** level and tape entries; **Does not apply / limits:** bar-break entries rarely state the fill.
 - **Evidence:** EV-S-20250927-014-a, EV-S-20250924-017-a, EV-S-20250928-005-a, EV-R-20241115-015-a, EV-R-20241213-013-a, EV-R-20251010-057-a, EV-R-20241120-014-a, EV-R-20250321-028-a, EV-R-20241210-013-a
-- **Counterexamples / exceptions:** none found (searched Oliver's messages for "limit order", "market order", "mkt", "hot key", "route", "stop order", "fill" and "execut").
-- **Support timing:** contemporaneous 5, retrospective 4; posted during the session 1 · **Period:** 2024-11-14 to 2025-10-09
+- **Counterexamples / exceptions:** none found (searched Oliver's messages for ‘limit order’, "market order", "mkt", "hot key", "route", "stop order", "fill" and "execut").
+- **Support timing:** decision-time accounts 5, after the fact 4, posted live 1, on 9 dates · **Period:** 2024-11-14 to 2025-10-09
 
 ### KR-0319 · Fills shape the entry: real breaks, short restrictions, slippage and late opens
 - **Statement:** Oliver often reports that the fill, not the read, decided the trade.
@@ -413,7 +413,7 @@ Conventions:
 - **Applies when:** thin, fast, short-restricted or hard-to-borrow names; **Does not apply / limits:** liquid names. In NU he "可以輕鬆出入2萬股" (could easily get in and out of 20k shares) without slippage (EV-R-20241115-031-a).
 - **Evidence:** EV-R-20241114-029-a, EV-R-20250903-009-a, EV-R-20250916-011-a, EV-R-20250212-004-a, EV-R-20241106-016-a, EV-R-20250416-004-a, EV-R-20241210-009-a, EV-R-20250226-017-a
 - **Counterexamples / exceptions:** none found.
-- **Support timing:** contemporaneous 1, retrospective 7; posted during the session 0 · **Period:** 2024-11-05 to 2025-09-15
+- **Support timing:** decision-time accounts 1, after the fact 7, posted live 0, on 8 dates · **Period:** 2024-11-05 to 2025-09-15
 
 ### KR-0320 · The entry is placed where the stop can be closest
 - **Statement:** Among valid entries he picks the one nearest its invalidation:
@@ -428,7 +428,7 @@ Conventions:
 - **Applies when:** choosing among entry points of one setup; **Does not apply / limits:** day-low stops for capitulation and daily setups are wider by design (KR-0609 in [Risk_Management.md](Risk_Management.md)).
 - **Evidence:** EV-R-20241210-032-a, EV-R-20250605-007-a, EV-R-20250917-028-a, EV-R-20250508-024-a, EV-R-20250131-015-a
 - **Counterexamples / exceptions:** none found.
-- **Support timing:** contemporaneous 4, retrospective 1; posted during the session 0 · **Period:** 2024-12-09 to 2025-09-16
+- **Support timing:** decision-time accounts 4, after the fact 1, posted live 0, on 5 dates · **Period:** 2024-12-09 to 2025-09-16
 
 ### KR-0321 · Starter size and adds: the first leg reflects confidence, and adds wait for the next trigger
 - **Statement:** The first entry's size reflects his confidence at that moment, and the add comes on the next trigger.
@@ -443,7 +443,7 @@ Conventions:
 - **Applies when:** setups that offer a second trigger; **Does not apply / limits:** no fixed starter fraction is stated.
 - **Evidence:** EV-R-20251010-040-a, EV-R-20250710-019-a, EV-R-20250710-023-a, EV-R-20250107-041-a, EV-R-20250716-024-a
 - **Counterexamples / exceptions:** full size on the first trigger is also documented: TLRY's first break; ATYR "I long huge size at bottom" (EV-R-20250916-008-a).
-- **Support timing:** contemporaneous 5, retrospective 0; posted during the session 0 · **Period:** 2025-01-06 to 2025-10-09
+- **Support timing:** decision-time accounts 5, after the fact 0, posted live 0, on 4 dates · **Period:** 2025-01-06 to 2025-10-09
 
 ### KR-0322 · Re-entry needs a fresh trigger in the same thesis, not the old price
 - **Statement:** After an exit he re-enters when the setup produces a new trigger in the same direction:
@@ -466,7 +466,7 @@ Conventions:
 - **Applies when:** the thesis is intact and a new level, base or bar break forms; **Does not apply / limits:** a stop-out at the same level with no new structure, or an extended move.
 - **Evidence:** EV-R-20250508-024-a, EV-R-20250522-025-a, EV-R-20250814-034-a, EV-R-20241115-006-a, EV-R-20240925-002-a, EV-R-20241031-007-a, EV-R-20250710-023-a, EV-R-20250708-016-a, EV-R-20251016-076-a, EV-R-20251021-046-a, EV-R-20250516-018-a
 - **Counterexamples / exceptions:** UNCY "may be these two circle point I will consider chase long again given the weak pullback" (EV-R-20250611-012-a), where the "chase" is a fresh trigger after a weak pullback. The repeated ACHR shorts into strength were a mistake (KR-0615).
-- **Support timing:** contemporaneous 7, retrospective 4; posted during the session 0 · **Period:** 2024-09-24 to 2025-10-20
+- **Support timing:** decision-time accounts 7, after the fact 4, posted live 0, on 11 dates · **Period:** 2024-09-24 to 2025-10-20
 
 ### 4. Entry logic by setup family
 
@@ -495,7 +495,7 @@ The table compares the default entry of each family. Each row condenses sections
 - **Applies when:** comparing entries across setups; **Does not apply / limits:** setups combine (for example a daily turn entered through a failed opening drive), so a trade can carry two families' logic.
 - **Evidence:** EV-R-20241114-036-a, EV-R-20250402-018-a, EV-R-20250718-035-a, EV-R-20250122-036-a, EV-S-20250924-015-a, EV-R-20250416-009-a, EV-R-20250117-005-a, EV-R-20241115-017-a, EV-R-20250131-008-a, EV-R-20250607-016-a, EV-R-20240826-007-a, EV-R-20250321-028-a
 - **Counterexamples / exceptions:** within-family variants are listed in the table's last column.
-- **Support timing:** contemporaneous 4, retrospective 8; posted during the session 1 · **Period:** 2024-08-23 to 2025-09-24
+- **Support timing:** decision-time accounts 4, after the fact 8, posted live 1, on 12 dates · **Period:** 2024-08-23 to 2025-09-24
 
 ### 5. From observation to action at entry
 
@@ -518,7 +518,7 @@ The table compares the default entry of each family. Each row condenses sections
 - **Applies when:** planned entries; **Does not apply / limits:** impulsive entries (KR-0300 counterexamples) and pure range scalps skip step 2.
 - **Evidence:** EV-R-20250716-005-a, EV-R-20240922-001-b, EV-R-20250117-005-a, EV-R-20250607-016-a, EV-R-20251021-031-a, EV-S-20250926-009-a, EV-R-20250928-010-a, EV-R-20250218-006-a, EV-R-20250218-012-a, EV-R-20250218-018-a, EV-R-20241213-013-a, EV-R-20241213-026-a
 - **Counterexamples / exceptions:** SMR "沖左入去" (rushed in; EV-R-20250128-012-a).
-- **Support timing:** contemporaneous 5, retrospective 7; posted during the session 1 · **Period:** 2024-09-20 to 2025-10-20
+- **Support timing:** decision-time accounts 5, after the fact 7, posted live 1, on 8 dates · **Period:** 2024-09-20 to 2025-10-20
 
 ### KR-0325 · Stages 6 to 9 of the candidate hierarchy, revised for entries
 - **Statement:** The candidate order (6 setup recognition, 7 confirmation, 8 risk assessment, 9 execution) fits the entry evidence with three changes.
@@ -527,7 +527,7 @@ The table compares the default entry of each family. Each row condenses sections
     - The trigger itself is the act of confirmation and coincides with execution.
     - Post-entry validation belongs to trade management: momentum at once, tape after entry, "this telling you : Hold it" (KR-0613).
   - **(b) Risk assessment is not a later, separate step.** The trigger structure defines the stop (KR-0608). The stop distance decides whether the entry is affordable before the order goes in (KR-0612, KR-0320). Size is set in the same moment from the strength of confirmation (KR-0624). Once the plan is in place, stages 7 to 9 are one decision.
-  - **(c) Waiting is a stage outcome, not a failure.** At stage 6 the documented output is often "named trigger plus alert, then switch stock" (KR-0714).
+  - **(c) Waiting is a stage outcome, not a failure.** At stage 6 the documented output is often ‘named trigger plus alert, then switch stock’ (KR-0714).
 
   Proposed order for the entry part:
   1. 6, plan and level (if-then, alert);
@@ -541,7 +541,7 @@ The table compares the default entry of each family. Each row condenses sections
 - **Applies when:** building the Decision_Hierarchy (task P5-DH); **Does not apply / limits:** stages 1-5 and 10-12 are outside this document.
 - **Evidence:** EV-R-20250718-035-a, EV-R-20250607-020-a, EV-R-20250605-007-a, EV-R-20250131-015-a, EV-S-20251014-013-a, EV-R-20250402-024-a, EV-R-20250312-002-a, EV-R-20251016-008-a
 - **Counterexamples / exceptions:** the anticipation variants (KR-0316), where execution comes before the trigger prints.
-- **Support timing:** contemporaneous 4, retrospective 4; posted during the session 0 · **Period:** 2025-01-30 to 2025-10-15
+- **Support timing:** decision-time accounts 4, after the fact 4, posted live 0, on 8 dates · **Period:** 2025-01-30 to 2025-10-15
 
 ## Contradictions
 
@@ -554,8 +554,8 @@ The table compares the default entry of each family. Each row condenses sections
   - After a capitulation the turn bar exists, so the bar break can stand in.
   - For breakdowns the level is the trigger and tape sets size.
 
-  No statement draws this line.
-- **Status:** EXPLAINED (setup difference; LOW confidence in the explanation).
+  Oliver supplies part of the basis: the bar entry is for those who do not read tape, and it comes later, when the bottom is probably already in or very near (EV-R-20251030-005-a). The full three-way split is researcher inference.
+- **Status:** EXPLAINED (skill level and setup difference; LOW confidence in the full split).
 
 ### CON-141 · Wait for the break versus enter before it
 - **Position A:** wait for the trigger (KR-0315): "after the breakout"; "don't fucking stupid buying every turn"; the front-side losses of 2024-09-30. EV-S-20250924-015-a, EV-R-20250402-026-a, EV-R-20241001-014-a
@@ -586,7 +586,7 @@ The table compares the default entry of each family. Each row condenses sections
 3. **Recognising a held order.** The only stated cue is "10 times vol than average" (KR-0310). The video on "hold bid, refresh ecn, hunt order" he proposed on 2024-12-14 is not in the archive. See `08_Intermediate/Synthesis/P5-ENTRY/escalations.md` (ESC-DB-S-02-01).
 4. **Telling the final x2 volume bar from an earlier one** (CON-203) and **when anticipation is acceptable** (CON-141): no rule is stated.
 5. **The 1- or 2-minute trigger bar** (CON-142): the reason for the choice is not stated.
-6. **Entry times are thin.** Only 33 of 282 taken trades have a recorded time, so performance by time of day cannot be assessed (KR-0313).
+6. **Entry times are thin.** Only 33 of 287 taken trades have a recorded time, so performance by time of day cannot be assessed (KR-0313).
 7. **Tape confirmation before premarket-range breakdowns.** The student question of 2025-01-05 (EV-S-20250105-020-a) has no answer in the archive. ESC-TB-S-2025-01-a-03 remains UNRESOLVED (another tape question deferred to a monthly review that does not appear).
 8. **No starter fraction is stated** (KR-0321). Size at entry depends on grade, confirmation and recent results, and the rules for these are in [Risk_Management.md](Risk_Management.md).
 9. **Selection bias.** The cases that illustrate early entries, re-entries and overrides come from reviews he chose to write. The archive records few failed versions of the same tactics.

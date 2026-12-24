@@ -41,7 +41,7 @@ Only labels that state the short side ("bouncy ball short", "bouncy ball breakdo
 ## 2. Alternative terminology
 
 - "bouncy ball breakdown short" (HE), "Bouncy ball at day low, breakdown short" (TIGR), "lower high bouncy ball" (NVDA), "bouncy ball breakdown" (JOBY answer; Lance's practice; deck entry "PHUN Bouncy ball Breakdown"). [EXPLICIT · HIGH] EV-R-20240925-006-a, EV-R-20241015-007-a, EV-R-20250128-020-a, EV-S-20251001-006-a, EV-R-20250111-007-a, EV-S-20241214-002-f
-- "bouncy ball low" as one of the supports a downtrend breaks ("can be day low, pre market low, bouncy ball low, 總之down trend breakdown support" — "in short, a downtrend breaking support"). [EXPLICIT · HIGH] EV-R-20241003-004-a
+- "bouncy ball low" as one of the supports a downtrend breaks ("can be day low, pre market low, bouncy ball low, 總之down trend breakdown support" — ‘in short, a downtrend breaking support’). [EXPLICIT · HIGH] EV-R-20241003-004-a
 - Bare "bouncy ball" on clearly short trades: ASTS, IONQ, NIO, SMR, LUMN, UPS, ZETA, OPEN 2025-07-21 (parent). [EXPLICIT · HIGH] EV-R-20240906-002-a, EV-R-20241024-010-a, EV-R-20241022-005-a, EV-R-20250722-023-a
 
 ## 3. Underlying trading thesis
@@ -50,7 +50,7 @@ As in the parent entry, plus:
 
 - It is a downtrend continuation: daily capitulation plan 2 is "lower high, lower low, then breakdown any support short (can be day low, pre market low, bouncy ball low ...)". [EXPLICIT · HIGH] EV-R-20241003-004-a
 - The absence of any real bounce is itself the signal: HIMS 2025-06-23, "after news, big drop without any meaningful bounce ... consider the over extended big drop and still no meaningful bounce, no rejection ... bouncy ball just at open ... how can you ask for more?". [EXPLICIT · MEDIUM] EV-R-20250624-013-a, EV-R-20250624-015-a, EV-R-20250624-016-a
-- A level that cannot hold is not rejected: "沒有排斥, 即係不保" ("no rejection, so it will not hold", BURU daily). [EXPLICIT · MEDIUM] EV-R-20251022-026-a
+- A level that cannot hold is not rejected: "沒有排斥, 即係不保" (‘no rejection, so it will not hold’, BURU daily). [EXPLICIT · MEDIUM] EV-R-20251022-026-a
 
 ## 4. Suitable market environment
 
@@ -61,7 +61,7 @@ As in the parent entry (section 4). Short-specific points:
 
 ## 5. Stock selection requirements
 
-- Only two contexts qualify: "如果唔係gap down, 或daily over extended up trend, 我唔會去搵bouncy ball breakdown ... study more daily chart" ("if it is not a gap down or a daily over-extended uptrend, I won't look for a bouncy ball breakdown"). Stated once, after the close on 2025-09-30, as a correction to a student. Earlier examples fit it where the context is documented: gap downs (TIGR 2024-10-14, NU and OKLO 2024-11-15, ABR, IOVA, NFE, HIMS after news) and daily over-extension (CRCL, ELBM). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20241015-007-a, EV-R-20241116-009-a, EV-R-20250222-009-a, EV-R-20250909-009-a, EV-R-20250703-003-a
+- Only two contexts qualify: "如果唔係gap down, 或daily over extended up trend, 我唔會去搵bouncy ball breakdown ... study more daily chart" (‘if it is not a gap down or a daily over-extended uptrend, I won't look for a bouncy ball breakdown’). Stated once, after the close on 2025-09-30, as a correction to a student. Earlier examples fit it where the context is documented: gap downs (TIGR 2024-10-14, NU and OKLO 2024-11-15, ABR, IOVA, NFE, HIMS after news) and daily over-extension (CRCL, ELBM). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20241015-007-a, EV-R-20241116-009-a, EV-R-20250222-009-a, EV-R-20250909-009-a, EV-R-20250703-003-a
 - A gap down is necessary, not sufficient (CON-229). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250312-010-a
 - Scanner list A of his Trade Ideas layout ("Bouncy Ball", down at least 8% from the prior close) fits this side (parent section 5); that the list serves the short form is my inference. [INFERRED · LOW] EV-S-20241231-001-d
 - The short must be available: TIGR (broker would not allow it), CRCL (Schwab would not), YYAI (unsure), ALTS (SSR, no fills). [EXPLICIT · MEDIUM] EV-R-20241015-004-a, EV-R-20250703-008-a, EV-R-20251010-054-a, EV-R-20250903-009-a
@@ -69,7 +69,7 @@ As in the parent entry (section 4). Short-specific points:
 ## 6. Higher-timeframe context
 
 - Daily over-extended runner on its first red day plus an intraday bouncy ball, tape and volume: "All give you A+" (CRCL, "perfect example of my class how to trade Daily over extended turn"). [EXPLICIT · MEDIUM] EV-R-20250703-002-a, EV-R-20250703-007-a, EV-R-20250703-008-a
-- Weak daily with no support below: NFE, "Weak daily, down trend, gap down below daily support, now no any support in the daily". [EXPLICIT · MEDIUM] EV-R-20250909-009-a
+- Weak daily with no support below: NFE, ‘Weak daily, down trend, gap down below daily support, now no any support in the daily’. [EXPLICIT · MEDIUM] EV-R-20250909-009-a
 - Room to a daily target: ENVX (8.2-8.5). [EXPLICIT · MEDIUM] EV-R-20241101-005-a
 - Against: a gap into daily support (TDOC, VTRS); a stock already over-extended down that gaps further (March 2025); an intact uptrend that has not broken the prior daily bar low (PONY, "lance define this still not back side"). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250312-012-a, EV-R-20250429-006-a
 - Daily form: BURU sat four days at 0.30 with no bounce; the last bar closes under the line on the chart. [EXPLICIT · MEDIUM] EV-R-20251022-026-a · Charts: IMG-c37603e56c98
@@ -91,7 +91,7 @@ As in the parent entry (section 8). On the short charts I viewed (TIGR IMG-02e91
 
 As in the parent entry (section 9), stated for the short side:
 
-- Gap down or daily over-extended uptrend. [EXPLICIT · MEDIUM] EV-S-20251001-006-a
+- Gap down or daily over-extended uptrend. Stated once (2025-09-30); HE 2024-09-24 was taken from an intraday run-up rather than a gap down (section 24). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20240925-006-a
 - Intraday weakness or downtrend before the base. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a
 - A weak bounce or base that "can't bounce" at a support level. [EXPLICIT · HIGH] EV-S-20241226-003-a, EV-R-20250722-025-a, EV-R-20241015-007-a
 - The stock is in play and can be shorted. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20250429-018-a, EV-R-20250903-009-a
@@ -104,7 +104,7 @@ As in the parent entry (section 9), stated for the short side:
 
 ## 11. Entry triggers
 
-- The break of the support under the base: "breakdown short", "I short the breakdown with size", "until it bouncy ball 4.25 breakdown", "wait nvda bouncy ball break day low". [EXPLICIT · HIGH] EV-R-20241015-007-a, EV-R-20241022-008-a, EV-R-20250416-009-a, EV-R-20250128-016-a
+- The break of the support under the base: "breakdown short", "I short the breakdown with size", "until it bouncy ball 4.25 breakdown", ‘wait nvda bouncy ball break day low’. [EXPLICIT · HIGH] EV-R-20241015-007-a, EV-R-20241022-008-a, EV-R-20250416-009-a, EV-R-20250128-016-a
 - At the lower high inside the base, before the break (SES 2.34 under the 2.35 bar highs); adding before the break (QBTS 7.4). See CON-231. [EXPLICIT · MEDIUM] EV-R-20250107-027-a, EV-S-20241226-003-a
 - As an add after an earlier breakdown entry (NFE "opening range breakdown 1.68, and 1.60 bouncy ball add"). [EXPLICIT · MEDIUM] EV-R-20250909-003-a
 
@@ -161,14 +161,14 @@ The documented short wins are all in the [parent table](SET-BOUNCY-BALL.md#20-su
 | 2024-10-23 | SMR | TRD-20241023-SMR-01; EV-R-20241024-030-a | IMG-688bd24f7f0f | Base above 17.39 under VWAP | Break; only profit of the day | "classic easy stupid money" |
 | 2024-10-31 | ENVX | TRD-20241031-ENVX-01; EV-R-20241101-005-a | IMG-4ddeba1fc785 | Daily room to 8.2-8.5 | Shorted every bouncy ball; profitable | "luckily it very weak and work" |
 | 2025-07-21 | OPEN | TRD-20250721-OPEN-01; EV-R-20250722-025-a | IMG-fbb509d4c591 | Drift into a 120k bid at 3.90 | Could not bounce; 2k | "this is gift" |
-| 2025-10-09 | GPUS | TRD-20251009-GPUS-01; EV-R-20251010-012-a | IMG-d403378c0fef | Planned bouncy ball near 0.55 | Chased the break at 0.56; 1.7k | executed as a chase |
+| 2025-10-09 | GPUS | TRD-20251009-GPUS-01; EV-R-20251010-012-a, EV-R-20251010-057-a | IMG-d403378c0fef | Planned bouncy ball near 0.55 | Chased the break at 0.56; 1.7k | no base formed, so not a valid example of this setup; executed as a chase at a planned level (CON-230) |
 
 ## 21. Failed historical examples
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
 | 2024-09-25 | SFIX | TRD-20240925-SFIX-01; EV-R-20240926-007-a | IMG-f03e4da6a714 | Weak tape, strong sellers at 2.45 | The bouncy ball failed (fill table suggests a small loss, INFERRED) | Give up the stock or size down |
-| 2024-10-08 to 2024-10-09 | Chinese names | EV-R-20241010-001-d | — | No intraday weakness or downtrend | "many loss" | Outside the playbook; overtrading |
+| 2024-10-08 to 2024-10-09 | Chinese names | EV-R-20241010-001-d | — | UNKNOWN beforehand; his diagnosis afterwards was no intraday weakness or downtrend | "many loss" | Outside the playbook; overtrading |
 
 ## 22. Similar-looking counterexamples
 
@@ -229,7 +229,7 @@ As in the parent entry (section 24) for the daily, premarket, day-2, index and r
 
 | Area | Confidence | Reason |
 |---|---|---|
-| Definition | HIGH | Named with direction on many dates; contemporaneous trades (ASTS, MNSO, HE, LUMN, NVDA) |
+| Definition | HIGH | Named with direction on many dates; trades described from decision time (ASTS, MNSO, HE, LUMN, NVDA) |
 | Selection conditions | MEDIUM | Each condition rests on one dated statement; earlier examples fit where context is documented |
 | Entries | MEDIUM | Break entry stated often; anticipation entries on two dates |
 | Stops and exits | LOW | Only the 2-minute bar trail; no initial stop prices |
@@ -241,7 +241,7 @@ As in the parent entry (section 24) for the daily, premarket, day-2, index and r
 
 ## Contradictions
 
-### CON-229 · A gap down qualifies the short versus "can't blindly short gap down bouncy ball stock"
+### CON-229 · A gap down qualifies the short versus ‘can't blindly short gap down bouncy ball stock’
 
 - **Position A (2025-09-30):** a gap down is one of the two contexts in which he looks for a bouncy-ball breakdown. EV-S-20251001-006-a
 - **Position B (2025-02-27 and 2025-03-11):** TDOC and VTRS gapped into daily support and bounced, "can't blindly think short gap down bouncy ball stock"; names already over-extended down that gap further "can't go lower with bouncy ball breakdown", so he treats them as the daily over-extended setup "unless, they form really really bouncy ball at low". EV-R-20250228-002-a, EV-R-20250312-010-a, EV-R-20250312-012-a
@@ -252,12 +252,12 @@ As in the parent entry (section 24) for the daily, premarket, day-2, index and r
 
 - **Position A:** over-extended drops need the base first: SERV (missed rather than chase: "i don't mind if i wont chase and the stock keep going"), APLD ("don't do stupid thing"), ELBM ("let them just bounce first"; "Don't be short bias and chase short side"). EV-R-20250218-006-a, EV-R-20250218-012-a, EV-R-20250416-009-a, EV-R-20251016-072-a, EV-R-20251016-076-a
 - **Position B (2025-10-09):** GPUS was planned as a bouncy ball near 0.55, but when it broke without a base he wrote "0.55 chase short" (filled 0.56), took profit at 0.51 and made 1.7k. His UPS plan of 2025-01-30 also lists "opening drive breakdown pre market low chase short fast" among his high-EV plays. EV-R-20251010-002-a, EV-R-20251010-012-a, EV-R-20251010-057-a, EV-R-20250131-008-a
-- **Possible explanation:** the base rule applies when the move into the level is already stretched (SERV fell from 15.50 to 14 in minutes; APLD from 4.90 to 4.25). GPUS came into a two-day level marked in advance with an alert, and a chase at a planned level is a separate tactic (opening-drive or breakdown short) rather than a bouncy ball. One case each way on the chase side, so the explanation is tentative. The same question is logged from the breakdown side as CON-236 in [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md), which reaches the same reading (a plain break is accepted when the level gives way fresh and with momentum).
+- **Possible explanation:** the base rule applies when the move into the level is already stretched (SERV fell from 15.50 to 14 in minutes; APLD from 4.90 to 4.25). GPUS came into a two-day level marked in advance with an alert, and a chase at a planned level is a separate tactic (opening-drive or breakdown short) rather than a bouncy ball. His UPS plan supports this directly: it lists the bouncy-ball break (EV-R-20250131-007-a) and the "chase short fast" (EV-R-20250131-008-a) as separate plays. Only GPUS shows a taken chase, so the explanation stays tentative. The same question is logged from the breakdown side as CON-236 in [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md), which reaches the same reading (a plain break is accepted when the level gives way fresh and with momentum).
 - **Status:** EXPLAINED (LOW confidence in the explanation).
 
 ### CON-231 · Entry on the break versus inside the base
 
-- **Position A:** short the break ("breakdown short"; "I short the breakdown with size"; "until it bouncy ball 4.25 breakdown"; NVDA "break day low, then short every thing i can"). EV-R-20241015-007-a, EV-R-20241022-008-a, EV-R-20250416-009-a, EV-R-20250128-016-a
+- **Position A:** short the break ("breakdown short"; "I short the breakdown with size"; "until it bouncy ball 4.25 breakdown"; NVDA ‘break day low, then short every thing i can’). EV-R-20241015-007-a, EV-R-20241022-008-a, EV-R-20250416-009-a, EV-R-20250128-016-a
 - **Position B:** build the short inside the base at the lower high before the break (SES 2025-01-03, "i build position 2.34 expecting to break down 2.30 since it already bouncy and lower high"); add before the break ("my case is to add expect to breakdown"); CPRI shorts into small bounces at the falling EMA10 (chart record). EV-R-20250107-027-a, EV-S-20241226-003-a, EV-R-20241026-002-a · Charts: IMG-ae683590c6bb, IMG-f645d7110fdd
 - **Possible explanation:** both are his practice; anticipation uses the base's high (many bars with the same high) as the risk point and is taken when the base is already clear. Discretionary execution variants of one setup.
 - **Status:** EXPLAINED.

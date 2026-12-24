@@ -6,6 +6,8 @@ Outputs (all deterministic):
   01_Data/Authors.json     pseudonym table summary (no raw student handles)
 
 Timestamps in the export are DD/MM/YYYY HH:MM in Hong Kong time (DECISIONS.md D-003).
+Student handles become STU-### pseudonyms, also where a message @mentions another member (the text is
+otherwise unchanged and content_sha1 hashes the original text).
 Usage: python parse_messages.py
 """
 from __future__ import annotations
@@ -151,6 +153,20 @@ def main() -> None:
         msgs, atts = parse_channel(code, CHANNELS[code], by_path, pseudonyms, first_seen)
         all_msgs += msgs
         all_atts += atts
+
+    # @mentions of room members inside message text: replace the handle with the pseudonym.
+    # content_sha1 stays the hash of the original text; mentions_masked marks the changed messages.
+    masks = [(re.compile(rf"@{re.escape(h)}(?![A-Za-z0-9_])", re.I), f"@{p}")
+             for h, p in sorted(pseudonyms.items(), key=lambda kv: -len(kv[0]))]
+    for r in all_msgs:
+        if "@" not in r["text"]:
+            continue
+        masked = r["text"]
+        for rx, rep in masks:
+            masked = rx.sub(rep, masked)
+        if masked != r["text"]:
+            r["text"] = masked
+            r["mentions_masked"] = True
 
     # conversation segmentation: new conversation after a 45-minute gap (per channel)
     for code in ("S", "R"):

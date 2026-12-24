@@ -17,7 +17,7 @@ tags: [oliver-research, setup]
 
 # Multi-day (daily) breakout or breakdown (SET-MULTIDAY-BREAKOUT)
 
-The multi-day breakout is a break through daily resistance or out of a multi-day range. It typically comes after a strong Day 1 on very high volume that closes near the high, followed by a quiet Day 2 (a small-range bar, or a low-volume pullback or range): "day 1 strong, day 2 small range, day 3 breakout". The thesis is that explosive stocks often rest after the first surge and then "再突破再爆" (break out again and explode again). The daily chart supplies the setup and the intraday chart only the entry. Oliver times that entry to the daily break, would "long every possible long", and cuts at once if momentum is missing. A daily breakdown is the mirror case: Day 1 closes near the low, Day 2 stays near it, and Day 3 breaks down. He named it his "new playbook area" in May 2025 after repeatedly missing these moves; most of the evidence is retrospective and dominated by misses.
+The multi-day breakout is a break through daily resistance or out of a multi-day range. It typically comes after a strong Day 1 on very high volume that closes near the high, followed by a quiet Day 2 (a small-range bar, or a low-volume pullback or range): ‘day 1 strong, day 2 small range, day 3 breakout’. The thesis is that explosive stocks often rest after the first surge and then "再突破再爆" (break out again and explode again). The daily chart supplies the setup and the intraday chart only the entry. Oliver times that entry to the daily break, would "long every possible long", and cuts at once if momentum is missing. A daily breakdown is the mirror case: Day 1 closes near the low, Day 2 stays near it, and Day 3 breaks down. He named it his "new playbook area" in May 2025 after repeatedly missing these moves; most of the evidence is retrospective and dominated by misses.
 
 | Field | Value |
 |---|---|
@@ -36,23 +36,23 @@ The multi-day breakout is a break through daily resistance or out of a multi-day
 - Canonical name: multi-day (daily) breakout or breakdown, day-3 play (`SET-MULTIDAY-BREAKOUT`). His own names:
   - "multi day breakout" / "multiday breakout" (PONY, TSLA, RXRX);
   - "Multiday breakout play" (JOBY);
-  - "Multiday Strong Breakout" (2025-09-19);
+  - ‘Multiday Strong Breakout’ (2025-09-19);
   - "Day3 play" / "day 3 play" (CPRI, OKLO).
   - [EXPLICIT · MEDIUM] EV-R-20250507-039-a, EV-R-20250514-003-a, EV-R-20250805-020-a, EV-R-20250920-009-a, EV-R-20241030-003-a, EV-R-20241030-013-a
 
 ## 2. Alternative terminology
-- "daily breakout", "Daily Breakout long", "25 daily break" (Unity watchlist), "daily chart resistance breakout" (SNOW), "daily resistance break" (SERV). [EXPLICIT · MEDIUM] EV-R-20241205-002-a, EV-R-20241205-014-a, EV-R-20240926-011-a, EV-R-20250920-005-a
+- "daily breakout", "Daily Breakout long", "25 daily break" (Unity watchlist), "daily chart resistance breakout" (SNOW), ‘daily resistance break’ (SERV). [EXPLICIT · MEDIUM] EV-R-20241205-002-a, EV-R-20241205-014-a, EV-R-20240926-011-a, EV-R-20250920-005-a
 - "Daily breakout align with intraday" (CAN, CRCL); "breakout recent daily bar high" (IXHL). [EXPLICIT · MEDIUM] EV-R-20250715-002-a, EV-R-20250717-035-a, EV-R-20250724-011-a
 - The day-3 descriptions: "day 1 very high vol and stong move ... day 2 just small range bar ... then day 3 breakout long", and "day 1 strong vol up, then later day pullback, and then breakout again". [EXPLICIT · HIGH] EV-R-20250926-022-a, EV-R-20251003-003-a
 - Short side: "breakdown daily support", "daily breakdown", "daily breakdown with intraday breakdown". [EXPLICIT · MEDIUM] EV-R-20241119-024-a, EV-R-20241119-027-a, EV-R-20250321-010-a
 - "good day 3 example" (RUN; the label is not explained). [EXPLICIT · LOW] EV-R-20241111-003-a
-- "swing momentum breakout", from his own note reposted from another channel. [EXPLICIT · MEDIUM] EV-S-20251006-003-a
+- ‘swing momentum breakout’, from his own note reposted from another channel. [EXPLICIT · MEDIUM] EV-S-20251006-003-a
 
 ## 3. Underlying trading thesis
 - "但有好多既爆升股係day1 升好多, 然後低vol pullback or range ... 之後再突破再爆" (but many explosive stocks rise a lot on Day 1, then pull back or range on low volume, then break out and explode again). He states the same idea on 2025-05-06, 2025-09-25 ("this also happen so many time") and 2025-10-02. [EXPLICIT · HIGH] EV-R-20250507-027-a, EV-R-20250926-022-a, EV-R-20251003-003-a, EV-R-20251003-009-a
 - The pattern "should go right away"; if it does not, there is no reason to stay. [EXPLICIT · MEDIUM] EV-R-20250507-039-a
 - Agreement between the daily and intraday breaks is the high-conviction case. On QBTS: "daily breakdown with intraday breakdown ... all are align ... 9.50 can't miss". See KR-0125 in [Market_Context.md](../Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250321-010-a, EV-R-20250715-002-a
-- Reading another trader's swing trades, he says "Multiday Strong Breakout" and "Daily Capitulation Turn" are "Risk Reward 最大既day trade 入場位, 不過變hold 埋" (the highest risk-reward day-trade entries, just held longer). [EXPLICIT · MEDIUM] EV-R-20250920-009-a
+- Reading another trader's swing trades, he says ‘Multiday Strong Breakout’ and "Daily Capitulation Turn" are "Risk Reward 最大既day trade 入場位, 不過變hold 埋" (the highest risk-reward day-trade entries, just held longer). [EXPLICIT · MEDIUM] EV-R-20250920-009-a
 - The short mirror: "Day 1 close near day low, day 2 just pullback but still near day 1 low, then if day 3 still near day 1 and day 2 low consolidation, we can look for breakdown". He credits his own earlier Patreon post for it. [EXPLICIT · MEDIUM] EV-R-20241030-007-a
 
 ## 4. Suitable market environment
@@ -70,7 +70,7 @@ The multi-day breakout is a break through daily resistance or out of a multi-day
 - Stocks that never reach the watchlist are missed: "呢D 股票通常都唔係我既watchlist 入面, 所以會miss 哂" (these stocks are usually not on my watchlist, so I miss them all). [EXPLICIT · MEDIUM] EV-R-20250507-029-a
 
 ## 6. Higher-timeframe context
-- The daily chart is the setup, and the intraday chart is the entry: "find the setup on the daily chart, enter intraday, and risk the day low". [EXPLICIT · MEDIUM] EV-R-20250920-007-a
+- The daily chart is the setup, and the intraday chart is the entry: ‘find the setup on the daily chart, enter intraday, and risk the day low’. [EXPLICIT · MEDIUM] EV-R-20250920-007-a
 - Day 1 is very high volume and a strong move, "close near the day high". [EXPLICIT · MEDIUM] EV-R-20250926-022-a
 - Day 2 is a small-range bar, or a low-volume pullback or range. [EXPLICIT · HIGH] EV-R-20250926-022-a, EV-R-20250507-027-a
 - The Day-3 trigger can be the prior bar's high instead of the Day-1 high: "and even not break the high of day 1, even breakout prior bar high is ok". [EXPLICIT · MEDIUM] EV-R-20251003-016-a
@@ -111,10 +111,10 @@ The multi-day breakout is a break through daily resistance or out of a multi-day
 ## 9. Mandatory conditions
 - **A defined daily level or multi-day range, named in advance.** Every documented case names one: 25 (Unity), 115 (SNOW), 0.93 and 0.98 (CAN), 214.46 (CRCL), 18.47 (JOBY), 21 (CPRI), $14 (NU), 9.50 (QBTS). [OBSERVED · HIGH] EV-R-20241205-014-a, EV-R-20240926-013-a, EV-R-20250717-005-a, EV-R-20250717-035-a, EV-R-20250805-010-a, EV-R-20241030-003-a, EV-R-20241119-024-a, EV-R-20250321-010-a
 - **For the day-3 form, a strong high-volume Day 1 and a quiet Day 2** (small range, or a low-volume pullback or range) that keeps most of the move. Stated on three dates. [EXPLICIT · HIGH] EV-R-20250507-027-a, EV-R-20250926-022-a, EV-R-20251003-003-a
-- **The intraday break of the same level.** He calls this "align with intraday" and enters only when it happens. [EXPLICIT · MEDIUM] EV-R-20250715-002-a, EV-R-20250717-035-a, EV-R-20241111-025-a
+- **An intraday break that agrees with the daily one.** He calls this "align with intraday". The intraday trigger can be a different nearby level (RXRX 5.10 against a daily line at 5.06). [INFERRED · MEDIUM] EV-R-20250607-010-a, EV-R-20250715-002-a, EV-R-20250717-035-a, EV-R-20241111-025-a
 
 ## 10. Optional confirmation
-- Volume on the break ("1 min bar break, with high vol"). A sustained volume spike is "a very big signal to hold". [EXPLICIT · MEDIUM] EV-R-20250507-043-a, EV-R-20250715-011-a
+- Volume on the break ("1 min bar break, with high vol"). A sustained volume spike is ‘a very big signal to hold’. [EXPLICIT · MEDIUM] EV-R-20250507-043-a, EV-R-20250715-011-a
 - The bid holding above the level at the open (Unity 25). [EXPLICIT · MEDIUM] EV-R-20241205-010-a
 - A strong opening drive after the daily break. [EXPLICIT · MEDIUM] EV-R-20241111-025-a
 - News or a strong sector (Unity's Day-1 good news; SERV's strong sector). [EXPLICIT · MEDIUM] EV-R-20240914-004-a, EV-R-20250920-005-a
@@ -157,14 +157,14 @@ The multi-day breakout is a break through daily resistance or out of a multi-day
 - SNOW: he cut half on the first pullback (115.09) and held half until a 2-minute bar low broke. [EXPLICIT · MEDIUM] EV-R-20240926-014-a
 - RXRX: he sat the trend with the 2-minute bar low and scaled out into the 5.37-5.42 spike (execution table shown). [OBSERVED · HIGH] EV-R-20250607-010-a, EV-R-20250607-012-a
 - CAN Day 3: if it held above 0.93, the target was 0.99, the Day-1 high. [EXPLICIT · MEDIUM] EV-R-20250717-008-a
-- CAN Day 1 (2025-07-14): he exited everything at 0.81 and missed the trend to about 0.99. His lessons were that he "gets entries right but cannot sit", and that he must check volume after buying. [EXPLICIT · MEDIUM] EV-R-20250715-006-a, EV-R-20250715-008-a, EV-R-20250715-012-a
+- CAN Day 1 (2025-07-14): he exited everything at 0.81 and missed the trend to about 0.99. His lessons were that he ‘gets entries right but cannot sit’, and that he must check volume after buying. [EXPLICIT · MEDIUM] EV-R-20250715-006-a, EV-R-20250715-008-a, EV-R-20250715-012-a
 - Keeping part as a swing is discussed but not documented ([CON-263](#con-263--day-trade-exits-versus-holding-the-multi-day-breakout-as-a-swing)).
 
 ## 17. Trade management
-- Add at whole numbers in a strong stock. On PONY Day 2 he bought breaks of 14.40 and 14.80 and added at 14.98-14.99 for 15.00, "because strong stocks normally break whole numbers easily". [EXPLICIT · MEDIUM] EV-R-20250508-011-a
+- Add at whole numbers in a strong stock. On PONY Day 2 he bought breaks of 14.40 and 14.80 and added at 14.98-14.99 for 15.00, ‘because strong stocks normally break whole numbers easily’. [EXPLICIT · MEDIUM] EV-R-20250508-011-a
 - Flip when the break fails against a seller (PONY, from long to short). [EXPLICIT · MEDIUM] EV-R-20250508-020-a
 - Trail with the 2-minute bar low; see KR-0611 in [Risk_Management.md](../Risk_Management.md). [EXPLICIT · HIGH] EV-R-20250607-010-a
-- The swing hold: on Unity 2024-12-04 "he did not hold any of it to turn it into a swing, although the daily chart supported one"; on JOBY he would "consider holding at least 30% ... as a swing". [EXPLICIT · MEDIUM] EV-R-20241205-011-a, EV-R-20250805-011-a
+- The swing hold: on Unity 2024-12-04 he kept nothing for a swing, although he says the daily chart could have made one (paraphrase); on JOBY "may be can think hold at least 30% for the swing". [EXPLICIT · MEDIUM] EV-R-20241205-011-a, EV-R-20250805-011-a
 
 ## 18. Disqualifying conditions
 - A stock that is not in play makes the daily break "nothing special". This lowers the grade; it is not a strict ban. [EXPLICIT · MEDIUM] EV-R-20240926-011-a
@@ -185,7 +185,7 @@ Results are documented for 5 of 24 trades. Listed here are Oliver's own trades w
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2024-09-25 | SNOW | TRD-20240925-SNOW-01; EV-R-20240926-009-a, EV-R-20240926-011-a, EV-R-20240926-013-a, EV-R-20240926-014-a | none linked | Daily resistance near 115 after a multi-week base; no in-play names that day | Long 800 on the 115 break; cut 400 at 115.09 on the pullback; held 400 to a 2-minute bar-low break | "琴日唯一一下賺既" (yesterday's only winner); "nothing special, not especially good" |
+| 2024-09-25 | SNOW | TRD-20240925-SNOW-01; EV-R-20240926-009-a, EV-R-20240926-011-a, EV-R-20240926-013-a, EV-R-20240926-014-a | none linked | Daily resistance near 115 after a multi-week base; no in-play names that day | Long 800 on the 115 break; cut 400 at 115.09 on the pullback; held 400 to a 2-minute bar-low break | "琴日唯一一下賺既" (yesterday's only winner); ‘nothing special, not especially good’ |
 | 2024-11-18 | IONQ (short) | TRD-20241118-IONQ-01; EV-R-20241119-027-a, EV-R-20241119-030-a, EV-R-20241119-033-a | IMG-4e78ef1210d4, IMG-5be0f1e23660 | Daily breakdown in an already over-extended stock (status recorded as unclear) | Worked | "Tough money"; "B- trade but result randomly good"; luck |
 | 2025-06-06 | RXRX | TRD-20250606-RXRX-01; EV-R-20250607-002-a, EV-R-20250607-007-a, EV-R-20250607-008-a, EV-R-20250607-010-a, EV-R-20250607-012-a | IMG-104c47f649b1, IMG-5b8c6896ea74 | A top at 5.10 in the early move; a pullback; an alert at 5.09; he treated Wednesday as "multiday breakout day 1 high" | Bought 5.109 and 5.105 at 10:56; sold into 5.37-5.42 a few minutes later | "Easiest one" of the day |
 
@@ -266,7 +266,7 @@ Results are documented for 5 of 24 trades. Listed here are Oliver's own trades w
 
 ### CON-263 · Day-trade exits versus holding the multi-day breakout as a swing
 - **Position A: cut fast and trail tightly** (2024-09-25, 2025-05-06, 2025-06-06). "if no momentum, then cut it ... normally this pattern should go right away"; "if no vol and drop below 1min bar, then cut it"; SNOW half out on the first pullback and half on a 2-minute bar low; RXRX trailed on the 2-minute bar low. EV-R-20250507-039-a, EV-R-20250507-043-a, EV-R-20240926-014-a, EV-R-20250607-010-a.
-- **Position B: these are the entries to hold longer** (2024-12-04, 2025-08-04, 2025-09-19, 2025-10-06). Unity 2024-12-04: he regretted not holding any of it as a swing although the daily supported one, since "a day-trade stop meant it could not become a swing". On JOBY he would consider holding at least 30% as a swing and wondered "when he can really apply" daily setups to swing trading. He reads another trader's best swing entries as multi-day strong breakouts "不過變hold 埋" (just held longer), and he calls swing momentum breakout "a new playbook". EV-R-20241205-011-a, EV-R-20250805-008-a, EV-R-20250805-011-a, EV-R-20250920-009-a, EV-S-20251006-003-a.
+- **Position B: these are the entries to hold longer** (2024-12-04, 2025-08-04, 2025-09-19, 2025-10-06). Unity 2024-12-04: he regretted not holding any of it as a swing although the daily supported one, since ‘a day-trade stop meant it could not become a swing’. On JOBY he would consider holding at least 30% as a swing and wondered ‘when he can really apply’ daily setups to swing trading. He reads another trader's best swing entries as multi-day strong breakouts "不過變hold 埋" (just held longer), and he calls swing momentum breakout ‘a new playbook’. EV-R-20241205-011-a, EV-R-20250805-008-a, EV-R-20250805-011-a, EV-R-20250920-009-a, EV-S-20251006-003-a.
 - **Possible explanation.** Position A governs the entry and the first risk (a day trade); Position B concerns what to do with a working position. He states the wish repeatedly but no swing hold is documented in the training material. This looks like an evolving intention (August-October 2025) under a bull-market regime, not a settled rule.
 - **Status: OPEN.** [EXPLICIT · MEDIUM]
 

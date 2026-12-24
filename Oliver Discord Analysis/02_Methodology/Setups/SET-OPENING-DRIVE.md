@@ -118,7 +118,7 @@ Viewed for this entry: APLS (IMG-a987131049d2), BMEA (IMG-b921fd8b064a), OGN (IM
 
 ## 9. Mandatory conditions
 
-- A gap, and agreement between the daily and the premarket. For his opening-drive plays, a gap through a daily level in the daily trend's direction plus a premarket pointing the same way; KR-0120 rates this a mandatory condition. He wrote "Normally", so it is his usual pattern, not an exhaustive rule. [EXPLICIT · HIGH] EV-R-20240922-001-b, EV-R-20250124-014-a, EV-R-20250905-005-a, EV-R-20251101-019-a
+- A gap, and agreement between the daily and the premarket. For his opening-drive plays, a gap through a daily level in the daily trend's direction plus a premarket pointing the same way; KR-0120 rates this a mandatory condition. He wrote "Normally", so it is his usual pattern, not an exhaustive rule. Exception taken and won: EA 2025-01-23, long against a weak premarket and a daily breakdown gap (section 24). [EXPLICIT · MEDIUM] EV-R-20240922-001-b, EV-R-20250124-014-a, EV-R-20250905-005-a, EV-R-20251101-019-a, EV-R-20250124-021-a
 - A premarket level for the break to act on: premarket support or low, a premarket higher low, a premarket high or flat top. ARVN shows the condition is binding: "for oepning drive breakdown pre market support / ARVN if breakdown 6, then is ok". [EXPLICIT · HIGH] EV-R-20250502-017-a, EV-R-20250530-002-a, EV-R-20241116-016-a, EV-R-20251005-043-a, EV-R-20250528-001-a
 - No other mandatory condition is documented. Volume, float, price and time limits are not stated for this setup (searched OD digest and open-related evidence).
 
@@ -152,7 +152,7 @@ Viewed for this entry: APLS (IMG-a987131049d2), BMEA (IMG-b921fd8b064a), OGN (IM
 - A premarket that keeps holding its 2-minute bar lows and bouncing into the open is not the weakness the short needs (ARVN against OGN). [EXPLICIT · MEDIUM] EV-R-20250502-016-a
 - No follow-through straight away: "if something slow and didn't go right away in you favour , then need to consider cuting size !" (the IBRX lesson). See KR-0613 in [Risk_Management.md](../Risk_Management.md). [EXPLICIT · HIGH] EV-R-20241212-032-a, EV-R-20241212-034-a
 - A fast bounce against a short is a reason to take profit (SES). [EXPLICIT · MEDIUM] EV-R-20250107-019-a
-- UNKNOWN: no general reclaim rule (e.g., "out if it trades back above the broken premarket level") is stated for this setup (searched OD digest, stop column of its 42 trades).
+- UNKNOWN: no general reclaim rule (e.g., ‘out if it trades back above the broken premarket level’) is stated for this setup (searched OD digest, stop column of its 42 trades).
 
 ## 14. Stop placement
 
@@ -228,8 +228,8 @@ Viewed for this entry: APLS (IMG-a987131049d2), BMEA (IMG-b921fd8b064a), OGN (IM
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2024-12-11 | IBRX | TRD-20241211-IBRX-01; EV-R-20241212-024-a, EV-R-20241212-032-a | — | Opening-drive short at 3.20 with 10k shares | Spiked to 3.29 in one second; "1 sec lost 800 usd" | "this is so stupid that open lost so much"; lesson on cutting size when a big position stalls |
-| 2025-04-15 | APLD | TRD-20250415-APLD-01; EV-R-20250416-004-a | IMG-f8f026c5ce84 | Opening-drive breakdown at 4.54 | Could not fill well, hit at the lowest bid, stopped out | "(but this one i lost)" |
+| 2024-12-11 | IBRX | TRD-20241211-IBRX-01; EV-R-20241212-024-a, EV-R-20241212-032-a | — | Not stated beyond the opening drive | Short at 3.20 with 10k shares; spiked to 3.29 in one second; "1 sec lost 800 usd" | "this is so stupid that open lost so much"; lesson on cutting size when a big position stalls |
+| 2025-04-15 | APLD | TRD-20250415-APLD-01; EV-R-20250416-004-a | IMG-f8f026c5ce84 | Opening-drive breakdown at 4.54, an after-hours low tested twice (chart) | Could not fill well, hit at the lowest bid, stopped out | "(but this one i lost)" |
 | 2025-05-01 | ARVN | TRD-20250501-ARVN-01; EV-R-20250502-016-a, EV-R-20250502-021-a, EV-R-20250502-022-a | IMG-e434dc0b40ea | Premarket held its 2-minute bar lows and kept bouncing; valid only below 6 | Shorted the first selling at 6.2x-6.3x | "this is my false to short there / that why i lose big" |
 | 2025-10-15 | CRML | TRD-20251015-CRML-01; EV-R-20251016-003-a, EV-R-20251016-008-a, EV-R-20251016-014-a | IMG-7d6daca91cbc, IMG-103d3ed1f69e | "Very Strong bias short ... first day turn"; ready to short the drive | Opened up to 28 against the bias; alert at 26.5; chased the short near 26 | Called it his worst trade; "做左個好差既fomo" (did a very bad FOMO) |
 | 2025-11-10 | ZONE | TRD-20251110-ZONE-01; EV-R-20251111-003-a, EV-R-20251111-011-a | IMG-db5c78ba0dec | Drive from 0.45 into the 0.50 premarket resistance; daily gap of -50%; news not checked | Short about 0.50, covered at 0.5150-0.52 | "技術上intraday 咁short 無乜問題" (technically the intraday short was fine), "but with the news, i think not good". A fade into resistance (CON-274 in [SET-OPENING-DRIVE-FAILED](SET-OPENING-DRIVE-FAILED.md)) |
@@ -327,7 +327,7 @@ Viewed for this entry: APLS (IMG-a987131049d2), BMEA (IMG-b921fd8b064a), OGN (IM
 
 ## Contradictions
 
-### CON-272 · Opening-drive leg: a taught classic vs "normally I will miss this opening drive leg"
+### CON-272 · Opening-drive leg: a taught classic vs ‘normally I will miss this opening drive leg’
 
 - **Position A:** the opening drive is his taught classic and a high-EV plan:
   - "this is the classic i like pre market i teach in my class" (SES, reviewed 2025-01-06);
@@ -340,7 +340,7 @@ Viewed for this entry: APLS (IMG-a987131049d2), BMEA (IMG-b921fd8b064a), OGN (IM
 - **Possible explanation:** a setup and stock-type difference. The taught classic is the gap name with a prepared premarket level, mostly short. Position B concerns long momentum runners already moving, where he prefers to wait for the range at the top. He still names long opening drives as A+ (CAPR) and trades them (RCKT, AIIO).
 - **Status:** EXPLAINED.
 
-### CON-273 · Crash gap-downs: the drive is "hard to guess" vs the Tier 1 gap makes it "more likely"
+### CON-273 · Crash gap-downs: the drive is ‘hard to guess’ vs the Tier 1 gap makes it "more likely"
 
 - **Position A:** "通常呢D 暴跌Gap down 既opening drive 都好難估, 到底升跌跌" (the opening drive of these crash gap-downs is usually hard to guess, up or down), for gaps of 30-80% (2025-09-29). EV-R-20250930-003-a
 - **Position B:** the BMEA "Tier 1 gap" (a fall of about 30% by the open bar's low) "make the opening drive momentum more likely to happen", and its drive down was "classic ... just easy money" (2025-10-07). EV-R-20251008-003-a, EV-R-20251008-015-a · Charts: IMG-b921fd8b064a

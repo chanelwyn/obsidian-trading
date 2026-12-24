@@ -56,7 +56,7 @@ The short side of [SET-CAPITULATION](SET-CAPITULATION.md): a stock that has run 
 - Low volume or a wide spread allow only small size (WRD). [EXPLICIT · MEDIUM] EV-R-20250410-010-a
 
 ## 6. Higher-timeframe context
-- Daily resistance at the top: "daily capitulate into daily resistance area" (the first of the four must-have points, ESPR); RGTI "over extended spike to daily resistance"; WRD "capi to daily day 1 high"; WULF at daily resistance. [EXPLICIT · HIGH] EV-R-20250725-005-a, EV-R-20250307-026-a, EV-R-20250410-007-a, EV-R-20241022-020-a
+- Daily resistance at the top: ‘daily capitulate into daily resistance area’ (the first of the four must-have points, ESPR); RGTI "over extended spike to daily resistance"; WRD "capi to daily day 1 high"; WULF at daily resistance. [EXPLICIT · HIGH] EV-R-20250725-005-a, EV-R-20250307-026-a, EV-R-20250410-007-a, EV-R-20241022-020-a
 - The one short plan recorded as made before the decision (described in the next-day review) is daily-led: FUBO "daily 決定了Short every possible setup" (the daily decided it: short every possible setup), including "short either capi to resistance level or" the opening-range support breakdown, on a daily back side. This bridges to [SET-DAILY-OVEREXTENDED-TURN](SET-DAILY-OVEREXTENDED-TURN.md). [EXPLICIT · HIGH] EV-R-20250111-003-a, EV-R-20250111-005-a
 - A pattern he likes, shown as a sketch: "when something capi upside ... and pullback huge". [EXPLICIT · HIGH] EV-R-20250107-002-a
 
@@ -73,7 +73,7 @@ The short side of [SET-CAPITULATION](SET-CAPITULATION.md): a stock that has run 
 
 ## 9. Mandatory conditions
 - As in the parent entry, plus the following.
-- **The stock must actually have capitulated before he shorts the top.** "My lesson is that last day I keep shorting front side lost a lot ... because the stock did't capitulate"; TAL: shorting "while it was rising" lost big. [EXPLICIT · HIGH] EV-R-20241001-014-a, EV-R-20241001-024-a, EV-R-20241113-005-a
+- **For an A-grade or full-size short of the top, the stock must actually have capitulated.** RXRX and ABSI were shorted on 2025-01-22 without enough capitulation (see ‘Grade, not gate’ below). "My lesson is that last day I keep shorting front side lost a lot ... because the stock did't capitulate"; TAL: shorting while it was rising (translated) lost big. [EXPLICIT · HIGH] EV-R-20241001-014-a, EV-R-20241001-024-a, EV-R-20241113-005-a, EV-R-20250123-015-a, EV-R-20250123-024-a
 - **Above VWAP, no short without a real capitulation:** "as lance said, if above vwap, don't short it unless it really capitulate". [EXPLICIT · MEDIUM] EV-R-20250722-006-a
 - **Grade, not gate:** "this also not my A setup ... because capitulation not enough"; he still scalped RXRX and ABSI for small amounts that day. Insufficient capitulation lowers size and grade rather than banning the trade. [EXPLICIT · HIGH] EV-R-20250123-015-a, EV-R-20250123-017-a, EV-R-20250123-024-a
 
@@ -120,7 +120,7 @@ The short side of [SET-CAPITULATION](SET-CAPITULATION.md): a stock that has run 
 
 ## 18. Disqualifying conditions
 - As in the parent entry, plus: a front-side stock that has not capitulated; price above VWAP without a real capitulation; news driving the move; crowding ("this open too crowded, very tough to have this capi"). [EXPLICIT · MEDIUM] EV-R-20241001-014-a, EV-R-20250722-006-a, EV-R-20240909-013-b, EV-R-20250722-014-a
-- Not enough capitulation: WULF waited; PSKY rejected. [EXPLICIT · HIGH] EV-R-20241022-020-a, EV-R-20250814-018-a
+- Not enough capitulation: WULF waited, then shorted small; PSKY rejected. Not absolute: RXRX and ABSI were traded on 2025-01-22. [EXPLICIT · HIGH] EV-R-20241022-020-a, EV-R-20250814-018-a
 
 ## 19. Common execution mistakes
 - Shorting the front side while the stock is still rising (TAL, 2024-09-30). [EXPLICIT · MEDIUM] EV-R-20241001-024-a
@@ -145,10 +145,10 @@ Upside-capitulation shorts with a documented win (8). All results are Oliver's o
 ## 21. Failed historical examples
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2024-09-30 | TAL | TRD-20240930-TAL-01; EV-R-20241001-023-a, EV-R-20241001-024-a, EV-R-20241001-014-a | none cited | Stock still rising on the daily-capitulation theme; no intraday capitulation yet | "最頂個圈圈係我lost big 既位置" (the top circle is where I lost big) | Lesson: shorted it like crazy while it was rising; wait for the turn, then the breakdown short is easy |
-| 2024-11-06 | GEO | TRD-20241106-GEO-01; EV-R-20241107-013-a, EV-R-20241107-015-a | IMG-6573ac7bf267 | Spike on an election-news day 1, against the trend | Loss ("I killed my self") | "capi 逆勢咁short 仲要full size 真係好on9 ... 純粹輸on9" (shorting capi against the trend at full size is idiotic ... lost purely through stupidity) |
-| 2024-11-12 | IONQ | TRD-20241112-IONQ-01; EV-R-20241113-005-a, EV-R-20241113-036-a | none | Gap-and-run to about 25.45 | Several capi shorts before the turn lost "600幾" (600-odd); the later turn short won (TRD-20241112-IONQ-02, day total positive) | "I lost so many before the real turn" |
-| 2024-11-14 | CPRI | TRD-20241114-CPRI-01; EV-R-20241115-004-a | IMG-cdf2e2044148 | Long stair-step rally to about 21, far above VWAP | First short at 20.40 stopped at the top; the second, on a 1-minute bar break, worked (TRD-20241114-CPRI-02) | No grade given; the sequence illustrates top versus turn |
+| 2024-09-30 | TAL | TRD-20240930-TAL-01; EV-R-20241001-023-a, EV-R-20241001-024-a, EV-R-20241001-014-a | none cited | Stock still rising on the daily-capitulation theme (that it had not yet capitulated is his later diagnosis) | "最頂個圈圈係我lost big 既位置" (the top circle is where I lost big) | Lesson: shorted it like crazy while it was rising; wait for the turn, then the breakdown short is easy |
+| 2024-11-06 | GEO | TRD-20241106-GEO-01; EV-R-20241107-013-a, EV-R-20241107-015-a | IMG-6573ac7bf267 | Spike on an election-news day 1 (‘against the trend’ is his later verdict) | Loss ("I killed my self") | "capi 逆勢咁short 仲要full size 真係好on9 ... 純粹輸on9" (shorting capi against the trend at full size is idiotic ... lost purely through stupidity) |
+| 2024-11-12 | IONQ | TRD-20241112-IONQ-01; EV-R-20241113-005-a, EV-R-20241113-036-a | none | Gap-and-run straight up from about 22 at the open | Several capi shorts before the turn lost "600幾" (600-odd); the later turn short won (TRD-20241112-IONQ-02, day total positive) | "I lost so many before the real turn" |
+| 2024-11-14 | CPRI | TRD-20241114-CPRI-01; EV-R-20241115-004-a | IMG-cdf2e2044148 | Long stair-step rally to about 20.5, far above VWAP | First short at 20.40 was stopped and price ran on to about 20.97; the second, on a 1-minute bar break, worked (TRD-20241114-CPRI-02) | No grade given; the sequence illustrates top versus turn |
 
 ## 22. Similar-looking counterexamples
 | Case | Looked like | Separating feature | Evidence |
@@ -175,7 +175,7 @@ Upside-capitulation shorts with a documented win (8). All results are Oliver's o
 - A capitulation into a drawn level (premarket high, premarket resistance) after a sell-off is also called a capitulation short (PAGS, NU); the boundary with bounce shorts is CON-207. [EXPLICIT · MEDIUM] EV-R-20240906-001-b, EV-R-20241115-015-a
 - A flip: exiting a long on the upside capitulation, then shorting back (NIO). [EXPLICIT · MEDIUM] EV-R-20250605-010-a, EV-R-20250605-011-a
 - An options version on a daily capitulation (BIDU short call). [EXPLICIT · MEDIUM] EV-S-20250923-014-a
-- Scalping a sub-A capitulation for small money (RXRX, ABSI: "all these trades about 300-400"). [EXPLICIT · MEDIUM] EV-R-20250123-024-a, EV-R-20250123-021-a
+- Scalping a sub-A capitulation for small money (RXRX, ABSI: ‘all these trades about 300-400’). [EXPLICIT · MEDIUM] EV-R-20250123-024-a, EV-R-20250123-021-a
 
 ## 25. Evolution over time
 - First and last in the archive: IREN "short the top" (2024-08-29) to HOND (2025-09-23); the last statement is "唔識short 個頂" (2025-10-20). [EXPLICIT · HIGH] EV-R-20240830-007-a, EV-S-20250923-006-a, EV-R-20251021-016-a
@@ -190,7 +190,7 @@ Upside-capitulation shorts with a documented win (8). All results are Oliver's o
 - EV-R-20250107-044-a / EV-R-20250107-047-a: QSI short at the more extreme spike; S/ST/T legend.
 - EV-R-20241001-014-a / EV-R-20241001-024-a: front-side shorting lost; wait for the turn.
 - EV-R-20250122-019-a: only shorting the top missed the drop, leading to ANTI.
-- EV-R-20251021-016-a: three spots; "cannot short the top".
+- EV-R-20251021-016-a: three spots; ‘cannot short the top’.
 - EV-R-20250101-009-a: daily capi, pullback, intraday capi near the day high.
 - EV-R-20250722-006-a: above VWAP, no short unless real capitulation.
 - EV-R-20250307-021-a: short EV rises the longer it cannot pull back.

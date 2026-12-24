@@ -37,7 +37,7 @@ A multi-day reversal. A stock whose daily chart has run vertically ("daily over 
 
 ## 2. Alternative terminology
 - "lance daily over extended playbook" is used in the same 2025-04-07 review as "Daily Capitulation Playbook": at the daily level the two names are one playbook (CON-002 conclusion below). [EXPLICIT · HIGH] EV-R-20250408-001-a, EV-R-20250408-018-a, EV-S-20241214-002-f
-- Turn wording: "daily turn", "daily bar turn", "back side", "first day break prior bar low ... best attack day", "first red day turn", "first day turn", "Day 1 turn" and "Day 2". [EXPLICIT · HIGH] EV-R-20241220-010-a, EV-R-20250101-002-a, EV-R-20250106-001-a, EV-R-20250703-002-a, EV-R-20250925-031-a, EV-R-20251016-003-a
+- Turn wording: "daily turn", "daily bar turn", "back side", ‘first day break prior bar low ... best attack day’, "first red day turn", "first day turn", "Day 1 turn" and "Day 2". [EXPLICIT · HIGH] EV-R-20241220-010-a, EV-R-20250101-002-a, EV-R-20250106-001-a, EV-R-20250703-002-a, EV-R-20250925-031-a, EV-R-20251016-003-a
 - "3 leg over extended and turn" (a Lance pattern). [EXPLICIT · MEDIUM] EV-R-20250722-008-a
 - Watchlist columns in October 2025: "Daily Over extend(Down)" and "Up and Turn Backside". [EXPLICIT · MEDIUM] EV-R-20251021-019-a · Charts: IMG-55077d54cbd3
 - "Back side" means the side after the prior trend has turned. Oliver mostly uses it for a down-turn after an up-run, once (OKLO, 2024-11-18) for an up-turn after a fall: "backside = trend change ... from down to up" (CON-001 conclusion below). [EXPLICIT · MEDIUM] EV-R-20241119-009-a, EV-R-20241220-010-a, EV-R-20250117-014-a
@@ -140,7 +140,7 @@ A multi-day reversal. A stock whose daily chart has run vertically ("daily over 
 - PONY: "every run down i cut size, finally eat all near 8.00 ... i management so badly". [EXPLICIT · MEDIUM] EV-R-20250426-013-a, EV-R-20250426-015-a
 
 ## 18. Disqualifying conditions
-- The prior daily bar low has not broken ("still not back side"). [EXPLICIT · HIGH] EV-R-20250429-004-a
+- The prior daily bar low has not broken ("still not back side"; Lance's definition, as he relays it). Exception: on gap-up days a failed drive or intraday turn can stand in (RZLV 2025-09-11; CON-103). [EXPLICIT · MEDIUM] EV-R-20250429-004-a, EV-R-20250912-020-a
 - Not yet capitulated, still front side: OPEN "even at this point, OPEN still not capitulate"; "wait for the backside !!!!". [EXPLICIT · MEDIUM] EV-R-20250722-007-a, EV-R-20250722-004-a
 - Already fallen too far: "they all drop too much for me"; Day 3 of the down move. [EXPLICIT · MEDIUM] EV-R-20250109-002-a, EV-R-20250926-019-a
 - Gap-down names already over-extended down: no breakdown shorts "unless, they form really really bouncy ball at low" (CON-101 in Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250312-012-a
@@ -158,17 +158,17 @@ A multi-day reversal. A stock whose daily chart has run vertically ("daily over 
 |---|---|---|---|---|---|---|
 | 2024-11-18 | QUBT | TRD-20241118-QUBT-01; EV-R-20241119-045-a, EV-R-20241119-048-a | IMG-eb627860a804 | Daily turned on the prior day (prior bar low broken); this day had not broken the prior bar high, so still a down-trend turn; short the premarket range low | Stated win; the stock was slow after entry | "luckily it work well also"; "daily is important" |
 | 2024-12-26 | KULR | TRD-20241226-KULR-01; EV-R-20241227-006-a | IMG-ccc868c4bdc9 | Daily vertical run 1.1 to 4.8; intraday capitulation; a seller at 4.45 | Short 4.435 at 09:43:51, covered within about 40 seconds | "very quick 800 usd save my day"; easiest play, "daily capi" |
-| 2025-03-11 | TSLA (long) | TRD-20250311-TSLA-01; EV-R-20250312-019-a | IMG-18ba7bbf956c | Daily over-extended down; turn day; buy every breakout | Stated win | "1.5k im happy !"; could size up but "not his sweet playbook" yet (trade record) |
+| 2025-03-11 | TSLA (long) | TRD-20250311-TSLA-01; EV-R-20250312-019-a | IMG-18ba7bbf956c | Daily over-extended down; turn day; buy every breakout | Stated win | "1.5k im happy !"; could size up but ‘not his sweet playbook’ yet (trade record) |
 | 2025-07-21 | OPEN | TRD-20250721-OPEN-01; EV-R-20250722-002-a | IMG-fbb509d4c591 | "A+ daily capi"; a 3-leg push, then a crush on heavy volume; price drifting to a 120k bid at 3.90 | Stated win of 2k | "this one can be easily 5k or 10k / but i only won 2k"; "not easy" |
 | 2025-07-29 | TLRY (long) | TRD-20250729-TLRY-01; EV-R-20250730-002-a, EV-R-20250730-010-a | IMG-852d9921d8a3 | "Classic daily capitulation" down (gap of about -20% into daily support); opening drive failed | Bought the prior-bar-high break, quick scalp to the premarket range (chart shows sells above buys) | "what i did is stilll easy" |
-| 2025-09-11 | RZLV | TRD-20250911-RZLV-01; EV-R-20250912-020-a, EV-R-20250912-022-a, EV-R-20250912-026-a | IMG-e09d3889706d, IMG-fc04b2f44d2a | Daily over-extended, gap up and an opening drive up that failed | Short 7.30 at 09:37 on the prior-bar-low break; covers at 7.08 and 6.74 | "perfect picture"; "didn't play big enough ... only play 2400 and earn 1k" |
+| 2025-09-11 | RZLV | TRD-20250911-RZLV-01; EV-R-20250912-020-a, EV-R-20250912-022-a, EV-R-20250912-026-a | IMG-e09d3889706d, IMG-fc04b2f44d2a | Daily over-extended, gap up and an opening drive up that failed | Short 7.30 at 09:37 on the prior-bar-low break; covers at 7.08 and 6.74 | ‘perfect picture’; "didn't play big enough ... only play 2400 and earn 1k" |
 
 Trades with no documented result (counted, not listed): 43 of 53, mostly reviews and examples (24 unclear, 6 missed, 4 hypothetical, 2 watched, 2 rejected, 5 taken without result: CAPR, MSTR, TEM, PONY and VFF). Student trades (3, two wins and one loss) are not evidence of Oliver's method.
 
 ## 21. Failed historical examples
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2025-10-15 | CRML | TRD-20251015-CRML-01; EV-R-20251016-003-a, EV-R-20251016-008-a, EV-R-20251016-012-a, EV-R-20251016-014-a | IMG-7d6daca91cbc, IMG-103d3ed1f69e | Pre-open: "Very Strong bias short ... first day turn, 90% going down ... this daily so so perfect ... im ready to crush opening drive"; the open ran to 28 against him; alert set at 26.5 | The alert triggered within seconds and price broke through; he chased the short near 26 with a close stop and lost. The day closed -19.92% | "my worst trade"; "any over extended run into S/R level, don't chase ... 90% lose" (EV-R-20251016-030-a). Thesis right, execution wrong |
+| 2025-10-15 | CRML | TRD-20251015-CRML-01; EV-R-20251016-003-a, EV-R-20251016-008-a, EV-R-20251016-012-a, EV-R-20251016-014-a | IMG-7d6daca91cbc, IMG-103d3ed1f69e | Pre-open: "Very Strong bias short ... first day turn, 90% going down ... this daily so so perfect ... im ready to crush opening drive"; the open ran to 28 against him; alert set at 26.5 (his chart mark is at about 26.2) | The alert triggered within seconds and price broke through; he chased the short near 26 with a close stop and lost. The day closed -19.92% | "my worst trade"; "any over extended run into S/R level, don't chase ... 90% lose" (EV-R-20251016-030-a). Thesis right, execution wrong |
 | 2025-09-25 | RR | TRD-20250925-RR-01; EV-R-20250925-031-a, EV-R-20250925-039-a, EV-R-20250925-044-a | IMG-7e51731bbe14, IMG-44a17d1a26da | He had waited "for so long time to play turn"; Day 3 gapped down again | Intraday bounce shorts lost | "今日既問題係day 3 再gap down ... 其實好唔應該再short" (today's problem is that Day 3 gapped down again; I really should not have shorted again) |
 
 ## 22. Similar-looking counterexamples
@@ -202,7 +202,7 @@ Trades with no documented result (counted, not listed): 43 of 53, mostly reviews
 ## 25. Evolution over time
 - 2024-09: "this is outside my playbook, But Im building it into my playbook"; "until I can make consistent money from daily over extended then I will talk more about this setup"; ORCL was one of two hindsight "Best opp" on a losing day. [EXPLICIT · MEDIUM] EV-R-20240914-007-a, EV-R-20240914-013-a, EV-R-20240914-003-a
 - 2024-10: Chinese stocks' daily capitulation (KWEB, BEKE, TIGR) and the two-plan framework; OKLO "outside my normal easy money playbook". [EXPLICIT · HIGH] EV-R-20241001-001-a, EV-R-20241003-004-a, EV-R-20241023-011-a
-- 2024-11 to 2025-01: quantum names; Lance's back-side definition and the "best attack day" rule; prior-bar-low alerts. [EXPLICIT · HIGH] EV-R-20241220-010-a, EV-R-20250101-002-a, EV-R-20250106-001-a
+- 2024-11 to 2025-01: quantum names; Lance's back-side definition and the ‘best attack day’ rule; prior-bar-low alerts. [EXPLICIT · HIGH] EV-R-20241220-010-a, EV-R-20250101-002-a, EV-R-20250106-001-a
 - 2025-03: "比起review 咩trade 賺錢, 我覺得更有效的是留意現在什麼setup 最易賺錢" (rather than reviewing which trades made money, it is more useful to notice which setup is easiest to make money now) — the daily over-extended turn; the long mirror and a re-study of Lance. [EXPLICIT · MEDIUM] EV-R-20250305-008-a, EV-R-20250312-019-a
 - 2025-04 to 2025-09: Patreon "Daily Capitulation Playbook"; daily capitulation plus failed opening drive becomes the standard picture (CTMX, PONY, TLRY, KDP, RZLV). [EXPLICIT · HIGH] EV-R-20250408-001-a, EV-R-20250515-005-a, EV-R-20250912-020-a
 - 2025-09-25: "不過我唔係好識點樣handle 佢地, 仲要諗緊" (but I don't really know how to handle them, still thinking); Day 2 is where he earns; "the question now is how to catch the day 1..". [EXPLICIT · MEDIUM] EV-R-20250925-028-a, EV-R-20250925-031-a, EV-R-20250926-010-a
@@ -222,7 +222,7 @@ Trades with no documented result (counted, not listed): 43 of 53, mostly reviews
 - EV-R-20250408-001-a, EV-R-20250408-018-a — "Daily Capitulation Playbook" = "lance daily over extended playbook".
 - EV-R-20250429-004-a — "still not back side" while the prior bar low holds.
 - EV-R-20250515-005-a — three outcomes to trade.
-- EV-R-20250912-020-a — RZLV, "perfect picture" daily capi plus failed opening drive.
+- EV-R-20250912-020-a — RZLV, ‘perfect picture’ daily capi plus failed opening drive.
 - EV-R-20250925-031-a, EV-R-20250926-016-a, EV-R-20250926-019-a — Day 2 preference; 200 MA; Day-3 lesson.
 - EV-R-20251016-003-a, EV-R-20251016-014-a — CRML pre-open bias and FOMO loss.
 - EV-R-20250920-009-a — Lance's swing trades: multiday breakout and daily capitulation turn.
@@ -243,13 +243,13 @@ Trades with no documented result (counted, not listed): 43 of 53, mostly reviews
 - **Possible explanation:** CRML's first red day also broke the prior bar's low during the session (chart IMG-7d6daca91cbc), so by the January rule it was the attack day; the day closed -19.92%, so the day choice was not what failed, the chasing was (KR-0629). Whether he now waits for Day 2 when Day 1 breaks the prior low is not documented.
 - **Status:** OPEN.
 
-### CON-213 · "The first break of the prior bar low is the day so bearish" versus first-break days that did not fall
+### CON-213 · ‘The first break of the prior bar low is the day so bearish’ versus first-break days that did not fall
 - **Position A:** SERV, first day below the prior bar low: "this iis the day so bearish"; QSI: expected a break of 3.8 and "big pullback day". EV-R-20250108-005-a, EV-R-20250107-030-a
 - **Position B:** FUBO just below the prior bar low "can't drop anymore?" and was "so strong"; QSI's big pullback "haven't happened". EV-R-20250109-011-a, EV-R-20250107-030-a
 - **Possible explanation:** the daily break sets the bias, the open decides. If a stock that should go down does not, it is strong and the short is off; a reclaim can even turn it into a false-breakdown long (KR-0117). This also answers escalation ESC-TB-R-2025-01-a-03.
 - **Status:** EXPLAINED.
 
-### CON-214 · "Easiest setup now" versus "I don't really know how to handle them"
+### CON-214 · ‘Easiest setup now’ versus ‘I don't really know how to handle them’
 - **Position A (2025-03-04):** the daily over-extended turn is the setup that is easiest to make money from now. EV-R-20250305-008-a
 - **Position B (2025-09-25):** "不過我唔係好識點樣handle 佢地, 仲要諗緊" about daily up-trend over-extended stocks; "the question now is how to catch the day 1..". EV-R-20250925-028-a, EV-R-20250926-010-a
 - **Possible explanation:** market regime and side. March 2025 was a wave of over-extended names turning (often the long mirror after gap-downs); September 2025 concerned up-trend names that kept rising for days before turning, where catching Day 1 is the hard part.
@@ -258,7 +258,7 @@ Trades with no documented result (counted, not listed): 43 of 53, mostly reviews
 ### Taxonomy contradictions re-tested (CON-001, CON-002, CON-005)
 - **CON-001, "back side" direction:** Oliver uses "back side" for the side after the prior trend has turned. Down-turns after up-runs dominate (Lance's prior-bar-low definition, 2024-12-19, 2025-01-02, 2025-04-28; "weak stock or bearish stock", 2025-01-16); the up-turn use is one review (OKLO, 2024-11-18: "backside = trend change ... from down to up", confirmed by a 2-minute bar-high breakout). EV-R-20241220-010-a, EV-R-20250106-001-a, EV-R-20250429-004-a, EV-R-20250117-014-a, EV-R-20241119-009-a, EV-R-20241119-002-a. Conclusion: direction-neutral concept, mostly applied to the short side. **EXPLAINED**.
 - **CON-002, "daily over-extended" versus "daily capitulation":** at the daily level the two names label one playbook (same 2025-04-07 review; TIGR labelled "Daily over extended" on 2024-10-07 and "Daily Capitulation" on 2024-10-02 in his case list). The October 2025 rule "over extended 唔等於Capitulation" concerns intraday capitulation bounces: without price x2 and volume x2, rushing in rarely brings a big, fast bounce. This setup's triggers are failed drives and breakdowns, not x2 bars, so the rule does not change it. Whether a "daily capitulation" needs expanding daily bars or volume is UNKNOWN. EV-R-20250408-001-a, EV-R-20250408-018-a, EV-S-20241214-002-f, EV-R-20251022-005-a, EV-R-20250212-048-a. **EXPLAINED** for this setup (naming at daily level versus an intraday entry rule).
-- **CON-005, daily turn timing (CON-102 in Market_Context.md):** "first day break prior bar low = best attack day" (2024-12-31, 2025-01-07) and "Day 2 ... after a real Day 1 big drop" (2025-09-25) agree once the days are matched to the bars. On SERV the first red day gapped below the prior bar low (Day 1 = attack day); on RR, by axis estimate, the big red Day 1 held above the prior bar low and Day 2 was the first break, the day he says he earns on; the Day 1 he "can't make money" on is the turn before any break, which by Lance's definition is not yet back side (EV-R-20250429-004-a). EV-R-20250101-002-a, EV-R-20250108-005-a, EV-R-20250925-031-a · Charts: IMG-8354b2a977ae, IMG-7e51731bbe14. **EXPLAINED in part** (terminology; MEDIUM, rests on chart estimates). The remaining behavioural question is CON-212.
+- **CON-005, daily turn timing (CON-102 in Market_Context.md):** ‘first day break prior bar low = best attack day’ (2024-12-31, 2025-01-07) and ‘Day 2 ... after a real Day 1 big drop’ (2025-09-25) agree once the days are matched to the bars. On SERV the first red day gapped below the prior bar low (Day 1 = attack day); on RR, by axis estimate, the big red Day 1 held above the prior bar low and Day 2 was the first break, the day he says he earns on; the Day 1 he ‘can't make money’ on is the turn before any break, which by Lance's definition is not yet back side (EV-R-20250429-004-a). EV-R-20250101-002-a, EV-R-20250108-005-a, EV-R-20250925-031-a · Charts: IMG-8354b2a977ae, IMG-7e51731bbe14. **EXPLAINED in part** (terminology; MEDIUM, rests on chart estimates). The remaining behavioural question is CON-212.
 
 ## Open questions and evidence gaps
 - Does Oliver wait for Day 2 when the first red day already breaks the prior bar low (CON-212)?

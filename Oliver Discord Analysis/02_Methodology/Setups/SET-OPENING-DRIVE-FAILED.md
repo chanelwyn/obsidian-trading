@@ -77,7 +77,7 @@ Shared trades: HIMS 2024-10-03, QBTS 2025-03-20 and OPEN 2025-07-16 also sit in 
 - Candidates come from a watchlist of daily capitulations with alerts, not the day's scanner: "if only focus trade idea today, can't find this one, have a watchlist that all capi, and setting alert is key". TLRY: "most difficult part for beginners is how to find this stock on time". [EXPLICIT · MEDIUM] EV-R-20250515-010-a, EV-R-20250730-014-a
 - Typical daily pictures:
   - CTMX "daily capi from 0.4 to 2.5";
-  - RZLV "last 3 day big green bar close day high ... today still gap up and opening drive up";
+  - RZLV ‘last 3 day big green bar close day high ... today still gap up and opening drive up’;
   - PONY "from daily 20 to 13, 3 days";
   - TLRY, a capitulation upside, then a turn, then a downside capitulation into daily support.
 
@@ -124,7 +124,7 @@ Viewed for this entry: QBTS (IMG-536d94e2264c) and TLRY (IMG-aed284037d9d).
 
 ## 9. Mandatory conditions
 
-- An opening drive that fails. The entry comes after the failure, not into the drive ("Short into the failed opening drive"). [EXPLICIT · HIGH] EV-R-20240914-010-a, EV-R-20241003-004-a, EV-R-20250730-010-a
+- An opening drive that fails. The entry comes after the failure, not into the drive ("Short into the failed opening drive"). Variant: a short into the drive at a premarket or daily resistance (HIMS 2024-10-03; ZONE 2025-11-10, lost). [EXPLICIT · MEDIUM] EV-R-20240914-010-a, EV-R-20241003-004-a, EV-R-20250730-010-a, EV-R-20241004-002-a, EV-R-20251111-003-a
 - A level where the failure happens: premarket resistance or support, the prior daily bar high, a support zone. Every example names or draws one. [OBSERVED · MEDIUM] EV-R-20241004-002-a, EV-R-20250321-006-a, EV-R-20250830-007-a
 - Daily over-extension is how he plans most cases, but the HIMS and ZONE gap fades show it is not required for the short fade; it stays a strong preference (section 24). [INFERRED · MEDIUM]
 
@@ -203,7 +203,7 @@ Viewed for this entry: QBTS (IMG-536d94e2264c) and TLRY (IMG-aed284037d9d).
 
 - **Shorting the front side before the drive fails:** "My lesson is that last day I keep shorting front side lost a lot". [EXPLICIT · MEDIUM] EV-R-20241001-014-a
 - **Not holding the failed-drive long:** OPAD, "I didn't hold it, fk that". [EXPLICIT · MEDIUM] EV-R-20250830-008-a
-- **Under-sizing the "perfect picture":** RZLV. [EXPLICIT · MEDIUM] EV-R-20250912-026-a
+- **Under-sizing the ‘perfect picture’:** RZLV. [EXPLICIT · MEDIUM] EV-R-20250912-026-a
 - **Missing it** (section 23): QBTS, PONY.
 
 ## 20. Successful historical examples
@@ -279,7 +279,7 @@ The nearest case is ZONE. Oliver labelled it "opening drive", but the trade has 
 - EV-R-20250730-010-a, EV-R-20250730-013-a: TLRY trigger (prior bar high) and target (premarket range).
 - EV-R-20250828-008-a, EV-R-20250828-009-a: KDP trigger and hold logic.
 - EV-R-20250911-003-a: NIO trigger level and 2-minute bar-low management.
-- EV-R-20250912-020-a, EV-R-20250912-025-a: RZLV "perfect picture" and the prior-bar breakdown entry.
+- EV-R-20250912-020-a, EV-R-20250912-025-a: RZLV ‘perfect picture’ and the prior-bar breakdown entry.
 - EV-R-20251111-011-a: ZONE, the news overrides the chart.
 - EV-R-20250717-022-a, EV-R-20250717-037-a: "Back through open" and the studied-trader context.
 
@@ -299,14 +299,14 @@ The nearest case is ZONE. Oliver labelled it "opening drive", but the trade has 
 
 ## Contradictions
 
-### CON-274 · The drive into premarket resistance: "Easy Play" short (HIMS) vs "should long" (ZONE)
+### CON-274 · The drive into premarket resistance: "Easy Play" short (HIMS) vs ‘should long’ (ZONE)
 
 - **Position A:** HIMS 2024-10-03, after an after-hours gap down: "Easy Play: Opening Drive to pre market resistance Short". EV-R-20241004-002-a · Charts: IMG-c0a29d385726
 - **Position B:** ZONE 2025-11-10, same shape (drive from 0.45 into 0.50 premarket resistance): "技術上intraday 咁short 無乜問題" (technically the intraday short was fine), but "呢個combine 埋個news, 唔應該阻頭阻勢short 0.5 / 而係long 0.5" (combined with the news, I should not have shorted 0.5 but gone long at 0.5); "好多股票 一gap down 得太多50% 60% , 通常再short 既風險就係管理層出黎放good news" (when a stock gaps down 50-60%, the risk of shorting more is that management comes out with good news). EV-R-20251111-004-a, EV-R-20251111-008-a, EV-R-20251111-010-a, EV-R-20251111-011-a · Charts: IMG-db5c78ba0dec
 - **Possible explanation:** gap size and news, not the chart. ZONE's -50% gap with company comment puts it among the extreme gap-downs he treats as long candidates (KR-0217 in [Stock_Selection.md](../Stock_Selection.md)). HIMS's gap was far smaller. Oliver gives this explanation himself for ZONE.
 - **Status:** EXPLAINED.
 
-### CON-275 · Which daily-capitulation plan is "the best case lance really like"?
+### CON-275 · Which daily-capitulation plan is ‘the best case lance really like’?
 
 - **Position A (plan 1, the failed opening drive):** the original line reads "1 opening drive go up and failed short -> best caes lance really like 2 lower high lower low, then breakdown any support short". Two messages later he explains Lance's FUTU short "because he like to find opening drive failed short". The taxonomy entry reads it this way. EV-R-20241003-004-a, EV-R-20241003-010-a
 - **Position B (plan 2, lower highs then any support breakdown):** the extraction summary of EV-R-20241003-004-a reads the arrow as introducing plan 2. Lance's documented habit of shorting "every stipid breakdown" on the turn day fits plan 2 as well. EV-R-20241003-004-a, EV-R-20250312-019-a

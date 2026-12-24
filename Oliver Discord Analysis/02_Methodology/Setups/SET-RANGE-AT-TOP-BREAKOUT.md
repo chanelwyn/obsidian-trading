@@ -40,28 +40,28 @@ Counts come from `setup_RANGE-AT-TOP-BREAKOUT.tsv`. Three parent-labelled trades
   - "small range at top" and "range at top";
   - "strong upmove to high, and consolidation near a day high, then breakout again";
   - "Breakout (Flat top)" and "flat breakout";
-  - "tight hold at high, breakout".
+  - ‘tight hold at high, breakout’.
 
   [EXPLICIT · HIGH] EV-R-20250517-011-a, EV-R-20250214-012-a, EV-R-20241017-015-a, EV-R-20240912-001-a, EV-R-20250522-022-a, EV-R-20250410-006-a
 
 ## 2. Alternative terminology
 
 - "VCP": "if you like, you can call it VCP, I don't care about the name, I care the price action". [EXPLICIT · MEDIUM] EV-R-20240912-001-b
-- "bullflag breakout" and "flag breakout" (SMR, TSLA, ELF), and "tight flag" (BYND, TRD-20250929-BYND-03). [EXPLICIT · MEDIUM] EV-R-20241017-014-a, EV-R-20250312-023-a, EV-R-20250208-011-a
+- "bullflag breakout" and "flag breakout" (SMR, TSLA, ELF), and ‘tight flag’ (BYND, TRD-20250929-BYND-03). [EXPLICIT · MEDIUM] EV-R-20241017-014-a, EV-R-20250312-023-a, EV-R-20250208-011-a
 - Words for the base:
   - "strong consolidation" (WOLF);
   - "hold range just at high" (WBD);
-  - "range at resistance" (BITF);
-  - "small range above breakout level" (RGTI);
+  - ‘range at resistance’ (BITF);
+  - ‘small range above breakout level’ (RGTI);
   - "Consolidation Above Day 1 High" (TIGR);
-  - "small range bars under resistance" (IXHL).
+  - ‘small range bars under resistance’ (IXHL).
 
   [EXPLICIT · MEDIUM] EV-R-20250522-017-a, EV-R-20250912-029-a, EV-R-20250910-005-a, EV-R-20250717-031-a, EV-R-20241005-004-a, EV-R-20250724-027-a
 - Lance's terms:
   - "long consolidation and just right below the top" (PSKY);
   - "DRC breakout long" (XPEV). DRC is not defined anywhere in the training material.
 
-  The RXRX schematic shows "higher lows under resistance". [EXPLICIT · MEDIUM] EV-R-20250814-008-a, EV-R-20250227-002-a, EV-R-20250607-022-a
+  The RXRX schematic shows ‘higher lows under resistance’. [EXPLICIT · MEDIUM] EV-R-20250814-008-a, EV-R-20250227-002-a, EV-R-20250607-022-a
 - "bouncy ball at high" (AIIO, OPTT, OP) describes the same structure; see section 22 of [SET-BOUNCY-BALL-LONG](SET-BOUNCY-BALL-LONG.md). [EXPLICIT · MEDIUM] EV-R-20250925-014-a, EV-R-20250925-019-a, EV-R-20250722-036-a
 
 ## 3. Underlying trading thesis
@@ -76,7 +76,7 @@ As in the parent entry, plus:
 - **Volume dries up in the base as sellers run out.** The VCP: "1 Strong upmove, 2 Vol contraction 3 Small pullback compared to upmove 4 Breakout with vol" (checked). NEON: "range at top with small vol, then breakout with vol spike". [EXPLICIT · MEDIUM] EV-R-20240912-003-a, EV-R-20250905-032-a
 - **Where the range sits tells the direction.** XYZ: "the range is form near the range high ... this price action already telling this range tend to be breakout upside". [EXPLICIT · MEDIUM] EV-R-20250504-019-a
 - **A bigger move needs a longer base.** PSKY: "because this is huge move, you want to have a long consolidation and just right below the top" (Lance's principle, checked). It is "far better than standard 50% pullback movement" and "this pattern is so bullish". [EXPLICIT · MEDIUM] EV-R-20250814-008-a, EV-R-20250814-011-a, EV-R-20250814-012-a
-- **Low floats.** "如果一D low float 升好多, 但係個頂到橫行好耐 ... 咁個breakout long 勝算好高" ("if a low float rises a lot but then goes sideways at the top for a long time, the breakout long has a very high win rate"). "其實都係同bouncy ball 一個原理" ("it is actually the same principle as the bouncy ball"). R-20241016-004 to R-20241016-006 were checked. See CON-256. [EXPLICIT · MEDIUM] EV-R-20241016-004-a, EV-R-20241016-006-a
+- **Low floats.** "如果一D low float 升好多, 但係個頂到橫行好耐 ... 咁個breakout long 勝算好高" (‘if a low float rises a lot but then goes sideways at the top for a long time, the breakout long has a very high win rate’). "其實都係同bouncy ball 一個原理" (‘it is actually the same principle as the bouncy ball’). R-20241016-004 to R-20241016-006 were checked. See CON-256. [EXPLICIT · MEDIUM] EV-R-20241016-004-a, EV-R-20241016-006-a
 
 ## 4. Suitable market environment
 
@@ -96,7 +96,7 @@ As in the parent entry, plus:
 
 As in the parent entry, plus a daily version of the same shape:
 
-- TIGR on Day 2: "Consolidation Above Day 1 High !!!!" (IMG-f8f61c304f97). Unity daily "配合哂VCP 既要求" ("meets every VCP requirement"). [EXPLICIT · MEDIUM] EV-R-20241005-004-a, EV-R-20241205-008-a
+- TIGR on Day 2: "Consolidation Above Day 1 High !!!!" (IMG-f8f61c304f97). Unity daily "配合哂VCP 既要求" (‘meets every VCP requirement’). [EXPLICIT · MEDIUM] EV-R-20241005-004-a, EV-R-20241205-008-a
 - IXHL: for small, very high-volume Day-1 names, watch the following days for a "daily bouncy ball near high". The note reads "start from 0.2 to 0.4 then can't pullback, and vol small whem pullback". [EXPLICIT · MEDIUM] EV-R-20250724-003-a, EV-R-20250724-007-a
 - BITF had a good daily, broke 1.40, "spend so long time range there ... then fianlly breakout long". JOBY's daily base under 18.47 is a "swing trade classic setup but we can work with intraday setup". [EXPLICIT · MEDIUM] EV-R-20250910-005-a, EV-R-20250805-007-a
 - XPEV is the full stack: good news, daily break, gap up, strong opening drive, "range at top after 10:30". [EXPLICIT · MEDIUM] EV-R-20250227-002-a, EV-R-20250227-013-a
@@ -113,8 +113,8 @@ As in the parent entry, plus a daily version of the same shape:
 
   [EXPLICIT · HIGH] EV-R-20240912-003-a, EV-R-20241017-015-a, EV-R-20250517-011-a, EV-R-20250607-016-a, EV-R-20250814-008-a, EV-R-20250911-008-a
 - **Two of the parent's three paths belong here.**
-  - The run-up followed by "花好多時間係個頂到range" ("a long time ranging at the top").
-  - The PTIX path: "Gap up, 然後朝早頭段止賺盤出黎, 最後消化哂上返near pre market / day high top ... 再整個small range at top" ("gap up, early profit-taking, then digested and back near the premarket or day high, then a small range at the top").
+  - The run-up followed by "花好多時間係個頂到range" (‘a long time ranging at the top’).
+  - The PTIX path: "Gap up, 然後朝早頭段止賺盤出黎, 最後消化哂上返near pre market / day high top ... 再整個small range at top" (‘gap up, early profit-taking, then digested and back near the premarket or day high, then a small range at the top’).
 
   [EXPLICIT · MEDIUM] EV-R-20250520-020-a, EV-R-20250520-007-a
 - **Where the base sits.**
@@ -130,7 +130,7 @@ As in the parent entry, plus a daily version of the same shape:
 
   [EXPLICIT · MEDIUM] EV-R-20241115-023-a, EV-R-20250219-003-a, EV-R-20250814-008-a
 - **Midday is preferred.** "normally i willl miss this opening drive leg ... i like the midday range at top more than opening drive" (checked). [EXPLICIT · MEDIUM] EV-R-20250506-023-a
-- **The premarket version** resolves at the open. His schematic shows a premarket "range at high ... if open, breakout, then go for it". RCKT was an "opening drive long the pre market flat top breakout". [EXPLICIT · MEDIUM] EV-R-20250530-010-a, EV-R-20250528-001-a
+- **The premarket version** resolves at the open. His schematic shows a premarket "range at high ... if open, breakout, then go for it". RCKT was an ‘opening drive long the pre market flat top breakout’. [EXPLICIT · MEDIUM] EV-R-20250530-010-a, EV-R-20250528-001-a
 
 ## 8. Visual recognition characteristics
 
@@ -191,7 +191,7 @@ As in the parent entry, plus:
 
 ## 12. Entry timing
 
-- **Mostly after 10:30.** "仲有共通點多數都唔係開市頭段form 到 ... 多數都係10:30 後" ("another common point: they mostly don't form early in the session ... mostly after 10:30"). The examples fit:
+- **Mostly after 10:30.** "仲有共通點多數都唔係開市頭段form 到 ... 多數都係10:30 後" (‘another common point: they mostly don't form early in the session ... mostly after 10:30’). The examples fit:
   - XPEV "range at top after 10:30";
   - NIO found at 10:30;
   - NU about 14:10;
@@ -256,7 +256,7 @@ As in the parent entry, plus:
 As in the parent entry, plus:
 
 - **Not being there when the base resolves late.**
-  - NU: "this one is the NU opp I didn't see" (about 14:10).
+  - NU: ‘this one is the NU opp I didn't see’ (about 14:10).
   - ORCL: "i missed ORCL".
   - OPTT: missed.
   - BITF: "Yesterday I didn't trade any good opp".
@@ -287,7 +287,7 @@ CLSK, NIO and RXRX carry parent labels, but their structure is this one:
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2025-03-31 | WOLF | TRD-20250331-WOLF-01; EV-R-20250401-052-a, EV-R-20250401-054-a | IMG-d301aa9c18f7 | After a fast spike from the 2.6 break to about 2.88, he planned a consolidation long for "1 or 2 more leg" | "this just can't go" | "here just win and lose ... no any meaningful pnl" (mixed) |
+| 2025-03-31 | WOLF | TRD-20250331-WOLF-01; EV-R-20250401-052-a, EV-R-20250401-054-a | IMG-d301aa9c18f7 | After a fast spike from the 2.6 break to about 2.83, he planned a consolidation long for "1 or 2 more leg" | "this just can't go" | "here just win and lose ... no any meaningful pnl" (mixed) |
 
 This is the only documented failure among 11 taken trades; 6 taken trades have no stated result.
 
@@ -296,20 +296,20 @@ This is the only documented failure among 11 taken trades; 6 taken trades have n
 - **GPUS, same stock, same morning: an over-extended leg against a small range near the top.** The leg was disliked, the small range praised. [EXPLICIT · MEDIUM] EV-R-20250506-027-a vs EV-R-20250506-032-a · Charts: IMG-f5b6f92d544c, IMG-787fb974d5da
 - **RGTI: choppy at 15.30 against a later small range.** In the morning it was "no chance for me to setup breakout trade". Later a small range held above the broken day high and was tradable. [EXPLICIT · MEDIUM] EV-R-20250717-029-a vs EV-R-20250717-031-a
 - **DRUG: the $5 break from huge bars against later breaks from smaller consolidations.** [EXPLICIT · MEDIUM] EV-R-20241016-029-a vs EV-R-20241016-033-a
-- **SMB "big dog consolidation breakout long".** The same shape, outside his playbook until 2025-02-13 (CON-248 in the parent). [EXPLICIT · MEDIUM] EV-R-20250214-010-a
-- **The mirror case: a range at the low followed by a breakdown.** "consolidation breakout / consolidation breakdown ... just simple is that" (IMG-cdf3138169b8). The short form is in SET-BOUNCY-BALL-SHORT and SET-BREAKDOWN-SHORT. [EXPLICIT · MEDIUM] EV-R-20240912-006-a
-- **Buying the range low instead of the range break.** TVGN: "可以上去range 底or breakout range 時long" ("you can long at the bottom of the range up there, or when the range breaks out"). The range-low entry is a support or pullback long ([SET-PULLBACK-LONG](SET-PULLBACK-LONG.md)). [EXPLICIT · MEDIUM] EV-R-20241024-021-a
+- **SMB ‘big dog consolidation breakout long’.** The same shape, outside his playbook until 2025-02-13 (CON-248 in the parent). [EXPLICIT · MEDIUM] EV-R-20250214-010-a
+- **The mirror case: a range at the low followed by a breakdown.** ‘consolidation breakout / consolidation breakdown ... just simple is that’ (IMG-cdf3138169b8). The short form is in SET-BOUNCY-BALL-SHORT and SET-BREAKDOWN-SHORT. [EXPLICIT · MEDIUM] EV-R-20240912-006-a
+- **Buying the range low instead of the range break.** TVGN: "可以上去range 底or breakout range 時long" (‘you can long at the bottom of the range up there, or when the range breaks out’). The range-low entry is a support or pullback long ([SET-PULLBACK-LONG](SET-PULLBACK-LONG.md)). [EXPLICIT · MEDIUM] EV-R-20241024-021-a
 
 ## 23. Missed opportunities
 
-The "known before" column comes from retrospective reviews.
+The ‘known before’ column comes from retrospective reviews.
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
 | 2024-10-04 | TIGR | TRD-20241004-TIGR-01; EV-R-20241005-004-a | IMG-f8f61c304f97 | Day 2; held above the day-1 high (about 9.5) after the open flush | Base above the day-1 high (chart) | "Consolidation Above Day 1 High !!!!" |
 | 2024-10-16 | SMR | TRD-20241016-SMR-01; EV-R-20241017-015-a, EV-R-20241017-016-a | IMG-f1e95786874b | Partnership news, strong daily; gap up and ramp; sideways under the 18.6 high until 15:00 | Circled breaks through the day; reached about 19.4 | Three ways to "find way to long ... can try"; "the vol is important" |
 | 2024-10-23 | TVGN | TRD-20241023-TVGN-01; EV-R-20241024-021-a | IMG-e2425d99b0e9 | After the $2 break, a tight range of about 2.31-2.50 | Not stated | Range-bottom long or range-breakout long |
-| 2024-11-14 | NU | TRD-20241114-NU-05; EV-R-20241115-023-a, EV-R-20241115-029-a | IMG-628829bd70ac | Holding above the 14.60 day high; small range at top; last bar 14.69-14.70 | Would have run to about 15.13 with a trailing 15.07 stop (hypothetical) | "the NU opp I didn't see"; "this should be Crazy opp for NU" |
+| 2024-11-14 | NU | TRD-20241114-NU-05; EV-R-20241115-023-a, EV-R-20241115-029-a | IMG-628829bd70ac | Holding above the 14.60 day high; small range at top; last bar 14.69-14.70 | Would have run to about 15.13 with a trailing 15.07 stop (hypothetical) | ‘the NU opp I didn't see’; "this should be Crazy opp for NU" |
 | 2025-02-26 | XPEV | TRD-20250226-XPEV-01; EV-R-20250227-002-a, EV-R-20250227-013-a | IMG-ac52c6c22cf7 | News, daily break, gap up, opening drive, range at top after 10:30 | Breaks at 21.50 and 21.72 | "XPEV A+ Breakout ... so classic"; "A++" |
 | 2025-05-21 | WOLF | TRD-20250521-WOLF-05; EV-R-20250522-032-a, EV-R-20250522-034-a | IMG-d9c1dcb1a57f | After 0.95 and 1.00, another flat top at 1.05 | 0.95 to 1.4 | "real money there and i m not here" |
 | 2025-05-27 | IMNN | TRD-20250527-IMNN-01; EV-R-20250528-007-a, EV-R-20250528-008-a | none | Labelled a flat-top breakout | Not stated | "should be easiest and powerful opp"; "easily long 20-30k and make 5k" |
@@ -328,7 +328,7 @@ The "known before" column comes from retrospective reviews.
 - **A premarket flat top resolved at the open** (RCKT; the 2025-05-29 schematic). [EXPLICIT · MEDIUM] EV-R-20250528-001-a, EV-R-20250530-010-a
 - **The daily-chart version** (Unity VCP, IXHL daily bouncy ball, JOBY). [EXPLICIT · MEDIUM] EV-R-20241205-008-a, EV-R-20250724-007-a, EV-R-20250805-007-a
 - **Inside reversal setups.** ELF's bull flag followed an exhausted gap down; TSLA's flag sat inside a daily over-extended turn. [EXPLICIT · MEDIUM] EV-R-20250208-011-a, EV-R-20250312-023-a
-- **Low floats.** The same principle with more force ("夾埋人個威力勁好多", "combined with the crowd the force is much stronger"). A valid midday breakout needs more than 100m shares of day volume. [EXPLICIT · MEDIUM] EV-R-20241016-006-a, EV-R-20250506-016-a
+- **Low floats.** The same principle with more force ("夾埋人個威力勁好多", ‘combined with the crowd the force is much stronger’). A valid midday breakout needs more than 100m shares of day volume. [EXPLICIT · MEDIUM] EV-R-20241016-006-a, EV-R-20250506-016-a
 
 ## 25. Evolution over time
 
@@ -356,10 +356,10 @@ The "known before" column comes from retrospective reviews.
 - EV-R-20240912-003-a: the VCP four points.
 - EV-R-20241017-015-a: SMR, consolidation near the day high, then breakout again.
 - EV-R-20241115-023-a: NU small range at top, 14.71 entry and 14.68 stop.
-- EV-R-20241016-004-a: a low float sideways at the top, "勝算好高" ("very high win rate").
+- EV-R-20241016-004-a: a low float sideways at the top, "勝算好高" (‘very high win rate’).
 - EV-R-20250214-012-a: the 10:30 scan.
 - EV-R-20250517-011-a: A+ list, "small range at top".
-- EV-R-20250520-016-a: "mostly after 10:30".
+- EV-R-20250520-016-a: ‘mostly after 10:30’.
 - EV-R-20250520-020-a: the three paths.
 - EV-R-20250522-017-a: strong consolidation (cannot retrace 10%).
 - EV-R-20250522-020-a: stop at the higher low.
@@ -377,7 +377,7 @@ The "known before" column comes from retrospective reviews.
 |---|---|---|
 | Definition | HIGH | Stated on 2024-09-11, 2024-10-16, 2025-05-16, 2025-05-19, 2025-05-21, 2025-06-06 and 2025-08-13 (several checked), with trades during the session (WOLF 2025-05-21) and a live scan (NIO 2025-06-04) |
 | Base quality (depth, length, volume) | MEDIUM | Graded statements; no thresholds beyond single examples (CON-255) |
-| Timing | MEDIUM | "Mostly after 10:30" is stated once and fits the examples; it conflicts with his trading hours (CON-254) |
+| Timing | MEDIUM | ‘Mostly after 10:30’ is stated once and fits the examples; it conflicts with his trading hours (CON-254) |
 | Entries and stops | MEDIUM | Explicit examples on several dates, few executed |
 | Examples | LOW / MEDIUM | 11 taken trades, 5 with a result; 31 missed, unclear, hypothetical or watched |
 
@@ -393,9 +393,9 @@ The "known before" column comes from retrospective reviews.
 
 ### CON-254 · The preferred late form vs his early finish
 
-- **Position A:** "i like the midday range at top more than opening drive" (2025-05-05). These breakouts are "多數都係10:30 後" ("mostly after 10:30", 2025-05-19). Several misses resolved between about 12:00 and 15:00 (NU, PSKY, SMR, ORCL). EV-R-20250506-023-a, EV-R-20250520-016-a, EV-R-20241115-023-a, EV-R-20250911-008-a
+- **Position A:** "i like the midday range at top more than opening drive" (2025-05-05). These breakouts are "多數都係10:30 後" (‘mostly after 10:30’, 2025-05-19). Several misses resolved between about 12:00 and 15:00 (NU, PSKY, SMR, ORCL). EV-R-20250506-023-a, EV-R-20250520-016-a, EV-R-20241115-023-a, EV-R-20250911-008-a
 - **Position B:** He normally finishes around 10:30 ET and sizes down after it. KR-0621 records SOUN at 10:40: "normally I size down a lot". On NIO: "i just 10:30 want to end". EV-R-20250219-015-a, EV-R-20250605-005-a
-- **Possible explanation:** The 10:30 "last scan" partly bridges the two, since it found NIO. Setups that resolve after he stops stay under-traded, and he accepts that.
+- **Possible explanation:** The 10:30 ‘last scan’ partly bridges the two, since it found NIO. Setups that resolve after he stops stay under-traded, and he accepts that.
 - **Status:** OPEN
 
 ### CON-255 · How shallow the base must be
@@ -407,7 +407,7 @@ The "known before" column comes from retrospective reviews.
 
 ### CON-256 · A low float sideways at the top "勝算好高" vs DRUG's $5 break "not easy"
 
-- **Position A:** "如果一D low float 升好多, 但係個頂到橫行好耐 ... 咁個breakout long 勝算好高" ("if a low float rises a lot but then goes sideways at the top for a long time, the breakout long has a very high win rate"; 2024-10-15, checked). EV-R-20241016-004-a
+- **Position A:** "如果一D low float 升好多, 但係個頂到橫行好耐 ... 咁個breakout long 勝算好高" (‘if a low float rises a lot but then goes sideways at the top for a long time, the breakout long has a very high win rate’; 2024-10-15, checked). EV-R-20241016-004-a
 - **Position B:** In the same review, on DRUG: "actually not easy if do the breakout 5 ... every bar is crazy big". EV-R-20241016-029-a
 - **Explanation:** The $5 break came out of huge bars, not a long sideways range. He preferred the later breakouts "because the consolidation smaller". EV-R-20241016-033-a
 - **Status:** EXPLAINED

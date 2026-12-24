@@ -1,0 +1,245 @@
+"""Recompute the counts that the methodology documents quote, and check that the documents still agree.
+
+  python doc_counts.py            # write 01_Data/Document_Counts.json and print the main numbers
+  python doc_counts.py --check    # also compare the numbers quoted in 02_Methodology, README.md and 06_Validation
+
+Training period only. Counts describe what the archive documents, not Oliver's performance: results are
+reported for a minority of trades and he chooses which ones to report, so no win rate may be derived.
+
+"decision-time account" = evidence whose temporal_class is PRE_DECISION or DURING_EXECUTION (it describes what
+was known at the time). "posted live" = the message itself was posted in the PRE or RTH phase of the trading date.
+Standard library only.
+"""
+from __future__ import annotations
+
+import argparse
+import re
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import DATA, METHOD, OUTPUT_DIR, read_jsonl, write_json  # noqa: E402
+
+LIVE = ("PRE", "RTH")
+RESULTS = ("win", "loss", "mixed", "scratch")
+
+
+def is_num(x) -> bool:
+    return isinstance(x, (int, float)) and not isinstance(x, bool)
+
+
+def legs(t: dict, side: str) -> list[dict]:
+    return [x for x in ((t.get("execution") or {}).get(side) or []) if isinstance(x, dict)]
+
+
+def result(t: dict) -> str:
+    r = (t.get("outcome") or {}).get("result")
+    return r if r in RESULTS else "unknown"
+
+
+def stop_numeric(t: dict) -> bool:
+    s = (t.get("execution") or {}).get("stop") or {}
+    p = (t.get("plan") or {}).get("stop")
+    return is_num(s.get("price") if isinstance(s, dict) else None) or is_num(p) or (
+        isinstance(p, str) and re.search(r"\d+\.\d+", p) is not None)
+
+
+def stop_stated(t: dict) -> bool:
+    s = (t.get("execution") or {}).get("stop") or {}
+    p = (t.get("plan") or {}).get("stop")
+    txt = " ".join(str(x) for x in ((s.get("price"), s.get("logic")) if isinstance(s, dict) else ()) + (p,)
+                   if x not in (None, ""))
+    if not txt or re.match(r"\s*(not stated|none stated)", txt, re.I):
+        return False
+    vague = re.search(r"not stated|none stated|^none$|unknown", txt, re.I)
+    useful = re.search(r"\d", re.sub(r"R-\d+-\d+", "", txt)) or re.search(r"bar|low|high|day|risk", txt, re.I)
+    return bool(useful) if vague else True
+
+
+def size_text(t: dict) -> str:
+    return " ".join(str(x) for x in ((t.get("execution") or {}).get("size_note"),
+                                     (t.get("plan") or {}).get("size")) if x)
+
+
+def pnl_number(t: dict) -> bool:
+    s = (t.get("outcome") or {}).get("pnl_note") or ""
+    return bool(re.search(r"\d", s)) and not re.match(r"\s*(not stated|none)", s, re.I)
+
+
+def minutes(t: str) -> int | None:
+    m = re.search(r"(\d{1,2}):(\d{2})", t or "")
+    return int(m.group(1)) * 60 + int(m.group(2)) if m else None
+
+
+def quarter(d: str) -> str:
+    return f"{d[:4]}-Q{(int(d[5:7]) - 1) // 3 + 1}"
+
+
+def build() -> dict:
+    msgs = {m["message_id"]: m for m in read_jsonl(DATA / "Messages.jsonl")}
+    ev = read_jsonl(DATA / "Evidence.jsonl")
+    trades = read_jsonl(DATA / "Trades.jsonl")
+    sessions = read_jsonl(DATA / "Sessions.jsonl")
+    taken = [t for t in trades if t["status"] == "taken"]
+    n = len(taken)
+
+    def first_entry(t):
+        ms = [m for m in (minutes(str(x.get("time_et"))) for x in legs(t, "entries") if x.get("time_et"))
+              if m is not None]
+        return ms[0] if ms else None
+
+    times = [m for m in map(first_entry, taken) if m is not None]
+    bands = [("before 09:30", 0, 570), ("09:30-09:39", 570, 580), ("09:40-09:59", 580, 600),
+             ("10:00-10:29", 600, 630), ("10:30-11:59", 630, 720), ("12:00 or later", 720, 1440)]
+
+    def direction(rows):
+        c = Counter(t.get("direction") for t in rows)
+        return {"taken": len(rows), "long": c["long"], "short": c["short"],
+                "other": len(rows) - c["long"] - c["short"]}
+
+    dated = [t for t in taken if t.get("trading_date")]
+    by_q = defaultdict(list)
+    by_m = defaultdict(list)
+    for t in dated:
+        by_q[quarter(t["trading_date"])].append(t)
+    for t in trades:
+        by_m[(t.get("trading_date") or "undated")[:7]].append(t)
+
+    ol = [e for e in ev if e.get("author_role") == "oliver"]
+
+    def contemporaneous(e):
+        return e.get("temporal_class") in ("PRE_DECISION", "DURING_EXECUTION")
+
+    def posted_live(e):
+        d = e.get("trading_date")
+        return any(msgs[m]["et_phase"] in LIVE and msgs[m]["et_date"] == d
+                   for m in e.get("message_ids") or [] if m in msgs)
+
+    ol_c = [e for e in ol if contemporaneous(e)]
+    months = {}
+    ev_m = defaultdict(list)
+    for e in ev:
+        ev_m[(e.get("trading_date") or "undated")[:7]].append(e)
+    ses_m = defaultdict(list)
+    for s in sessions:
+        ses_m[(s.get("trading_date") or "undated")[:7]].append(s)
+    for m in sorted(set(ev_m) | set(by_m)):
+        if m == "undated" or m < "2024-08":
+            continue
+        st = Counter(t["status"] for t in by_m[m])
+        d = direction([t for t in by_m[m] if t["status"] == "taken"])
+        months[m] = {
+            "evidence_oliver": sum(e["author_role"] == "oliver" for e in ev_m[m]),
+            "evidence_student": sum(e["author_role"] != "oliver" for e in ev_m[m]),
+            "sessions": len(ses_m[m]), "sessions_with_review_block": sum(bool(s.get("block_ids")) for s in ses_m[m]),
+            "trades": len(by_m[m]), "taken": st["taken"], "missed": st["missed"], "unclear": st["unclear"],
+            "other_status": len(by_m[m]) - st["taken"] - st["missed"] - st["unclear"],
+            "taken_long": d["long"], "taken_short": d["short"], "taken_other": d["other"],
+            "decision_time_evidence": sum(contemporaneous(e) for e in ev_m[m]), "evidence": len(ev_m[m])}
+
+    known_all = Counter(result(t) for t in trades)
+    known_taken = Counter(result(t) for t in taken)
+    out = {
+        "note": "Training period. Generated by 07_Scripts/doc_counts.py. Reported results are selective; "
+                "do not derive a win rate.",
+        "trades_total": len(trades), "trades_by_status": dict(Counter(t["status"] for t in trades)),
+        "results_all_trades": dict(known_all), "results_all_known": len(trades) - known_all["unknown"],
+        "taken": n, "results_taken": dict(known_taken), "results_taken_known": n - known_taken["unknown"],
+        "taken_fields": {
+            "numeric_entry_price": sum(any(is_num(x.get("price")) for x in legs(t, "entries")) for t in taken),
+            "numeric_exit_price": sum(any(is_num(x.get("price")) for x in legs(t, "exits")) for t in taken),
+            "entry_record": sum(bool(legs(t, "entries")) for t in taken),
+            "entries_2plus": sum(len(legs(t, "entries")) >= 2 for t in taken),
+            "exit_record": sum(bool(legs(t, "exits")) for t in taken),
+            "exits_2plus": sum(len(legs(t, "exits")) >= 2 for t in taken),
+            "stop_stated_any_form": sum(map(stop_stated, taken)), "stop_numeric": sum(map(stop_numeric, taken)),
+            "size_any_form": sum(bool(size_text(t)) for t in taken),
+            "size_numeric": sum(bool(re.search(r"\d", size_text(t))) for t in taken),
+            "pnl_note_with_number": sum(map(pnl_number, taken)),
+            "r_multiple": sum((t.get("outcome") or {}).get("r_multiple") is not None for t in taken),
+            "recorded_mistake": sum(bool(t.get("mistakes")) for t in taken),
+            "first_entry_time": len(times)},
+        "first_entry_time_bands": {k: sum(lo <= m < hi for m in times) for k, lo, hi in bands},
+        "taken_by_direction": direction(taken),
+        "taken_by_quarter": {q: direction(v) for q, v in sorted(by_q.items()) if q >= "2024-Q3"},
+        "taken_undated_or_before_archive": n - sum(len(v) for q, v in by_q.items() if q >= "2024-Q3"),
+        "months": months,
+        "evidence": len(ev), "evidence_oliver": len(ol),
+        "evidence_by_temporal_class": dict(Counter(e.get("temporal_class") for e in ev)),
+        "evidence_oliver_by_temporal_class": dict(Counter(e.get("temporal_class") for e in ol)),
+        "oliver_decision_time_accounts": len(ol_c),
+        "oliver_decision_time_accounts_posted_live": sum(map(posted_live, ol_c)),
+        "oliver_dated_evidence": sum(bool(e.get("trading_date")) for e in ol),
+        "oliver_dated_evidence_posted_live": sum(posted_live(e) for e in ol if e.get("trading_date")),
+        "sessions": len(sessions),
+    }
+    return out
+
+
+def checks(c: dict) -> list[tuple[str, list[int]]]:
+    """(regex with number groups, expected values). Every match in the documents must equal the expected values."""
+    n, st = c["taken"], c["trades_by_status"]
+    ra, rt, f = c["results_all_trades"], c["results_taken"], c["taken_fields"]
+    oc = c["evidence_oliver_by_temporal_class"]
+    num = r"([\d,]+)"
+    return [
+        # three digits or more: smaller denominators are subsets (e.g. "of the 33 taken trades with a time")
+        (r"of (?:the )?\**(\d{3,})\** (?:recorded )?taken trades?", [n]),
+        (rf"of (?:the )?{num} taken trade records", [n]),
+        (rf"{num} trades with status `taken`", [n]),
+        (rf"{num} of {num} trade records have no documented result", [ra["unknown"], c["trades_total"]]),
+        (rf"{num} of {num} trades have result `unknown`", [ra["unknown"], c["trades_total"]]),
+        (rf"Of the {num} with one, {num} are wins, {num} losses, {num} mixed and {num} scratch",
+         [c["results_all_known"], ra["win"], ra["loss"], ra["mixed"], ra["scratch"]]),
+        (rf"\({num} have a stated result: {num} win, {num} loss, {num} mixed, {num} scratch",
+         [c["results_all_known"], ra["win"], ra["loss"], ra["mixed"], ra["scratch"]]),
+        (rf"\bThe {num}:{num} win-to-loss ratio", [rt["win"], rt["loss"]]),
+        (rf"Only {num} trade records are rejections and {num} are misses, against {num} taken trades",
+         [st["rejected"], st["missed"], n]),
+        (rf"{num} of (?:Oliver's|his) {num} evidence records are retrospective", [oc["RETROSPECTIVE"], c["evidence_oliver"]]),
+        (rf"training period, n = {num}\)", [n]),
+        (rf"numeric stops? appears? in only {num} of", [f["stop_numeric"]]),
+        (rf"{num} of the {num} trade records (?:have|are) status `missed`", [st["missed"], c["trades_total"]]),
+        (rf"43 of (?:the )?{num} (?:`missed`|missed-trade|missed) records", [st["missed"]]),
+        (rf"{num}: {num} taken, {num} missed, {num} rejected, {num} watched, {num} hypothetical, {num} student trades, "
+         rf"{num} unclear", [c["trades_total"], n, st["missed"], st["rejected"], st["watched"], st["hypothetical"],
+                             st["student_trade"], st["unclear"]]),
+        (rf"Results are documented for {num}; {num} have no stated result", [c["results_all_known"], ra["unknown"]]),
+    ]
+
+
+def check_docs(c: dict) -> int:
+    bad = 0
+    files = sorted(METHOD.rglob("*.md")) + [OUTPUT_DIR / "README.md"]
+    seen = Counter()
+    for p in files:
+        text = p.read_text(encoding="utf-8")
+        for rx, want in checks(c):
+            for m in re.finditer(rx, text):
+                got = [int(g.replace(",", "")) for g in m.groups()]
+                seen[rx] += 1
+                if got != want:
+                    bad += 1
+                    line = text.count("\n", 0, m.start()) + 1
+                    print(f"STALE {p.relative_to(OUTPUT_DIR).as_posix()}:{line}: '{m.group(0)}' should be {want}")
+    print(f"quoted counts checked: {sum(seen.values())}; stale: {bad}")
+    return bad
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--check", action="store_true")
+    a = ap.parse_args()
+    c = build()
+    write_json(DATA / "Document_Counts.json", c)
+    if a.check:
+        return 1 if check_docs(c) else 0
+    for k, v in c.items():
+        if k != "months":
+            print(k, v)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

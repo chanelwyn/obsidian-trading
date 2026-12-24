@@ -66,6 +66,8 @@ Source hierarchy: 1 contemporaneous messages and charts; 2 Oliver's retrospectiv
 
 `market_regime`, `market_context`, `stock_selection`, `catalyst`, `float_liquidity`, `daily_context`, `premarket`, `intraday_context`, `multi_timeframe`, `key_levels`, `price_action`, `volume`, `tape_reading`, `relative_strength`, `setup`, `entry`, `confirmation`, `timing`, `invalidation`, `stop`, `position_sizing`, `scaling`, `partial_exit`, `exit`, `trade_management`, `risk`, `no_trade`, `waiting`, `psychology`, `discipline`, `mistake`, `lesson`, `review_process`, `tools_platform`, `teaching`, `student_question`, `hindsight`. Add `setup:<raw label>` tags freely, e.g. `setup:bouncy ball`.
 
+Quotation marks in documents (D-023): "double marks" only for wording that occurs in the archive; ‘single marks’ for translations, condensed wording and labels. Check with `07_Scripts/check_quotes.py --strict`.
+
 Setup names: during extraction, record Oliver's own labels verbatim in `setup_labels_raw` (e.g. "Capitulation", "Bouncy ball", "Day low breakdown", "daily bar low", "123 breakout", "hold bid"). Do not merge or rename them; canonical `SET-` IDs are created in Phase 5.
 
 ## 6. Record formats (JSON Lines, UTF-8, one object per line)
@@ -98,7 +100,7 @@ Setup names: during extraction, record Oliver's own labels verbatim in `setup_la
 - `visible.marks`: literal marks only `{"shape":"circle|arrow|line|box|letter|text","colour":"","position":"bar/time/price where it sits","printed_label":"S"}`. No meanings here. `entry_markers`/`exit_markers`/`stop_markers` only for printed labels whose meaning is defined on the image or by an explicit Oliver legend (cite it, e.g. L/T per R-20250107-024; S/ST/T per R-20250107-047).
 - `interpretation.marker_roles`: `[{"mark":"circled S","role":"entry|exit|stop|target|level|trigger","source":"R-20250107-047 or visible legend","classification":"EXPLICIT|INFERRED"}]`. For each annotated trade say which level is the trigger, which the entry, which the target.
 - `visible.status_line` `{"text":"...","time":"10:14","later_than_last_bar":true}` and `visible.last_price_tag` `{"value":"4.11","matches_last_bar":false}` when present. If either is later than the decision point, `shows_outcome` is at least `partial` and `uncertainty` names the leak.
-- Replace `decision_phase` with `depicted_phase` (`pre|during|post|full_session|unclear`: what the chart covers relative to the marked decision) and `capture_timing` (`intraday|after_close|unknown`).
+- Replace `decision_phase` with `depicted_phase` (`pre|during|post|full_session|unclear`: what the chart covers relative to the marked decision) and `capture_timing` (`intraday|after_close|unknown`). `intraday` needs a linked message posted in PRE or RTH; the merge downgrades it to `unknown` otherwise (D-021).
 - `chart_date` is the date of the last drawn bar; record a different footer/header date in `footer_date`.
 - Bar times: count bars from a labelled time tick; give a range when unsure.
 - Platform recognition: DAS Trader = title like `TICKER--2 Minute` / `--1 Day`, legend `Price (Candle)`, `VWAP (0)`, `Moving Average (Expone@N)`, `Volume (BAR)`, status line with `%PRC`; on DAS intraday charts the second smooth line that starts at the 09:30 bar is VWAP (none on premarket-only charts). Trade Ideas = "trade ideas" watermark. TradingView = TV logo/legend style. Use `web-ohlc-platform` for the unnamed web chart with an O/H/V/C/L/D header. Decide from this image only; never copy from other records.

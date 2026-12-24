@@ -37,7 +37,7 @@ A bounce short sells a bounce that stalls at resistance in a stock that has alre
 
 ## 2. Alternative terminology
 - "lower high short": "Bounce short or called lower high short". [EXPLICIT · MEDIUM] EV-R-20251008-043-a
-- Earlier labels for resistance shorts into a bounce: "Bounce back to EMA Short" (LI), "Capitulation Bounce back to 30 Short it" (FL), "Opening Drive to pre market resistance Short" (HIMS, graded "Easy Play"), "bounce back to pre market resistance then short" (UPS), "short premarket resistance" (PLRX). [EXPLICIT · MEDIUM] EV-R-20240829-003-a, EV-R-20240829-005-a, EV-R-20241004-002-a, EV-R-20250131-005-a, EV-R-20250211-011-a
+- Earlier labels for resistance shorts into a bounce: "Bounce back to EMA Short" (LI), "Capitulation Bounce back to 30 Short it" (FL), "Opening Drive to pre market resistance Short" (HIMS, graded "Easy Play"), ‘bounce back to pre market resistance then short’ (UPS), ‘short premarket resistance’ (PLRX). [EXPLICIT · MEDIUM] EV-R-20240829-003-a, EV-R-20240829-005-a, EV-R-20241004-002-a, EV-R-20250131-005-a, EV-R-20250211-011-a
 - "short into resistance", "play the bounce short", "backside short" (October 2025). "Back side" here is the side after an up-trend has turned down; the word itself is direction-neutral (CON-001 conclusion in [SET-DAILY-OVEREXTENDED-TURN](SET-DAILY-OVEREXTENDED-TURN.md)). [EXPLICIT · MEDIUM] EV-R-20251021-038-a, EV-R-20251021-016-a, EV-R-20251023-026-a
 - The first lower high after a capitulation is the ANTI ([SET-ANTI](SET-ANTI.md)). [EXPLICIT · MEDIUM] EV-R-20251008-046-a
 
@@ -99,7 +99,7 @@ A bounce short sells a bounce that stalls at resistance in a stock that has alre
 
 ## 13. Invalidation conditions
 - A break of the bounce high (stop at the high). [EXPLICIT · MEDIUM] EV-R-20250926-018-a
-- The bounce exceeds the first spike high (RR, "then now you think, what am i doing.."). [EXPLICIT · MEDIUM] EV-R-20250925-051-a · Charts: IMG-5d79064f478a
+- The bounce exceeds the first spike high (RR, "then now you think, what am i doing.."). [INFERRED · MEDIUM] EV-R-20250925-051-a, EV-R-20250925-055-a · Charts: IMG-5d79064f478a
 - The big picture says the bounce is normal: Day 3 of an over-extended down move, or a two-day turn that has already fallen back to the 200 MA. [EXPLICIT · MEDIUM] EV-R-20250926-016-a, EV-R-20250926-019-a, EV-R-20250925-044-a
 
 ## 14. Stop placement
@@ -203,19 +203,19 @@ All four results are inferred in the trade records from his exit wording; no P&L
 
 ## Contradictions
 
-### CON-217 · "I rarely play lower-high shorts" versus a run of documented ones
+### CON-217 · ‘I rarely play lower-high shorts’ versus a run of documented ones
 - **Position A:** "我覺得我本身好少打lower high short" (I think I rarely play lower-high shorts myself), 2025-10-07. EV-R-20251008-050-a
 - **Position B:** taken lower-high or bounce shorts on QBTS (2025-01-02), PONY (2025-04-25, 2025-05-07), AIIO (2025-09-16) and RR (2025-09-25). EV-R-20250106-018-a, EV-R-20250426-009-a, EV-R-20250508-024-a, EV-R-20250917-028-a, EV-R-20250925-051-a
-- **Possible explanation:** relative frequency. 10 taken trades carry this label among the 655 trades in the training data, so "rarely" is fair; he may also mean the first-lower-high (ANTI) form after an intraday spike rather than shorts at pre-drawn levels.
+- **Possible explanation:** Oliver gives the condition in the same discussion: a lower-high short is a good chance when the daily is over-extended (EV-R-20251008-050-a), and he does not much want it when only the intraday chart is (EV-R-20251008-053-a). Relative frequency fits too: 10 of 287 taken trades carry this label. He may also mean the first-lower-high (ANTI) form after an intraday spike rather than shorts at pre-drawn levels.
 - **Status:** EXPLAINED (in part).
 
 ### CON-218 · The two keys (big up-move, then a crash) versus earlier resistance shorts without them
-- **Position A:** without a big up-move and a crash, "don't try a bounce short" (2025-09-16; same pair in January 2025). EV-R-20250917-021-a, EV-R-20250107-005-a
+- **Position A:** without a big up-move and a crash, ‘don't try a bounce short’ (2025-09-16; same pair in January 2025). EV-R-20250917-021-a, EV-R-20250107-005-a
 - **Position B:** earlier shorts under this label followed news gap-downs with no prior run: LI bounce back to the EMA (2024-08-28), HIMS opening drive into premarket resistance (2024-10-03), UPS and PLRX premarket resistance (2025-01-30, 2025-02-10). EV-R-20240829-003-a, EV-R-20241004-002-a, EV-R-20250131-005-a, EV-R-20250211-011-a
 - **Possible explanation:** evolution and a variant under one label. The gap-down resistance short (a weak stock bouncing into a nearby level) came first; from 2025 the named "Bounce Short" means the Dux pattern on a stock that ran and crashed. The SERV exception (EV-R-20250116-019-a) sits between the two.
 - **Status:** EXPLAINED.
 
-### CON-219 · "Bounce short in the days after the turn" versus "don't short Day 3" (same session)
+### CON-219 · ‘Bounce short in the days after the turn’ versus ‘don't short Day 3’ (same session)
 - **Position A:** "day 1 大跌turn 後, 然後係之後既日子留意做bounce short, and directly stop high". EV-R-20250926-018-a
 - **Position B:** minutes earlier: a daily over-extended stock that has turned for two days and dropped back to the 200 MA — "唔好再係呢D area 繼續係咁short" (don't keep shorting in these areas); "don't chase shorting in day 3 over extended down move". EV-R-20250926-016-a, EV-R-20250926-019-a
 - **Possible explanation:** context. Bounce shorts are for the days after the turn while the down leg still has room; once the decline is itself over-extended (third day, back at a major daily level), the bounce is normal and the October 2025 sequence puts an opening-drive long first (EV-R-20251021-016-a).
@@ -224,7 +224,7 @@ All four results are inferred in the trade records from his exit wording; no P&L
 ## Open questions and evidence gaps
 - The result of the AIIO short ("only shit") and the PONY lower-high shorts is not documented.
 - Whether the bounce must happen in regular hours or can be premarket was asked but not answered (EV-S-20251021-003-a).
-- No stated position-size rule for bounce shorts beyond "small without tape".
+- No stated position-size rule for bounce shorts beyond ‘small without tape’.
 - Holdout material is sealed; nothing after 2025-11-30 was read.
 
 ## Related documents

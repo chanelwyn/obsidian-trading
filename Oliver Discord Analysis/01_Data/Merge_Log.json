@@ -117,9 +117,9 @@
   "VB-S-2025-11-a": "COMPLETED"
  },
  "corrections": {
-  "chart_applied": 91,
+  "chart_applied": 199,
   "chart_old_mismatch": 0,
-  "text_applied": 48,
+  "text_applied": 81,
   "text_skipped": [
    {
     "record": "TB-R-2025-01-b analysis.md line 6",
@@ -503,6 +503,7 @@
  "counts": {
   "batches_merged": 115,
   "chart_records": 1166,
+  "capture_timing_downgraded": 226,
   "evidence": 2574,
   "evidence_superseded": 5,
   "trades": 655,
@@ -511,9 +512,8 @@
   "documents": 17,
   "escalations": 73,
   "escalations_by_status": {
-   "UNRESOLVED": 20,
-   "RESOLVED": 42,
-   "OPEN": 11
+   "UNRESOLVED": 13,
+   "RESOLVED": 60
   },
   "evidence_by_classification": {
    "EXPLICIT": 2091,

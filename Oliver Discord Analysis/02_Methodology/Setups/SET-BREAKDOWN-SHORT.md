@@ -25,7 +25,7 @@ Oliver shorts a stock when price breaks a support level that traders are watchin
 | Family | continuation_break |
 | Parent / children | Parent of [SET-DAY-LOW-BREAKDOWN](SET-DAY-LOW-BREAKDOWN.md). Shares its trigger with [SET-BOUNCY-BALL](SET-BOUNCY-BALL.md) (short form) and [SET-OPENING-RANGE-BREAK](SET-OPENING-RANGE-BREAK.md) (boundary in section 22) |
 | Period seen | Trading dates 2024-08-20 to 2025-10-23 |
-| Evidence (Oliver / all) | 127 / 134 records (7 student) on 80 Oliver trading dates. 34 of the 127 are contemporaneous (PRE_DECISION 9, DURING_EXECUTION 25); 93 are after the fact (RETROSPECTIVE 88, POST_OUTCOME 5) |
+| Evidence (Oliver / all) | 127 / 134 records (7 student) on 80 Oliver trading dates. 34 of the 127 are decision-time accounts (PRE_DECISION 9, DURING_EXECUTION 25); 93 are after the fact (RETROSPECTIVE 88, POST_OUTCOME 5) |
 | Trades | 107 on 72 trading dates: taken 41, unclear 41, missed 11, hypothetical 7, student 3, rejected 2, watched 2. Direction: short 103, long 2 (failed-breakdown cases), unclear 2 |
 | Trades with a documented result | 24 of 107. Taken: 15 win, 2 loss, 2 scratch, 1 mixed, 21 unknown. Unclear: 1 win. Student: 2 win, 1 loss. 83 of 107 have no documented result |
 | Chart records | 188: 2-minute 124, daily 19, 2-minute plus daily 20, 1-minute 6, other 19. Platform DAS 144 |
@@ -43,13 +43,13 @@ Counts come from a script run over `08_Intermediate/Synthesis/setup_BREAKDOWN-SH
 - **Named by the level (Oliver's words):**
   - "breakdown pre market low": EV-R-20241008-018-a, EV-R-20241218-002-a, EV-R-20250201-003-a
   - "short the pre market support breakdown": EV-R-20240922-001-b
-  - "premarket support breakdown short": EV-R-20251021-031-a
+  - ‘premarket support breakdown short’: EV-R-20251021-031-a
   - "opening range breakdown" / "breakdown opening range low": EV-R-20240823-003-a, EV-R-20241003-006-a, EV-R-20250909-003-a
   - "opening breakdown": EV-R-20241220-014-a
   - "opening drive breakdown pre market low": EV-R-20241116-016-a, EV-R-20250131-008-a, EV-R-20250530-002-a
   - "day low breakdown" (child) and "day1 low breakdown" (the prior day's low): EV-R-20240821-002-a, EV-R-20241031-004-a
   - "intraday support breakdown" / "support breakdown": EV-R-20241101-012-a, EV-R-20241030-017-a
-  - "flat support breakdown short": EV-R-20250916-006-a
+  - ‘flat support breakdown short’: EV-R-20250916-006-a
   - "breakdown range low": EV-R-20250911-006-a
   - "1min bar low breakdown", "2 bar low": EV-R-20241114-040-a, EV-R-20250501-044-a
   - "prior bar breakdown" / "breakdown prior bar low": EV-R-20250912-025-a, EV-R-20251021-042-a
@@ -57,11 +57,11 @@ Counts come from a script run over `08_Intermediate/Synthesis/setup_BREAKDOWN-SH
   - "gap down breakdown": EV-R-20251015-003-a
   - "lower high breakdown short": EV-R-20241108-025-a
   - "Capitulation breakdown": EV-R-20241122-003-a
-  - "first breakdown ... second breakdown": EV-R-20251023-012-a
+  - ‘first breakdown ... second breakdown’: EV-R-20251023-012-a
 
   [EXPLICIT · HIGH]
 - **Repeat-entry wording borrowed from Lance:** "short every possible break" (EV-R-20250108-008-a), "stupid lance short every breakdown setup" (EV-R-20250130-009-a), "short every possible breakdown" (EV-R-20250320-004-a), "just stupidly short every breakdown" (EV-R-20250814-042-a). [EXPLICIT · HIGH]
-- **"Breakout" used for a downside break.** Oliver sometimes writes "breakout" when he means a breakdown: TIGR "breakout short" (EV-R-20241003-015-a), DJT "breakout the range low" (EV-R-20241016-039-a), KSS "我本身都係鐘意short day low breakout" ("I myself like shorting day-low breakouts", R-20241127-016). Searches for this setup must include these forms. [OBSERVED · HIGH] EV-R-20241003-015-a, EV-R-20241016-039-a, EV-R-20241127-016-a
+- **"Breakout" used for a downside break.** Oliver sometimes writes "breakout" when he means a breakdown: TIGR "breakout short" (EV-R-20241003-015-a), DJT "breakout the range low" (EV-R-20241016-039-a), KSS "我本身都係鐘意short day low breakout" (‘I myself like shorting day-low breakouts’, R-20241127-016). Searches for this setup must include these forms. [OBSERVED · HIGH] EV-R-20241003-015-a, EV-R-20241016-039-a, EV-R-20241127-016-a
 - **Grades he attaches:**
   - "Easiest Play": EV-R-20240821-002-a
   - "most easiest": EV-R-20241023-002-a
@@ -73,15 +73,15 @@ Counts come from a script run over `08_Intermediate/Synthesis/setup_BREAKDOWN-SH
 
   [EXPLICIT · HIGH]
 - **Cantonese terms:**
-  - "just short 9 the day low breakdown" (R-20250130-023). "9" is a vulgar Cantonese intensifier, roughly "just, blindly".
-  - "跌唔落" ("cannot fall", R-20241127-017).
-  - "總之down trend breakdown support" ("in short: in a downtrend, short the break of support", R-20241003-004).
+  - "just short 9 the day low breakdown" (R-20250130-023). "9" is a vulgar Cantonese intensifier, roughly ‘just, blindly’.
+  - "跌唔落" (‘cannot fall’, R-20241127-017).
+  - "總之down trend breakdown support" (‘in short: in a downtrend, short the break of support’, R-20241003-004).
 
   [EXPLICIT · MEDIUM] EV-R-20250130-023-a, EV-R-20241127-016-a, EV-R-20241003-004-a
 
 ## 3. Underlying trading thesis
 
-- He prefers downside patterns because price falls faster than it rises and stop-loss selling is fiercer than buying. He therefore believes breakdown shorts have a higher win rate: "跌既speed會比升快 / 同埋D人止損係會狠過買入 / that why short breakdown I think higher win rate" ("the falling speed is faster than rising / and people's stop-losses are fiercer than their buying", R-20240925-018 to R-20240925-020). This is an opinion with no statistics behind it (CON-237). [EXPLICIT · MEDIUM] EV-R-20240925-018-a
+- He prefers downside patterns because price falls faster than it rises and stop-loss selling is fiercer than buying. He therefore believes breakdown shorts have a higher win rate: "跌既speed會比升快 / 同埋D人止損係會狠過買入 / that why short breakdown I think higher win rate" (‘the falling speed is faster than rising / and people's stop-losses are fiercer than their buying’, R-20240925-018 to R-20240925-020). This is an opinion with no statistics behind it (CON-237). [EXPLICIT · MEDIUM] EV-R-20240925-018-a
 - A support area matters because both sides watch it. Buyers wait there to buy. Shorts hope for a breakdown and may add or hold longer, and they treat a false breakdown as the signal to cover. [EXPLICIT · MEDIUM] EV-R-20250117-024-a
 - The edge lies in the stock, not the pattern:
   - "this big picture and choosing the right stock is the key" (R-20250130-013);
@@ -139,7 +139,7 @@ Counts come from a script run over `08_Intermediate/Synthesis/setup_BREAKDOWN-SH
   [EXPLICIT · MEDIUM] EV-R-20240922-001-b
 - **Prior-day weakness:** "Anything super weak in last day, and today pre market just range near yesterday day low, we should highly alert for later breakdown short" (LCID, 2025-09-04). Whether he took that LCID trade is open (ESC-TB-R-2025-09-a-01). [EXPLICIT · MEDIUM] EV-R-20250905-037-a
 - **Liquidity and spread limit the size:**
-  - GRPN "dare not play big, spread and slippage is crazy";
+  - GRPN ‘dare not play big, spread and slippage is crazy’;
   - LUNR "2 min vol 270k, I think it is easy to short 20k-50k share for ideal size" (R-20240924-005);
   - ZI was "so tough to fill share";
   - FIG "can spike into 55.50 in 1 second ... so the real RR is not that good".
@@ -155,7 +155,7 @@ Counts come from a script run over `08_Intermediate/Synthesis/setup_BREAKDOWN-SH
 ## 6. Higher-timeframe context
 
 - **The daily chart sets the bias.**
-  - "FUBO daily decided it: short every possible setup".
+  - ‘FUBO daily decided it: short every possible setup’.
   - The first break of the prior daily bar low marks the back side: QBTS "daily Turn already when it break down daily prior bar low ... this is how lance define back side"; ARBE.
   - FUBO "just little bit below the prior bar low ... i expect it still has room to go down".
   - See KR-0110 and KR-0111 in [Market_Context.md](../Market_Context.md).
@@ -196,7 +196,7 @@ Counts come from a script run over `08_Intermediate/Synthesis/setup_BREAKDOWN-SH
   Levels that coincide count for more. On NVDA: "123 area pre market low, open price low, intraday support". [EXPLICIT · MEDIUM] EV-R-20240922-001-b, EV-R-20241030-017-a, EV-R-20251015-006-a, EV-R-20251021-031-a, EV-R-20250128-020-a
 - **Lower highs before the break:**
   - BEKE, LI and TAL after their turn: "You see wait it form LH (lower high)".
-  - LYFT: "these gap-ups, then backside forming lower highs, breakdown short is a trade Lance likes to do".
+  - LYFT: ‘these gap-ups, then backside forming lower highs, breakdown short is a trade Lance likes to do’.
 
   [EXPLICIT · MEDIUM] EV-R-20241001-019-a, EV-R-20241108-025-a
 - **A small, weak bounce at the level before the break.** IQ: "So good 2.50 form a small bounce ... So I can play the Breakdown Short". The tight-base version is the bouncy ball (section 22). [EXPLICIT · MEDIUM] EV-R-20240826-009-a
@@ -221,7 +221,7 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
 - **Marking.** Oliver draws a red horizontal line at the level and a red circle on the bar that breaks it. ENVX carries five such line-and-circle pairs stepping down from about 9.15 to about 8.4 (prices read from the axis). VIPS and PONY carry one each, at about 12.17 and about 18.43. [OBSERVED · HIGH] IMG-d75ac0d09e2d, IMG-e68100da775b, IMG-4dea6c7085f6
 - **Price below VWAP and the EMA.** At the break, price sits below both, and the preceding bounce stalls under them: VIPS's bounce to about 12.6 stays under VWAP, and PONY's bounce fails back below the 18.98 daily line (printed label). [OBSERVED · MEDIUM] IMG-e68100da775b, IMG-4dea6c7085f6
 - **The break bar.** Typically a long red bar on rising volume. VIPS's largest volume bar of the late morning sits at the break around 10:28-10:32 ET. PONY's volume climbs into the flush to about 16.95. [OBSERVED · MEDIUM] IMG-e68100da775b, IMG-4dea6c7085f6
-- **What a failure looks like.** On KSS the circled big-volume bar breaks the drawn line near 14.27 at about 10:08 ET, and the next bar is green with no follow-through. Oliver wrote "Big Vol Breakdown / 但都跌唔落" ("but still could not fall"). [OBSERVED · MEDIUM] IMG-1b82df226adb, EV-R-20241127-022-a
+- **What a failure looks like.** On KSS the circled big-volume bar breaks the drawn line near 14.27 at about 10:08 ET, and the next bar is green with no follow-through. Oliver wrote "Big Vol Breakdown / 但都跌唔落" (‘but still could not fall’). [OBSERVED · MEDIUM] IMG-1b82df226adb, EV-R-20241127-022-a
 - **Turn-breakdown form.** UPS has drawn premarket lines with printed labels 120.37, 118.15, 116.91 and 113.24. The 09:30 bar spikes towards 118.15 on very heavy volume, and the circle sits on the turn back through 116.91. The chart ends at the decision bar. [OBSERVED · MEDIUM] IMG-c6eda1960a33, EV-R-20250131-014-a
 - **Third-party charts he posted** (AOS, CORT, GE) show a daily rollover, a gap down, a 2-minute range and the short at the range or day-low break. These rest on chart records only; I did not open these images. [OBSERVED · MEDIUM] IMG-4984c40e9360, IMG-780bb151fd0a, IMG-a7236f0e1aea
 
@@ -264,7 +264,7 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
 ## 11. Entry triggers
 
 - **The level breaks, and he shorts the break:**
-  - BEKE "so I short it at open ... so I short the breakdown pre market low" (described during the trade);
+  - BEKE ‘so I short it at open ... so I short the breakdown pre market low’ (described during the trade);
   - SNOW "opening range breakdown Short 120";
   - MSTR "try to short the breakdown 520";
   - QUBT "short breakdown 6.00";
@@ -305,7 +305,7 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
   - BEKE "short it at open";
   - UPS plan 3, written before the open: "opening drive breakdown pre market low chase short fast / these are my high EV play";
   - ECX "just fucking short the breakdown ... no point to think long if open and go down right away";
-  - case 1 "short the breakdown as soon as it opens".
+  - case 1 ‘short the breakdown as soon as it opens’.
 
   [EXPLICIT · HIGH] EV-R-20241008-018-a, EV-R-20250131-008-a, EV-R-20250329-013-a, EV-R-20251005-061-a
 - **Mostly in the first hour, but not only then.**
@@ -314,7 +314,7 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
   - Later breaks also occur: ENVX through about 12:15; TIGR at about 11:05 and about 12:16 (chart records); DJT at about 14:30.
 
   [OBSERVED · MEDIUM] EV-R-20250714-004-a, IMG-4dea6c7085f6, IMG-e68100da775b, EV-R-20241003-015-a, EV-R-20241016-039-a
-- **Speed decides the fill.** VKTX: "一break就行左好遠, 我無追到 ... 唔易捉, 睇多兩眼慢左就miss左" ("once it broke it ran far, I didn't chase it ... not easy to catch; look twice and you are slow and it is missed"). [EXPLICIT · MEDIUM] EV-R-20241105-005-a, EV-R-20241105-006-a
+- **Speed decides the fill.** VKTX: "一break就行左好遠, 我無追到 ... 唔易捉, 睇多兩眼慢左就miss左" (‘once it broke it ran far, I didn't chase it ... not easy to catch; look twice and you are slow and it is missed’). [EXPLICIT · MEDIUM] EV-R-20241105-005-a, EV-R-20241105-006-a
 - **He waits for a base when the move into the level is already stretched:**
   - SERV: "drop from 15.50, drop to 14, I consider some how over extended";
   - APLD: "the move from 4.90 to 4.25, already super over extended for me / i need it bouncy".
@@ -332,12 +332,12 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
   Three dates. [EXPLICIT · HIGH] EV-R-20241101-015-a, EV-R-20240830-006-a, EV-R-20250301-030-a
 - **Back above the breakdown level:**
   - "i will hold until it come back above breakdown price" (S-20250724-003);
-  - QUBT "雖然佢最後都係唔Work 彈返上6.00 above" ("although in the end it didn't work and bounced back above 6.00") stopped out the small remainder;
+  - QUBT "雖然佢最後都係唔Work 彈返上6.00 above" (‘although in the end it didn't work and bounced back above 6.00’) stopped out the small remainder;
   - LI "then reclaim 25 take profit".
 
   [EXPLICIT · MEDIUM] EV-S-20250724-002-a, EV-R-20241212-021-a, EV-R-20241101-012-a
 - **Breaks that cannot fall.**
-  - KSS: "有D股票再breakdown day low幾次都換黎green print跌唔落, 好多時都見底" ("some stocks break the day low several times, get green prints in return and cannot fall; often that is the bottom"). The big-volume break bar "但都跌唔落" ("still could not fall").
+  - KSS: "有D股票再breakdown day low幾次都換黎green print跌唔落, 好多時都見底" (‘some stocks break the day low several times, get green prints in return and cannot fall; often that is the bottom’). The big-volume break bar "但都跌唔落" (‘still could not fall’).
   - A false breakdown is the shorts' signal to cover.
   - After a failed break, "it can be bounce a little, and bouncy near day low -> expect the stock still weak and drop ... or it has very strong price rejection -> telling me that this stock is fucking strong at this area" (XYZ).
 
@@ -351,7 +351,7 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
 - **Capitulation-type breakdowns:** "1 min bar low break as entry and 1 min bar high for stop" (GRPN, HTZ). See KR-0608 in [Risk_Management.md](../Risk_Management.md). [EXPLICIT · MEDIUM] EV-R-20241114-040-a, EV-R-20241114-048-a
 - **Just above the broken level:**
   - RR: shorts at 2.78 were stopped at 2.80;
-  - QUBT: the remainder was left with "6.00打stop" ("stop at 6.00", the breakdown level).
+  - QUBT: the remainder was left with "6.00打stop" (‘stop at 6.00’, the breakdown level).
 
   [OBSERVED · MEDIUM] EV-R-20250117-001-b, EV-R-20241212-021-a
 - **At the high of the turn,** for a turn breakdown. UPS: "quite bad fill so i take profit very fast / because if i risk the proper stop at high 118, that risk me more than $1". The fill decides whether the structural stop is affordable (KR-0612 in [Risk_Management.md](../Risk_Management.md)). [EXPLICIT · MEDIUM] EV-R-20250131-014-a
@@ -367,7 +367,7 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
   [EXPLICIT · MEDIUM] EV-R-20250416-009-a, EV-R-20241212-016-a
 - **When no tight stop is realistic:**
   - FIG at 55 "can spike into 55.50 in 1 second";
-  - CRML: chasing a short with a close stop "基本上都輸9硬" ("basically loses for sure") "unless you put the stop at 28, which is not my style".
+  - CRML: chasing a short with a close stop "基本上都輸9硬" (‘basically loses for sure’) ‘unless you put the stop at 28, which is not my style’.
 
   He treats both as poor reward-to-risk rather than widening the stop. [EXPLICIT · MEDIUM] EV-R-20250905-011-a, EV-R-20251016-017-a
 
@@ -403,7 +403,7 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
 ## 16. Profit-taking logic
 
 - **Into the flush:**
-  - QUBT "我一炸落去5.85 area已經take大部分proft" ("when it flushed to the 5.85 area I had already taken most of the profit");
+  - QUBT "我一炸落去5.85 area已經take大部分proft" (‘when it flushed to the 5.85 area I had already taken most of the profit’);
   - HIVE "too fast too dip, eat all near 5.8" (R-20251021-037);
   - WWR "i eat all near 1.94".
 
@@ -440,8 +440,8 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
   See KR-0614 in [Risk_Management.md](../Risk_Management.md). [EXPLICIT · MEDIUM] EV-R-20241212-016-a, EV-R-20250909-003-a
 - **Re-short each new break while the bias holds** (ENVX, WOLF day 2, case 3). Stop re-shorting when breaks keep failing: ROKU's best trade "may be 64 double top / because so many breakdown turn out failed". [EXPLICIT · MEDIUM] EV-R-20241101-003-a, EV-R-20250911-006-a, EV-R-20241101-019-a
 - **Flip when the break fails:**
-  - KSS: a bar-high-break long "而唔係不斷9 long 博反彈" ("rather than blindly going long again and again to gamble on a bounce");
-  - UPS "breakdown premarket low short, at the previous day's support flip (反手)";
+  - KSS: a bar-high-break long "而唔係不斷9 long 博反彈" (‘rather than blindly going long again and again to gamble on a bounce’);
+  - UPS ‘breakdown premarket low short, at the previous day's support flip (反手)’;
   - SNAP: after shorting the 2-minute bar-low break he went long on the failed breakdown and buying tape (TRD-20250430-SNAP-02, "2.5-3k");
   - RGTI: turned long at 9.2.
 
@@ -450,7 +450,7 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
 ## 18. Disqualifying conditions
 
 - **A random stock with no short thesis:** "don't stupid try short every day low ... in ramdom stock". [EXPLICIT · HIGH] EV-R-20250401-030-a
-- **Down-extended names that gap down further:** "they gap down, but i don't want to trade breakdown already" (R-20250312-015), "unless, they form really really bouncy ball at low" (R-20250312-016). See KR-0113 and CON-101 in [Market_Context.md](../Market_Context.md). [EXPLICIT · HIGH] EV-R-20250312-010-a
+- **Down-extended names that gap down further:** "they gap down, but i don't want to trade breakdown already" (R-20250312-015), "unless, they form really really bouncy ball at low" (R-20250312-016). See KR-0113 and CON-101 in [Market_Context.md](../Market_Context.md). [EXPLICIT · HIGH] EV-R-20250312-010-a, EV-R-20250312-012-a, EV-R-20250926-019-a
 - **Signs of strength:**
   - the stock will not fall while the market drops (FUBO);
   - all-green tape at the level: LYFT "lyft fucking strong... the tape are all green print almost / I long every dip pullback" (R-20250213-010, R-20250213-011).
@@ -458,17 +458,17 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
   [EXPLICIT · HIGH] EV-R-20250109-011-a, EV-R-20250213-007-a
 - **A strong market regime** (February and July 2025, section 4). [EXPLICIT · HIGH] EV-R-20250208-024-a, EV-R-20250710-048-a
 - **The move is already spent:**
-  - NFE "4.3 去到2.5 都無彈過一次... 一次都無" ("from 4.3 down to 2.5 without bouncing once... not once"), after which he did not chase the short;
+  - NFE "4.3 去到2.5 都無彈過一次... 一次都無" (‘from 4.3 down to 2.5 without bouncing once... not once’), after which he did not chase the short;
   - day 3 of an over-extended down move.
 
   See KR-0803 in [Psychology.md](../Psychology.md) and KR-0116 in [Market_Context.md](../Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250516-018-a, EV-R-20250926-019-a
-- **For the bouncy-ball form only:** "If it is not a gap down, or a daily over-extended uptrend, I won't look for a bouncy ball breakdown" (JOBY). [EXPLICIT · MEDIUM] EV-S-20251001-006-a
+- **For the bouncy-ball form only:** ‘If it is not a gap down, or a daily over-extended uptrend, I won't look for a bouncy ball breakdown’ (JOBY). [EXPLICIT · MEDIUM] EV-S-20251001-006-a
 - **Spread or spike risk too large for a tight stop** (GRPN, FIG, CRML; section 14). [EXPLICIT · MEDIUM] EV-R-20241114-040-a, EV-R-20250905-011-a
 - **Daily support directly below.** It is documented only as an exit reason (RGTI 9.2). Whether it blocks an entry is UNKNOWN (searched: "daily support", "room", "support below" together with breakdown labels). [INFERRED · LOW] EV-R-20250507-007-a
 
 ## 19. Common execution mistakes
 
-- **Hesitating at the break** (VKTX: "look twice and you are slow and it is missed"). [EXPLICIT · MEDIUM] EV-R-20241105-006-a
+- **Hesitating at the break** (VKTX: ‘look twice and you are slow and it is missed’). [EXPLICIT · MEDIUM] EV-R-20241105-006-a
 - **Chasing after the move,** or chasing with a close stop (CRML; NFE at 2.5). Distinct from a planned fast entry on a fresh break; see CON-061 in [Psychology.md](../Psychology.md). [EXPLICIT · MEDIUM] EV-R-20251016-017-a, EV-R-20250516-018-a
 - **Shorting a held bid again and again** (RR, 2025-01-16). [OBSERVED · MEDIUM] EV-R-20250117-001-b
 - **Expecting a breakdown at a support that holds.** NU (2024-11-14): "I expected bouncy ball short below 14 ... clearly my mistake, I should hit 14.01 long.. when it failed to breakdown". [EXPLICIT · MEDIUM] EV-R-20241115-017-a
@@ -490,7 +490,7 @@ This table lists Oliver's trades with a documented favourable result. Student tr
 | 2024-10-31 | LI | TRD-20241031-LI-01; EV-R-20241101-012-a | IMG-f51e83677d2a | "Same logic" as ENVX; daily room to 25-24.80 | Shorted the clear intraday support breakdown; took profit at the reclaim of 25 | No grade |
 | 2024-11-15 | OKLO | TRD-20241115-OKLO-01; EV-R-20241116-016-a | IMG-8a2f5095fb82 | Premarket low | "easy opening drive breakdown pre market low short", then a capitulation long to 20 | Listed under "What I earned yesterday"; amount not stated |
 | 2024-11-18 | IONQ (status unclear) | TRD-20241118-IONQ-01; EV-R-20241119-027-a | IMG-4e78ef1210d4 | Daily breakdown, but the stock was "already over extended" | "lunkily it work" | "just B- trade but result randomly good": he separates the result from the decision quality |
-| 2024-12-11 | QUBT | TRD-20241211-QUBT-01; EV-R-20241212-019-a, EV-R-20241212-021-a | IMG-b6071ebe16a0 | Level 6.00 | Most profit taken at the 5.85 flush; the remainder was stopped at 6.00 when price bounced back | "easy 350 usd scalp", although "最後都係唔Work" ("in the end it didn't work") |
+| 2024-12-11 | QUBT | TRD-20241211-QUBT-01; EV-R-20241212-019-a, EV-R-20241212-021-a | IMG-b6071ebe16a0 | Level 6.00 | Most profit taken at the 5.85 flush; the remainder was stopped at 6.00 when price bounced back | "easy 350 usd scalp", although "最後都係唔Work" (‘in the end it didn't work’) |
 | 2025-01-30 | UPS | TRD-20250130-UPS-01; EV-R-20250131-008-a, EV-R-20250131-014-a | IMG-c6eda1960a33 | Three written plans before the open; premarket lines 118.15 and 116.91 | Shorted the turn 117 breakdown with a bad fill; covered at 116 | "luckily this is the case" (R-20250131-018); took profit fast because the proper stop at 118 risked more than $1 |
 | 2025-02-28 | RUN | TRD-20250228-RUN-01; EV-R-20250301-030-a | IMG-0487b134dff2 | Breakdown; 10k shares | "didn't go immediately, i cut down to 3.6k and eat 7.05" | No grade; reduced size on slow follow-through |
 | 2025-05-06 | RGTI | TRD-20250506-RGTI-01; EV-R-20250507-008-a, EV-R-20250507-007-a | IMG-a7be7ba28d34 | SPY falling hard; "i don't think the support can hold" (R-20250507-014) | Shorted early with huge size; took all profit at the 9.2 daily support as SPY turned; then went long | "today bigger pnl" while doing "same thing as normal day" (trade record) |
@@ -505,10 +505,10 @@ This table lists Oliver's trades with a documented favourable result. Student tr
 |---|---|---|---|---|---|---|
 | 2024-08-29 | IREN | TRD-20240829-IREN-01; EV-R-20240830-005-a, EV-R-20240830-006-a | IMG-527ad2c65f24 | Level 8.80 | "when i short, it didn't drop, i breakeven" | Moved on to "short the top" instead |
 | 2024-10-22 | SMR | TRD-20241022-SMR-01; EV-R-20241023-002-a | IMG-3ecf165debad | 17.00 line | Scratch: covered at 17.01 against fills of about 17.00 (fill table) | "today most easiest" yet "I should not close it so randomly.." (R-20241023-006). The set-up was good; the execution failed |
-| 2024-10-31 | ROKU | TRD-20241031-ROKU-01; EV-R-20241101-015-a, EV-R-20241101-019-a | IMG-7645a00a69c5 | No stand-out trade; shorted every breakdown | "some breakeven, some payoff ... then overall become ok" | "so many breakdown turn out failed"; the best trade was perhaps the 64 double top |
-| 2024-11-26 | KSS (setup failure; no trade documented) | EV-R-20241127-016-a, EV-R-20241127-022-a | IMG-1b82df226adb | Day low broken at 14.25 and 14.24 | Green prints; the big-volume break bar could not fall | "好多時都見底" ("often that is the bottom"); only then did he consider a bar-high-break long |
+| 2024-10-31 | ROKU | TRD-20241031-ROKU-01; EV-R-20241101-015-a, EV-R-20241101-019-a | IMG-7645a00a69c5 | Not stated | Shorted every breakdown: "some breakeven, some payoff ... then overall become ok" | "so many breakdown turn out failed"; the best trade was perhaps the 64 double top |
+| 2024-11-26 | KSS (setup failure; no trade documented) | EV-R-20241127-016-a, EV-R-20241127-022-a | IMG-1b82df226adb | Day low broken at 14.25 and 14.24 | Green prints; the big-volume break bar could not fall | "好多時都見底" (‘often that is the bottom’); only then did he consider a bar-high-break long |
 | 2025-01-16 | RR | TRD-20250116-RR-01; EV-R-20250117-001-b | IMG-6af71b8d3de0 | SPY down; RR daily weak; level 2.78 | Many shorts on the 2.78 break, each stopped at 2.80; "no winning trade" that day (R-20250117-002) | "crazy hold bid"; the ideal was long 2.79, then flip short at 2.77 |
-| 2025-03-28 | WOLF | TRD-20250328-WOLF-01; EV-R-20250329-021-a | IMG-605d7a771e89 | Shorted every breakdown | "almost every breakdown with some kind of failness" | "never mind, not hurt at all / only can't win big"; later went long on the 1.52 break (R-20250329-019) |
+| 2025-03-28 | WOLF | TRD-20250328-WOLF-01; EV-R-20250329-021-a | IMG-605d7a771e89 | Not stated | Shorted every breakdown: "almost every breakdown with some kind of failness" | "never mind, not hurt at all / only can't win big"; later went long on the 1.52 break (R-20250329-019) |
 | 2025-04-15 | APLD | TRD-20250415-APLD-01; EV-R-20250416-004-a | IMG-f8f026c5ce84 | Opening-drive breakdown | "cant fill, and hit the lowest bid, then stop loss" | "but the idea is good / just this time so bad" (R-20250416-006, R-20250416-007): a sound decision with a bad execution |
 
 ## 22. Similar-looking counterexamples
@@ -533,9 +533,9 @@ This table lists Oliver's trades with a documented favourable result. Student tr
 | FUBO 2025-01-10: "capi to resistance" or "opening range support breakdown" | Breakdown short | One short bias, two entries: into resistance (bounce short) or on the break (breakdown) | EV-R-20250111-003-a, EV-R-20250111-005-a |
 | KSS 2024-11-26; NU 2024-11-14; SNAP 2025-04-30; XYZ 2025-05-02 | Day-low or support breakdown | The break failed: green prints, no follow-through, strong rejection. The trade became the long ([SET-SUPPORT-LONG](SET-SUPPORT-LONG.md)) | EV-R-20241127-016-a, EV-R-20241115-017-a, EV-R-20250501-055-a, EV-R-20250504-008-a |
 | FUBO 2025-01-08: first break of the prior daily bar low | Daily breakdown short | It would not fall while the market dropped; his signal was a reclaim of $5, a "daily false breakdown, support play" | EV-R-20250109-011-a, EV-R-20250109-014-a |
-| UAMY 2025-10-21: "first breakdown ... second breakdown" | Repeated breakdown shorts | Both breaks failed at once, so the sellers were exhausted: a 123 low long ([SET-REVERSAL-PATTERN](SET-REVERSAL-PATTERN.md)) | EV-R-20251022-013-a, EV-R-20251022-020-a |
+| UAMY 2025-10-21: ‘first breakdown ... second breakdown’ | Repeated breakdown shorts | Both breaks failed at once, so the sellers were exhausted: a 123 low long ([SET-REVERSAL-PATTERN](SET-REVERSAL-PATTERN.md)) | EV-R-20251022-013-a, EV-R-20251022-020-a |
 | BURU 2025-10-22 | Second breakdown short | False breakdown near 0.32, so he went long; the exact sequence is still open (ESC-TB-R-2025-10-b-01) | EV-R-20251023-019-a |
-| QBTS and RGTI 2025-03-19: opening-range breakdowns | [Opening range breakdown](SET-OPENING-RANGE-BREAK.md) | Oliver folds it in: "actually just short every intraday support breakdown" | EV-R-20250320-007-a |
+| QBTS and RGTI 2025-03-19: opening-range breakdowns | [Opening range breakdown](SET-OPENING-RANGE-BREAK.md) | Oliver folds it in: ‘actually just short every intraday support breakdown’ | EV-R-20250320-007-a |
 | HTZ 2024-11-13, ZETA 2024-11-20: capitulation then a bar-low break | Breakdown short | The move before was a capitulation spike: a short at the turn of the [capitulation short](SET-CAPITULATION-SHORT.md), using the same 1-minute bar-low entry | EV-R-20241114-048-a, EV-R-20241122-003-a |
 | Over-extended gap-down names (March 2025) | Gap-down breakdown short | Down-extended before the gap, so read as exhaustion and a reversal candidate unless "really really bouncy ball at low" (CON-101) | EV-R-20250312-010-a |
 | LYFT 2025-02-12, level 12 | Support breakdown | A two-sided plan: a break with volume would mean short; it held above 12 on all-green tape, so he went long on every dip | EV-R-20250213-007-a |
@@ -553,8 +553,8 @@ All 11 trades with status `missed` are listed. Results are as described by Olive
 | 2024-10-22 | OKLO | TRD-20241022-OKLO-01; EV-R-20241023-011-a | IMG-31483262db73 | Daily over-extended; premarket range | Breakdown of the premarket range | "good but outside my normal easy money playbook" |
 | 2024-10-29 | DJT | TRD-20241029-DJT-01; EV-R-20241030-033-a | IMG-f90f65d8e357 | Bouncy ball | "this breakdown very powerful ... $4 move" | "very classic bouncy ball breakdown" |
 | 2024-10-29 | CPRI | TRD-20241029-CPRI-01; EV-R-20241030-003-a | - | Day 3 still consolidating near the day-1 and day-2 lows | Not stated in the records read | A Day-3 rule: look for the breakdown |
-| 2024-11-04 | VKTX | TRD-20241104-VKTX-01; EV-R-20241105-005-a | IMG-4a5fd595aaf2 | Flat area after a gap up (chart record) | "一break就行左好遠" ("once it broke it went very far") | "算係我平時打開既breakdown short" ("counts as the breakdown short I normally play"); he did not chase |
-| 2024-11-07 | LYFT | TRD-20241107-LYFT-01; EV-R-20241108-025-a | IMG-e5e4560a3c00 | Gap up, then lower highs on the back side | Many lower-high breakdowns | "Instead I missed LYFT's many lower-high breakdowns" |
+| 2024-11-04 | VKTX | TRD-20241104-VKTX-01; EV-R-20241105-005-a | IMG-4a5fd595aaf2 | Flat area after a gap up (chart record) | "一break就行左好遠" (‘once it broke it went very far’) | "算係我平時打開既breakdown short" (‘counts as the breakdown short I normally play’); he did not chase |
+| 2024-11-07 | LYFT | TRD-20241107-LYFT-01; EV-R-20241108-025-a | IMG-e5e4560a3c00 | Gap up, then lower highs on the back side | Many lower-high breakdowns | ‘Instead I missed LYFT's many lower-high breakdowns’ |
 | 2024-11-13 | ZI | TRD-20241113-ZI-02; EV-R-20241114-029-a | IMG-314690fd11e5 | The second, real day-low break | Could not get a fill | "the only problem is so tough to fill share" |
 | 2024-11-18 | NU | TRD-20241118-NU-01; EV-R-20241119-024-a | IMG-47df616305aa | $14 daily support on his watchlist | Broke $14 | "Easy play that i missesd ... (watchlist called)" |
 | 2025-02-14 | SERV | TRD-20250214-SERV-01; EV-R-20250218-006-a | IMG-cbfb928559c8 | Drop from 15.50 to 14 judged over-extended; he wanted a 2-4 minute base | "this one just breakdown 14, and i missed that one" | "i don't mind if i wont chase and the stock keep going / it was what it was" |
@@ -648,10 +648,10 @@ Oliver evidence records by month: 2024-08 6, 09 9, 10 18, 11 16, 12 5, 2025-01 1
 | Area | Confidence | Reason |
 |---|---|---|
 | Definition and levels | HIGH | Named on 80 trading dates; direct statements checked in the original messages |
-| Mandatory conditions (bias, right stock, level break) | HIGH | Stated on 2025-01-07, 2025-01-28 and 2025-03-31, with the earlier APLS checklist; contemporaneous plans (UPS, QBTS, FUBO) |
+| Mandatory conditions (bias, right stock, level break) | HIGH | Stated on 2025-01-07, 2025-01-28 and 2025-03-31, with the earlier APLS checklist; plans described from decision time (UPS, QBTS, FUBO) |
 | Optional confirmation (volume, tape, alignment) | MEDIUM | Several explicit remarks, but no fixed rule; the tape question went unanswered |
-| Entry trigger and timing | HIGH | Many taken trades with contemporaneous descriptions (BEKE, MSTR, UPS, HIVE, SNAP) |
-| Invalidation and stops | MEDIUM | Consistent "cut if no momentum" across three dates; stop placement varies by form (CON-238) |
+| Entry trigger and timing | HIGH | Many taken trades with decision-time descriptions (BEKE, MSTR, UPS, HIVE, SNAP) |
+| Invalidation and stops | MEDIUM | Consistent ‘cut if no momentum’ across three dates; stop placement varies by form (CON-238) |
 | Profit-taking and management | MEDIUM | Examples are consistent but few; no rule for when to hold longer |
 | Examples and outcomes | LOW | 24 of 107 trades have a documented result; reviews select memorable cases; no P&L statistics |
 
@@ -672,7 +672,7 @@ Limitations:
 - **Possible explanation:** the two positions answer different questions (a setup difference). Position A is the daily-bias dial, the stance of shorting every break once the stock has turned. Position B is an intraday quality gate: when the last leg into the level is already stretched, he wants a base first or trades smaller. IONQ's "already over extended ... B- trade" (2024-11-18) shows the gate before it was stated. EV-R-20241119-027-a
 - **Status:** EXPLAINED.
 
-### CON-237 · "Short breakdown higher win rate" versus a record of failed breakdowns
+### CON-237 · ‘Short breakdown higher win rate’ versus a record of failed breakdowns
 
 - **Position A:** "that why short breakdown I think higher win rate" (2024-09-24), as an opinion. EV-R-20240925-018-a
 - **Position B:** documented failures:
@@ -721,7 +721,7 @@ Limitations:
   - "also, if the vol spike when breaking out" (2025-07-23).
 
   EV-R-20250213-007-a, EV-R-20250703-005-a, EV-S-20250724-002-a
-- **Position B:** KSS "Big Vol Breakdown / 但都跌唔落" ("but still could not fall", 2024-11-26), the bar that told him the stock was bottoming. EV-R-20241127-022-a, IMG-1b82df226adb
+- **Position B:** KSS "Big Vol Breakdown / 但都跌唔落" (‘but still could not fall’, 2024-11-26), the bar that told him the stock was bottoming. EV-R-20241127-022-a, IMG-1b82df226adb
 - **Possible explanation:**
   - Volume counts only together with the response that follows. Heavy volume with follow-through confirms the break.
   - Heavy volume met by green prints and no further drop shows absorption.

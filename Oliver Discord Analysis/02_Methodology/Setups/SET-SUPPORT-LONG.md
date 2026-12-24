@@ -36,15 +36,15 @@ The support long is taken at a known support that holds. The forms seen are a st
 - Canonical name: support long / false-breakdown long (`SET-SUPPORT-LONG`). His own names include:
   - "support play" and "daily false breakdown" (FUBO);
   - "support long" (NIO, NU, WOLF);
-  - "failed breakdown long" (SNAP), "false breakdown long" (BURU);
+  - ‘failed breakdown long’ (SNAP), ‘false breakdown long’ (BURU);
   - "support hold and bounce long" (GPUS).
   - [EXPLICIT · MEDIUM] EV-R-20250109-014-a, EV-R-20241108-009-a, EV-R-20250501-055-a, EV-R-20251023-019-a, EV-R-20251009-027-a
 
 ## 2. Alternative terminology
 - "support false breakdown" (RDDT); "pullback support long" (opening-drive stocks, October 2024). [EXPLICIT · MEDIUM] EV-R-20241031-013-a, EV-R-20241029-017-a
 - "price rejection", which he contrasts with "bouncy ball". [EXPLICIT · MEDIUM] EV-R-20251009-029-a, EV-S-20250925-008-a
-- "opening drive into support and failed long" (OPAD); "the first opening drive go down and failed in support long" (ALTS). [EXPLICIT · HIGH] EV-R-20250830-007-a, EV-R-20250905-017-a
-- "gap down into support" (TDOC, VTRS); "daily support long" (RGTI); "sell off into pre market support long" (MBRX). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250507-007-a, EV-R-20250605-018-a
+- "opening drive into support and failed long" (OPAD); ‘the first opening drive go down and failed in support long’ (ALTS). [EXPLICIT · HIGH] EV-R-20250830-007-a, EV-R-20250905-017-a
+- ‘gap down into support’ (TDOC, VTRS); ‘daily support long’ (RGTI); "sell off into pre market support long" (MBRX). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250507-007-a, EV-R-20250605-018-a
 - "long the support" (BILL); "hold above" a level, which puts him in a "long mindset" (LYFT). [EXPLICIT · MEDIUM] EV-R-20250208-021-a, EV-R-20250213-007-a
 - Day-count form: day 2 "come back to day 1 range" after breaking the day-1 low (WOLF); see [SET-SECOND-DAY-PLAY](SET-SECOND-DAY-PLAY.md). [EXPLICIT · MEDIUM] EV-R-20250401-042-a
 - "support play" also appears in a student's question about a trading-book page. That is not evidence of Oliver's usage; his answer is. [UNVERIFIED · LOW] EV-S-20250819-001-a, EV-S-20250821-001-a
@@ -68,10 +68,10 @@ The support long is taken at a known support that holds. The forms seen are a st
 ## 5. Stock selection requirements
 - The daily decides how a support is read; see KR-0117 in [Market_Context.md](../Market_Context.md):
   - OPAD: "Strong daily -> easily to bounce well". [EXPLICIT · MEDIUM] EV-R-20250830-003-a
-  - NU's daily (uptrend since August, the 14 zone held) made it "a strong stock, not a weak one". [EXPLICIT · MEDIUM] EV-R-20241115-046-a
+  - NU's daily (uptrend since August, the 14 zone held) made it ‘a strong stock, not a weak one’. [EXPLICIT · MEDIUM] EV-R-20241115-046-a
 - The FUBO rule is about "super strong stock[s]" that undercut the prior daily bar low and reclaim it. [EXPLICIT · MEDIUM] EV-R-20250109-014-a
 - Gap-downs into daily support are a separate candidate type: "can't blindly think short gap down bouncy ball stock". He trades this type with little confidence and takes small profits; see KR-0114 in [Market_Context.md](../Market_Context.md) and KR-0217 in [Stock_Selection.md](../Stock_Selection.md). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250228-010-a
-- Not restricted to low floats: SNAP "is not a low-float stock". Several examples are low-priced names (GPUS, BURU, MBRX). [OBSERVED · MEDIUM] EV-R-20250501-041-a, EV-R-20251009-027-a, EV-R-20250605-018-a
+- Not restricted to low floats: SNAP ‘is not a low-float stock’. Several examples are low-priced names (GPUS, BURU, MBRX). [OBSERVED · MEDIUM] EV-R-20250501-041-a, EV-R-20251009-027-a, EV-R-20250605-018-a
 
 ## 6. Higher-timeframe context
 - Daily supports used:
@@ -79,7 +79,7 @@ The support long is taken at a known support that holds. The forms seen are a st
   - RGTI: 9.2 daily support. [EXPLICIT · MEDIUM] EV-R-20250507-007-a
   - GPUS: 0.55, the low wick of the prior daily bar. [EXPLICIT · MEDIUM] EV-R-20251009-036-a
   - TDOC and VTRS: daily support at the gap. [EXPLICIT · MEDIUM] EV-R-20250228-002-a
-  - ALTS: on day 3 it gapped down into daily support near the April low, and he would "wait for any strong down move that fails, then go long". [EXPLICIT · MEDIUM] EV-R-20250905-014-a
+  - ALTS: on day 3 it gapped down into daily support near the April low, and he would ‘wait for any strong down move that fails, then go long’. [EXPLICIT · MEDIUM] EV-R-20250905-014-a
 - A 15-minute "equilibrium level" (BURU 0.32, inside a multi-day range of about 0.295-0.34) can act as the support. [EXPLICIT · MEDIUM] EV-R-20251023-016-a
 - Day 1's range frames day 2: on WOLF, day 2 broke the day-1 low, could not extend, and came back into the day-1 range. [EXPLICIT · MEDIUM] EV-R-20250401-042-a
 - Where a gap opens relative to daily support (into it or below it) sets the read; see KR-0114 in [Market_Context.md](../Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250909-009-a
@@ -91,7 +91,7 @@ The support long is taken at a known support that holds. The forms seen are a st
 - **Sell-off into premarket support,** a good hold, then a breakout (MBRX 0.68). [EXPLICIT · MEDIUM] EV-R-20250605-018-a
 - **Support hold followed by a nearby breakout:**
   - NU: "14 support hold, 14.10 breakout long". [EXPLICIT · MEDIUM] EV-R-20241115-013-a
-  - WOLF: 0.95 support or the $1 break; "both worked, 1.00 is safer". [EXPLICIT · MEDIUM] EV-R-20250522-030-a
+  - WOLF: 0.95 support or the $1 break; ‘both worked, 1.00 is safer’. [EXPLICIT · MEDIUM] EV-R-20250522-030-a
 - **Video schematic** posted live on 2025-10-17: a drop, a rebound, "WAIT" during consolidation, then "BUY" when a candle holds the lower level. [EXPLICIT · MEDIUM] EV-R-20251017-005-a · IMG-8706c130159f
 
 ## 8. Visual recognition characteristics
@@ -111,7 +111,7 @@ The support long is taken at a known support that holds. The forms seen are a st
 - **After a failed breakdown, a strong rejection rather than a weak bounce near the low.** He states this as a rule (2025-05-02) and applies it on 2025-10-08 ("price rejection", not "bouncy ball"). [EXPLICIT · HIGH] EV-R-20250504-008-a, EV-R-20251009-029-a
 
 ## 10. Optional confirmation
-- Buying on the tape. On SNAP the big ask "should have scared buyers, but the tape showed only buying", and he went "all in". [EXPLICIT · MEDIUM] EV-R-20250501-053-a, EV-R-20250501-055-a
+- Buying on the tape. On SNAP the big ask ‘should have scared buyers, but the tape showed only buying’, and he went "all in". [EXPLICIT · MEDIUM] EV-R-20250501-053-a, EV-R-20250501-055-a
 - The index turning at the same moment (RGTI and SPY). [EXPLICIT · MEDIUM] EV-R-20250507-007-a
 - A strong daily (OPAD, NU). [EXPLICIT · MEDIUM] EV-R-20250830-003-a, EV-R-20241115-046-a
 - Earlier strong rejection at the level, and how fast price returns to it. [EXPLICIT · MEDIUM] EV-S-20250925-008-a
@@ -122,7 +122,7 @@ The support long is taken at a known support that holds. The forms seen are a st
 - **Buy at the level when the breakdown fails.** NU: "I should hit 14.01 long.. when it failed to breakdown". RDDT: "I long the support false breakdown". BURU: "i long after sawing this false breakdown". [EXPLICIT · MEDIUM] EV-R-20241115-017-a, EV-R-20241031-013-a, EV-R-20251023-019-a
 - **Size up after a failed breakdown with buying tape** ("i all in ... long it", SNAP). [EXPLICIT · MEDIUM] EV-R-20250501-055-a
 - **Buy the retest after a strong first rejection** (GPUS). [EXPLICIT · MEDIUM] EV-R-20251009-027-a
-- **Buy the support directly**, or wait for the nearby breakout. On BILL he "just long the support". On WOLF he could buy the 0.95 support or wait for the $1 break, "1.00 is safer". [EXPLICIT · MEDIUM] EV-R-20250208-021-a, EV-R-20250522-030-a
+- **Buy the support directly**, or wait for the nearby breakout. On BILL he "just long the support". On WOLF he could buy the 0.95 support or wait for the $1 break, ‘1.00 is safer’. [EXPLICIT · MEDIUM] EV-R-20250208-021-a, EV-R-20250522-030-a
 - **Turn long at daily support while covering a short** (RGTI 9.2). [EXPLICIT · MEDIUM] EV-R-20250507-007-a
 
 ## 12. Entry timing
@@ -134,7 +134,7 @@ The support long is taken at a known support that holds. The forms seen are a st
 ## 13. Invalidation conditions
 - A break of the level on volume. On LYFT: "if you break down 12 with vol, then i go for short mindset". [EXPLICIT · MEDIUM] EV-R-20250213-007-a
 - A weak bounce that stays near the low after the failed break means "expect the stock still weak and drop". [EXPLICIT · HIGH] EV-R-20250504-008-a
-- The key bid breaks: "If lose, 30 bid 穿 (the 30 bid is broken through), cut immediately". He said this in answer to a student about a book example. [EXPLICIT · MEDIUM] EV-S-20250821-001-a
+- The key bid breaks: ‘If lose, 30 bid 穿 (the 30 bid is broken through), cut immediately’. He said this in answer to a student about a book example. [EXPLICIT · MEDIUM] EV-S-20250821-001-a
 - The reclaim attempt fails ("first try to break $5 long, fail then stop"). [EXPLICIT · HIGH] EV-R-20250109-019-a
 
 ## 14. Stop placement
@@ -160,7 +160,7 @@ The support long is taken at a known support that holds. The forms seen are a st
 - **Flip at the level:**
   - RGTI: took all profit on the short at 9.2 and turned long. [EXPLICIT · MEDIUM] EV-R-20250507-007-a
   - BURU: switched from short to long after the false breakdown. [EXPLICIT · LOW] EV-R-20251023-019-a
-  - SNAP: kept a "50/50 view, long and short" after the failed breakdown. [EXPLICIT · MEDIUM] EV-R-20250501-034-a
+  - SNAP: kept a ‘50/50 view, long and short’ after the failed breakdown. [EXPLICIT · MEDIUM] EV-R-20250501-034-a
 
 ## 18. Disqualifying conditions
 - The level breaks with volume. [EXPLICIT · MEDIUM] EV-R-20250213-007-a
@@ -171,7 +171,7 @@ The support long is taken at a known support that holds. The forms seen are a st
 ## 19. Common execution mistakes
 - Selling too fast (BILL, OPAD). [EXPLICIT · MEDIUM] EV-R-20250208-021-a, EV-R-20250830-008-a
 - Reading the level through an earlier bias. On NU: "clearly my mistake, I should hit 14.01 long". [EXPLICIT · MEDIUM] EV-R-20241115-017-a
-- Not being at the best spot: on WOLF, "0.95 to 1.4 was real money and he was not there". [EXPLICIT · MEDIUM] EV-R-20250522-028-a, EV-R-20250522-034-a
+- Not being at the best spot: on WOLF, ‘0.95 to 1.4 was real money and he was not there’. [EXPLICIT · MEDIUM] EV-R-20250522-028-a, EV-R-20250522-034-a
 - Shorting every gap-down bounce as a bouncy ball (his warning). [EXPLICIT · MEDIUM] EV-R-20250228-002-a
 
 ## 20. Successful historical examples
@@ -179,7 +179,7 @@ Results are documented for 3 of 18 trades, all wins. The 15 trades with unknown 
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2024-10-30 | RDDT | TRD-20241030-RDDT-01; EV-R-20241031-011-a, EV-R-20241031-013-a, EV-R-20241031-014-a | IMG-3bcb3fc2c8ad | Daily breakout, strong premarket and opening drive; first pullback holding a support near 108 | Long on the support false breakdown; push to about 112 | "it pay off", while "not his easy-money trade" (also in [SET-PULLBACK-LONG](SET-PULLBACK-LONG.md)) |
+| 2024-10-30 | RDDT | TRD-20241030-RDDT-01; EV-R-20241031-011-a, EV-R-20241031-013-a, EV-R-20241031-014-a | IMG-3bcb3fc2c8ad | Daily breakout, strong premarket and opening drive; first pullback to a support near 108 | Long on the support false breakdown; push to about 112 | "it pay off", while "this is not my easy money trade" (also in [SET-PULLBACK-LONG](SET-PULLBACK-LONG.md)) |
 | 2025-04-30 | SNAP | TRD-20250430-SNAP-02; EV-R-20250501-041-a, EV-R-20250501-044-a, EV-R-20250501-053-a, EV-R-20250501-055-a, EV-R-20250501-060-a | IMG-101908324f59 | Earlier failed breakdown and strong bounce; not a low float; SPY in an uptrend; the break of the 2-bar low failed while the tape showed only buying | "i all in ... long it"; held full size to the 7.68 area | "2.5-3k" (as written in the trade record) |
 | 2025-10-08 | GPUS | TRD-20251008-GPUS-01; EV-R-20251009-027-a, EV-R-20251009-029-a, EV-R-20251009-033-a, EV-R-20251009-036-a | IMG-2645f850466d | Fade from about 0.71 to 0.55, a daily support level; the first touch rejected sharply on heavy volume; retests held | Support-hold bounce long | "last 700 USD"; "this is not bouncy ball ... this is price rejection" |
 
@@ -208,10 +208,10 @@ Results are documented for 3 of 18 trades, all wins. The 15 trades with unknown 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
 | 2024-11-14 | NU | TRD-20241114-NU-01, TRD-20241114-NU-04; EV-R-20241115-013-a, EV-R-20241115-017-a, EV-R-20241115-046-a | IMG-acdf674f0b2a | The 14 support held on a strong daily; 14.10 above it | Trade 1 (support hold and 14.10 breakout) and trade 4 (14.01 support long) not taken; the trade numbering is inconsistent (EV-R-20241115-020-a) | Trade 1 "not A+, may be only B-"; trade 4 "clearly my mistake" |
-| 2025-05-21 | WOLF | TRD-20250521-WOLF-03; EV-R-20250522-028-a, EV-R-20250522-030-a, EV-R-20250522-034-a | IMG-d9c1dcb1a57f | A range between 0.95 support and 1.00, with 0.95 tested repeatedly | Price went from 0.95 to about 1.4 | "the best opp come from this 0.95 support long"; "he was not there" |
+| 2025-05-21 | WOLF | TRD-20250521-WOLF-03; EV-R-20250522-028-a, EV-R-20250522-030-a, EV-R-20250522-034-a | IMG-d9c1dcb1a57f | A range between 0.95 support and 1.00, with 0.95 tested repeatedly | Price went from 0.95 to about 1.4 | "the best opp come from this 0.95 support long"; ‘he was not there’ |
 
 ## 24. Exceptions and discretionary variations
-- **Buy at the level or wait for the confirming break.** On WOLF both worked and "1.00 is safer"; on FUBO he bought the pullback low and added on the break. [EXPLICIT · MEDIUM] EV-R-20250522-030-a, EV-R-20250109-022-a
+- **Buy at the level or wait for the confirming break.** On WOLF both worked and ‘1.00 is safer’; on FUBO he bought the pullback low and added on the break. [EXPLICIT · MEDIUM] EV-R-20250522-030-a, EV-R-20250109-022-a
 - **Many kinds of level:**
   - intraday: day low, premarket support, the opening-drive low;
   - daily: prior bar low, daily support;
@@ -229,7 +229,7 @@ Results are documented for 3 of 18 trades, all wins. The 15 trades with unknown 
 - **February 2025:** the level-based mindset (LYFT), BILL, and gap-downs into daily support (TDOC, VTRS). [EXPLICIT · MEDIUM] EV-R-20250213-007-a, EV-R-20250228-002-a
 - **March-May 2025:** WOLF day-2 reclaim, SNAP failed-breakdown long, the XYZ follow-through rule, RGTI daily support with SPY, WOLF 0.95. [EXPLICIT · MEDIUM] EV-R-20250401-042-a, EV-R-20250501-055-a, EV-R-20250504-008-a, EV-R-20250507-007-a
 - **June-September 2025:** MBRX premarket support; the opening-drive-into-support form (OPAD, ALTS) arrives as he shifts towards longs. [EXPLICIT · MEDIUM] EV-R-20250605-018-a, EV-R-20250830-007-a, EV-R-20250905-017-a
-- **Last use, October 2025:** GPUS "price rejection" versus bouncy ball; the "wait then buy" video; BURU false breakdown. [EXPLICIT · MEDIUM] EV-R-20251009-029-a, EV-R-20251017-005-a, EV-R-20251023-019-a
+- **Last use, October 2025:** GPUS "price rejection" versus bouncy ball; the ‘wait then buy’ video; BURU false breakdown. [EXPLICIT · MEDIUM] EV-R-20251009-029-a, EV-R-20251017-005-a, EV-R-20251023-019-a
 - Oliver items by month: 2024-10 2, 2024-11 3, 2025-01 3, 2025-02 3, 2025-03 1, 2025-04 1, 2025-05 3, 2025-06 1, 2025-08 2, 2025-09 1, 2025-10 4.
 - The spread is thin and even, so no frequency trend can be read from it. The price-rejection-versus-bouncy-ball distinction is explicit only in October 2025, but the May 2025 XYZ rule already contains it, so this looks like clearer wording rather than a new principle. [INFERRED · MEDIUM] EV-R-20250504-008-a, EV-R-20251009-029-a
 

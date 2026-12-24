@@ -1,10 +1,10 @@
 ---
 title: Oliver Discord Analysis
 type: index
-status: in progress (Phase 5 of 9 complete)
+status: in progress (Phase 6 of 9)
 holdout_status: pre_freeze
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
-updated: 2026-12-17
+updated: 2026-12-24
 tags: [oliver-research, index]
 ---
 # Oliver Discord Analysis
@@ -16,7 +16,8 @@ This is research for study. It is not trading advice and makes no performance cl
 ## Status
 
 - **Done:** Phases 1 to 5. The archive is inventoried and parsed, every training message and image has been processed, and the method has been written up as 16 methodology documents, 22 setup entries and 28 comparative case pairs.
-- **Not yet done:** Phase 6 (independent audit, framework freeze, blind test on the sealed holdout), Phase 7 (comparison with the archive's existing rulebook and summaries), Phase 8 (learning system and AI assistant pack) and Phase 9 (final checks and audit handoff).
+- **Phase 6 so far:** independent auditors re-checked 245 claims against the original messages, and their corrections are in every document ([Evidence_Audit.md](06_Validation/Evidence_Audit.md)).
+- **Not yet done:** the framework freeze and blind test on the sealed holdout (rest of Phase 6), Phase 7 (comparison with the archive's existing rulebook and summaries), Phase 8 (learning system and AI assistant pack) and Phase 9 (final checks and audit handoff).
 - **Holdout:** messages with a US Eastern trading date on or after 2025-12-01 are sealed and have not been read. Everything here comes from ET trading dates 2024-08-19 to 2025-11-24, plus 12 historical example trades from slides Oliver posted (2019 and May 2024).
 - Live progress and the resume point: [00_Control/PROJECT_STATE.md](00_Control/PROJECT_STATE.md).
 
@@ -35,7 +36,8 @@ This is research for study. It is not trading advice and makes no performance cl
 
 - **IDs.** Messages `R-YYYYMMDD-NNN` (review channel) and `S-YYYYMMDD-NNN` (student room); evidence `EV-<message>-<letter>`; images `IMG-<sha12>`; trades `TRD-YYYYMMDD-TICKER-NN`; sessions `SES-YYYYMMDD`; principles `KR-NNNN`; contradictions `CON-NNN`; comparative cases `CC-NNN`. Formats are in [RESEARCH_SCHEMA.md](00_Control/RESEARCH_SCHEMA.md).
 - **Classification:** EXPLICIT (Oliver states it), OBSERVED (his documented behaviour), INFERRED (researcher reading), CONTEXT_DEPENDENT, CONTRADICTED or UNVERIFIED. **Confidence:** HIGH, MEDIUM or LOW, always with a reason.
-- **Timing.** Discord timestamps are Hong Kong time; markets are US Eastern. Posting date, trading date and chart date are kept apart, and each principle counts how much of its support was contemporaneous and how much was said in later reviews.
+- **Timing.** Discord timestamps are Hong Kong time; markets are US Eastern. Posting date, trading date and chart date are kept apart, and each principle counts how much of its support describes the decision as it was made, how much was said after the fact, and how much was posted live.
+- **Quotation marks.** "Double marks" hold words that occur in the archive. ‘Single marks’ hold a translation from Cantonese, a condensed statement or a label.
 - **To check a claim:** `python3 07_Scripts/show.py --msg R-20250228-010` prints the original message with its neighbours and image descriptions; `python3 07_Scripts/query.py ev EV-R-20250228-010-a` prints an evidence record.
 
 ## Counts (training split)
@@ -46,22 +48,22 @@ This is research for study. It is not trading advice and makes no performance cl
 | Messages | 7,234: 5,684 training, all processed; 1,550 holdout, sealed |
 | Unique images | 1,166 training, all visually inspected; 284 holdout, sealed |
 | Evidence records | 2,574 (plus 5 superseded) |
-| Trades and trade ideas | 655: 283 taken, 95 missed, 7 rejected, 11 watched, 39 hypothetical, 26 student trades, 194 unclear. Results are documented for 152; 503 have no stated result |
+| Trades and trade ideas | 655: 287 taken, 95 missed, 7 rejected, 11 watched, 39 hypothetical, 26 student trades, 190 unclear. Results are documented for 153; 502 have no stated result |
 | Sessions | 227 |
 | Principles | 255 detailed (KR-0100 to KR-1201) and 60 master rules (KR-0001 to KR-0089) |
-| Contradictions | 120 logged: 70 explained, 50 open |
+| Contradictions | 120 logged: 67 explained, 53 open |
 | Setups | 22 setups and 61 modifiers; 98.3% of label occurrences map to the taxonomy |
-| Escalations | 73: 42 resolved, 20 unresolved, 11 open |
+| Escalations | 73: 60 resolved, 13 unresolved |
 
 Message and image coverage is detailed in [COVERAGE_REPORT.md](00_Control/COVERAGE_REPORT.md).
 
 ## Main caveats
 
 - **Oliver never wrote the whole method down.** The order of the rules is assembled from partial sequences he wrote and from hundreds of reviewed decisions.
-- **Outcomes are thin.** Most trades have no documented result, so nothing here says how often a setup works.
-- **Much of the support is retrospective.** Many principles rest on evening reviews written after the outcome was known. Each principle says how much of its support was contemporaneous.
+- **Outcomes are thin and selective.** Most trades have no documented result, and he chooses which ones to review. Wins outnumber losses among the reported results, while he puts his own win rate at "3x%" and later "40-50%". Nothing here says how often a setup works.
+- **Much of the support is retrospective.** Many principles rest on evening reviews written after the outcome was known. Only 43 of the 435 records that describe his thinking at decision time were posted during the session. Each principle gives its own counts.
 - **Translation.** Cantonese is kept in the original and glossed in English; glosses are marked as translations.
-- **Not yet tested.** The framework has not been checked against the sealed holdout or audited independently (Phase 6).
+- **Not yet tested.** The framework has been audited but not checked against the sealed holdout.
 
 ## Folder map
 

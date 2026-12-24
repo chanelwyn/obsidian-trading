@@ -38,7 +38,7 @@ The opening-range break trades the break of the range a stock builds in its firs
 
 ## 2. Alternative terminology
 
-- "breakdown opening range low", "Breakdown pre market / opening range low", "opening range support breakdown", "opening range low", "opening range high", "tight opening range breakout", "30min opening range", "this is some kind of opening range for me". [EXPLICIT · HIGH] EV-R-20241003-006-a, EV-R-20241122-001-a, EV-R-20250111-003-a, EV-R-20250502-025-a, EV-R-20250312-023-a, EV-R-20251016-043-a, EV-R-20250917-007-a, EV-R-20250405-008-a
+- "breakdown opening range low", "Breakdown pre market / opening range low", "opening range support breakdown", "opening range low", "opening range high", ‘tight opening range breakout’, "30min opening range", "this is some kind of opening range for me". [EXPLICIT · HIGH] EV-R-20241003-006-a, EV-R-20241122-001-a, EV-R-20250111-003-a, EV-R-20250502-025-a, EV-R-20250312-023-a, EV-R-20251016-043-a, EV-R-20250917-007-a, EV-R-20250405-008-a
 - Deck label: "2-Oct-2024 TIGR Daily Capitulation Opening range breakdown Short A+". [EXPLICIT · HIGH] EV-S-20241214-002-f
 - "ORB" does not appear in Oliver's words (the alias comes from the taxonomy's patterns).
 
@@ -100,7 +100,7 @@ Viewed for this entry: SNOW (IMG-4c5db26629be), BURU 2025-10-15 (IMG-f3b5ba03e99
 ## 9. Mandatory conditions
 
 - An opening range with a clear edge, and a break of that edge. [EXPLICIT · HIGH] EV-R-20240823-003-a, EV-R-20250515-005-a, EV-R-20251016-043-a
-- A daily bias that the break agrees with. No documented opening-range trade goes against the daily. When the range contradicted the daily (FUBO 2025-01-08), he did not short. [EXPLICIT · HIGH] EV-R-20250111-003-a, EV-R-20250109-011-a
+- A daily bias that the break agrees with. When the range contradicted the daily (FUBO 2025-01-08), he did not short. One documented trade does not follow the daily trend: BURU 2025-10-15, long after the daily "drop a lot" (section 24). [EXPLICIT · MEDIUM] EV-R-20250111-003-a, EV-R-20250109-011-a, EV-R-20251016-043-a
 
 ## 10. Optional confirmation
 
@@ -118,14 +118,14 @@ Viewed for this entry: SNOW (IMG-4c5db26629be), BURU 2025-10-15 (IMG-f3b5ba03e99
   - PONY "pre market resistance breakout + opening range breakout" (7.62).
 
   [EXPLICIT · HIGH] EV-R-20250312-023-a, EV-R-20250611-007-a, EV-R-20251016-043-a, EV-R-20250429-013-a
-- **Two-sided reading of a 30-minute range** (hindsight): ATYR, "if seller win 1.06, then short ... if buyer win 1.11 1.10, long". [EXPLICIT · MEDIUM] EV-R-20250917-007-a
+- **Two-sided reading of a 30-minute range** (hindsight): ATYR, ‘if seller win 1.06, then short ... if buyer win 1.11 1.10, long’. [EXPLICIT · MEDIUM] EV-R-20250917-007-a
 
 ## 12. Entry timing
 
 - From the first few bars up to about 30 minutes after the open:
   - TGT and OGN about 09:36;
   - SNOW about 09:46;
-  - NFE: a third-party room alerted "trigger 1.68 stop 1.76 at 9:34";
+  - NFE: a third-party room alerted ‘trigger 1.68 stop 1.76 at 9:34’;
   - ATYR: after a 30-minute range.
 
   [OBSERVED · MEDIUM] IMG-8e038f4dbadb, IMG-2a00fb8d3a25, IMG-4c5db26629be, EV-R-20250909-016-a, EV-R-20250917-007-a
@@ -133,13 +133,13 @@ Viewed for this entry: SNOW (IMG-4c5db26629be), BURU 2025-10-15 (IMG-f3b5ba03e99
 
 ## 13. Invalidation conditions
 
-- An opening range that refuses to move in the daily's direction cancels the plan. FUBO 2025-01-08: no short; instead "i still need to wait $5 key level for signal ... if really stand above $5 ... this is daily false breakdown". [EXPLICIT · HIGH] EV-R-20250109-011-a, EV-R-20250109-014-a · Charts: IMG-51ce659ecd45
+- An opening range that refuses to move in the daily's direction cancels the plan. FUBO 2025-01-08: no short; instead "i still need to wait $5 key level for signal ... if really stand above $5 ... this is daily false breakdown". [EXPLICIT · MEDIUM] EV-R-20250109-011-a, EV-R-20250109-014-a · Charts: IMG-51ce659ecd45
 - UNKNOWN: no reclaim rule after the break (for example, out if price returns inside the range) is stated (searched the digest's 22 items and 15 trades).
 
 ## 14. Stop placement
 
 - UNKNOWN for Oliver's own initial stop: none of the 15 trades records one.
-- The only stop figure is a third-party room's alert for the same NFE short: "trigger 1.68 stop 1.76". [EXPLICIT · LOW] EV-R-20250909-016-a
+- The only stop figure is a third-party room's alert for the same NFE short: ‘trigger 1.68 stop 1.76’. [EXPLICIT · LOW] EV-R-20250909-016-a
 - After a long breakout, the stated hold rule is the 2-minute bar low ("just stop at 2min bar low, can sit whole trend", SMR). UNCY shows the trail he did not use: "2min bar low holding very well, until 0.7100". [EXPLICIT · MEDIUM] EV-R-20241017-019-a, EV-R-20250611-008-a
 
 ## 15. Risk considerations
@@ -230,7 +230,7 @@ No losing trade under this label is documented (searched the digest's 15 trades:
 - EV-R-20250111-003-a: FUBO, the daily decides; "short opening range support breakdown".
 - EV-R-20250131-007-a: UPS, "opening range, then break -> more like bouncy ball".
 - EV-R-20250312-023-a: TSLA opening-range-high long, test size, flag add.
-- EV-R-20250320-007-a: "actually just short every intraday support breakdown".
+- EV-R-20250320-007-a: ‘actually just short every intraday support breakdown’.
 - EV-R-20250405-008-a: FXI's range as a signal for Chinese shorts.
 - EV-R-20250515-005-a: daily-capitulation plan 2.
 - EV-R-20250611-007-a: UNCY exit into the spike, regretted.
@@ -255,7 +255,7 @@ No losing trade under this label is documented (searched the digest's 15 trades:
 
 ## Contradictions
 
-### CON-276 · Opening-range breakdown: a named A+ setup vs "actually just short every intraday support breakdown"
+### CON-276 · Opening-range breakdown: a named A+ setup vs ‘actually just short every intraday support breakdown’
 
 - **Position A:** Oliver names it as its own trade. "SNOW opening range breakdown Short 120" (2024-08-22); the deck slide "TIGR Daily Capitulation Opening range breakdown Short A+"; plan 2 of the daily-capitulation playbook (2025-05-14); NFE "opening range breakdown 1.68" (2025-09-08). EV-R-20240823-003-a, EV-S-20241214-002-f, EV-R-20250515-005-a, EV-R-20250909-003-a
 - **Position B:** "these are kind of opening range breakdown / but actullay just short every intraday support breakdown" (2025-03-19). For UPS, "opening range , then break -> more like bouncy ball" (2025-01-30). EV-R-20250320-007-a, EV-R-20250131-007-a

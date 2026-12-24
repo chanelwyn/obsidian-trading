@@ -17,7 +17,7 @@ tags: [oliver-research, setup]
 
 # Day low breakdown (SET-DAY-LOW-BREAKDOWN)
 
-This is the [breakdown short](SET-BREAKDOWN-SHORT.md) in which the broken level is the session's day low, usually the low printed in the opening flush. Oliver shorts the first break of that low after a failed bounce, and in a weak or back-side stock he shorts every later break as well. He says he likes the trade ("我本身都係鐘意short day low breakout", "I myself like shorting day-low break[down]s"). In the same breath he warns that stocks which break the day low several times, get green prints and cannot fall are often bottoming. He also insists that it only works on the right stock: "don't stupid try short every day low ... in ramdom stock". Everything not listed here is as in the [parent entry](SET-BREAKDOWN-SHORT.md).
+This is the [breakdown short](SET-BREAKDOWN-SHORT.md) in which the broken level is the session's day low, usually the low printed in the opening flush. Oliver shorts the first break of that low after a failed bounce, and in a weak or back-side stock he shorts every later break as well. He says he likes the trade ("我本身都係鐘意short day low breakout", ‘I myself like shorting day-low break[down]s’). In the same breath he warns that stocks which break the day low several times, get green prints and cannot fall are often bottoming. He also insists that it only works on the right stock: "don't stupid try short every day low ... in ramdom stock". Everything not listed here is as in the [parent entry](SET-BREAKDOWN-SHORT.md).
 
 | Field | Value |
 |---|---|
@@ -25,7 +25,7 @@ This is the [breakdown short](SET-BREAKDOWN-SHORT.md) in which the broken level 
 | Family | continuation_break |
 | Parent / children | Parent [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md); no children. Shares the day-low base with [SET-BOUNCY-BALL](SET-BOUNCY-BALL.md) (section 22) |
 | Period seen | Trading dates 2024-08-20 to 2025-10-03. The last concrete case is NUAI on 2025-09-30; the general rule was posted on 2025-10-04 ET |
-| Evidence (Oliver / all) | 18 / 21 records (3 student) on 16 trading dates. 5 contemporaneous (DURING_EXECUTION), 13 retrospective |
+| Evidence (Oliver / all) | 18 / 21 records (3 student) on 16 trading dates. 5 decision-time accounts (DURING_EXECUTION), 13 retrospective |
 | Trades | 13 on 12 trading dates: taken 5, unclear 4, watched 2, missed 1, hypothetical 1. All short |
 | Trades with a documented result | 1 of 13 (LUNR, win). 12 have no documented result |
 | Chart records | 20: 2-minute 15, 2-minute plus daily 3, daily 1, hand-drawn schematic 1. Platform DAS 13 |
@@ -56,7 +56,7 @@ Counts come from a script run over `08_Intermediate/Synthesis/setup_DAY-LOW-BREA
 
   [EXPLICIT · HIGH] EV-R-20240821-002-a, EV-R-20240829-003-b, EV-R-20240924-003-a, EV-R-20240925-002-a, EV-R-20241212-011-a, EV-R-20250116-046-a
 - **Lance's wording, as Oliver reports it:**
-  - "just short 9 the day low breakdown" ("9" is a Cantonese intensifier, roughly "just, blindly", R-20250130-023);
+  - "just short 9 the day low breakdown" ("9" is a Cantonese intensifier, roughly ‘just, blindly’, R-20250130-023);
   - "daily capi + intraday breakdown day low" (PONY);
   - for over-extended stocks Lance shorts the failed capitulation or the bouncy-ball breakdown, "or even any day low he will try".
 
@@ -71,14 +71,14 @@ Counts come from a script run over `08_Intermediate/Synthesis/setup_DAY-LOW-BREA
 
 As in the [parent entry](SET-BREAKDOWN-SHORT.md), plus:
 
-- **A personal preference, with a caveat attached:** "我本身都係鐘意short day low breakout" ("I myself like shorting day-low break[down]s"), followed at once by the bottoming warning in section 13. [EXPLICIT · MEDIUM] EV-R-20241127-016-a
+- **A personal preference, with a caveat attached:** "我本身都係鐘意short day low breakout" (‘I myself like shorting day-low break[down]s’), followed at once by the bottoming warning in section 13. [EXPLICIT · MEDIUM] EV-R-20241127-016-a
 - **The back-side reading (case 3):** a gap up that does not run means the "back side is on", so every break of the day low is a short. [EXPLICIT · MEDIUM] EV-R-20251005-049-a, EV-R-20251005-069-a
 
 ## 4. Suitable market environment
 
 As in the [parent entry](SET-BREAKDOWN-SHORT.md), plus:
 
-- **A leader's day low can be the market signal.** On 2025-01-27 he wrote during the session: "Otherwise my mindset is mainly to wait for NVDA bouncy ball to break day low, then short everything I can". The level was the "123 area pre market low, open price low, intraday support". See KR-0107 in [Market_Context.md](../Market_Context.md). [EXPLICIT · HIGH] EV-R-20250128-016-a, EV-R-20250128-020-a
+- **A leader's day low can be the market signal.** On 2025-01-27 he wrote during the session: ‘Otherwise my mindset is mainly to wait for NVDA bouncy ball to break day low, then short everything I can’. The level was the "123 area pre market low, open price low, intraday support". See KR-0107 in [Market_Context.md](../Market_Context.md). [EXPLICIT · HIGH] EV-R-20250128-016-a, EV-R-20250128-020-a
 
 ## 5. Stock selection requirements
 
@@ -97,7 +97,7 @@ As in the [parent entry](SET-BREAKDOWN-SHORT.md) (KR-0214 in [Stock_Selection.md
   - Lance's examples of a daily rollover and gap down (AOS, CORT, GE).
 
   [EXPLICIT · MEDIUM] EV-R-20240925-002-a, EV-R-20250514-009-a, EV-R-20250116-046-a, EV-R-20251005-057-a, EV-R-20250130-017-a
-- **The VIPS selection notes are a student's.** The "gap down through daily support, lowered guidance" reasoning in the VIPS write-up was written by a student, not by Oliver (EV-S-20250226-001-e, UNVERIFIED). Oliver's own VIPS line is the label only. See the escalation answer for ESC-DB-S-05-01. [UNVERIFIED · LOW] EV-S-20250226-001-e, EV-R-20240821-002-a
+- **The VIPS selection notes are a student's.** The ‘gap down through daily support, lowered guidance’ reasoning in the VIPS write-up was written by a student, not by Oliver (EV-S-20250226-001-e, UNVERIFIED). Oliver's own VIPS line is the label only. See the escalation answer for ESC-DB-S-05-01. [UNVERIFIED · LOW] EV-S-20250226-001-e, EV-R-20240821-002-a
 
 ## 6. Higher-timeframe context
 
@@ -116,7 +116,7 @@ As in the [parent entry](SET-BREAKDOWN-SHORT.md), plus:
   [OBSERVED · MEDIUM] IMG-e68100da775b, IMG-2aa47aefd2e7, IMG-4dea6c7085f6
 - **A base at the day low,** which is the bouncy-ball form: MNSO "Breakdown day low, Bouncy ball short again"; TIGR's flat base just above the day low (2024-10-14). [EXPLICIT · MEDIUM] EV-R-20240925-002-a, EV-R-20241015-007-a
 - **Case 3.** Gap up, then a choppy sideways top with no further run, then successive day-low breaks. His schematic marks "short" at two breaks. The BITF and NUAI charts carry two red circles each at step breaks (chart records). [EXPLICIT · MEDIUM] EV-R-20251005-049-a, IMG-a8900e6e4e7b, IMG-c5d457faac00, IMG-5d875ac8b630
-- **The grind.** RGTI (2024-12-19): "this downmove 有D難.. / 因為佢呢個period不斷breakdown day low然後bounce little bit then drop" ("this down-move is somewhat hard, because in this period it kept breaking the day low, bouncing a little, then dropping"). [EXPLICIT · MEDIUM] EV-R-20241220-027-a
+- **The grind.** RGTI (2024-12-19): "this downmove 有D難.. / 因為佢呢個period不斷breakdown day low然後bounce little bit then drop" (‘this down-move is somewhat hard, because in this period it kept breaking the day low, bouncing a little, then dropping’). [EXPLICIT · MEDIUM] EV-R-20241220-027-a
 
 ## 8. Visual recognition characteristics
 
@@ -158,7 +158,7 @@ As in the [parent entry](SET-BREAKDOWN-SHORT.md): a short bias formed first, the
 As in the [parent entry](SET-BREAKDOWN-SHORT.md), plus two rules specific to the day low:
 
 - **Repeated breaks that cannot fall are a bottoming sign.**
-  - "有D股票再breakdown day low幾次都換黎green print跌唔落, 好多時都見底" ("some stocks break the day low several times, get green prints in return and cannot fall; often that is the bottom").
+  - "有D股票再breakdown day low幾次都換黎green print跌唔落, 好多時都見底" (‘some stocks break the day low several times, get green prints in return and cannot fall; often that is the bottom’).
   - On KSS, two breaks of 14.25 and 14.24 failed before he took the bar-high-break long idea.
 
   [EXPLICIT · MEDIUM] EV-R-20241127-016-a, EV-R-20241127-022-a, IMG-1b82df226adb
@@ -199,7 +199,7 @@ As in the [parent entry](SET-BREAKDOWN-SHORT.md), plus:
 As in the [parent entry](SET-BREAKDOWN-SHORT.md), plus:
 
 - **Re-short each new day-low break** while the back side holds (JBLU, MNSO, case 3). [EXPLICIT · MEDIUM] EV-R-20241031-007-a, EV-R-20251005-049-a
-- **Stop re-shorting, and consider the bar-high-break long,** when the breaks keep failing with green prints. KSS: "而唔係不斷9 long 博反彈" ("rather than blindly going long again and again to gamble on a bounce"). [EXPLICIT · MEDIUM] EV-R-20241127-016-a
+- **Stop re-shorting, and consider the bar-high-break long,** when the breaks keep failing with green prints. KSS: "而唔係不斷9 long 博反彈" (‘rather than blindly going long again and again to gamble on a bounce’). [EXPLICIT · MEDIUM] EV-R-20241127-016-a
 
 ## 18. Disqualifying conditions
 
@@ -220,7 +220,7 @@ As in the [parent entry](SET-BREAKDOWN-SHORT.md), plus:
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2024-09-23 | LUNR | TRD-20240923-LUNR-01; EV-R-20240924-003-a | IMG-19ff05c8d856 | Drifted sideways at 9.0-9.2 in extended hours, broke at 09:30 and stepped lower (chart record) | Shorted the day-low break with 6k shares: "enough for me to win 1k" | "not a very big move"; the ideal size for the stock's liquidity was 20k-50k shares |
+| 2024-09-23 | LUNR | TRD-20240923-LUNR-01; EV-R-20240924-003-a | IMG-19ff05c8d856 | Drifted at about 8.8-9.25 in extended hours, sold off from 09:30 and stepped down to a low of about 8.23-8.25 (chart) | Shorted the break of that low (about 8.24, about 10:29) with 6k shares: "enough for me to win 1k" | "not a very big move"; the ideal size for the stock's liquidity was 20k-50k shares |
 
 Four taken trades (MNSO 2024-09-24, JBLU 2024-10-30, ZI 2024-11-13, SOUN 2025-02-14) and four unclear trades have no documented result. They are not listed.
 
@@ -230,7 +230,7 @@ No taken day-low trade has a documented loss. Two documented failures of the pat
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2024-11-26 | KSS | EV-R-20241127-016-a, EV-R-20241127-022-a | IMG-1b82df226adb | Day low broken at 14.25 and 14.24; a big-volume break bar | Green prints; price "跌唔落" ("could not fall") | "好多時都見底" ("often that is the bottom") |
+| 2024-11-26 | KSS | EV-R-20241127-016-a, EV-R-20241127-022-a | IMG-1b82df226adb | Day low broken at 14.25 and 14.24; a big-volume break bar | Green prints; price "跌唔落" ("could not fall") | "好多時都見底" (‘often that is the bottom’) |
 | 2025-05-02 | XYZ | EV-R-20250504-006-a, EV-R-20250504-008-a | IMG-cf9c08e88e6e | Attempted day-low break after the opening drive | "the attempt to breakdown day low ... but failed" | What matters is the price action after the failure (section 13) |
 
 ## 22. Similar-looking counterexamples
@@ -324,8 +324,8 @@ Limitations:
 
   EV-R-20251005-049-a, EV-R-20251005-069-a, EV-R-20241031-007-a
 - **Position B, bottoming:**
-  - "some stocks break the day low several times, get green prints and cannot fall; often that is the bottom" (KSS, 2024-11-26);
-  - RGTI's run of day-low breaks with small bounces was "有D難" ("somewhat hard") to trade (2024-12-19).
+  - ‘some stocks break the day low several times, get green prints and cannot fall; often that is the bottom’ (KSS, 2024-11-26);
+  - RGTI's run of day-low breaks with small bounces was "有D難" (‘somewhat hard’) to trade (2024-12-19).
 
   EV-R-20241127-016-a, EV-R-20241220-027-a
 - **Possible explanation:**

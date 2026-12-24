@@ -89,3 +89,25 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 - Wave E verdicts were applied only after checking the original messages: BURU 2025-10-14 (breakdown short taken, win inferred from "I capscreen my win"; capitulation long missed), the IMG-e9103aeee7b4 relation text (the small long was the gap-down exhaustion case, ticker unstated), and phrases shown in quotes that are translations of Cantonese (marked as translated). "but if break, then long" was confirmed verbatim in a live-chat screenshot (IMG-01201cbc0cd0) and kept.
 - Setup periods before 2024-08-19 come from 12 historical example trades on slides Oliver posted (S-20241214-002); the encyclopedia index now says so.
 - Work pauses after Phase 5 for Chan's review, following the recommended pacing option; a draft PR is opened for review and nothing is merged.
+
+## D-020 Restart of work, model change and pacing (2026-12-24)
+- Chan wrote "Continue" on 2026-12-24 08:08Z after the Phase 5 pause. Read as: carry on with Phases 6-9 at the "full speed" pace chosen on 2026-12-13. The weekly limit reset at 2026-12-24 04:00Z.
+- The coordinator now runs on Claude Opus 5.6 (earlier phases: earlier Claude models, see the commit trailers). Agent roles and effort settings are unchanged.
+
+## D-021 Capture time and visible outcome of charts (2026-12-24)
+- `capture_timing` "intraday" is kept only when a linked message was posted in the premarket or regular session. Otherwise `merge_extraction.py` sets it to "unknown" (226 training records): nothing in the archive shows when such a screenshot was taken.
+- `shows_outcome` is at least "partial" when a price tag or status line is later than the last bar. For blind exercises, crop off the right axis strip and the bottom status line (ACR-02).
+
+## D-022 Phase 6 audit: how the findings were handled (2026-12-24)
+- Three independent auditors (P6-AUD-A, -B, -C) checked 245 claims; the advanced chart reviewer (P5-ACR02) checked 19 escalations and 30 chart records. Their edits were applied with `07_Scripts/apply_doc_edits.py` after a check of the most material findings against the original messages. Summary: `06_Validation/Evidence_Audit.md`.
+- The auditors' systematic findings were then applied outside the sample too, by script or by a full read: strength labels (new link type "strong default"), support timing, quotation marks, stale counts, "known before the decision" cells and claims of live posting.
+
+## D-023 Quotation marks (2026-12-24)
+- "Double marks" are reserved for wording found in the archive (messages, text on images, slides). ‘Single marks’ mark a translation, a condensed statement or a label. `07_Scripts/check_quotes.py --strict` enforces this for every research document; `--fix` changes the marks, never the words.
+
+## D-024 Support timing (2026-12-24)
+- The word "contemporaneous" was dropped because readers took it to mean "posted live". Lines now read: decision-time accounts, after the fact, posted live, number of dates. All are computed by `07_Scripts/fill_support_timing.py` from the evidence each block cites.
+- Counts quoted in the text come from `07_Scripts/doc_counts.py` (`01_Data/Document_Counts.json`), and `--check` finds stale ones.
+
+## D-025 Privacy (2026-12-24)
+- `07_Scripts/privacy_scan.py` reads student handles from the source at run time, never prints or stores them, and searches every tracked output. One room member's nickname (three chart records) was replaced, and two @mentions in `Messages.jsonl` are now pseudonyms (`mentions_masked`).

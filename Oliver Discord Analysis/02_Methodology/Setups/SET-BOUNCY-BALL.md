@@ -37,13 +37,13 @@ Counts come from the label digest `setup_BOUNCY-BALL.tsv` (every record whose ra
 - "bouncy ball" is Oliver's own English label, used from the first trading date in the archive's reviews (ASTS 2024-09-05, "ASTS bouncy ball Short $29.00") to the last training month (CYPH 2025-11-13). [EXPLICIT · HIGH] EV-R-20240906-002-a, EV-R-20251114-011-a
 - Canonical ID `SET-BOUNCY-BALL` (parent). Children: `SET-BOUNCY-BALL-SHORT` (weak bounce at support, then breakdown) and `SET-BOUNCY-BALL-LONG` (tight hold near the high, then breakout).
 - His case-study deck of 2024-12-14 lists only two setup families, "Capitulation" and "Bouncy ball", each with a "Me" list and a "Lance" list (Lance is a trader Oliver cites as a reference). [OBSERVED · HIGH] EV-S-20241214-002-a, EV-S-20241214-002-f, EV-S-20241214-002-g
-- Students treat the two names as the room's core setups (a student asks whether members trade "only bounce ball and cap"). Context only. [UNVERIFIED · LOW] EV-S-20250618-001-a
+- Students treat the two names as the room's core setups (a student asks whether members trade ‘only bounce ball and cap’). Context only. [UNVERIFIED · LOW] EV-S-20250618-001-a
 
 ## 2. Alternative terminology
 
 - Spellings and short forms: "bouncy ball", "Bouncy Ball", "bouncy" on its own ("also the bouncy", "already bouncy", "look like bouncy again"), "bounce ball" (student question, answered by Oliver). [EXPLICIT · HIGH] EV-R-20241016-042-a, EV-R-20250107-027-a, EV-R-20250501-032-a, EV-S-20250612-002-a
 - Quality words he attaches: "classic" (TIGR, CPRI "so classic", CRCL "Very Classic", AIIO), "easy money", "easiest stupid money", "classic easy stupid money", "stupid bouncy ball", "perfect example", "good bouncy ball", and once "not perfect bouncy ball". [EXPLICIT · HIGH] EV-R-20241010-003-a, EV-R-20241026-005-a, EV-R-20250703-003-a, EV-R-20241002-007-a, EV-R-20241011-004-a, EV-R-20241024-010-a, EV-R-20250507-002-a, EV-R-20250222-009-a, EV-R-20251010-054-a, EV-R-20250504-032-a
-- Direction and location words (detail in the children): "bouncy ball short", "bouncy ball breakdown (short)", "bouncy ball at day low", "lower high bouncy ball", "bouncy ball low" used as a support level; "bouncy ball 但是long 版本" ("bouncy ball, but the long version"), "bouncy ball but upside", "bouncy ball long breakout", "bouncy ball at high". [EXPLICIT · HIGH] EV-R-20241015-007-a, EV-R-20250128-020-a, EV-R-20241003-004-a, EV-R-20240912-004-a, EV-R-20241015-010-a, EV-R-20241108-029-a, EV-R-20250715-005-a
+- Direction and location words (detail in the children): "bouncy ball short", "bouncy ball breakdown (short)", "bouncy ball at day low", "lower high bouncy ball", "bouncy ball low" used as a support level; "bouncy ball 但是long 版本" (‘bouncy ball, but the long version’), "bouncy ball but upside", "bouncy ball long breakout", "bouncy ball at high". [EXPLICIT · HIGH] EV-R-20241015-007-a, EV-R-20250128-020-a, EV-R-20241003-004-a, EV-R-20240912-004-a, EV-R-20241015-010-a, EV-R-20241108-029-a, EV-R-20250715-005-a
 - Timeframe words: "daily bouncy ball" (BURU), "daily bouncy ball near high" (IXHL), "bouncy ball in pre market" (FIG), "Day 2 bouncy ball" (LCID). [EXPLICIT · MEDIUM] EV-R-20251022-026-a, EV-R-20250724-003-a, EV-R-20250905-005-a, EV-R-20250904-002-a
 - "option bouncy ball" (BBAI, 2024-12-19): meaning not explained; UNKNOWN whether it refers to options. [EXPLICIT · LOW] EV-R-20241220-037-a
 - Two Trade Ideas scanner windows in his shared layout carry the name "Bouncy Ball" (section 5). [OBSERVED · HIGH] EV-S-20241231-001-d, EV-S-20241231-001-e
@@ -53,19 +53,19 @@ Counts come from the label digest `setup_BOUNCY-BALL.tsv` (every record whose ra
 
 - A bounce that cannot get going means the move will resume. Asked about a short three days later, he said: "i remember the chart already bouncy ball ... can't bounce ... so i only thinking short ... high chance will breakdown". [EXPLICIT · MEDIUM] EV-S-20241226-003-a
 - He states the contrast in one rule (XYZ review, 2025-05-02): after a failed day-low breakdown, if "it can be bounce a little, and bouncy near day low -> expect the stock still weak and drop", but if "it has very strong price rejection -> telling me that this stock is fucking strong at this area". [EXPLICIT · MEDIUM] EV-R-20250504-008-a
-- The same logic on the daily chart: BURU sat at its low for four days without bouncing, "即係變左another daily bouncy ball ... 即係預示左0.3000 呢個價格沒有排斥, 即係不保" ("so it became another daily bouncy ball ... meaning 0.3000 is not being rejected, i.e. it will not hold"). [EXPLICIT · MEDIUM] EV-R-20251022-026-a
-- After an over-extended move the base lets the stock "消化之前既over extended move" ("digest the earlier over-extended move") before the next leg (ELBM). [EXPLICIT · MEDIUM] EV-R-20251016-076-a
-- Long mirror: a strong stock that "can't pullback at all" and holds near the high is set to break out (RLAY "consolidate near 7.00, can't pullback at all"; IXHL daily "can't pullback, and vol small when pullback"). [EXPLICIT · MEDIUM] EV-R-20240912-001-a, EV-R-20250724-007-a
-- Low-float runners that range at the top are "同bouncy ball 一個原理" ("the same principle as the bouncy ball"), with more force because of the crowd. [EXPLICIT · MEDIUM] EV-R-20241016-004-a, EV-R-20241016-006-a
+- The same logic on the daily chart: BURU sat at its low for four days without bouncing, "即係變左another daily bouncy ball ... 即係預示左0.3000 呢個價格沒有排斥, 即係不保" (‘so it became another daily bouncy ball ... meaning 0.3000 is not being rejected, i.e. it will not hold’). [EXPLICIT · MEDIUM] EV-R-20251022-026-a
+- After an over-extended move the base lets the stock "消化之前既over extended move" (‘digest the earlier over-extended move’) before the next leg (ELBM). [EXPLICIT · MEDIUM] EV-R-20251016-076-a
+- Long mirror: a strong stock that "can't pullback at all" and holds near the high is set to break out (RLAY "consolidate near 7.00, can't pullback at all"; IXHL daily ‘can't pullback, and vol small when pullback’). [EXPLICIT · MEDIUM] EV-R-20240912-001-a, EV-R-20250724-007-a
+- Low-float runners that range at the top are "同bouncy ball 一個原理" (‘the same principle as the bouncy ball’), with more force because of the crowd. [EXPLICIT · MEDIUM] EV-R-20241016-004-a, EV-R-20241016-006-a
 - It is a continuation trade, not a turn: he contrasts it with the capitulation short ("not easy trade compared to bouncy ball, But I really like to take the turn"). [EXPLICIT · MEDIUM] EV-R-20240906-001-c
-- A failed bouncy ball is information about the stock: "就係呢隻股票未必會跌得好順, 或跌得落" ("this stock may not fall smoothly, or may not fall at all"). [EXPLICIT · MEDIUM] EV-R-20240926-004-a
+- A failed bouncy ball is information about the stock: "就係呢隻股票未必會跌得好順, 或跌得落" (‘this stock may not fall smoothly, or may not fall at all’). [EXPLICIT · MEDIUM] EV-R-20240926-004-a
 
 ## 4. Suitable market environment
 
 - The short form depends on the regime. 2025-02-07: "Adapt the Market is Fucking important ... recent days the market so strong ... bouncy ball not work ... long is easier than short"; 2025-02-10: "i saw so many failed bouncy ball recent day". See KR-0109 and CON-100 in [Market_Context.md](../Market_Context.md). [EXPLICIT · HIGH] EV-R-20250208-024-a, EV-R-20250211-006-a
 - Weak or falling markets supply them: on 2025-05-06 he had a bigger P&L doing "same thing as normal day, but with bigger size ... so many easy play stupid bouncy ball". [EXPLICIT · MEDIUM] EV-R-20250507-002-a
 - The earnings cycle changes the supply: outside earnings season "more second day play, more daily over extended play, less fresh day bouncy ball play" (see KR-0103 in [Market_Context.md](../Market_Context.md)). [EXPLICIT · MEDIUM] EV-R-20240914-014-a, EV-R-20240914-017-a
-- Supply varies by month: "bouncy ball 機會少左, 但唔係無" ("fewer bouncy-ball opportunities, but not none", November 2024); "最近D 市我打少左好多bouncy ball" ("in recent markets I have played far fewer bouncy balls", January 2025). [EXPLICIT · MEDIUM] EV-R-20241113-031-a, EV-R-20250124-029-a
+- Supply varies by month: "bouncy ball 機會少左, 但唔係無" (‘fewer bouncy-ball opportunities, but not none’, November 2024); "最近D 市我打少左好多bouncy ball" (‘in recent markets I have played far fewer bouncy balls’, January 2025). [EXPLICIT · MEDIUM] EV-R-20241113-031-a, EV-R-20250124-029-a
 - In November 2024 the setup covered his capitulation losses ("用bouncy ball setup 去cover 返好多capitulation lost"). [EXPLICIT · MEDIUM] EV-R-20241113-008-a
 - A group leader can act as the index for the trade: NVDA for AI names on 2025-01-27 (short), FXI breaking its day high for Chinese names on 2024-12-09 (long), RGTI dropping as QBTS broke on 2024-12-23 (short). See KR-0107 in [Market_Context.md](../Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250128-016-a, EV-R-20241210-029-a, EV-S-20241226-003-a
 - When a read is two-sided he watches SPY (SNAP 2025-04-30). [EXPLICIT · LOW] EV-R-20250501-034-a
@@ -83,10 +83,10 @@ Counts come from the label digest `setup_BOUNCY-BALL.tsv` (every record whose ra
 
 - A daily over-extension plus an intraday bouncy ball is his A+ combination: CRCL ("daily capitulation 75 to 300 then first red day turn ... Bouncy ball chart in daily over extended chart ... All give you A+"); the deck's Lance examples are both "Daily over extended ... A+"; Lance "always short the capi failed, or bouncy ball breakdown" on over-extended stocks. [EXPLICIT · MEDIUM] EV-R-20250703-002-a, EV-R-20250703-003-a, EV-R-20250703-007-a, EV-S-20241214-002-g, EV-R-20250111-007-a
 - Room to a daily target supports repeating the trade: ENVX, "when i consider the daily, i think it can go down to 8.2-8.5 area ... so for every bouncy ball, I just try short it". See KR-0115 in [Market_Context.md](../Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20241101-005-a
-- Daily support under the gap, or an intact uptrend, argues against the short: TDOC and VTRS gapped into daily support and bounced; PONY had not broken the prior daily bar low, so "我對short 無乜興趣" ("I have little interest in shorting"). See KR-0114 in [Market_Context.md](../Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250429-006-a
+- Daily support under the gap, or an intact uptrend, argues against the short: TDOC and VTRS gapped into daily support and bounced; PONY had not broken the prior daily bar low, so "我對short 無乜興趣" (‘I have little interest in shorting’). See KR-0114 in [Market_Context.md](../Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250429-006-a
 - Long form: "Strong daily / Strong intraday" (OPEN), "Daily breakout align with intraday" (CAN), "strong daily break, go high and range near high" (LAES), daily and intraday resistance aligned at 0.91 (IXHL). [EXPLICIT · MEDIUM] EV-R-20250709-006-a, EV-R-20250715-002-a, EV-R-20241227-016-a, EV-R-20250724-018-a
 - The pattern itself can be read on the daily chart (BURU short; IXHL and CYPH long, section 24). [EXPLICIT · MEDIUM] EV-R-20251022-026-a, EV-R-20250724-003-a, EV-R-20251114-011-a
-- Correcting a student (JOBY, 2025-09-30): "study more daily chart"; a small daily down bar on the 10 SMA scares nobody, so "點樣bouncy ball 都無用" ("however you do bouncy ball, it's useless"). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-S-20251001-008-a
+- Correcting a student (JOBY, 2025-09-30): "study more daily chart"; a small daily down bar on the 10 SMA scares nobody, so "點樣bouncy ball 都無用" (‘however you do bouncy ball, it's useless’). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-S-20251001-008-a
 
 ## 7. Intraday structure
 
@@ -113,7 +113,7 @@ Based on twelve images I opened myself (TIGR IMG-02e91462366b, LUMN IMG-1e166b12
 
 Only conditions Oliver states as necessary are listed here; preferences are in sections 10 and 24.
 
-- A prior move in the trade's direction: intraday weakness or a downtrend for the short (the Chinese-name losses were "outside my playbook, because all chinese name didn't show weakness in intraday, no down trend"; "之前果D 都無down trend" — "the earlier ones had no downtrend"), a strong move up for the long ("Strong Upmove"; "up move, bouncy ball at high"). [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a, EV-R-20240912-001-a, EV-R-20250925-019-a
+- A prior move in the trade's direction: intraday weakness or a downtrend for the short (the Chinese-name losses were "outside my playbook, because all chinese name didn't show weakness in intraday, no down trend"; "之前果D 都無down trend" — ‘the earlier ones had no downtrend’), a strong move up for the long ("Strong Upmove"; "up move, bouncy ball at high"). [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a, EV-R-20240912-001-a, EV-R-20250925-019-a
 - The counter-move must be weak: "can't bounce" (short) or "can't pullback" (long). This is the defining feature rather than an extra confirmation. [EXPLICIT · HIGH] EV-S-20241226-003-a, EV-R-20250722-025-a, EV-R-20240912-001-a, EV-R-20250724-007-a
 - A level whose break is the trigger (day low, premarket low, prior-day low, flat line, flat top, range high or low). [EXPLICIT · HIGH] EV-R-20241015-007-a, EV-R-20241022-005-a, EV-R-20250128-016-a, EV-R-20250416-009-a, EV-S-20250924-015-a
 - The stock is in play (rule 1 he broke on 2024-10-08/09; WRD graded C for not being in play). [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20250429-018-a
@@ -125,7 +125,7 @@ Only conditions Oliver states as necessary are listed here; preferences are in s
 - Volume expanding on the break ("Breakout with vol"; "breakout with vol spike and momentum go"). [EXPLICIT · MEDIUM] EV-R-20250709-007-a, EV-R-20250724-018-a, EV-R-20250703-005-a
 - An index or group leader moving the same way (NVDA, FXI, RGTI; section 4). [EXPLICIT · MEDIUM] EV-R-20250128-016-a, EV-R-20241210-029-a, EV-S-20241226-003-a
 - Daily alignment raises the grade (CRCL A+; FIG "bouncy ball in pre market with good daily chart breakdown"). [EXPLICIT · MEDIUM] EV-R-20250703-007-a, EV-R-20250905-005-a
-- Tape does not guarantee the outcome: SFIX "2.45 tape 超弱, seller 超強, 都都係fail" ("the tape was super weak and sellers super strong, and it still failed"). [EXPLICIT · MEDIUM] EV-R-20240926-007-a
+- Tape does not guarantee the outcome: SFIX "2.45 tape 超弱, seller 超強, 都都係fail" (‘the tape was super weak and sellers super strong, and it still failed’). [EXPLICIT · MEDIUM] EV-R-20240926-007-a
 
 ## 11. Entry triggers
 
@@ -136,7 +136,7 @@ Only conditions Oliver states as necessary are listed here; preferences are in s
 
 ## 12. Entry timing
 
-- When the move into the level is already over-extended, he waits for the base before entering: SERV ("i want it form bouncy ball, hold 2-4 min near 14 ... then breakdown 14 I will short"), APLD ("already super over extended for me ... i need it bouncy ... so set alert and wait ... don't do stupid thing"), ELBM ("let them just bounce first"). Stated on three dates in reviews; the contemporaneous NVDA plan of 2025-01-27 ("等nvda bouncy ball break day low" — "wait for NVDA's bouncy ball to break the day low") shows the same waiting. [EXPLICIT · HIGH] EV-R-20250218-006-a, EV-R-20250416-009-a, EV-R-20251016-076-a, EV-R-20250128-016-a
+- When the move into the level is already over-extended, he waits for the base before entering: SERV ("i want it form bouncy ball, hold 2-4 min near 14 ... then breakdown 14 I will short"), APLD ("already super over extended for me ... i need it bouncy ... so set alert and wait ... don't do stupid thing"), ELBM ("let them just bounce first"). Stated on three dates in reviews; the NVDA plan he described for 2025-01-27 ("等nvda bouncy ball break day low" — ‘wait for NVDA's bouncy ball to break the day low’) shows the same waiting. [EXPLICIT · HIGH] EV-R-20250218-006-a, EV-R-20250416-009-a, EV-R-20251016-076-a, EV-R-20250128-016-a
 - The entry follows the break rather than a touch of the level: asked which of AIIO's many 1.95 hold-ask touches was the entry, he answered "after the breakout", and his fill was "just long .96 / .97" (1.96-1.97, just above 1.95). [EXPLICIT · MEDIUM] EV-S-20250924-015-a, EV-S-20250924-017-a
 - If the stock breaks without the base, he usually lets it go ("i don't mind if i wont chase and the stock keep going", SERV); the GPUS chase of 2025-10-09 is the documented exception (CON-230). [EXPLICIT · MEDIUM] EV-R-20250218-012-a, EV-R-20251010-012-a
 - Time of day: only one window is named, 10:30-12:00 for the re-short after an over-extended flush has been digested. [EXPLICIT · LOW] EV-R-20251016-076-a
@@ -144,8 +144,8 @@ Only conditions Oliver states as necessary are listed here; preferences are in s
 ## 13. Invalidation conditions
 
 - The level rejects price instead of giving way: "this is not bouncy ball, this is price rejection, tell you that the support not kidding, you can play long there" (GPUS 0.55); NU 14.00 held and "I should hit 14.01 long.. when it failed to breakdown". [EXPLICIT · MEDIUM] EV-R-20251009-029-a, EV-R-20241115-017-a, EV-R-20250504-008-a
-- The break fails: "Bouncy ball failed ... 係會拎到好有用既information" ("a failed bouncy ball gives very useful information"); after SFIX failed he would give up on the stock or trade it smaller. [EXPLICIT · MEDIUM] EV-R-20240926-004-a, EV-R-20240926-007-a
-- Momentum fades after the break: "如果無動力再落我會好alert 任何fail 既機會盡早走" ("if there is no momentum to go lower I become very alert and leave at the first sign of failure"). [EXPLICIT · MEDIUM] EV-S-20250612-003-a
+- The break fails: "Bouncy ball failed ... 係會拎到好有用既information" (‘a failed bouncy ball gives very useful information’); after SFIX failed he would give up on the stock or trade it smaller. [EXPLICIT · MEDIUM] EV-R-20240926-004-a, EV-R-20240926-007-a
+- Momentum fades after the break: "如果無動力再落我會好alert 任何fail 既機會盡早走" (‘if there is no momentum to go lower I become very alert and leave at the first sign of failure’). [EXPLICIT · MEDIUM] EV-S-20250612-003-a
 - A prior failure on the same stock lowers conviction: SNAP showed "bouncy again" but "if consider last time failed and bounce so well", he held "5050 both side long and short". [EXPLICIT · LOW] EV-R-20250501-034-a
 
 ## 14. Stop placement
@@ -165,8 +165,8 @@ Only conditions Oliver states as necessary are listed here; preferences are in s
 
 ## 16. Profit-taking logic
 
-- Quick profit into a sudden flush: LUMN "無諗過佢直接炸落$7, 所以我食左先講" ("I didn't expect it to blow straight down to $7, so I took the profit first"), $480; GPUS "一秒炸落0.51 take profit" ("dropped to 0.51 in one second, take profit"), 1.7k. [EXPLICIT · MEDIUM] EV-R-20241022-011-a, EV-R-20241022-013-a, EV-R-20251010-012-a
-- Hold while the drop is fast and unretraced: "depends, 例如如果佢跌得好快好勁, 無回過就緊係坐" ("depends; for example, if it drops very fast and hard without retracing, of course I sit"). [EXPLICIT · MEDIUM] EV-S-20250612-002-a
+- Quick profit into a sudden flush: LUMN "無諗過佢直接炸落$7, 所以我食左先講" (‘I didn't expect it to blow straight down to $7, so I took the profit first’), $480; GPUS "一秒炸落0.51 take profit" (‘dropped to 0.51 in one second, take profit’), 1.7k. [EXPLICIT · MEDIUM] EV-R-20241022-011-a, EV-R-20241022-013-a, EV-R-20251010-012-a
+- Hold while the drop is fast and unretraced: "depends, 例如如果佢跌得好快好勁, 無回過就緊係坐" (‘depends; for example, if it drops very fast and hard without retracing, of course I sit’). [EXPLICIT · MEDIUM] EV-S-20250612-002-a
 - Long targets: VWAP as the flat-all exit on the AIIO dip-buy ("2.60 vwap flat all"); a range-height projection on IXHL (brackets from 0.91 to about 0.95 on the chart). [OBSERVED · LOW] EV-R-20250928-014-a, EV-R-20250724-018-a · Charts: IMG-6bd21b20020c
 - He regrets early exits: CAN "long 0.78. and i out all 0.81 and missed the whole trend"; OPEN "can be easily 5k or 10k, but i only won 2k". See CON-226. [EXPLICIT · MEDIUM] EV-R-20250715-006-a, EV-R-20250722-029-a
 
@@ -194,7 +194,7 @@ Only conditions Oliver states as necessary are listed here; preferences are in s
 - Overtrading the name outside the playbook: "I take many loss from bouncy ball short chinese name these 2 days ... I clearly over trading". [EXPLICIT · HIGH] EV-R-20241010-001-d
 - Not watching when the easy one comes: computer off (TIGR and DJT on 2024-10-14, NIO on 2024-10-01, GME on 2025-06-12), out all day ("my problem is : Im too lazy", UPS 2025-01-30), no time to process (DJT 2024-10-29). [EXPLICIT · HIGH] EV-R-20241015-002-a, EV-R-20241002-009-b, EV-R-20250613-001-a, EV-R-20250131-038-a, EV-R-20241030-031-a
 - Giving up too early on a stock that stays near the low on high volume: "The lesson is if something still high vol and stay near low, don't give up". [EXPLICIT · MEDIUM] EV-R-20250613-002-a
-- Good entry, early exit: "呢個大教訓係我一直都有既問題 入場點令, 但坐唔到" ("this big lesson is a problem I have always had: the entry is good, but I can't sit"). [EXPLICIT · MEDIUM] EV-R-20250715-008-a
+- Good entry, early exit: "呢個大教訓係我一直都有既問題 入場點令, 但坐唔到" (‘this big lesson is a problem I have always had: the entry is good, but I can't sit’). [EXPLICIT · MEDIUM] EV-R-20250715-008-a
 - Reading a bouncy ball where the support was real (NU 14.10; he should have gone long at 14.01). [EXPLICIT · MEDIUM] EV-R-20241115-017-a
 - Chasing the flush instead of waiting ("don't do stupid thing"; ELBM "Don't be short bias and chase short side"). [EXPLICIT · MEDIUM] EV-R-20250416-009-a, EV-R-20251016-072-a
 - A student's account of shorting late and covering on unclear tape (RC, 2025-03-03) shows how students applied the name; it is not evidence of Oliver's method. [UNVERIFIED · LOW] EV-S-20250304-001-z
@@ -205,9 +205,9 @@ Only trades with a documented result. All eight are Oliver's own selections for 
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2024-10-04 | ZIM | TRD-20241004-ZIM-01; EV-R-20241005-009-a, EV-R-20241005-010-a | IMG-7b3a44720a70 | Downtrend through after-hours and premarket; flat base about 18.85-19.1 after the open under a falling VWAP (chart record) | Two breakdown legs to about 18.2 (chart); "help me earn 1.7k" | "好簡單既setup" ("a very simple setup") |
-| 2024-10-21 | LUMN | TRD-20241021-LUMN-01; EV-R-20241022-005-a, EV-R-20241022-008-a, EV-R-20241022-011-a, EV-R-20241022-013-a | IMG-1e166b12cc45 | Open flush to about 7.12, lower high, flat line at 7.22; he had lost the first half hour and sized down | Shorted the 7.22 breakdown "with size"; it dropped straight to $7; took profit first; $480 | "好明顯既bouncy ball" ("a very obvious bouncy ball") |
-| 2024-10-23 | SMR | TRD-20241023-SMR-01; EV-R-20241024-010-a, EV-R-20241024-030-a, EV-R-20241024-032-a | IMG-688bd24f7f0f | Opening spike to about 18.55, rolled under VWAP and the EMA10, base about 17.39-17.6 for about 50 minutes (chart record) | Break of 17.39 to about 16.85 (chart); his only profitable trade that day | "classic easy stupid money"; "太簡單亦都每日做" ("too simple, and I do it every day") |
+| 2024-10-04 | ZIM | TRD-20241004-ZIM-01; EV-R-20241005-009-a, EV-R-20241005-010-a | IMG-7b3a44720a70 | Downtrend through after-hours and premarket; flat base about 18.85-19.1 after the open under a falling VWAP (chart record) | Two breakdown legs to about 18.2 (chart); "help me earn 1.7k" | "好簡單既setup" (‘a very simple setup’) |
+| 2024-10-21 | LUMN | TRD-20241021-LUMN-01; EV-R-20241022-005-a, EV-R-20241022-008-a, EV-R-20241022-011-a, EV-R-20241022-013-a | IMG-1e166b12cc45 | Open flush to about 7.12, lower high, flat line at 7.22; he had lost the first half hour and sized down | Shorted the 7.22 breakdown "with size"; it dropped straight to $7; took profit first; $480 | "好明顯既bouncy ball" (‘a very obvious bouncy ball’) |
+| 2024-10-23 | SMR | TRD-20241023-SMR-01; EV-R-20241024-010-a, EV-R-20241024-030-a, EV-R-20241024-032-a | IMG-688bd24f7f0f | Opening spike to about 18.55, rolled under VWAP and the EMA10, base about 17.39-17.6 for about 50 minutes (chart record) | Break of 17.39 to about 16.85 (chart); his only profitable trade that day | "classic easy stupid money"; "太簡單亦都每日做" (‘too simple, and I do it every day’) |
 | 2024-10-31 | ENVX | TRD-20241031-ENVX-01; EV-R-20241101-003-a, EV-R-20241101-005-a, EV-R-20241101-007-a | IMG-4ddeba1fc785, IMG-d75ac0d09e2d | Daily read: room down to 8.2-8.5 | Shorted every breakdown and every bouncy ball; profitable (no amount) | "luckily it very weak and work" |
 | 2025-05-02 | XYZ (long) | TRD-20250502-XYZ-01; EV-R-20250504-008-a, EV-R-20250504-032-a | IMG-4555b7c576b8, IMG-cf9c08e88e6e | Gap down; failed day-low breakdown with strong rejection; range near the range high | Long the flat top (about 45.18, chart-read), reduced into 45.7, last third on the 2-minute bar low; "mainly profit" | "not perfect bouncy ball, but ... many concept can be applied if you are flexible" |
 | 2025-07-21 | OPEN | TRD-20250721-OPEN-01; EV-R-20250722-020-a, EV-R-20250722-023-a, EV-R-20250722-025-a, EV-R-20250722-029-a | IMG-fbb509d4c591 | After the peak near 4.40, small bars drifting toward 3.90, where a 120k bid sat | Price met the bid and "can't bounce at all"; won 2k (entry price and time not stated) | "this is gift"; it "can be easily 5k or 10k" |
@@ -220,7 +220,7 @@ Documented in the text but scored "unknown" in the trade records: QBTS 2024-12-1
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2024-09-25 | SFIX | TRD-20240925-SFIX-01; EV-R-20240926-003-a, EV-R-20240926-004-a, EV-R-20240926-007-a, EV-R-20240926-008-a | IMG-f03e4da6a714 | Short about 2.45 with the tape "超弱" (super weak) and sellers "超強" (super strong) | "都都係fail" — the bouncy ball failed. A fill table shows sells at 2.45-2.459 and a buy at 2.475 to flat, a small loss if the table is his (INFERRED; see ESC-VB-R-2024-09-c-01) | Would give up the stock or trade it smaller; would not go long "除非佢係capi" ("unless it is a capitulation") |
+| 2024-09-25 | SFIX | TRD-20240925-SFIX-01; EV-R-20240926-003-a, EV-R-20240926-004-a, EV-R-20240926-007-a, EV-R-20240926-008-a | IMG-f03e4da6a714 | Tape "超弱" (super weak) and sellers "超強" (super strong) at about 2.45, where he shorted | "都都係fail" — the bouncy ball failed. A fill table shows sells at 2.45-2.459 and a buy at 2.475 to flat, a small loss if the table is his (INFERRED; see ESC-VB-R-2024-09-c-01) | Would give up the stock or trade it smaller; would not go long "除非佢係capi" (‘unless it is a capitulation’) |
 | 2024-10-08 to 2024-10-09 | Chinese names (tickers not given) | EV-R-20241010-001-d | — | Bouncy-ball shorts in names with no intraday weakness or downtrend | "I take many loss" (amounts and tickers not given) | "this is outside my playbook ... I clearly over trading" |
 
 Not listed because the result is not stated: IOVA 2025-02-28, short 3.80 and long 3.65, "both 10k share but both didn't hold well" (EV-R-20250301-027-a). Market-wide failures in February 2025 ("so many failed bouncy ball") are observations, not documented trades of his (EV-R-20250211-006-a).
@@ -271,7 +271,7 @@ Twenty-one trade records in the digest are "missed"; the rows above are those wi
 - **A base at a low taken long**: MBOT 2025-02-10 in a bull regime ("so many failed bouncy ball ... i long 10k share in this 2min range") and AIIO 2025-09-26 ("classic bouncy ball" on a dip-buy through a held ask at 2.38). See CON-224 and CON-225. [EXPLICIT · MEDIUM] EV-R-20250211-002-a, EV-R-20250211-007-a, EV-S-20250926-016-a, EV-S-20250926-018-a · Charts: IMG-f24a6756dbf6, IMG-509bb79feca1
 - **Flexible use**: "although this is not perfect bouncy ball, but actually many concept can be applied if you are flexible" (XYZ). [EXPLICIT · MEDIUM] EV-R-20250504-032-a
 - **Lance's practice** as a reference: on over-extended stocks Lance "always short the capi failed, or bouncy ball breakdown ... or even any day low he will try". [EXPLICIT · MEDIUM] EV-R-20250111-007-a
-- **A wider discretion caveat**: a failed bouncy ball is "not necessarily" a long (CON-224); Oliver decides from the follow-through, the daily chart and the regime, not from the label.
+- **A wider discretion caveat**: a failed bouncy ball is ‘not necessarily’ a long (CON-224); Oliver decides from the follow-through, the daily chart and the regime, not from the label.
 
 ## 25. Evolution over time
 
@@ -283,12 +283,12 @@ Oliver's bouncy-ball records by trading month (label digest, 121 records): 2024-
 - **April to June 2025:** conditional "if-then" plans with alerts (APLD, PONY), daily levels watched (SBUX, SNAP), and the GME lesson. Thin month counts. [EXPLICIT · MEDIUM] EV-R-20250416-009-a, EV-R-20250429-007-a, EV-R-20250501-008-a, EV-R-20250613-002-a
 - **July 2025:** the long version dominates (OPEN, CAN, RGTI, IXHL) alongside the CRCL daily over-extended A+ short and the OPEN 3.90 bid short. [EXPLICIT · MEDIUM] EV-R-20250709-007-a, EV-R-20250715-005-a, EV-R-20250703-007-a, EV-R-20250722-025-a
 - **August 2025:** no record (searched the label digest by month). UNKNOWN why.
-- **September to November 2025:** the first contemporaneous room posts (AIIO 2025-09-24 and 09-26), the explicit selection rule (JOBY), the price-rejection distinction (GPUS), the daily bouncy ball (BURU), the ELBM re-short window and the CYPH day-2 long. Wording becomes more conditional over time; the core shape does not change. [EXPLICIT · MEDIUM] EV-S-20250924-008-a, EV-S-20251001-006-a, EV-R-20251009-029-a, EV-R-20251022-026-a, EV-R-20251114-011-a
+- **September to November 2025:** the first room posts made live (AIIO 2025-09-24 and 09-26), the explicit selection rule (JOBY), the price-rejection distinction (GPUS), the daily bouncy ball (BURU), the ELBM re-short window and the CYPH day-2 long. Wording becomes more conditional over time; the core shape does not change. [EXPLICIT · MEDIUM] EV-S-20250924-008-a, EV-S-20251001-006-a, EV-R-20251009-029-a, EV-R-20251022-026-a, EV-R-20251114-011-a
 
 ## 26. Supporting evidence references
 
 - EV-R-20240906-002-a — first use: "ASTS bouncy ball Short $29.00" (during execution).
-- EV-R-20240912-004-a, EV-R-20240912-006-a — "bouncy ball, but the long version" and his two-sided sketch IMG-cdf3138169b8.
+- EV-R-20240912-004-a, EV-R-20240912-006-a — ‘bouncy ball, but the long version’ and his two-sided sketch IMG-cdf3138169b8.
 - EV-R-20240925-010-a, EV-R-20240925-012-a — "Ideal Chart" sketch IMG-9e6164b9e910; "Every day I take same trade".
 - EV-R-20240926-004-a, EV-R-20240926-007-a — failed bouncy ball as information; SFIX failure.
 - EV-R-20241010-001-d — losses outside the playbook: no intraday weakness or downtrend.
@@ -311,7 +311,7 @@ Oliver's bouncy-ball records by trading month (label digest, 121 records): 2024-
 
 | Area | Confidence | Reason |
 |---|---|---|
-| Definition (weak counter-move against a level, then the break) | HIGH | Named on 76 dates with his own words and two sketches; contemporaneous use (ASTS, LUMN, NVDA, AIIO) agrees with the reviews |
+| Definition (weak counter-move against a level, then the break) | HIGH | Named on 76 dates with his own words and two sketches; decision-time use (ASTS, LUMN, NVDA, AIIO) agrees with the reviews |
 | Mandatory conditions | MEDIUM | Downtrend/in-play conditions stated after losses on one occasion each; the gap-down/daily rule stated once (2025-09-30) |
 | Entries | MEDIUM | Break entry stated on many dates and shown live once (AIIO); anticipation variants exist |
 | Stops and exits | LOW | Trailing 2-minute bar stated twice; no initial stop prices for short trades; exits are mostly anecdotes |
@@ -325,16 +325,16 @@ Oliver's bouncy-ball records by trading month (label digest, 121 records): 2024-
 
 ## Contradictions
 
-### CON-224 · A failed bouncy ball: "not necessarily a long" versus a long taken because bouncy balls were failing
+### CON-224 · A failed bouncy ball: ‘not necessarily a long’ versus a long taken because bouncy balls were failing
 
-- **Position A (2024-09-25):** "Bouncy ball failed, 我未必會用黎做long" ("I would not necessarily use it to go long"); "但佢唔會令到我想立即去long 呢隻股票, 除非佢係capi" ("but it won't make me want to go long this stock right away, unless it is a capitulation"). EV-R-20240926-003-a, EV-R-20240926-008-a
+- **Position A (2024-09-25):** "Bouncy ball failed, 我未必會用黎做long" (‘I would not necessarily use it to go long’); "但佢唔會令到我想立即去long 呢隻股票, 除非佢係capi" (‘but it won't make me want to go long this stock right away, unless it is a capitulation’). EV-R-20240926-003-a, EV-R-20240926-008-a
 - **Position B (2025-02-10):** "daily chart strong, normally can bounce in this recent bull market ... i saw so many failed bouncy ball recent day ... i long 10k share in this 2min range ... and eat when break 2min bar low break" (MBOT, TRD-20250210-MBOT-01). Also NU 2024-11-14 ("I should hit 14.01 long.. when it failed to breakdown") and the XYZ rule that a strong rejection after a failed breakdown means strength. EV-R-20250211-002-a, EV-R-20250211-006-a, EV-R-20250211-007-a, EV-R-20241115-017-a, EV-R-20250504-008-a · IMG-f24a6756dbf6
-- **Possible explanation:** "未必" means "not necessarily", not "never". The long after a failure needs something extra: a strong daily in a bull regime (MBOT), a level that rejects price (NU, XYZ) or a capitulation. Context difference, not a change of rule.
+- **Possible explanation:** "未必" means ‘not necessarily’, not "never". The long after a failure needs something extra: a strong daily in a bull regime (MBOT), a level that rejects price (NU, XYZ) or a capitulation. Context difference, not a change of rule.
 - **Status:** EXPLAINED (MEDIUM; MBOT is one documented case).
 
-### CON-225 · "Bouncy ball" at a low on a long versus "not bouncy ball, price rejection"
+### CON-225 · "Bouncy ball" at a low on a long versus ‘not bouncy ball, price rejection’
 
-- **Position A (2025-09-26, live room):** AIIO faded to about 2.33 on a volume spike, then "stupid hold ask at 2.38 ... when hold ask at low and didn't go down anymore ... i like to take the 2.38 break and risk 2.35"; at 11:01 ET he labelled it "classic bouncy ball". His review of 2025-09-28 describes the same trade as "buy the prior bar turn 2.39 ... then 2.50 add more ... 2.60 vwap flat all" without the label. EV-S-20250926-016-a, EV-S-20250926-018-a, EV-R-20250928-012-a, EV-R-20250928-014-a · IMG-509bb79feca1, IMG-bcfb902a2eab
+- **Position A (2025-09-26, live room):** AIIO faded to about 2.33 on a volume spike, then ‘stupid hold ask at 2.38 ... when hold ask at low and didn't go down anymore ... i like to take the 2.38 break and risk 2.35’; at 11:01 ET he labelled it "classic bouncy ball". His review of 2025-09-28 describes the same trade as "buy the prior bar turn 2.39 ... then 2.50 add more ... 2.60 vwap flat all" without the label. EV-S-20250926-016-a, EV-S-20250926-018-a, EV-R-20250928-012-a, EV-R-20250928-014-a · IMG-509bb79feca1, IMG-bcfb902a2eab
 - **Position B (2025-05-02 and 2025-10-08):** a weak stall near the low means "still weak and drop", and a long at support is "price rejection", explicitly "not bouncy ball". EV-R-20250504-008-a, EV-R-20251009-029-a
 - **Possible explanation:** the AIIO structure is a small base pressing against a held ask, broken upward — the long-form mechanics at a low rather than a rejection wick; or the label was applied loosely in a fast room post. The evidence does not settle which.
 - **Status:** OPEN.
@@ -343,7 +343,7 @@ Oliver's bouncy-ball records by trading month (label digest, 121 records): 2024-
 
 - **Position A:** hold while the drop is fast and unretraced ("無回過就緊係坐", 2025-06-12); a sustained volume spike after entry means "you have to sit" (2025-07-14). EV-S-20250612-002-a, EV-R-20250715-011-a
 - **Position B:** LUMN "所以我食左先講" (took profit first, 2024-10-21); GPUS profit taken into a one-second flush (2025-10-09); CAN "out all 0.81 and missed the whole trend"; OPEN "can be easily 5k or 10k, but i only won 2k". EV-R-20241022-011-a, EV-R-20251010-012-a, EV-R-20250715-006-a, EV-R-20250722-029-a
-- **Possible explanation:** an execution gap he names himself: "入場點令, 但坐唔到" ("the entry is good, but I can't sit"). The rules are what he aims for; the exits are what he did. EV-R-20250715-008-a
+- **Possible explanation:** an execution gap he names himself: "入場點令, 但坐唔到" (‘the entry is good, but I can't sit’). The rules are what he aims for; the exits are what he did. EV-R-20250715-008-a
 - **Status:** EXPLAINED (his own diagnosis).
 
 ### CON-227 · A "fresh day" play versus day-2 bouncy balls

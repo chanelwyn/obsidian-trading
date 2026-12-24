@@ -23,7 +23,7 @@ Evidence base: training period only (US Eastern trading dates before 2025-12-01)
 How to read the principle blocks:
 
 - **Type** is one of: mandatory condition, optional confirmation, preference, disqualifier, exception, context-dependent, discretionary judgement, practice.
-- **Support timing** counts the cited supporting evidence by the extraction's temporal class. "Contemporaneous" means `PRE_DECISION` or `DURING_EXECUTION`; "retrospective" means `RETROSPECTIVE` or `POST_OUTCOME`. Almost all of Oliver's review posts were written after the session, so a "contemporaneous" item is usually an after-the-fact account of what he knew at decision time. The number of items posted live (premarket or regular hours on the trading day itself) is given separately.
+- **Support timing** counts the cited supporting evidence by the extraction's temporal class. *Decision-time accounts* (`PRE_DECISION`, `DURING_EXECUTION`) describe what Oliver knew or did at the time, but most were written after the session. *After the fact* means `RETROSPECTIVE` or `POST_OUTCOME`. *Posted live* means the message itself was posted in the premarket or regular session of the trading day. The lines are computed by `07_Scripts/fill_support_timing.py`.
 - **Period** is the first and last trading date of the supporting evidence.
 - Cantonese is quoted as written, with an English gloss. "lance" is an educator Oliver studies and quotes; rules attributed to him are marked as such.
 - None of the principles depends on reading a chart alone. Chart IDs are the images attached to the cited messages and illustrate them.
@@ -33,7 +33,7 @@ How to read the principle blocks:
 
 - Context sets the bias, the size and the patience; it rarely supplies the trigger. In Oliver's stated chain the daily chart comes first ("daily > pre market"), then the premarket, then the opening range; entries come from intraday price action and tape (KR-0110, KR-0128).
 - Adapting to the regime is an explicit, repeated lesson ("Adapt the Market is Fucking important"; no method "走天涯", works everywhere). He reads the regime from what the movers do, such as every gap-down stock driving up at the open or bouncy-ball shorts failing, more than from index levels (KR-0100, KR-0101).
-- His long/short balance moved with the regime. In 2024 he described himself as short-biased. From October 2024 he pushed himself towards long breakouts, and by July 2025 he warned that insisting on shorting "would really hurt". Taken trades moved from 18 of 23 short (2024-Q3) to 29 of 46 long (2025-Q3) (KR-0102).
+- His long/short balance moved with the regime. In 2024 he described himself as short-biased. From October 2024 he pushed himself towards long breakouts, and by July 2025 he warned that insisting on shorting ‘would really hurt’. Taken trades moved from 18 of 23 short (2024-Q3) to 29 of 46 long (2025-Q3) (KR-0102).
 - The earnings cycle sets the menu. Earnings season brings fresh-news gap plays. Outside it come second-day and daily over-extended plays, and the weeks before earnings are "boring" and call for patience. Hot, theme-driven markets bring waves of daily capitulations (KR-0103, KR-0104).
 - He grades each session by its opportunity set (A day, C grade, "protect"). On thin days he trades less and smaller, and over-trading a boring day is a named mistake (KR-0105).
 - He uses the index situationally: it appears on at least 14 of 187 review dates. It acts as a timing and veto filter (waiting for a SPY red bar, covering at the SPY turn) and a sector leader acts as the index on theme days. On panic days the index becomes the main factor (KR-0106 to KR-0108).
@@ -48,7 +48,6 @@ How to read the principle blocks:
 
 ## Principles
 
-> Support timing lines in this document were computed by `07_Scripts/fill_support_timing.py` from each block's Evidence line (contemporaneous = PRE_DECISION or DURING_EXECUTION; retrospective = RETROSPECTIVE or POST_OUTCOME; posted live = posted in the premarket or regular session of the trading day; the period uses trading dates).
 
 ### A. Market regime and sentiment
 
@@ -59,7 +58,7 @@ How to read the principle blocks:
 - **Applies when:** a standing review habit, always; **Does not apply / limits:** it says that he adapts, not how he measures the regime (see KR-0101). These are retrospective lessons rather than pre-session rules. Quotes: "穩定性唔係依靠一個策略走天涯" (consistency does not come from one strategy that works everywhere, R-20241029-021); "the market and edge changing every day" (R-20250903-013).
 - **Evidence:** EV-R-20241029-002-a, EV-R-20241029-021-a, EV-R-20250208-024-a, EV-R-20250208-034-a, EV-R-20250903-012-a, EV-R-20251125-009-a, EV-R-20251125-010-a, EV-R-20251125-022-a, EV-R-20251125-023-a
 - **Counterexamples / exceptions:** EV-R-20241024-025-a (October 2024: "I won't change my method so much". Adapting then meant adding long-side awareness, not replacing the method). No statement rejecting adaptation was found in the 596-record context slice.
-- **Support timing:** contemporaneous 0, retrospective 9; posted live 0 · **Period:** 2024-10-28 to 2025-11-24
+- **Support timing:** decision-time accounts 0, after the fact 9, posted live 0, on 4 dates · **Period:** 2024-10-28 to 2025-11-24
 
 ### KR-0101 · Read the regime from what the day's movers actually do
 - **Statement:** The regime evidence Oliver cites is behavioural:
@@ -74,7 +73,7 @@ How to read the principle blocks:
 - **Applies when:** forming the regime view, in reviews and from the premarket gapper list; **Does not apply / limits:** no thresholds are given; for example, how many failed bouncy balls make a "strong market" is UNKNOWN. Most readings are made after the fact, and he says premarket cannot tell which stocks will run (EV-R-20250710-010-a).
 - **Evidence:** EV-R-20241106-001-a, EV-R-20241120-003-a, EV-R-20250208-031-a, EV-R-20250211-006-a, EV-R-20250605-031-a, EV-R-20250626-004-a, EV-R-20250710-009-a, EV-R-20250904-009-a
 - **Counterexamples / exceptions:** EV-R-20250710-045-a (he also circles SPY pullback phases as the times when "short will become easier", which is an index-based marker).
-- **Support timing:** contemporaneous 0, retrospective 8; posted live 0 · **Period:** 2024-11-05 to 2025-09-03
+- **Support timing:** decision-time accounts 0, after the fact 8, posted live 0, on 8 dates · **Period:** 2024-11-05 to 2025-09-03
 
 ### KR-0102 · The long/short balance follows the regime
 - **Statement:**
@@ -83,25 +82,25 @@ How to read the principle blocks:
   - **July 2025:** insisting on being a short seller in that market "會好kick" (would really hurt). He called it "the long, capi opp market" and expected a later return to a "breakdown, bounce short market".
 - **Type:** context-dependent
 - **Classification:** EXPLICIT · **Confidence:** HIGH — stated on at least eight dates, and his documented trades move the same way.
-- **Observed:** taken trades by direction (extracted trades with status `taken`, training period, n = 282). Reviewed trades are Oliver's own selection, and direction is as extracted. Remaining trades in each quarter are unclear or both-sided.
+- **Observed:** taken trades by direction (extracted trades with status `taken`, training period, n = 287). Reviewed trades are Oliver's own selection, and direction is as extracted. Remaining trades in each quarter are unclear or both-sided.
 
   | Quarter | Taken trades | Short | Long |
   |---|---|---|---|
-  | 2024-Q3 | 23 | 18 | 3 |
-  | 2024-Q4 | 72 | 40 | 26 |
+  | 2024-Q3 | 26 | 20 | 4 |
+  | 2024-Q4 | 73 | 41 | 26 |
   | 2025-Q1 | 67 | 28 | 34 |
   | 2025-Q2 | 38 | 14 | 23 |
   | 2025-Q3 | 46 | 14 | 29 |
-  | 2025-Q4 (October to November) | 28 | 11 | 16 |
+  | 2025-Q4 (October to November) | 29 | 12 | 16 |
 
 - **Applies when:** deciding which side to scan for and how ready to be for longs; **Does not apply / limits:** this is a shift in balance, not an abandonment of shorts. In February 2025 a bearish day was still "my cup of tea" (EV-R-20250222-012-a).
 - **Evidence:** EV-R-20241017-004-a, EV-R-20241024-003-a, EV-R-20241024-005-a, EV-R-20241029-012-a, EV-R-20250528-022-a, EV-R-20250710-016-a, EV-R-20250710-048-a, EV-R-20250912-002-a
 - **Counterexamples / exceptions:** EV-R-20241024-025-a ("I won't change my method so much", a reminder only); EV-R-20241111-033-a (a month later he still "can't make great profit from long setup"); EV-R-20250222-012-a.
-- **Support timing:** contemporaneous 0, retrospective 8; posted live 0 · **Period:** 2024-10-16 to 2025-09-11
+- **Support timing:** decision-time accounts 0, after the fact 8, posted live 0, on 6 dates · **Period:** 2024-10-16 to 2025-09-11
 
 ### KR-0103 · The earnings cycle changes the setup menu
 - **Statement:**
-  - **In earnings season:** fresh-news gaps produce "the perfect pattern ... again and again". In October 2024 he also kept an earnings-season mindset: in a bull market an earnings gap-down has a good chance of an opening drive up; after a big market fall an earnings gap-up is likely to see an opening drive down (profit taking).
+  - **In earnings season:** fresh-news gaps produce "the perfect pattern ... again and again". In October 2024 he also kept an earnings-season mindset: he asks himself how big the chance is of an opening drive up after an earnings gap-down in a bull market, and of an opening drive down (profit taking) after an earnings gap-up when the market has just fallen hard. He gives no answer or probability.
   - **Outside it:** "non earnning season -> more second day play, more daily over extended play, less fresh day bouncy ball play".
   - **Just before the next earnings season:** "Every period just before next earning season is fucking boring". He needs a real news catalyst to trade at all, and otherwise waits.
 - **Type:** context-dependent
@@ -109,7 +108,7 @@ How to read the principle blocks:
 - **Applies when:** choosing which setups to expect and how patient to be; **Does not apply / limits:** the news cycle, not only earnings, supplies catalysts. In July and August 2025 "everyday fresh news have good stuffs" (EV-R-20250904-009-a). Calendar dates of earnings seasons are not given in the archive.
 - **Evidence:** EV-R-20240914-014-a, EV-R-20240914-017-a, EV-R-20241024-012-a, EV-R-20250614-009-a, EV-R-20250626-006-a, EV-R-20250626-008-a, EV-R-20251101-021-a
 - **Counterexamples / exceptions:** EV-R-20250904-009-a (two months of good news-driven stocks outside the earnings peaks).
-- **Support timing:** contemporaneous 0, retrospective 7; posted live 0 · **Period:** 2024-09-13 to 2025-10-31
+- **Support timing:** decision-time accounts 0, after the fact 7, posted live 0, on 5 dates · **Period:** 2024-09-13 to 2025-10-31
 
 ### KR-0104 · Hot, theme-driven markets bring waves of daily capitulations
 - **Statement:** When the market is hot (the election rally, AI, bitcoin and quantum themes), small caps react violently to theme news. Oliver says "只要個市場一hot, 就會又有堆daily capi" (whenever the market gets hot, a batch of daily capitulations appears again) and that they "每次都係會返家鄉" (each time go back home). In October 2025 he called it "the capi era": "the recent market very reward capitulation long playbook".
@@ -118,7 +117,7 @@ How to read the principle blocks:
 - **Applies when:** expecting daily over-extended up-moves and their turns, or capitulation flushes to buy; **Does not apply / limits:** which side he takes (short the turn of an up-capitulation, or buy a flush down) is a setup question (see the setup encyclopedia produced by the taxonomy task).
 - **Evidence:** EV-R-20241113-033-a, EV-R-20250710-046-a, EV-R-20250926-004-a, EV-R-20251005-013-a, EV-R-20251015-018-a
 - **Counterexamples / exceptions:** EV-R-20241113-033-a also notes that the election-driven capitulations were "有少少變形" (a bit deformed) compared with the earlier no-news capitulations. A hot market changes the pattern's shape, not only its frequency.
-- **Support timing:** contemporaneous 0, retrospective 5; posted live 1 · **Period:** 2024-11-12 to 2025-10-14
+- **Support timing:** decision-time accounts 0, after the fact 5, posted live 1, on 5 dates · **Period:** 2024-11-12 to 2025-10-14
 
 ### KR-0105 · The opportunity set grades the day and sets aggression
 - **Statement:** Oliver grades the session from what is on offer:
@@ -129,17 +128,17 @@ How to read the principle blocks:
 
   On thin days he plays safe: smaller size ("無機會時咪收細D", when there is no opportunity, just go smaller), a lower daily max stop (C), "protect protect protect", or stepping away until news or earnings return. On thin days "打和或贏少少已經好好" (breaking even or winning a little is already good).
 - **Type:** practice
-- **Classification:** EXPLICIT · **Confidence:** HIGH — 37 "boring / no opportunity" lines by Oliver between 2024-08-30 and 2025-11-10, and explicit day grades on at least five dates.
+- **Classification:** EXPLICIT · **Confidence:** HIGH — 37 ‘boring / no opportunity’ lines by Oliver between 2024-08-30 and 2025-11-10, and explicit day grades on at least five dates.
 - **Applies when:** premarket planning and intraday when the list is thin; **Does not apply / limits:** a C-grade premarket can still turn into a good day through intraday scanners (EV-R-20250603-002-a). Size numbers and loss caps are in [Risk_Management.md](Risk_Management.md) (KR-0617, KR-0620, KR-0627).
 - **Evidence:** EV-R-20240913-001-a, EV-R-20240916-003-a, EV-R-20241105-008-a, EV-R-20241106-001-a, EV-R-20250219-001-a, EV-R-20250222-006-a, EV-R-20250501-006-a, EV-R-20250501-007-a, EV-R-20250603-002-a, EV-R-20250614-008-a, EV-R-20250709-013-a, EV-R-20251028-001-a, EV-R-20251111-016-a
 - **Counterexamples / exceptions:** EV-S-20250708-003-a (a "so boring" day on which he still showed three trades at meaningful size); EV-R-20241015-002-a (switched off around 11:00 for lack of opportunity, after which two easy trades appeared); EV-R-20250517-005-a (he over-traded a boring, laggy day: the rule broken, and named as a mistake).
-- **Support timing:** contemporaneous 2, retrospective 11; posted live 0 · **Period:** 2024-09-12 to 2025-11-10
+- **Support timing:** decision-time accounts 2, after the fact 11, posted live 0, on 11 dates · **Period:** 2024-09-12 to 2025-11-10
 
 ### KR-0106 · The index is a situational timing and veto filter
 - **Statement:** Oliver mentions SPY, QQQ or "大市" (the broad market) on a minority of review dates, mostly when the index moves sharply. When he does, he uses it at the moment of entry:
   - he waited until "spy 真係出red bar" (SPY really printed a red bar) before shorting over-extended AI names;
   - SPY breaking its opening-range high argued against shorting;
-  - with "spy dropping so huge" he shorted OGN and RGTI "very very early", "far before the breakdown", and "got huge size";
+  - with "spy dropping so huge" he shorted OGN and RGTI ‘very very early’, "far before the breakdown", and "got huge size";
   - he took profit and turned long on RGTI at 9.20 because "9.2 is the daily support" and "that moment spy turn";
   - a BEKE breakout was judged unlikely because it would "need whole market to run up again".
 - **Type:** optional confirmation (context-dependent)
@@ -147,7 +146,7 @@ How to read the principle blocks:
 - **Applies when:** sharp index moves and market-driven names; **Does not apply / limits:** not documented for low-float, news-driven single-stock plays.
 - **Evidence:** EV-R-20241008-023-a, EV-R-20241022-022-a, EV-R-20250123-028-a, EV-R-20250123-029-a, EV-R-20250128-005-a, EV-R-20250501-038-a, EV-R-20250507-007-a, EV-R-20250507-008-a, EV-R-20250507-012-a, EV-R-20250507-014-a, EV-R-20250507-017-a · **Charts:** IMG-5ebda1467caf
 - **Counterexamples / exceptions:** none found where he traded against a stated index signal (searched as above).
-- **Support timing:** contemporaneous 4, retrospective 7; posted live 0 · **Period:** 2024-10-07 to 2025-05-06
+- **Support timing:** decision-time accounts 4, after the fact 7, posted live 0, on 6 dates · **Period:** 2024-10-07 to 2025-05-06
 
 ### KR-0107 · A sector or theme leader serves as the index for its group
 - **Statement:** On theme days Oliver watches the group's leader or ETF as its index:
@@ -157,11 +156,11 @@ How to read the principle blocks:
 
   He also starts some days from "what strongest sector last time".
 - **Type:** practice (context-dependent: theme or sector days)
-- **Classification:** EXPLICIT · **Confidence:** HIGH — stated on six separate dates (October 2024 to April 2025), two of them during the session.
+- **Classification:** EXPLICIT · **Confidence:** HIGH — stated on six separate dates (October 2024 to April 2025), all posted after the session they describe.
 - **Applies when:** a group moves together on a theme or on sector news; **Does not apply / limits:** documented only for Chinese ADRs, AI names and a retail sell-off, not for low-float single-stock plays.
 - **Evidence:** EV-R-20241008-028-a, EV-R-20241210-002-a, EV-R-20241210-029-a, EV-R-20250123-026-a, EV-R-20250128-016-a, EV-R-20250128-024-a, EV-R-20250128-033-a, EV-R-20250405-004-a, EV-R-20250405-006-a, EV-R-20250405-027-a, EV-R-20250405-028-a
 - **Counterexamples / exceptions:** none found in the context slice.
-- **Support timing:** contemporaneous 5, retrospective 6; posted live 0 · **Period:** 2024-10-07 to 2025-04-04
+- **Support timing:** decision-time accounts 5, after the fact 6, posted live 0, on 5 dates · **Period:** 2024-10-07 to 2025-04-04
 
 ### KR-0108 · After an index shock, trade stocks by their relation to the index
 - **Statement:**
@@ -174,7 +173,7 @@ How to read the principle blocks:
 - **Applies when:** index shocks and panic days; **Does not apply / limits:** whether this holds in calm markets is UNKNOWN.
 - **Evidence:** EV-R-20241107-009-a, EV-R-20250221-006-a, EV-R-20250221-009-a, EV-R-20250305-016-a, EV-R-20250408-002-a, EV-R-20250408-009-a, EV-R-20250501-014-a, EV-R-20250501-018-a · **Charts:** IMG-0932cafab757, IMG-c6e43f3d3bad
 - **Counterexamples / exceptions:** CON-104 (on 6 May 2025 the same index logic was used to short early before the rebound).
-- **Support timing:** contemporaneous 4, retrospective 4; posted live 0 · **Period:** 2024-11-06 to 2025-04-30
+- **Support timing:** decision-time accounts 4, after the fact 4, posted live 0, on 5 dates · **Period:** 2024-11-06 to 2025-04-30
 
 ### KR-0109 · The regime decides whether a pattern works
 - **Statement:** Oliver ties particular patterns to regimes:
@@ -187,7 +186,7 @@ How to read the principle blocks:
 - **Applies when:** choosing which of his setups to favour in the current phase; **Does not apply / limits:** no rule says which setups to drop in which regime beyond these examples.
 - **Evidence:** EV-R-20241024-012-a, EV-R-20241107-009-a, EV-R-20250208-024-a, EV-R-20250208-031-a, EV-R-20250211-002-a, EV-R-20250211-006-a, EV-R-20250710-045-a, EV-R-20250710-048-a
 - **Counterexamples / exceptions:** EV-R-20250222-009-a, EV-R-20250222-012-a (two weeks later an ABR bouncy-ball short is a "perfect example"; see CON-100).
-- **Support timing:** contemporaneous 0, retrospective 8; posted live 0 · **Period:** 2024-10-23 to 2025-07-09
+- **Support timing:** decision-time accounts 0, after the fact 8, posted live 0, on 5 dates · **Period:** 2024-10-23 to 2025-07-09
 
 ### B. Daily context
 
@@ -198,7 +197,7 @@ How to read the principle blocks:
 - **Applies when:** forming the session bias and the focus list; **Does not apply / limits:** the daily expectation can fail, and the open can override it (KR-0122, KR-0126).
 - **Evidence:** EV-R-20241119-045-a, EV-R-20250107-033-a, EV-R-20250111-003-a, EV-R-20250130-013-a, EV-R-20250805-004-a, EV-R-20250805-005-a, EV-R-20250814-040-a, EV-R-20251031-013-a
 - **Counterexamples / exceptions:** EV-R-20250107-030-a (QSI: the daily read expected "big pullback day (which haven't happened)"); EV-R-20250109-011-a (FUBO: the opening range overrode a daily breakdown); EV-R-20251016-003-a (CRML: "this daily so so perfect", then his worst trade; see KR-0126).
-- **Support timing:** contemporaneous 2, retrospective 6; posted live 0 · **Period:** 2024-11-18 to 2025-10-30
+- **Support timing:** decision-time accounts 2, after the fact 6, posted live 0, on 7 dates · **Period:** 2024-11-18 to 2025-10-30
 
 ### KR-0111 · Daily turn and "back side": the first break of the prior daily bar low
 - **Statement:** After a daily over-extended run, Oliver (following lance's definition) marks the turn when price breaks the prior daily bar's low. The stock is then on the "back side" and short setups are favoured:
@@ -211,9 +210,9 @@ How to read the principle blocks:
 - **Applies when:** a stock that has been over-extended on the daily; **Does not apply / limits:** super-strong stocks can break the prior bar low and then reclaim it (KR-0117). On a gap-up day the turn may be read from the intraday structure instead (CON-103).
 - **Evidence:** EV-R-20241119-048-a, EV-R-20250101-002-a, EV-R-20250106-001-a, EV-R-20250108-002-a, EV-R-20250108-005-a, EV-R-20250111-003-a, EV-R-20250429-004-a
 - **Counterexamples / exceptions:** EV-R-20250109-014-a (FUBO daily false breakdown, long); EV-R-20250107-030-a (QSI turn bar, expected breakdown did not come); CON-102, CON-103.
-- **Support timing:** contemporaneous 3, retrospective 4; posted live 0 · **Period:** 2024-11-18 to 2025-04-28
+- **Support timing:** decision-time accounts 3, after the fact 4, posted live 0, on 6 dates · **Period:** 2024-11-18 to 2025-04-28
 
-### KR-0112 · "Short (or long) every possible setup" is reserved for one-sided daily states
+### KR-0112 · ‘Short (or long) every possible setup’ is reserved for one-sided daily states
 - **Statement:** Oliver allows himself to take every intraday setup in one direction only when the daily picture is one-sided:
   - a weak stock "with a huge potential" downside;
   - a daily over-extended stock that has turned (FUBO; QBTS and RGTI, "just learn from lance, short every possible breakdown");
@@ -228,7 +227,7 @@ How to read the principle blocks:
 - **Applies when:** the daily state is clearly one-sided; **Does not apply / limits:** names already extended down that gap further (CON-101).
 - **Evidence:** EV-R-20241101-005-a, EV-R-20250108-008-a, EV-R-20250111-003-a, EV-R-20250130-009-a, EV-R-20250312-019-a, EV-R-20250320-004-a, EV-R-20250507-035-a, EV-R-20250724-041-a, EV-R-20250909-009-a
 - **Counterexamples / exceptions:** EV-R-20250329-021-a, EV-R-20250329-022-a (WOLF: "i did short every breakdown, but almost every breakdown with some kind of failness", at small cost); EV-R-20250312-012-a (CON-101).
-- **Support timing:** contemporaneous 1, retrospective 8; posted live 0 · **Period:** 2024-10-31 to 2025-09-08
+- **Support timing:** decision-time accounts 1, after the fact 8, posted live 0, on 9 dates · **Period:** 2024-10-31 to 2025-09-08
 
 ### KR-0113 · An over-extended stock that gaps further the same way reads as exhaustion, not continuation
 - **Statement:** If a stock already over-extended on the daily gaps further in the same direction, Oliver reads it as a reversal candidate:
@@ -237,11 +236,11 @@ How to read the principle blocks:
   - daily capitulation-up names that gap up are not breakout longs ("i don't trade them breakout long"), and down-extended names that gap down are not breakdown shorts "unless, they form really really bouncy ball at low";
   - a news gap up that opens near the daily high is "huge spot to short".
 - **Type:** disqualifier (for continuation trades in the gap direction)
-- **Classification:** EXPLICIT · **Confidence:** HIGH — stated on four dates (January to March 2025), with the same idea in the September and October 2025 day-3 statements (KR-0116).
+- **Classification:** EXPLICIT · **Confidence:** HIGH — stated on five dates (January to March 2025), with the same idea in the September and October 2025 day-3 statements (KR-0116).
 - **Applies when:** the move before the gap was already over-extended on the daily; **Does not apply / limits:** a gap that breaks a daily level into empty space on a weak stock is a continuation case (KR-0114).
 - **Evidence:** EV-R-20250107-005-a, EV-R-20250208-005-a, EV-R-20250226-011-a, EV-R-20250228-006-a, EV-R-20250312-010-a, EV-R-20250312-012-a · **Charts:** IMG-66917db87799, IMG-e9103aeee7b4
-- **Counterexamples / exceptions:** EV-R-20240826-004-a (IQ: a day-1 bad-news gap down that broke daily support ran lower and closed near the low); EV-R-20250909-009-a (NFE continuation short). See CON-101.
-- **Support timing:** contemporaneous 0, retrospective 6; posted live 0 · **Period:** 2025-01-03 to 2025-03-11
+- **Counterexamples / exceptions:** EV-R-20240826-004-a (IQ: a day-1 bad-news gap down that broke daily support ran lower and closed near the low); EV-R-20250909-009-a (NFE continuation short); EV-R-20250717-013-a, EV-R-20250717-016-a (OPEN, 2025-07-16: a gap up over resistance in a "super strong daily uptrend" was "long bias no need to think"). See CON-101.
+- **Support timing:** decision-time accounts 0, after the fact 6, posted live 0, on 5 dates · **Period:** 2025-01-03 to 2025-03-11
 
 ### KR-0114 · Where the gap opens relative to daily support or resistance
 - **Statement:** Oliver compares gap-downs by where they open against daily support:
@@ -254,7 +253,7 @@ How to read the principle blocks:
 - **Applies when:** gap days, before and at the open; **Does not apply / limits:** very large gap-downs can bounce hard even below support (KR-0116). A strong stock gapping down to support can go either way (KR-0117).
 - **Evidence:** EV-R-20240922-001-b, EV-R-20250228-002-a, EV-R-20250307-031-a, EV-R-20250502-009-a, EV-R-20250717-016-a, EV-R-20250909-009-a, EV-R-20251015-003-a · **Charts:** IMG-7b3f3136016f, IMG-673a9699e394
 - **Counterexamples / exceptions:** EV-R-20250916-005-a (70-80% gap-downs "can go up crazily"); EV-R-20241115-046-a (strong stock at support: expect both sides).
-- **Support timing:** contemporaneous 0, retrospective 7; posted live 0 · **Period:** 2024-09-20 to 2025-10-14
+- **Support timing:** decision-time accounts 0, after the fact 7, posted live 0, on 7 dates · **Period:** 2024-09-20 to 2025-10-14
 
 ### KR-0115 · Room to the next daily level sets the expected value
 - **Statement:** Daily levels give Oliver the expected travel:
@@ -269,7 +268,7 @@ How to read the principle blocks:
 - **Applies when:** judging reward and choosing between candidates; **Does not apply / limits:** the targets are stated but outcomes mostly are not (targets in [Exit_Logic.md](Exit_Logic.md)).
 - **Evidence:** EV-R-20241101-005-a, EV-R-20241106-025-a, EV-R-20250130-004-a, EV-R-20250212-011-a, EV-R-20250212-037-a, EV-R-20250506-018-a, EV-R-20250905-044-a, EV-R-20251015-003-a · **Charts:** IMG-38be4c4c410e
 - **Counterexamples / exceptions:** none found in the context slice.
-- **Support timing:** contemporaneous 1, retrospective 7; posted live 0 · **Period:** 2024-10-31 to 2025-10-14
+- **Support timing:** decision-time accounts 1, after the fact 7, posted live 0, on 7 dates · **Period:** 2024-10-31 to 2025-10-14
 
 ### KR-0116 · Too far, too fast: stop chasing and consider the other side
 - **Statement:** Extension limits trades in the direction of the move:
@@ -283,7 +282,7 @@ How to read the principle blocks:
 - **Applies when:** the move is already extended on the daily or across several days; **Does not apply / limits:** the exception is a long-term downtrend with bad fundamentals and fresh bad news. FMC was not a bounce long: "Don't Fight the Trend Until it Really Really Capitulatory".
 - **Evidence:** EV-R-20250116-029-a, EV-R-20250124-018-a, EV-R-20250618-011-a, EV-R-20250916-005-a, EV-R-20250925-044-a, EV-R-20250926-019-a, EV-R-20251005-075-a
 - **Counterexamples / exceptions:** EV-R-20251031-004-a (FMC); EV-R-20250909-009-a (NFE: gap below support with no support, short every setup).
-- **Support timing:** contemporaneous 2, retrospective 5; posted live 2 · **Period:** 2025-01-15 to 2025-10-03
+- **Support timing:** decision-time accounts 2, after the fact 5, posted live 2, on 6 dates · **Period:** 2025-01-15 to 2025-10-03
 
 ### KR-0117 · Daily strength decides how the same level is read
 - **Statement:** Oliver reads the same daily reference in opposite directions depending on the stock's daily strength:
@@ -297,7 +296,7 @@ How to read the principle blocks:
 - **Applies when:** a stock reaches a daily reference level (prior bar low, daily support); **Does not apply / limits:** "strong" and "weak" are not defined numerically, and the reading depends on the regime ("normally can bounce in this recent bull market", KR-0109).
 - **Evidence:** EV-R-20241115-046-a, EV-R-20241227-019-a, EV-R-20250109-014-a, EV-R-20250116-019-a, EV-R-20250116-023-a, EV-R-20250211-002-a, EV-R-20250830-003-a, EV-R-20251015-022-a · **Charts:** IMG-d9fc9faf6165, IMG-609cc57bc50b, IMG-9a53276ed5e5
 - **Counterexamples / exceptions:** none found in the context slice.
-- **Support timing:** contemporaneous 1, retrospective 7; posted live 0 · **Period:** 2024-11-14 to 2025-10-14
+- **Support timing:** decision-time accounts 1, after the fact 7, posted live 0, on 7 dates · **Period:** 2024-11-14 to 2025-10-14
 
 ### KR-0118 · Day count: day 1, day 2, day 3 and multi-day runners
 - **Statement:** Oliver tracks where a stock is in a multi-day sequence:
@@ -310,11 +309,11 @@ How to read the principle blocks:
 - **Applies when:** stocks in play for a second or third session; **Does not apply / limits:** day 3 of an extended down move is not a chase (KR-0116).
 - **Evidence:** EV-R-20240826-005-a, EV-R-20240914-004-a, EV-R-20241119-004-a, EV-R-20250401-042-a, EV-R-20250507-024-a, EV-R-20250717-005-a, EV-R-20250724-003-a, EV-R-20250724-010-a, EV-R-20250926-022-a
 - **Counterexamples / exceptions:** EV-R-20250926-019-a; CON-102.
-- **Support timing:** contemporaneous 2, retrospective 7; posted live 1 · **Period:** 2024-08-23 to 2025-09-25
+- **Support timing:** decision-time accounts 2, after the fact 7, posted live 1, on 8 dates · **Period:** 2024-08-23 to 2025-09-25
 
 ### KR-0119 · Where the stock opens relative to the prior daily bar
 - **Statement:** Oliver compares where names open within the prior daily bar:
-  - QUBT and QBTS "open at prior bar middle range", while RGTI was the weakest of the three;
+  - QUBT and QBTS ‘open at prior bar middle range’, while RGTI was the weakest of the three;
   - QSI opened "so near 4", just above the 3.8 low of the turn bar, so he expected the breakdown;
   - OPEN gapped above the previous day's 1.10 resistance, giving a long bias;
   - an over-extended stock that did not gap (SMMT) was not monitored at the open, and he set an alert instead.
@@ -323,7 +322,7 @@ How to read the principle blocks:
 - **Applies when:** comparing candidates just before and at the open; **Does not apply / limits:** no rule converts the opening location into an entry.
 - **Evidence:** EV-R-20241220-003-a, EV-R-20250107-030-a, EV-R-20250426-020-a, EV-R-20250717-016-a · **Charts:** IMG-574a10b77d7f
 - **Counterexamples / exceptions:** EV-R-20250107-030-a (QSI: the expected breakdown "haven't happened").
-- **Support timing:** contemporaneous 2, retrospective 2; posted live 0 · **Period:** 2024-12-19 to 2025-07-16
+- **Support timing:** decision-time accounts 2, after the fact 2, posted live 0, on 4 dates · **Period:** 2024-12-19 to 2025-07-16
 
 ### C. Intraday context
 
@@ -341,12 +340,12 @@ How to read the principle blocks:
   - RDDT (long mirror): daily breakout, strong premarket, strong opening drive up.
 
   The same weak premarket on a stock already far extended (EA) is read the other way. Such a premarket "only show me, this is far more extended", and the opening drive down applies to names that have "just breakdown daily support" or to over-extended uptrend stocks.
-- **Type:** mandatory condition (for his opening-drive plays, daily and premarket must agree); disqualifier when the daily is already far extended
-- **Classification:** EXPLICIT · **Confidence:** HIGH — the checklist and its applications are stated on six dates (September 2024 to October 2025).
+- **Type:** strong preference (for his opening-drive plays; the checklist is stated once and opens with "Normally"); disqualifier when the daily is already far extended
+- **Classification:** EXPLICIT · **Confidence:** MEDIUM — the checklist is stated once (September 2024); five later dates give examples consistent with it, not the rule itself.
 - **Applies when:** gap names in the premarket; **Does not apply / limits:** news quality also counts when picking which names to watch ("not only the daily chart and pre market chart, also the news factor", EV-R-20251031-013-a). The fresh-news "Tier 1 gap" is covered in [Stock_Selection.md](Stock_Selection.md).
 - **Evidence:** EV-R-20240922-001-b, EV-R-20241031-011-a, EV-R-20250124-013-a, EV-R-20250124-014-a, EV-R-20250124-018-a, EV-R-20250130-005-a, EV-R-20250905-005-a, EV-R-20251101-019-a
-- **Counterexamples / exceptions:** EV-R-20250830-005-a (OPAD: after bad after-hours news the premarket "bounce all day ... not that weak !", which with a strong daily pointed to a long, not a short).
-- **Support timing:** contemporaneous 4, retrospective 4; posted live 0 · **Period:** 2024-09-20 to 2025-10-31
+- **Counterexamples / exceptions:** EV-R-20250830-005-a (OPAD: after bad after-hours news the premarket "bounce all day ... not that weak !", which with a strong daily pointed to a long, not a short); EV-R-20250208-031-a (2025-02-06: "all gap down stock, opening drive up and up trend ... no one stock keep dropping from the gap down list"); EV-R-20241024-011-a (VRT, 2024-10-23: gapped down with a clear premarket resistance, then broke out above it).
+- **Support timing:** decision-time accounts 4, after the fact 4, posted live 0, on 6 dates · **Period:** 2024-09-20 to 2025-10-31
 
 ### KR-0121 · The premarket list does not show everything
 - **Statement:** "其實有時pre market 無, 但即市都會有好多" (sometimes there is nothing premarket, but plenty appears intraday), and he only needs one or two. Strong stocks often "suddenly run up in opening hour", so "pre market 基本上唔會估到邊隻真係會升得好勁" (premarket basically cannot tell which will really run). He leans on intraday scanner lists for these. For names that do not gap (SMMT), or that move against his plan (CRML), he sets price alerts and moves to other stocks.
@@ -355,7 +354,7 @@ How to read the principle blocks:
 - **Applies when:** thin premarket lists, and names outside the plan; **Does not apply / limits:** this is a limit on premarket context, not a separate entry method.
 - **Evidence:** EV-R-20240916-002-a, EV-R-20240916-003-a, EV-R-20250426-020-a, EV-R-20250603-002-a, EV-R-20250710-010-a, EV-R-20251016-008-a
 - **Counterexamples / exceptions:** none found in the context slice.
-- **Support timing:** contemporaneous 2, retrospective 4; posted live 0 · **Period:** 2024-09-13 to 2025-10-15
+- **Support timing:** decision-time accounts 2, after the fact 4, posted live 0, on 5 dates · **Period:** 2024-09-13 to 2025-10-15
 
 ### KR-0122 · The open tests the daily thesis
 - **Statement:** Oliver plans daily setups as scenarios that the open resolves:
@@ -365,11 +364,11 @@ How to read the principle blocks:
   - An opening range that refuses to fall while everything else drops "tell me fubo so strong!!!". He then waited for the $5 level before treating it as a "daily false breakdown, support play".
   - He writes pre-open scenarios (FXI "have four way before open") and two-sided plans (LYFT: "if you break down 12 with vol, then i go for short mindset; if you fucking hold above 12, then i long mindset"; DCX: "both side probability ... be open minded !").
 - **Type:** context-dependent (the confirmation stage of the context)
-- **Classification:** EXPLICIT · **Confidence:** HIGH — stated on ten dates (October 2024 to September 2025), one of them during the session.
+- **Classification:** EXPLICIT · **Confidence:** HIGH — stated on ten dates (October 2024 to September 2025), all posted after the session they describe.
 - **Applies when:** any daily-driven plan at the open; **Does not apply / limits:** the trigger rules themselves are in [Entry_Logic.md](Entry_Logic.md).
 - **Evidence:** EV-R-20241003-004-a, EV-R-20241111-025-a, EV-R-20250109-011-a, EV-R-20250109-014-a, EV-R-20250208-007-a, EV-R-20250213-007-a, EV-R-20250329-003-a, EV-R-20250405-006-a, EV-R-20250605-026-a, EV-R-20250912-020-a
 - **Counterexamples / exceptions:** EV-R-20251016-008-a, EV-R-20251016-014-a (CRML: the open ran against the daily bias; his stated habit was to set an alert and switch, but he chased the alert, "做左個好差既fomo", made a very bad FOMO trade).
-- **Support timing:** contemporaneous 3, retrospective 7; posted live 0 · **Period:** 2024-10-02 to 2025-09-11
+- **Support timing:** decision-time accounts 3, after the fact 7, posted live 0, on 9 dates · **Period:** 2024-10-02 to 2025-09-11
 
 ### KR-0123 · Time of day: the opening window, then a 10:30 scan for stocks ranging at the top
 - **Statement:** Oliver's opening plays (opening drive, opening range) belong to the first part of the session. Around 10:30 ET he checks the list of stocks up most from the open for names "setting up, range at top" and sets breakout alerts. Such breakouts "多數都係10:30 後" (mostly come after 10:30), "隨時任何一個時間點突破" (can break out at any moment), and trading only the first hour "好大機率會miss" (will very likely miss them). In October 2025 he called a pattern "so good ... for the 10:30-12:00". On bad days his losses grew when he kept trading past 10:30.
@@ -378,11 +377,11 @@ How to read the principle blocks:
 - **Applies when:** planning the session's shape; **Does not apply / limits:** no time-of-day rule for exits or for the open's first minutes is documented here.
 - **Evidence:** EV-R-20250128-033-a, EV-R-20250214-012-a, EV-R-20250227-002-a, EV-R-20250507-032-a, EV-R-20250520-016-a, EV-R-20250605-005-a, EV-R-20250614-004-a, EV-R-20250714-004-a, EV-R-20251016-076-a
 - **Counterexamples / exceptions:** EV-R-20241015-002-a (switched off around 11:00 and missed two easy trades).
-- **Support timing:** contemporaneous 2, retrospective 7; posted live 0 · **Period:** 2025-01-27 to 2025-10-15
+- **Support timing:** decision-time accounts 2, after the fact 7, posted live 0, on 9 dates · **Period:** 2025-01-27 to 2025-10-15
 
 ### KR-0124 · VWAP and EMAs are reference lines for targets and extension, seldom entry filters
 - **Statement:** Oliver mentions VWAP in 23 messages in the training period. Most uses are:
-  - as a bounce target: "10 EMA is the nearest target, then 20 EMA and VWAP"; "target vwap"; "mean reversion bounce to VWAP";
+  - as a bounce target: ‘10 EMA is the nearest target, then 20 EMA and VWAP’; "target vwap"; "mean reversion bounce to VWAP";
   - to measure a capitulation: price "far away from ema vwap".
 
   As a filter it appears mainly through rules he attributes to lance: "if above vwap, don't short it unless it really capitulate"; low-float breakout longs "Hold above VWAP". There are a few pullback-hold entries ("first time pullback to VWAP and hold", LYFT). He also notes that a VWAP target can be too small when the daily chart offers more room (VFF).
@@ -391,7 +390,7 @@ How to read the principle blocks:
 - **Applies when:** mean-reversion and capitulation trades; **Does not apply / limits:** Oliver's own stance on VWAP as a hard filter is UNKNOWN.
 - **Evidence:** EV-R-20240913-004-a, EV-R-20241107-007-a, EV-R-20241127-008-a, EV-R-20250213-013-a, EV-R-20250218-028-a, EV-R-20250401-010-a, EV-R-20250402-014-a, EV-R-20250722-006-a, EV-R-20250725-005-a, EV-R-20251014-006-a, EV-R-20251022-022-a
 - **Counterexamples / exceptions:** EV-R-20250905-044-a ("i target wrongly at VWAP ... I should consider the dailly and give it more room"). No trade was found that was rejected only for being on the wrong side of VWAP (all 23 mentions read).
-- **Support timing:** contemporaneous 3, retrospective 8; posted live 0 · **Period:** 2024-09-12 to 2025-10-21
+- **Support timing:** decision-time accounts 3, after the fact 8, posted live 0, on 11 dates · **Period:** 2024-09-12 to 2025-10-21
 
 ### D. Multi-timeframe relationships
 
@@ -407,7 +406,7 @@ How to read the principle blocks:
 - **Applies when:** both timeframes point the same way; **Does not apply / limits:** outcomes are mostly not documented for these examples. Swing risk is in [Risk_Management.md](Risk_Management.md) (KR-0630).
 - **Evidence:** EV-R-20250321-010-a, EV-R-20250715-002-a, EV-R-20250717-035-a, EV-R-20250724-017-a, EV-R-20250805-013-a, EV-R-20250920-007-a, EV-R-20251101-019-a, EV-S-20250724-002-a
 - **Counterexamples / exceptions:** none found in the context slice where an aligned setup was declined.
-- **Support timing:** contemporaneous 0, retrospective 8; posted live 0 · **Period:** 2025-03-20 to 2025-10-31
+- **Support timing:** decision-time accounts 0, after the fact 8, posted live 0, on 8 dates · **Period:** 2025-03-20 to 2025-10-31
 
 ### KR-0126 · When they conflict, the daily sets direction and room, and the intraday grants permission and timing
 - **Statement:** Oliver's documented resolutions run two ways.
@@ -427,7 +426,7 @@ How to read the principle blocks:
 - **Applies when:** the daily and the open or intraday structure disagree; **Does not apply / limits:** index shocks can override both (KR-0108).
 - **Evidence:** EV-R-20250109-011-a, EV-R-20250109-014-a, EV-R-20250501-018-a, EV-R-20250905-044-a, EV-R-20250925-044-a, EV-R-20250925-057-a, EV-R-20251008-050-a, EV-R-20251008-053-a, EV-R-20251016-003-a, EV-R-20251016-008-a, EV-R-20251016-014-a, EV-R-20251111-004-a · **Charts:** IMG-7d6daca91cbc
 - **Counterexamples / exceptions:** EV-R-20250329-022-a (WOLF: he kept shorting breakdowns on a daily view although each one failed, at small cost); EV-R-20250107-030-a (QSI: the daily expectation was not met).
-- **Support timing:** contemporaneous 5, retrospective 7; posted live 2 · **Period:** 2025-01-08 to 2025-11-10
+- **Support timing:** decision-time accounts 5, after the fact 7, posted live 2, on 7 dates · **Period:** 2025-01-08 to 2025-11-10
 
 ### KR-0127 · Chart set: daily for bias, 15-minute for hidden levels, 5- and 2-minute for execution
 - **Statement:** Oliver says "我通常係有daily 5 min and 2 min" (I usually have the daily, 5-minute and 2-minute charts). From September 2025 he also used the 15-minute chart for levels the daily and 5-minute charts hide: a 0.75 daily resistance "which if you don't use 15min chart, only using daily or 5min, it will be very difficult to see"; 0.55 as breakout and support; 0.32 as "equilibrium level". Asked which timeframe to read, he answered "唔關事 圖喺圖 tape is tape" (it does not matter: the chart is the chart, the tape is the tape). At a daily support he can skip the minute chart and read the tape directly.
@@ -436,7 +435,7 @@ How to read the principle blocks:
 - **Applies when:** level mapping and execution; **Does not apply / limits:** the 15-minute habit may be a late-2025 change.
 - **Evidence:** EV-R-20250925-044-a, EV-R-20251010-007-a, EV-R-20251020-007-a, EV-R-20251023-016-a, EV-S-20250930-006-a, EV-S-20251005-002-a · **Charts:** IMG-b96211b304b5, IMG-3313204bf6c4, IMG-9f5fd93a58c3
 - **Counterexamples / exceptions:** none found.
-- **Support timing:** contemporaneous 0, retrospective 6; posted live 2 · **Period:** 2025-09-25 to 2025-10-22
+- **Support timing:** decision-time accounts 0, after the fact 6, posted live 2, on 6 dates · **Period:** 2025-09-25 to 2025-10-22
 
 ### E. How context enters the decision
 
@@ -451,8 +450,8 @@ How to read the principle blocks:
 - **Classification:** INFERRED · **Confidence:** MEDIUM — consistent across the principles above, but a researcher synthesis.
 - **Applies when:** reading any of the principles above; **Does not apply / limits:** a few setups make context part of the definition (see the mandatory conditions below).
 - **Evidence:** EV-R-20240922-001-b, EV-R-20250111-003-a, EV-R-20250212-011-a, EV-R-20250408-009-a, EV-R-20250507-008-a, EV-R-20251005-075-a, EV-R-20251028-001-a
-- **Counterexamples / exceptions:** EV-R-20250507-008-a (6 May 2025: index momentum made him short "very very early", before the stock's own breakdown trigger).
-- **Support timing:** contemporaneous 2, retrospective 5; posted live 0 · **Period:** 2024-09-20 to 2025-10-27
+- **Counterexamples / exceptions:** EV-R-20250507-008-a (6 May 2025: index momentum made him short ‘very very early’, before the stock's own breakdown trigger).
+- **Support timing:** decision-time accounts 2, after the fact 5, posted live 0, on 7 dates · **Period:** 2024-09-20 to 2025-10-27
 
 ### KR-0129 · Changes to the candidate hierarchy for stages 1, 3 and 4
 - **Statement:** The evidence supports three changes to the candidate order (1 market, 2 selection, 3 higher-timeframe thesis, 4 intraday context):
@@ -464,7 +463,7 @@ How to read the principle blocks:
 - **Applies when:** building the decision hierarchy; **Does not apply / limits:** intraday-scanner trades start from stage 4 and work back to the daily (KR-0121).
 - **Evidence:** EV-R-20250123-029-a, EV-R-20250124-018-a, EV-R-20250507-007-a, EV-R-20250614-008-a, EV-R-20250805-004-a, EV-R-20250805-005-a, EV-R-20251031-013-a
 - **Counterexamples / exceptions:** EV-R-20250603-002-a (a C-grade premarket on which the intraday scanner supplied the trades, so selection was not led by the daily list that day).
-- **Support timing:** contemporaneous 2, retrospective 5; posted live 0 · **Period:** 2025-01-22 to 2025-10-30
+- **Support timing:** decision-time accounts 2, after the fact 5, posted live 0, on 6 dates · **Period:** 2025-01-22 to 2025-10-30
 
 ### Stage analysis (stages 1, 3 and 4)
 
@@ -487,7 +486,7 @@ Few context factors are stated as required. The documented mandatory conditions 
 - **"Every possible setup" mode:** a one-sided daily state (EV-R-20250130-009-a).
 - **Lower-high short:** daily over-extension (EV-R-20251008-053-a).
 - **Swing:** daily and intraday aligned, and the trade working at once (EV-R-20250805-013-a).
-- **Capitulation:** the four-point checklist, including "daily capitulate into daily resistance area" and "no news" (EV-R-20250725-005-a; the setup itself is defined by the taxonomy task).
+- **Capitulation:** the four-point checklist, including ‘daily capitulate into daily resistance area’ and "no news" (EV-R-20250725-005-a; the setup itself is defined by the taxonomy task).
 
 Everything else acts as a preference, a dial or a disqualifier:
 
@@ -505,7 +504,7 @@ Everything else acts as a preference, a dial or a disqualifier:
 | Daily strength of the stock | sets the direction at the same level | KR-0117 |
 | Day count | context-dependent | KR-0118 |
 | Open versus prior bar | optional confirmation | KR-0119 |
-| Premarket structure | required for opening drives; below the daily | KR-0120 |
+| Premarket structure | normally expected for opening drives; below the daily | KR-0120 |
 | Opening-range response | confirmation or veto | KR-0122 |
 | Time of day | practice: opening window, then a 10:30 scan | KR-0123 |
 | VWAP / EMA | targets; a filter only through a lance rule | KR-0124 |
@@ -537,7 +536,7 @@ These are pairwise observations, not a strict ranking; no single statement order
 - **Possible explanation:** a regime change within the month. On 20 February he describes a sharp SPY drop (EV-R-20250221-006-a), and on 21 February a bearish market day. The setup depends on the regime (KR-0109); he did not abandon it.
 - **Status:** EXPLAINED (MEDIUM: the explanation rests on his own description of the market on 20 and 21 February).
 
-### CON-101 · Breakdown shorts on gap-down names: "don't trade the breakdown" versus "short every possible breakdown"
+### CON-101 · Breakdown shorts on gap-down names: ‘don't trade the breakdown’ versus "short every possible breakdown"
 - **Position A (11 March 2025):** recent over-extended gap-down names "can't go lower with bouncy ball breakdown"; "they gap down, but i don't want to trade breakdown already ... unless, they form really really bouncy ball at low" (EV-R-20250312-010-a, EV-R-20250312-012-a).
 - **Position B (19 March 2025 and 8 September 2025):** QBTS and RGTI, "short every possible breakdown"; NFE, a weak daily downtrend gapping below support with no support left, "short every possible short setup" (EV-R-20250320-004-a, EV-R-20250909-009-a).
 - **Possible explanation:** the daily state differs (setup difference):
@@ -554,9 +553,9 @@ These are pairwise observations, not a strict ranking; no single statement order
 
 ### CON-103 · "Back side": a prior-bar-low break or intraday lower highs?
 - **Position A (January and April 2025):** back side starts when price breaks the prior daily bar low; a big drop without that break is "still not back side" (EV-R-20250106-001-a, EV-R-20250108-002-a, EV-R-20250429-004-a).
-- **Position B (April 2025):** SMMT on day 3 with a 21% news gap up: "this is classic daily turn if intraday show lower high lower low, -> back side" (EV-R-20250426-007-a).
+- **Position B (September 2024 to October 2025):** on 2024-09-30 a steady uptrend "turn to backside, become lower high lower low" (EV-R-20241001-012-a), and on 2025-10-07 "the first big red bar" can signal the turn to back side (EV-R-20251008-046-a), neither tied to a gap-up day. SMMT on day 3 with a 21% news gap up: "this is classic daily turn if intraday show lower high lower low, -> back side" (EV-R-20250426-007-a).
 - **Possible explanation:** Position B applies on a gap-up day, when the prior bar low is far below and the turn has to be read from the day's own structure. Position A is the default definition.
-- **Status:** EXPLAINED (LOW confidence: one example of Position B).
+- **Status:** OPEN. The gap-up-day explanation covers SMMT only, and CON-086 keeps the same term OPEN. Which marker governs on a given day is not stated.
 
 ### CON-104 · After an index drop: buy the bounce or short early?
 - **Position A (20 February 2025):** "spy, 我覺得愈急跌, 反彈既機會愈大" (the sharper SPY drops, the bigger the chance of a rebound); buy the strongest no-news names when SPY rebounds (EV-R-20250221-006-a, EV-R-20250221-009-a).

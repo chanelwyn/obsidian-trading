@@ -16,7 +16,7 @@ tags: [oliver-research, setup]
 ---
 # Bouncy ball long (SET-BOUNCY-BALL-LONG)
 
-The long form mirrors the original short: after a strong move up the stock holds a tight range just under its high (small bars, shallow dips, often a held ask at the top), cannot pull back, and breaks out with volume. Oliver first named it on 2024-09-11 ("或者理解bouncy ball 但是long 版本" — "or understand it as a bouncy ball, but the long version") and drew both forms side by side. He uses it on strong names whose daily and intraday charts agree, on the daily chart ("daily bouncy ball near high") and on day 2 of very strong movers. Most of the evidence is review commentary on trades he missed; a few taken trades (QBTS, CAN, AIIO, CYPH) carry it. The shared logic is in the [parent entry](SET-BOUNCY-BALL.md); this entry covers what differs on the long side.
+The long form mirrors the original short: after a strong move up the stock holds a tight range just under its high (small bars, shallow dips, often a held ask at the top), cannot pull back, and breaks out with volume. Oliver first named it on 2024-09-11 ("或者理解bouncy ball 但是long 版本" — ‘or understand it as a bouncy ball, but the long version’) and drew both forms side by side. He uses it on strong names whose daily and intraday charts agree, on the daily chart ("daily bouncy ball near high") and on day 2 of very strong movers. Most of the evidence is review commentary on trades he missed; a few taken trades (QBTS, CAN, AIIO, CYPH) carry it. The shared logic is in the [parent entry](SET-BOUNCY-BALL.md); this entry covers what differs on the long side.
 
 | Fact | Value |
 |---|---|
@@ -47,7 +47,7 @@ The long form mirrors the original short: after a strong move up the stock holds
 As in the parent entry, plus:
 
 - The strong stock "can't pullback": RLAY "Strong Upmove, 7.00 form resistance, but consolidate near 7.00, can't pullback at all"; IXHL daily "start from 0.2 to 0.4 then can't pullback, and vol small whem pullback"; CYPH "pullback in day 2, when can't fall down much, and form bouncy ball at or near high". [EXPLICIT · MEDIUM] EV-R-20240912-001-a, EV-R-20250724-007-a, EV-R-20251114-011-a
-- Low float multiplies it: a low-float stock that has run and then trades sideways at the top for a long time has a high-odds breakout, "其實都係同bouncy ball 一個原理, 不過low float 夾埋人個威力勁好多" ("it is the same principle as the bouncy ball, but low float together with the crowd is far more powerful"). [CONTEXT_DEPENDENT · MEDIUM] EV-R-20241016-004-a, EV-R-20241016-006-a
+- Low float multiplies it: a low-float stock that has run and then trades sideways at the top for a long time has a high-odds breakout, "其實都係同bouncy ball 一個原理, 不過low float 夾埋人個威力勁好多" (‘it is the same principle as the bouncy ball, but low float together with the crowd is far more powerful’). [CONTEXT_DEPENDENT · MEDIUM] EV-R-20241016-004-a, EV-R-20241016-006-a
 - Strong small names attack again soon: "normally they will attack again in only 2-3days ... the breakout recent daily bar high, the day is aggressive long day" (IXHL). [EXPLICIT · MEDIUM] EV-R-20250724-010-a, EV-R-20250724-011-a
 - A range in the upper half shows strength: after XYZ's strong rejection the pullback held "above 50%" and "the range is form near the range high", so he took the flat-top long. [EXPLICIT · MEDIUM] EV-R-20250504-019-a, EV-R-20250504-032-a
 
@@ -55,7 +55,7 @@ As in the parent entry, plus:
 
 - Strong markets favour it: in February 2025 "long is easier than short". [EXPLICIT · MEDIUM] EV-R-20250208-024-a
 - Group strength helps: XPEV formed the long while FXI broke its day high ("I know all chinese can run higher again ... So I find the lowest risk to trade"); RGTI was a "strong sector" name. [EXPLICIT · MEDIUM] EV-R-20241210-029-a, EV-R-20241210-032-a, EV-R-20250717-029-a
-- On a dull day he looked for it when nothing else was worth trading (QBTS: "呢日勁悶, pre market 無乜野想炒" — "this day was very boring, nothing in premarket I wanted to trade"). [EXPLICIT · MEDIUM] EV-R-20241212-002-a
+- On a dull day he looked for it when nothing else was worth trading (QBTS: "呢日勁悶, pre market 無乜野想炒" — ‘this day was very boring, nothing in premarket I wanted to trade’). [EXPLICIT · MEDIUM] EV-R-20241212-002-a
 - When shorts are hard to borrow he turns to long setups: a member said many stocks could not be shorted on their broker; Oliver: "then focus more on long setup" (2025-09-24, the AIIO morning). That this explains the long form's rise in mid-2025, after his broker's restrictions, is my inference. [EXPLICIT · LOW] EV-S-20250924-010-a, EV-R-20250722-034-a
 
 ## 5. Stock selection requirements
@@ -102,7 +102,7 @@ As in the parent entry (section 8). On the three long charts I viewed (DJT IMG-c
 
 ## 11. Entry triggers
 
-- The breakout of the base's high: "Bouncy ball at high, then breakout long" with "long 0.78" (CAN); "after the breakout ... just long .96 / .97" above AIIO's 1.95 flat top; "I long 15k here" at the CYPH breakout. [EXPLICIT · MEDIUM] EV-R-20250715-005-a, EV-R-20250715-006-a, EV-S-20250924-015-a, EV-S-20250924-017-a, EV-R-20251114-014-a
+- The breakout of the base's high: "Bouncy ball at high, then breakout long" with "long 0.78" (CAN); ‘after the breakout ... just long .96 / .97’ above AIIO's 1.95 flat top; "I long 15k here" at the CYPH breakout. [EXPLICIT · MEDIUM] EV-R-20250715-005-a, EV-R-20250715-006-a, EV-S-20250924-015-a, EV-S-20250924-017-a, EV-R-20251114-014-a
 - Inside a small range that holds just above a broken level (RGTI: "these 3 bar hold small range just above the breakout level"). [EXPLICIT · MEDIUM] EV-R-20250717-031-a
 - Pre-market if-then plans: "i wait CAN if it can form bouncy ball at near 0.98, then i would take breakout long, this is my pre market ideal plan". [EXPLICIT · MEDIUM] EV-R-20250716-005-a
 
@@ -150,14 +150,14 @@ As in the parent entry (section 8). On the three long charts I viewed (DJT IMG-c
 
 ## 19. Common execution mistakes
 
-- Missing the classic ones: XPEV "係perfect and classic ... 當然 我又miss 左" ("perfect and classic ... of course I missed it again"); LAES "Big A+ opp" called by someone else in private and missed; OPTT called in the room and missed; RGTI after the day-high break. [EXPLICIT · MEDIUM] EV-R-20241108-029-a, EV-R-20241227-013-a, EV-R-20250925-019-a, EV-R-20250717-031-a
-- Selling the whole position at the first pop and missing the trend (CAN): "入場點令, 但坐唔到" ("the entry is good, but I can't sit"). [EXPLICIT · MEDIUM] EV-R-20250715-006-a, EV-R-20250715-008-a
+- Missing the classic ones: XPEV "係perfect and classic ... 當然 我又miss 左" (‘perfect and classic ... of course I missed it again’); LAES "Big A+ opp" called by someone else in private and missed; OPTT called in the room and missed; RGTI after the day-high break. [EXPLICIT · MEDIUM] EV-R-20241108-029-a, EV-R-20241227-013-a, EV-R-20250925-019-a, EV-R-20250717-031-a
+- Selling the whole position at the first pop and missing the trend (CAN): "入場點令, 但坐唔到" (‘the entry is good, but I can't sit’). [EXPLICIT · MEDIUM] EV-R-20250715-006-a, EV-R-20250715-008-a
 
 ## 20. Successful historical examples
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2024-12-10 | QBTS | TRD-20241210-QBTS-01; EV-R-20241212-002-a, EV-R-20241212-004-a | IMG-1fbd0b9ee23a | Dull day, nothing in premarket worth trading; gap-up thrust, then about 35 minutes of chop under a line near 5.10 (chart record) | "打左下breakout bouncy ball long"; "呢下打左好大, 亦都好快食" ("I traded this one very big and took profit very fast"); "mainly profit only this one" (the trade record leaves the result unknown) | Traded big because nothing else was worth trading |
+| 2024-12-10 | QBTS | TRD-20241210-QBTS-01; EV-R-20241212-002-a, EV-R-20241212-004-a | IMG-1fbd0b9ee23a | Dull day, nothing in premarket worth trading; gap-up thrust, then about 35 minutes of chop under a line near 5.10 (chart record) | "打左下breakout bouncy ball long"; "呢下打左好大, 亦都好快食" (‘I traded this one very big and took profit very fast’); "mainly profit only this one" (the trade record leaves the result unknown) | Traded big because nothing else was worth trading |
 | 2025-05-02 | XYZ | TRD-20250502-XYZ-01; EV-R-20250504-008-a, EV-R-20250504-019-a, EV-R-20250504-032-a | IMG-4555b7c576b8, IMG-cf9c08e88e6e | Gap down; failed day-low breakdown with strong rejection; pullback held above 50%; range near the range high | Long the flat top (about 45.18, chart-read); "mainly profit" from this trade | "not perfect bouncy ball, but ... many concept can be applied if you are flexible" |
 | 2025-07-14 | CAN | TRD-20250714-CAN-01; EV-R-20250715-002-a, EV-R-20250715-005-a, EV-R-20250715-006-a | IMG-96f3a95dcd12 | Daily breakout aligned with intraday; premarket base under 0.78 | Long 0.78, out all 0.81 (stated prices; the trade record leaves the result unknown because "turn 10k into 2k" is ambiguous); trend continued to about 0.99 | Good entry, exit too early |
 | 2025-11-13 | CYPH | TRD-20251113-CYPH-01; EV-R-20251114-011-a, EV-R-20251114-014-a, EV-R-20251114-014-b | IMG-b24250085829, IMG-b64b3e6df950 | Very strong day 1; day 2 pullback that "can't fall down much"; tight range under about 1.73 (chart record) | Long 15k at the breakout; "made most of my pnl" (no amount) | "it was good to trade breakout" |
@@ -182,7 +182,7 @@ UNKNOWN — no long-form bouncy-ball trade with a documented loss or failure in 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
 | 2024-10-14 | DJT | TRD-20241014-DJT-01; EV-R-20241015-010-a | IMG-c83d5dcfb310 | Gap-up day, flat base on VWAP and the EMA10 under the morning high | Breakout about 12:10, run to about 30 by the afternoon (my reading) | "just like bouncy ball but upside ... also is very easy"; not watching |
-| 2024-11-07 | XPEV | TRD-20241107-XPEV-01; EV-R-20241108-029-a | IMG-d8bfabe35796 | Opening spike, shallow tiny-bar pullback on the EMA10 | Breakout to about 14.3 within about 20 minutes (chart record) | "perfect and classic ... I missed it again" |
+| 2024-11-07 | XPEV | TRD-20241107-XPEV-01; EV-R-20241108-029-a | IMG-d8bfabe35796 | Opening spike, shallow tiny-bar pullback on the EMA10 | Breakout to about 14.3 within about 20 minutes (chart record) | ‘perfect and classic ... I missed it again’ |
 | 2024-12-26 | LAES | TRD-20241226-LAES-01; EV-R-20241227-013-a, EV-R-20241227-016-a | IMG-3d4e7f6c5af7 | Strong daily break, range near the high | Breakout (no figures) | "Big A+ opp and easy money"; "can view as bouncy ball long" |
 | 2025-07-16 | RGTI | TRD-20250716-RGTI-01; EV-R-20250717-029-a, EV-R-20250717-031-a | IMG-a7db4f5285f7, IMG-d780fed339fa | Strong sector, daily resistance 14.20 and 15.30, choppy morning | Three small bars held above the broken 15.37 day high | A long "within" that range was the trade |
 | 2025-09-24 | OPTT | TRD-20250924-OPTT-01; EV-R-20250925-019-a | IMG-0ce72c72b3ec | Up move, about 50 minutes sideways at the high | Breakout on a volume burst about 11:26 (chart record) | "i missed, but good call ... same logic" |
@@ -202,7 +202,7 @@ UNKNOWN — no long-form bouncy-ball trade with a documented loss or failure in 
 
 ## 26. Supporting evidence references
 
-- EV-R-20240912-004-a, EV-R-20240912-006-a — "bouncy ball, but the long version"; two-sided sketch IMG-cdf3138169b8.
+- EV-R-20240912-004-a, EV-R-20240912-006-a — ‘bouncy ball, but the long version’; two-sided sketch IMG-cdf3138169b8.
 - EV-R-20240912-001-a — RLAY "can't pullback at all"; flat-top breakout.
 - EV-R-20241015-010-a — DJT "just like bouncy ball but upside".
 - EV-R-20241016-006-a — same principle in low floats, stronger.
@@ -228,4 +228,4 @@ UNKNOWN — no long-form bouncy-ball trade with a documented loss or failure in 
 - 14 of 17 label-matched records are retrospective; the long form is mostly discussed as a missed trade.
 - Parent long-direction records include several that are not this setup (CON-228 in the parent); counts here use the label-matched set.
 - No documented failure exists, so nothing can be said about how often it fails or how failures look.
-- Two documented outcomes (QBTS, CAN) sit in text the trade records did not score; counts of "documented results" from the trade records understate what the text says.
+- Two documented outcomes (QBTS, CAN) sit in text the trade records did not score; counts of ‘documented results’ from the trade records understate what the text says.

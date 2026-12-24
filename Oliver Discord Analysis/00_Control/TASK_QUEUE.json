@@ -311,15 +311,32 @@
       "task_id": "P5-ACR02",
       "kind": "synthesis",
       "role": "advanced-chart-reviewer",
-      "status": "BLOCKED",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "Open chart escalations + visual QA sample",
-      "attempts": 0,
+      "attempts": 1,
       "history": [
         {
           "ts": "2026-12-17T04:08:08+00:00",
           "status": "BLOCKED",
           "note": "deferred to Phase 6 audit stage to save opus budget (D-016)"
+        },
+        {
+          "ts": "2026-12-24T08:49:11+00:00",
+          "status": "COMPLETED",
+          "note": "audit and chart review finished 24 Dec"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "advanced-chart-reviewer",
+          "model": "opus",
+          "effort": "max",
+          "via": "custom",
+          "started": "2026-12-24T08:12:33+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T08:49:11+00:00",
+          "note": "audit and chart review finished 24 Dec"
         }
       ]
     },
@@ -968,6 +985,90 @@
           "status": "COMPLETED",
           "finished": "2026-12-17T04:05:58+00:00",
           "note": "check_methodology PASS; TAX assembled by build_taxonomy.py"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-AUD-A",
+      "kind": "audit",
+      "role": "independent-auditor",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Audit of 77 claims: all master rules, decision hierarchy, reasoning principles (pack_A)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T08:49:11+00:00",
+          "status": "COMPLETED",
+          "note": "audit and chart review finished 24 Dec"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "independent-auditor",
+          "model": "opus",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T08:12:33+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T08:49:11+00:00",
+          "note": "audit and chart review finished 24 Dec"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-AUD-B",
+      "kind": "audit",
+      "role": "independent-auditor",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Audit of 81 setup claims with chart checks (pack_B)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T08:49:11+00:00",
+          "status": "COMPLETED",
+          "note": "audit and chart review finished 24 Dec"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "independent-auditor",
+          "model": "opus",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T08:12:33+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T08:49:11+00:00",
+          "note": "audit and chart review finished 24 Dec"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-AUD-C",
+      "kind": "audit",
+      "role": "independent-auditor",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Audit of 59 detailed principles, 20 numeric lines, 7 contradiction verdicts, 67 uncited messages; bias checks (pack_C)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T08:49:11+00:00",
+          "status": "COMPLETED",
+          "note": "audit and chart review finished 24 Dec"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "independent-auditor",
+          "model": "opus",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T08:12:33+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T08:49:11+00:00",
+          "note": "audit and chart review finished 24 Dec"
         }
       ]
     },
@@ -5373,5 +5474,5 @@
       "blocked_until": "FRAMEWORK_FREEZE"
     }
   ],
-  "updated_at": "2026-12-17T20:14:23+00:00"
+  "updated_at": "2026-12-24T08:49:11+00:00"
 }

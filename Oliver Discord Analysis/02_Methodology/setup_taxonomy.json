@@ -2,7 +2,7 @@
  "version": "0.1",
  "task_id": "P5-TAX",
  "source_revision": "42f680f4f13a4145918362d4f4d87f0d69590d54",
- "generated_at": "2026-12-17T04:05:23+00:00",
+ "generated_at": "2026-12-24T08:49:17+00:00",
  "generated_by": "07_Scripts/build_taxonomy.py from 08_Intermediate/Synthesis/P5-TAX (methodology-researcher)",
  "label_matching": "Python re.search with re.IGNORECASE on each raw label; chart records matched on the JSON dump of interpretation.setup_candidates; a label can match several setups and modifiers",
  "setups": [
@@ -53,9 +53,9 @@
    "first_seen": "2019-10-01",
    "last_seen": "2025-11-12",
    "trade_status": {
-    "unclear": 24,
+    "unclear": 23,
     "taken": 72,
-    "missed": 15,
+    "missed": 16,
     "hypothetical": 7,
     "rejected": 2,
     "watched": 1
@@ -78,7 +78,7 @@
     "EV-S-20241231-001-c"
    ],
    "confidence": "HIGH",
-   "confidence_reason": "Named on many separate dates; the defining conditions are stated directly on 2025-01-22, 2025-02-11 and 2025-10-21 and were checked in the original messages; contemporaneous evidence exists.",
+   "confidence_reason": "Named on many separate dates; the defining conditions are stated directly on 2025-01-22, 2025-02-11 and 2025-10-21 and were checked in the original messages; decision-time accounts exist.",
    "notes": "Parent of the short and long forms. The bare label 'capitulation'/'capi' carries no direction. Oliver's Trade Ideas scans named after it use 5-day falls or rises of at least 10% (EV-S-20241231-001-b/-c). His playbook case list (S-20241214-002, posted 2024-12-14) also cites historical cases back to 2019; first_seen/last_seen cover the archive window only."
   },
   {
@@ -150,7 +150,7 @@
     "EV-R-20250122-019-a"
    ],
    "confidence": "HIGH",
-   "confidence_reason": "Conditions and trigger stated directly on separate dates (2024-11-13, 2025-01-22, 2025-10-20), checked in the original messages, with contemporaneous trades; the timing tension with 'wait for the turn' is logged as CON-004.",
+   "confidence_reason": "Conditions and trigger stated directly on separate dates (2024-11-13, 2025-01-22, 2025-10-20), checked in the original messages, with trades described from decision time; the timing tension with 'wait for the turn' is logged as CON-004.",
    "notes": "Matched labels include 'short the top' and 'keep shorting the top' (RXRX, ABSI 2025-01-22), which Oliver described as his method that day (EV-R-20250123-024-a) while also saying the capitulation was not enough for an A setup (EV-R-20250123-015-a)."
   },
   {
@@ -206,8 +206,8 @@
    "last_seen": "2025-10-23",
    "trade_status": {
     "taken": 31,
-    "unclear": 4,
-    "missed": 5
+    "unclear": 3,
+    "missed": 6
    },
    "trade_direction": {
     "unknown": 1,
@@ -225,7 +225,7 @@
     "EV-R-20240827-006-a"
    ],
    "confidence": "HIGH",
-   "confidence_reason": "Conditions stated on several separate dates (2025-01-07, 2025-01-30, 2025-04-01, 2025-07-14); entry rule checked in the original message (R-20250402-018); many taken trades with contemporaneous evidence.",
+   "confidence_reason": "Conditions stated on several separate dates (2025-01-07, 2025-01-30, 2025-04-01, 2025-07-14); entry rule checked in the original message (R-20250402-018); many taken trades with decision-time accounts.",
    "notes": "The 'dip buy' label is matched here as well as under SET-PULLBACK-LONG because Oliver said those dip buys are 'capitulation trade 既一種變化' (a variation of the capitulation trade). Generic 'bounce long' labels (KSS, IREN, NVDA) are NOT matched here; they sit under MOD-BOUNCE."
   },
   {
@@ -436,8 +436,8 @@
    "first_seen": "2024-08-28",
    "last_seen": "2025-10-23",
    "trade_status": {
-    "unclear": 5,
-    "taken": 10,
+    "unclear": 4,
+    "taken": 11,
     "student_trade": 1,
     "missed": 5
    },
@@ -455,7 +455,7 @@
     "EV-R-20241108-025-a"
    ],
    "confidence": "MEDIUM",
-   "confidence_reason": "Conditions stated directly on 2025-09-17 and 2025-10-07 (checked in the original messages), late in the period; earlier uses include resistance shorts on gap-ups near the daily high; few contemporaneous items.",
+   "confidence_reason": "Conditions stated directly on 2025-09-17 and 2025-10-07 (checked in the original messages), late in the period; earlier uses include resistance shorts on gap-ups near the daily high; few decision-time accounts.",
    "notes": "Oliver says the mindset comes from Steven Dux (EV-R-20250107-007-a) and that he rarely plays lower-high shorts (R-20251008-050). Gap-up-near-daily-high shorts (EV-R-20250107-005-a) are matched here because Oliver labelled them bounce shorts."
   },
   {
@@ -558,13 +558,13 @@
    ],
    "evidence_count": 137,
    "oliver_evidence_count": 121,
-   "trade_count": 71,
-   "chart_count": 104,
-   "distinct_dates": 85,
+   "trade_count": 72,
+   "chart_count": 103,
+   "distinct_dates": 86,
    "first_seen": "2024-09-05",
    "last_seen": "2025-11-13",
    "trade_status": {
-    "taken": 21,
+    "taken": 22,
     "unclear": 21,
     "missed": 21,
     "hypothetical": 2,
@@ -573,10 +573,10 @@
     "rejected": 2
    },
    "trade_direction": {
-    "short": 40,
-    "long": 23,
+    "short": 42,
+    "long": 20,
     "both": 1,
-    "unclear": 7
+    "unclear": 9
    },
    "key_evidence_ids": [
     "EV-R-20241015-007-a",
@@ -631,20 +631,20 @@
    ],
    "evidence_count": 18,
    "oliver_evidence_count": 15,
-   "trade_count": 12,
-   "chart_count": 28,
-   "distinct_dates": 16,
+   "trade_count": 13,
+   "chart_count": 27,
+   "distinct_dates": 17,
    "first_seen": "2024-09-24",
    "last_seen": "2025-09-30",
    "trade_status": {
-    "taken": 5,
+    "taken": 6,
     "missed": 4,
     "watched": 1,
     "student_trade": 1,
     "rejected": 1
    },
    "trade_direction": {
-    "short": 11,
+    "short": 12,
     "long": 1
    },
    "key_evidence_ids": [
@@ -657,7 +657,7 @@
     "EV-R-20250211-006-a"
    ],
    "confidence": "HIGH",
-   "confidence_reason": "Direct descriptions on separate dates (2024-10-14, 2025-01-30, 2025-09-30), checked in the original messages, plus contemporaneous use (NVDA 2025-01-27, EV-R-20250128-016-a).",
+   "confidence_reason": "Direct descriptions on separate dates (2024-10-14, 2025-01-30, 2025-09-30), checked in the original messages, plus decision-time use (NVDA 2025-01-27, EV-R-20250128-016-a).",
    "notes": "Only labels that state the short form are matched; most short bouncy balls carry the bare 'bouncy ball' label (see the parent)."
   },
   {
@@ -767,14 +767,14 @@
    ],
    "evidence_count": 134,
    "oliver_evidence_count": 127,
-   "trade_count": 107,
-   "chart_count": 188,
-   "distinct_dates": 87,
+   "trade_count": 108,
+   "chart_count": 189,
+   "distinct_dates": 88,
    "first_seen": "2024-08-20",
    "last_seen": "2025-10-23",
    "trade_status": {
-    "unclear": 41,
-    "taken": 41,
+    "unclear": 39,
+    "taken": 44,
     "hypothetical": 7,
     "missed": 11,
     "rejected": 2,
@@ -782,7 +782,7 @@
     "watched": 2
    },
    "trade_direction": {
-    "short": 103,
+    "short": 104,
     "unclear": 2,
     "long": 2
    },
@@ -796,7 +796,7 @@
     "EV-R-20250320-007-a"
    ],
    "confidence": "HIGH",
-   "confidence_reason": "Direct statements on separate dates (2024-11-13, 2024-11-26, 2025-01-07, 2025-03-19), checked in the original messages, and many taken trades with contemporaneous evidence.",
+   "confidence_reason": "Direct statements on separate dates (2024-11-13, 2024-11-26, 2025-01-07, 2025-03-19), checked in the original messages, and many taken trades with decision-time accounts.",
    "notes": "'Breakout short' labels (TIGR, a student's HOOD trade) describe breakdowns and are matched here. 'False/failed breakdown' is excluded (support long)."
   },
   {
@@ -836,8 +836,8 @@
    "first_seen": "2024-08-20",
    "last_seen": "2025-10-03",
    "trade_status": {
-    "unclear": 4,
-    "taken": 5,
+    "unclear": 3,
+    "taken": 6,
     "missed": 1,
     "watched": 2,
     "hypothetical": 1
@@ -854,7 +854,7 @@
     "EV-R-20251005-069-a"
    ],
    "confidence": "HIGH",
-   "confidence_reason": "Named directly on many separate dates from 2024-08-19 ('Easiest Play: VIPS Short Day low breakdown', checked) to 2025-09-30, with contemporaneous use.",
+   "confidence_reason": "Named directly on many separate dates from 2024-08-19 ('Easiest Play: VIPS Short Day low breakdown', checked) to 2025-09-30, with decision-time use.",
    "notes": ""
   },
   {
@@ -928,7 +928,7 @@
     "EV-R-20241029-017-a"
    ],
    "confidence": "HIGH",
-   "confidence_reason": "Checklists stated directly on separate dates (2025-05-16, 2025-05-19, 2025-06-06), checked in the original messages, and many taken trades with contemporaneous evidence.",
+   "confidence_reason": "Checklists stated directly on separate dates (2025-05-16, 2025-05-19, 2025-06-06), checked in the original messages, and many taken trades with decision-time accounts.",
    "notes": "Broad parent: many labels only say 'breakout'. 'Big dog consolidation breakout long' is an SMB setup Oliver says is not in his playbook (EV-R-20250214-010-a) and is excluded (MOD-THIRD-PARTY)."
   },
   {
@@ -978,7 +978,7 @@
    "evidence_count": 51,
    "oliver_evidence_count": 51,
    "trade_count": 42,
-   "chart_count": 61,
+   "chart_count": 62,
    "distinct_dates": 36,
    "first_seen": "2024-09-11",
    "last_seen": "2025-10-06",
@@ -1145,7 +1145,7 @@
     "EV-R-20250716-029-a"
    ],
    "confidence": "HIGH",
-   "confidence_reason": "Direct statements on separate dates (2025-01-16, 2025-03-31, 2025-07-23), checked in the original messages, plus contemporaneous taken trades (e.g., LYFT 2025-02-12, EV-R-20250213-013-a).",
+   "confidence_reason": "Direct statements on separate dates (2025-01-16, 2025-03-31, 2025-07-23), checked in the original messages, plus taken trades described from decision time (e.g., LYFT 2025-02-12, EV-R-20250213-013-a).",
    "notes": ""
   },
   {
@@ -1212,7 +1212,7 @@
     "EV-R-20241029-017-a"
    ],
    "confidence": "MEDIUM",
-   "confidence_reason": "Named explicitly on many dates but for varied situations (intraday and daily supports, reclaims); few contemporaneous items.",
+   "confidence_reason": "Named explicitly on many dates but for varied situations (intraday and daily supports, reclaims); few decision-time accounts.",
    "notes": ""
   },
   {
@@ -1413,7 +1413,7 @@
     "EV-S-20241214-002-f"
    ],
    "confidence": "MEDIUM",
-   "confidence_reason": "Named on many dates with contemporaneous use, but Oliver himself folds it into support breakdowns and breakouts.",
+   "confidence_reason": "Named on many dates with decision-time use, but Oliver himself folds it into support breakdowns and breakouts.",
    "notes": ""
   },
   {
@@ -2487,10 +2487,10 @@
  ],
  "coverage": {
   "labels_total": 990,
-  "occurrences_total": 2894,
-  "occurrences_mapped_to_setups": 1842,
-  "occurrences_mapped_to_any": 2844,
-  "share_mapped_to_setups": 0.636,
+  "occurrences_total": 2895,
+  "occurrences_mapped_to_setups": 1843,
+  "occurrences_mapped_to_any": 2845,
+  "share_mapped_to_setups": 0.637,
   "share_mapped_to_any": 0.983,
   "labels_ge3_unmapped": 0,
   "unmapped_without_reason": 6

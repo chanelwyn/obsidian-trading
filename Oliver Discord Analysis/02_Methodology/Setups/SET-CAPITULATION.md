@@ -34,7 +34,7 @@ This is a research reconstruction of a documented discretionary method, not advi
 | Support timing (Oliver items, parent digest) | retrospective 163, during execution 36, pre-decision 9, post-outcome 6 (temporal class; most during-execution items were written in after-session reviews; truly in-session posts are few, e.g. EV-S-20250923-006-a, EV-S-20250924-011-a, EV-S-20241231-001-a) |
 | Overall confidence | HIGH for the definition and the disqualifiers; MEDIUM for entries, exits and examples; LOW for any statement about how often it works |
 
-The parent digest is not a strict superset of the child digests: child-only patterns ("short the top", "bottom long", "dip buy", "flush long") add 15 evidence items, 15 trades and 21 chart records. Counts above give both views.
+The parent digest is not a strict superset of the child digests: child-only patterns ("short the top", "bottom long", "dip buy", ‘flush long’) add 15 evidence items, 15 trades and 21 chart records. Counts above give both views.
 
 ## 1. Setup name
 - Canonical: Capitulation (intraday exhaustion reversal), `SET-CAPITULATION`. Oliver's own labels: "Capitulation", "Capitulation Trade", "capi". [EXPLICIT · HIGH] EV-S-20241214-002-b, EV-R-20241114-036-a
@@ -53,7 +53,7 @@ The parent digest is not a strict superset of the child digests: child-only patt
 
 ## 3. Underlying trading thesis
 - Exhaustion: "如果capitulation 之所以反彈, 係因為最後既seller exhuasted" (if a capitulation bounces, it is because the last seller is exhausted). The short side is the mirror for buyers (inferred from how he grades upside capitulations). [EXPLICIT · MEDIUM] EV-R-20251022-020-a; mirror [INFERRED · MEDIUM] EV-R-20250123-017-a, EV-R-20250619-007-a
-- Reversion to the averages: the target is the 10 EMA, then the 20 EMA and VWAP; "every time a big vol x2 bar prints, price goes back to the EMA". [EXPLICIT · HIGH] EV-R-20250402-014-a, EV-R-20251009-022-a, EV-R-20251014-006-a, EV-R-20250925-011-a
+- Reversion to the averages: the target is the 10 EMA, then the 20 EMA and VWAP; ‘every time a big vol x2 bar prints, price goes back to the EMA’. [EXPLICIT · HIGH] EV-R-20250402-014-a, EV-R-20251009-022-a, EV-R-20251014-006-a, EV-R-20250925-011-a
 - Expected value shifts at the climax: "after vol x2 happen, don't chase short ... only focus on long bias ... have a sense that the EV shift". In the review of 2025-01-29: "no point for me to chase short in over extended trend ... I like this vol capi". [EXPLICIT · HIGH] EV-R-20251030-008-a, EV-R-20251030-010-a, EV-R-20250130-036-a, EV-R-20250130-038-a
 - The deeper the panic, the stronger the turn: "if you pick the Good capitulation stock which is far away from ema, and panic the turn should be more powerful and keep bouncing well". [EXPLICIT · MEDIUM] EV-R-20250402-025-a
 - Large reward, few repetitions: "capitulation 難既點係, 佢唔係成日發生 ... 但個reward 好撚大" (the hard part is that it does not happen often ... but the reward is damn big). [EXPLICIT · MEDIUM] EV-R-20250725-013-a
@@ -75,7 +75,7 @@ The parent digest is not a strict superset of the child digests: child-only patt
 - Wide spreads do not exclude a stock but force patience or small size (CORT, SMMT, WRD). [EXPLICIT · MEDIUM] EV-R-20250402-008-a, EV-R-20250603-017-a, EV-R-20250410-010-a
 
 ## 6. Higher-timeframe context
-- A daily level at the extreme is part of a good capitulation: for the upside, "daily capitulate into daily resistance area" is the first of the four must-have points; for the downside, "capitulation down move exactly to daily support area". [EXPLICIT · HIGH] EV-R-20250725-005-a, EV-R-20250711-033-a, EV-R-20250307-026-a, EV-R-20250108-016-a
+- A daily level at the extreme is part of a good capitulation: for the upside, ‘daily capitulate into daily resistance area’ is the first of the four must-have points; for the downside, "capitulation down move exactly to daily support area". [EXPLICIT · HIGH] EV-R-20250725-005-a, EV-R-20250711-033-a, EV-R-20250307-026-a, EV-R-20250108-016-a
 - Long-side examples with daily support: SES (~1.85), SMMT, GPUS (five red daily bars, "第5日capi into daily support", on the fifth day capi into daily support). [EXPLICIT · HIGH] EV-R-20250108-016-a, EV-R-20250603-014-a, EV-R-20251014-006-a
 - No daily support below means low expected value ("Daily chart no any support... the EV of capitulation is so low", FLNC). [EXPLICIT · MEDIUM] EV-R-20250212-011-a
 - Daily strength decides how strong the bounce can be: "Strong daily , and capi intraday down, then play the long ... if they bounce, and they can bounce so strong"; BULL's EV ranked far above DVLT's "consider the daily". See KR-0117 in [Market_Context.md](../Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20251015-022-a, EV-R-20251009-002-a, EV-R-20251009-013-a
@@ -86,7 +86,7 @@ The parent digest is not a strict superset of the child digests: child-only patt
 
 ## 7. Intraday structure
 - Most documented cases happen at the open or in the first hour (KULR ~09:43, QSI ~09:38, DVLT ~09:37, PROK ~10:00, HOND 09:30-09:37), but not all: QUBT/RGTI spiked at about 11:00, ESPR at about 13:30, and OPEN was still judged "not capitulate" at about 11:32. [OBSERVED · MEDIUM] IMG-cd58cfa1a16b, IMG-eddd056ad029, IMG-f35355b35d23, IMG-1e15ad3c93e0, IMG-575087a4e832, IMG-0446382a69d9; EV-R-20250220-006-a, EV-R-20250722-007-a
-- A run of legs ends in the climactic bar: "3 leg run, And Vol Capitulation !"; "last drop, already 3 leg". [EXPLICIT · MEDIUM] EV-R-20241205-019-a, EV-R-20250925-011-a
+- A run of legs ends in the climactic bar: "3 leg run, And Vol Capitulation !"; ‘last drop, already 3 leg’. [EXPLICIT · MEDIUM] EV-R-20241205-019-a, EV-R-20250925-011-a
 - The same stock can capitulate both ways: within one session ("APLD Capitulation up and down") or across days, where an upside capitulation turns into a downside one ("由capi upside 變capi down side", from capi upside to capi downside). [EXPLICIT · MEDIUM] EV-R-20241011-001-a, EV-R-20250730-004-a, EV-R-20251021-016-a
 - Gap cases: "case 2: gap up and capi more and then short the turn"; a gap-down flush into the opening low and premarket low "normally ... can bounce once before it really drop". [EXPLICIT · MEDIUM] EV-R-20251005-047-a, EV-R-20250220-002-a
 
@@ -101,7 +101,7 @@ The parent digest is not a strict superset of the child digests: child-only patt
 
 ## 9. Mandatory conditions
 - **A real price capitulation, not just distance.** "you have to make sure the stock really panic and capitulate" (2025-04-01); over-extension alone is not enough (2025-10-21, 2025-10-30). Stated on four dates, all in reviews. [EXPLICIT · HIGH] EV-R-20250402-026-a, EV-R-20250725-005-a, EV-R-20251022-005-a, EV-R-20251031-006-a
-- **A volume capitulation (about x2-x3), for a full-size or A-grade trade.** "Capitulation must look at Vol !! ... now i only wait the vol spike x2 x3 , then i play the turn ... no vol, no turn" (2025-09-02); "now i trade capitualtion , always look for the 2x vol as a signal" (2025-07-14); PSKY rejected for lack of it. Contemporaneous support: on 2025-09-24, posted in the room during the session, "now im waiting asst nrgv to capi ... waiting vol bar x2 ... then i will find spot to long". Strictness varies with liquidity and size (CON-202). [EXPLICIT · HIGH] EV-R-20250903-004-a, EV-R-20250715-016-a, EV-R-20250814-017-a, EV-S-20250924-011-a
+- **A volume capitulation (about x2-x3), for a full-size or A-grade trade.** "Capitulation must look at Vol !! ... now i only wait the vol spike x2 x3 , then i play the turn ... no vol, no turn" (2025-09-02); "now i trade capitualtion , always look for the 2x vol as a signal" (2025-07-14); PSKY rejected for lack of it. Live support: on 2025-09-24, posted in the room during the session, "now im waiting asst nrgv to capi ... waiting vol bar x2 ... then i will find spot to long". Strictness varies with liquidity and size (CON-202). [EXPLICIT · HIGH] EV-R-20250903-004-a, EV-R-20250715-016-a, EV-R-20250814-017-a, EV-S-20250924-011-a
 - **No stock-specific news, or at least known news that does not drive the trend.** A must in the 2025-07-24 list and a lesson from 2024-09-16 onward; HUMA, a news gap with daily support, is the documented exception (CON-204). [EXPLICIT · HIGH] EV-R-20250725-005-a, EV-R-20240918-005-a, EV-R-20251029-038-a
 - **A daily level at the extreme (resistance for upside, support for downside), stated as a must for a "good" capitulation.** "一個好既capitulation 我發現一定一定要哂呢4點" (a good capitulation, I find, must have all these 4 points). In practice several taken trades name no daily level (ABR, CORT, HUMA's intraday entry, KULR), so this works as a grade condition rather than a gate. [CONTEXT_DEPENDENT · MEDIUM] EV-R-20250725-005-a, EV-R-20250711-033-a; practice EV-R-20250226-004-a, EV-R-20250402-018-a
 - **A turn signal before entry.** "even want to take capi, still have to wait for the V turn ... right side of the V concept !!!" (2024-11-12), restated after the GPUS loss (2025-10-09) and for FMC (2025-10-30). The signal may be the tape at the extreme for a tape reader or a bar break for everyone else (section 11; CON-206 in the short entry). [EXPLICIT · HIGH] EV-R-20241113-012-a, EV-R-20251010-025-a, EV-R-20251031-006-a, EV-R-20241114-036-a
@@ -118,19 +118,19 @@ The parent digest is not a strict superset of the child digests: child-only patt
 ## 11. Entry triggers
 - **Tape at the extreme (tape readers).** Short where "4.45 have seller" (KULR) or when "the seller come at top" (MCRB); long where "all green print at bottom" (EDU), where the 1.00 bid was crushed but price only fell to 0.99 "with all green print" (TNYA), or where "1 bid hold" (ATYR). [EXPLICIT · MEDIUM] EV-R-20241227-009-a, EV-R-20240909-013-b, EV-R-20250122-006-a, EV-R-20241218-012-a, EV-R-20250916-008-a
 - **Bar-break turn (everyone else).** Short: "if you don't know how to catch from tape ... just read 1 min bar low break as entry ... and 1 min bar high for stop" (2024-11-13). Long: "the breakdown 2 min prior bar low, can't push lower alert me to long and buy the turn" (2025-04-01); a break above the prior bar high (VFF, KDP). [EXPLICIT · HIGH] EV-R-20241114-036-a, EV-R-20241114-048-a, EV-R-20250402-018-a, EV-R-20250905-042-a, EV-R-20250828-008-a
-- **The volume x2 bar as the signal to start looking.** "always look for the 2x vol as a signal for me to get in"; "Vol x2 is so important ... a huge signal for me" (RR). [EXPLICIT · HIGH] EV-R-20250715-016-a, EV-R-20250925-008-a, EV-R-20250903-004-a
+- **The volume x2 bar as the signal to start looking.** "always look for the 2x vol as a signal for me to get in"; ‘Vol x2 is so important ... a huge signal for me’ (RR). [EXPLICIT · HIGH] EV-R-20250715-016-a, EV-R-20250925-008-a, EV-R-20250903-004-a
 - **A level break after the flush** (SERV 13.30, QBTS 4.25, QSG 5, INDO 4), with mixed results: SERV won, QSG was "my big loss", INDO failed. [EXPLICIT · MEDIUM] EV-R-20250218-018-a, EV-R-20241212-009-a, EV-R-20250403-005-a, EV-R-20250617-009-a
 - Fast and late entry points: "the fastest buy point is 0.99 ... the late buy point is break 1.02" (TNYA). [EXPLICIT · MEDIUM] EV-R-20241218-018-a
 
 ## 12. Entry timing
-- After the climax bar, not during the slide: "if volume and price have not yet gone x2 in a capitulation, wait"; entering earlier means taking the most painful part, and "the real capitulation volume always comes later" (NAK). [EXPLICIT · MEDIUM] EV-R-20250718-035-a, EV-R-20250718-026-a
+- After the climax bar, not during the slide: ‘if volume and price have not yet gone x2 in a capitulation, wait’; entering earlier means taking the most painful part, and ‘the real capitulation volume always comes later’ (NAK). [EXPLICIT · MEDIUM] EV-R-20250718-035-a, EV-R-20250718-026-a
 - The window is short. Citing Lance: "Best opp 可以比你買入既時間點, 係好撚短 ... 如果你買完, 個價都仲係到, 就9成都係錯既位" (the best opportunity gives you a damn short time to buy ... if the price is still there after you buy, it is the wrong spot 90% of the time); "if you buy the turn , and the stock just slow and doesn't move. 90% of time , you are wrong". Stated on 2025-04-01 and 2025-07-17; applied to ELBM in the review of 2025-10-15 ("not so fast so strong, then i know"). See KR-0613 in [Risk_Management.md](../Risk_Management.md). [EXPLICIT · HIGH] EV-R-20250718-021-a, EV-R-20250402-024-a, EV-R-20251016-054-a
 - Do not anticipate: "don't fucking stupid buying every turn". [EXPLICIT · MEDIUM] EV-R-20250402-026-a
 - Opening timing: see section 7; for gaps, enter on "the turn" after the extra capitulation leg. [EXPLICIT · MEDIUM] EV-R-20251005-047-a
 
 ## 13. Invalidation conditions
 - No quick follow-through: a slow or absent bounce after entry means the read is probably wrong (time invalidation). [EXPLICIT · HIGH] EV-R-20250402-024-a, EV-R-20250718-021-a, EV-R-20251016-054-a
-- A new extreme beyond the capitulation low or high: the day-low stop for longs, the 1-minute bar high for shorts. [EXPLICIT · HIGH] EV-R-20250221-012-a, EV-R-20250122-013-a, EV-R-20241114-036-a
+- Longs: a new low beyond the capitulation low (day-low stop). Shorts: a break of the 1-minute bar high (stated on one date). [EXPLICIT · HIGH] EV-R-20250221-012-a, EV-R-20250122-013-a, EV-R-20241114-036-a
 - Another volume x2 bar in the original direction: the capitulation was not finished (GPUS "仆街 vol 再x2", damn, vol x2 again; NAK). [EXPLICIT · MEDIUM] EV-R-20251010-020-a, EV-R-20250718-026-a
 - For a trade in the original trend direction, the volume climax itself is the invalidation ("after vol x2 happen, don't chase short"); see section 24 for its use as an exit signal. [EXPLICIT · MEDIUM] EV-R-20251030-008-a, EV-R-20250605-010-a
 
@@ -167,7 +167,7 @@ The parent digest is not a strict superset of the child digests: child-only patt
 - No daily support under a downside capitulation, especially in a loss-making company (low EV, "not zero"). [EXPLICIT · MEDIUM] EV-R-20250212-011-a, EV-R-20250212-037-a
 - Long-term daily downtrend, bad fundamentals, fresh news and a first-day gap down (FMC). [EXPLICIT · MEDIUM] EV-R-20251031-004-a
 - Price above VWAP without a real capitulation, for shorts ("as lance said, if above vwap, don't short it unless it really capitulate"). [EXPLICIT · MEDIUM] EV-R-20250722-006-a
-- "Not capitulate enough": WULF ("等short 佢又唔夠capitulate", waiting to short but it was not capitulating enough); RXRX "not my A setup ... because capitulation not enough". [EXPLICIT · MEDIUM] EV-R-20241022-020-a, EV-R-20250123-015-a
+- ‘Not capitulate enough’: WULF ("等short 佢又唔夠capitulate", waiting to short but it was not capitulating enough); RXRX "not my A setup ... because capitulation not enough". [EXPLICIT · MEDIUM] EV-R-20241022-020-a, EV-R-20250123-015-a
 
 ## 19. Common execution mistakes
 - Entering before exhaustion or on the front side: IONQ "I lost so many before the real turn"; CPRI first short "stop out at top"; TAL "lesson 就係我見佢升緊時係9咁short 佢" (the lesson: I shorted it like crazy while it was still rising). [EXPLICIT · MEDIUM] EV-R-20241113-005-a, EV-R-20241115-004-a, EV-R-20241001-024-a, EV-R-20241001-014-a
@@ -191,7 +191,7 @@ Directional failures are tabled in the child entries (shorts: GEO, IONQ, CPRI, T
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2025-02-11 | FLNC | TRD-20250211-FLNC-01; EV-R-20250212-008-a, EV-R-20250212-011-a, EV-R-20250212-045-a | IMG-66fb0331aff7, IMG-38be4c4c410e, IMG-e58705cedf37 | Open-bar waterfall on bad earnings ("營收比預期少50%", revenue 50% below expectations); daily chart with no support beneath | "this lost from capitulation"; FLNC overall still "win over 1k" (mixed) | "this is the lesson I also know"; "the EV of capitulation is so low"; by Lance's standard "唔夠好既price capitulate" (not a good enough price capitulation) because the moves shrank. Direction read as a long bounce attempt (INFERRED · MEDIUM; see escalation notes) |
+| 2025-02-11 | FLNC | TRD-20250211-FLNC-01; EV-R-20250212-008-a, EV-R-20250212-011-a, EV-R-20250212-045-a | IMG-66fb0331aff7, IMG-38be4c4c410e, IMG-e58705cedf37 | Open-bar waterfall on bad earnings ("營收比預期少50%", revenue 50% below expectations); daily chart with no support beneath (named only after the loss) | "this lost from capitulation"; FLNC overall still "win over 1k" (mixed) | "this is the lesson I also know"; "the EV of capitulation is so low"; by Lance's standard "唔夠好既price capitulate" (not a good enough price capitulation) because the moves shrank. Direction read as a long bounce attempt (INFERRED · MEDIUM; see escalation notes) |
 
 ## 22. Similar-looking counterexamples
 | Case | Looked like | Separating feature | Evidence |
@@ -252,7 +252,7 @@ Oliver evidence items and trades in the parent digest by month (trading date; tr
 - First and last use in the archive: 2024-08-20 (UPC "Most powerful Play") to 2025-11-12 (PSNY "capi leg"); the case list reaches back to 2019 (Lance's examples) and May 2024 (Oliver's). [EXPLICIT · HIGH] EV-R-20240821-004-a, EV-R-20251113-002-a, EV-S-20241214-002-e
 - 2024-08 to 2024-11: short-side heavy; the news lesson (2024-09-16), the front-side lesson (2024-09-30), heavy capi losses and "之前打開既capi 有少少變形" (the capi I used to play has changed shape) in November, then "right side of the V" and the 1-minute bar-low trigger (2024-11-12/13). Reads as learning plus a regime effect (election hot money). [EXPLICIT · MEDIUM] EV-R-20240918-005-a, EV-R-20241001-014-a, EV-R-20241113-031-a, EV-R-20241113-012-a, EV-R-20241114-036-a
 - 2024-12 to 2025-02: the long side grows (TNYA, SES, EDU, ASTS, UPS, SERV, SOUN, HIMS, ABR); the A+ definition for the short side (2025-01-22); Lance's price-capitulation and price-acceptance standard (2025-02-11); daily support and fundamentals for the long side (FLNC). [EXPLICIT · MEDIUM] EV-R-20250123-017-a, EV-R-20250212-048-a, EV-R-20250212-011-a
-- 2025-04: the CORT study sets the long-side mechanics (2-minute failed-break trigger, 10/20 EMA and VWAP targets replacing Bollinger Bands, "don't buy every turn", "not for beginner"). A new principle. [EXPLICIT · HIGH] EV-R-20250402-018-a, EV-R-20250402-012-a, EV-R-20250402-014-a
+- 2025-04: the CORT study sets the long-side mechanics (2-minute failed-break trigger, 10/20 EMA and VWAP targets replacing Bollinger Bands, ‘don't buy every turn’, "not for beginner"). A new principle. [EXPLICIT · HIGH] EV-R-20250402-018-a, EV-R-20250402-012-a, EV-R-20250402-014-a
 - 2025-07: volume becomes the explicit trigger ("now i trade capitualtion , always look for the 2x vol", 2025-07-14), the "Capitulation Study" (2025-07-17) and the four-point checklist (2025-07-24), in what he called "the long, capi opp market". A new principle plus a regime effect. [EXPLICIT · HIGH] EV-R-20250715-016-a, EV-R-20250718-002-a, EV-R-20250725-005-a, EV-R-20250710-048-a
 - 2025-09 to 2025-10: "no vol, no turn" (2025-09-02), relative volume for crowded stocks (2025-10-14), "capi era" (2025-10-14), "over extended 唔等於Capitulation" (2025-10-21), the EV shift (2025-10-29) and the news database (2025-10-30). Refinement, not reversal. [EXPLICIT · HIGH] EV-R-20250903-004-a, EV-R-20251015-042-a, EV-R-20251015-018-a, EV-R-20251022-005-a, EV-R-20251030-010-a, EV-R-20251031-009-a
 - Thin months (2025-03, 2025-05, 2025-08, 2025-11) say nothing about use; extraction coverage and posting frequency vary. [INFERRED · LOW] (counts above)
@@ -293,7 +293,7 @@ Oliver evidence items and trades in the parent digest by month (trading date; tr
 
 ### CON-200 · Over-extended versus capitulation (tests taxonomy CON-002)
 - **Position A:** over-extension is not capitulation. "But over extended 唔等於Capitulation ... price 沒有x2" (UAMY, 2025-10-21); small bars = price acceptance (2025-02-11); FMC's steady drop was not capitulatory (2025-10-30). EV-R-20251022-005-a, EV-R-20250212-048-a, EV-R-20251031-006-a, EV-R-20250814-016-a
-- **Position B:** the words travel together or interchangeably: QSI "more over extended, more capi than in area 4.30" (2025-01-06); MVST "Capitulation long price over extended( price from ema) , vol spike x2" (2025-08-12); RGTI/QBTS/QUBT "over-extended bottom long" (2024-12-19); the daily playbook is named both "daily over extended" and "daily capitulation". EV-R-20250107-044-a, EV-R-20250813-003-a, EV-R-20241220-030-a, EV-R-20250408-001-a
+- **Position B:** the words travel together or interchangeably: QSI "more over extended, more capi than in area 4.30" (2025-01-06); MVST "Capitulation long price over extended( price from ema) , vol spike x2" (2025-08-12); RGTI/QBTS/QUBT ‘over-extended bottom long’ (2024-12-19); the daily playbook is named both "daily over extended" and "daily capitulation". EV-R-20250107-044-a, EV-R-20250813-003-a, EV-R-20241220-030-a, EV-R-20250408-001-a
 - **Explanation:** at the intraday level, over-extension is the price-distance component (far from EMA/VWAP, steep angle) and capitulation is over-extension plus acceleration (bars x2) plus a volume climax (vol x2). Every capitulation is over-extended; not every over-extension is a capitulation. The December 2024 over-extended bottom longs, taken on distance alone, he put down to luck ("i think just by luck"), which fits the later rule. On the daily chart the two words name the same playbook. The taxonomy entry was OPEN; on the intraday definition this conflict is resolved, and the remaining difference is naming.
 - **Status:** EXPLAINED
 
@@ -304,14 +304,14 @@ Oliver evidence items and trades in the parent digest by month (trading date; tr
 - **Status:** EXPLAINED (quality threshold and regime); actual frequency UNKNOWN
 
 ### CON-202 · Volume x2: strict requirement or relative judgement
-- **Position A:** "Capitulation must look at Vol !! ... no vol, no turn" (2025-09-02); "always look for the 2x vol as a signal" (2025-07-14); "if only play best capitulation, can wait until vol x2" (2025-07-17). EV-R-20250903-004-a, EV-R-20250715-016-a, EV-R-20250718-028-a
+- **Position A:** "Capitulation must look at Vol !! ... no vol, no turn" (2025-09-02); "always look for the 2x vol as a signal" (2025-07-14); ‘if only play best capitulation, can wait until vol x2’ (2025-07-17). EV-R-20250903-004-a, EV-R-20250715-016-a, EV-R-20250718-028-a
 - **Position B:** "BITF 又係very crowded ... if you wait vol x2, then you will miss"; in crowded or large stocks volume x2 is "almost impossible" and must be judged relatively; when price and volume do not expand on the same bar it is "a prob game", so adjust size (2025-10-14). EV-R-20251015-042-a, EV-R-20251015-037-a, EV-S-20251014-013-a
 - **Explanation:** strict vol x2 is the rule for the best trades, for full size and for beginners; experienced traders in crowded names judge volume relative to the stock and cut size when it is missing. Both positions come from Oliver, and the second refines the first.
 - **Status:** EXPLAINED
 
-### CON-203 · Volume x2 as the entry signal versus "the real capitulation volume comes later"
-- **Position A:** the first x2 volume bar is the signal to look for the entry (PROK, ABVE, RR "a huge signal for me", GPUS "我留意到vol x2 ... 開始打反彈"). EV-R-20250715-016-a, EV-R-20250925-008-a, EV-R-20251010-017-a
-- **Position B:** on NAK the volume looked big but "the real capitulation volume always comes later"; on GPUS the next bar printed "vol 再x2" (vol x2 again) and cost him about 1k in a second. EV-R-20250718-026-a, EV-R-20251010-020-a
+### CON-203 · Volume x2 as the entry signal versus ‘the real capitulation volume comes later’
+- **Position A:** the first x2 volume bar is the signal to look for the entry (PROK, ABVE, RR ‘a huge signal for me’, GPUS "我留意到vol x2 ... 開始打反彈"). EV-R-20250715-016-a, EV-R-20250925-008-a, EV-R-20251010-017-a
+- **Position B:** on NAK the volume looked big but ‘the real capitulation volume always comes later’; on GPUS the next bar printed "vol 再x2" (vol x2 again) and cost him about 1k in a second. EV-R-20250718-026-a, EV-R-20251010-020-a
 - **Explanation:** his fix is the right side of the V: let the turn show before acting. No rule is documented for telling the final x2 bar from an earlier one.
 - **Status:** OPEN
 

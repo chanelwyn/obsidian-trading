@@ -17,7 +17,7 @@ tags: [oliver-research, setup]
 
 # Pullback long / dip buy (SET-PULLBACK-LONG)
 
-The pullback long buys a fast pullback into a clear support area in a stock that is already trending up. The entry comes where the pullback holds, or where it briefly breaks the support and then reclaims it (a false breakdown), and the trade is expected to bounce at once. The thesis is that in a bullish trend buyers outnumber sellers. Shorts who sold into the rise are sitting on a quick profit they have not yet taken, so a false breakdown makes them cover just as buyers step in, and the bounce is fast. On 2025-01-16 Oliver set this down as the "low float pullback trade": four steps and a hard warning never to take it in a back-side (weak) stock. He uses the same idea under the names "first pullback", "dip long", "dip buy" and "farmer skill". In July 2025 he called dip buys into a strong stock's support "a variation of the capitulation trade"; [CON-260](#con-260--dip-buy-pullback-in-an-uptrend-or-a-capitulation-variation-re-test-of-taxonomy-con-003) tests that overlap.
+The pullback long buys a fast pullback into a clear support area in a stock that is already trending up. The entry comes where the pullback holds, or where it briefly breaks the support and then reclaims it (a false breakdown), and the trade is expected to bounce at once. The thesis is that in a bullish trend buyers outnumber sellers. Shorts who sold into the rise are sitting on a quick profit they have not yet taken, so a false breakdown makes them cover just as buyers step in, and the bounce is fast. On 2025-01-16 Oliver set this down as the "low float pullback trade": four steps and a hard warning never to take it in a back-side (weak) stock. He uses the same idea under the names "first pullback", "dip long", "dip buy" and "farmer skill". In July 2025 he called dip buys into a strong stock's support ‘a variation of the capitulation trade’; [CON-260](#con-260--dip-buy-pullback-in-an-uptrend-or-a-capitulation-variation-re-test-of-taxonomy-con-003) tests that overlap.
 
 | Field | Value |
 |---|---|
@@ -55,7 +55,7 @@ The pullback long buys a fast pullback into a clear support area in a stock that
 
 ## 4. Suitable market environment
 - He said that opening-drive-up stocks that pull back and form a setup (long the pullback support or the breakout) were "super effective when 2021 market". [EXPLICIT · MEDIUM] EV-R-20241029-017-a
-- In late October 2024 he said the very bullish market forced him to watch long setups he rarely does. RDDT was "just adapting to the market". [EXPLICIT · MEDIUM] EV-R-20241031-010-a, EV-R-20241031-014-a
+- In late October 2024 he said the very bullish market forced him to watch long setups he rarely does. RDDT was ‘just adapting to the market’. [EXPLICIT · MEDIUM] EV-R-20241031-010-a, EV-R-20241031-014-a
 - From late August 2025 he prefers longs in general, because short locates under SSR became hard to fill while "long no limit". This affects all longs, not this setup in particular. [CONTEXT_DEPENDENT · MEDIUM] EV-R-20250830-009-a, EV-R-20250830-010-a
 - Index or regime filters specific to this setup: UNKNOWN — not documented in the training material (searched: pullback/dip evidence for SPY, QQQ, index, market). For regime in general see KR-0102 and KR-0109 in [Market_Context.md](../Market_Context.md).
 
@@ -146,7 +146,7 @@ The pullback long buys a fast pullback into a clear support area in a stock that
 - Documented stops:
   - LYFT: bought 13, stop 12.98, two cents under the bar low near 13. [EXPLICIT · MEDIUM] EV-R-20250213-013-a
   - LICY: bought 0.94, stop at the day low (KR-0609). [EXPLICIT · MEDIUM] EV-R-20250116-037-a
-  - First-pullback breakouts: the 1-minute breakout-bar low, "just a few cents of risk". [EXPLICIT · MEDIUM] EV-R-20241111-028-a
+  - First-pullback breakouts: the 1-minute breakout-bar low, ‘just a few cents of risk’. [EXPLICIT · MEDIUM] EV-R-20241111-028-a
 - In the knife-catch form no stop price is given; he reduced when it was "唔對路" (not right) and added back later. Stop level: UNKNOWN (searched the CAN and OPEN review blocks of 2025-07-15). [EXPLICIT · MEDIUM] EV-R-20250716-024-a
 
 ## 15. Risk considerations
@@ -186,10 +186,10 @@ Results are documented for 6 of 27 trades. Five are wins, listed here. The 21 tr
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
 | 2024-09-06 | CHPT | TRD-20240906-CHPT-01; EV-R-20240909-001-a | IMG-5f92307d6aea, IMG-bc69da58b330 | He had shorted the open; price plunged on volume to about 1.32 | Long on the dip at about 1.32, bounce to about 1.37 (chart) | "quick 500 usd" for the short and the dip buy together. Structurally a flush bounce, not a with-trend pullback (section 22) |
-| 2024-10-30 | RDDT | TRD-20241030-RDDT-01; EV-R-20241031-011-a, EV-R-20241031-013-a, EV-R-20241031-014-a | IMG-3bcb3fc2c8ad | Daily breakout, strong premarket, opening drive from about 104 to 110; a tight first pullback holding about 108 | Long on the support false breakdown; push to about 112 by the last bar | "not his easy-money trade, just adapting to the market, and it paid off" |
+| 2024-10-30 | RDDT | TRD-20241030-RDDT-01; EV-R-20241031-011-a, EV-R-20241031-013-a, EV-R-20241031-014-a | IMG-3bcb3fc2c8ad | Daily breakout, strong premarket, opening drive from about 104 to 110; a tight first pullback towards about 108 | Long on the support false breakdown; push to about 112 by the last bar | not his easy-money trade, just adapting to the market, and it paid off (paraphrase) |
 | 2025-01-15 | LICY | TRD-20250115-LICY-02; EV-R-20250116-041-a, EV-R-20250116-045-a | IMG-c36de0f0fab2, IMG-003998a07fa4 | Weak pullback and a tight range under $1 after a failed first long | Bought the $1 break "huge size" (20k), sold all at about 1.06 on re-offers | Prices stated, no P&L figure. Weak-pullback variant with a breakout entry |
 | 2025-02-12 | LYFT | TRD-20250212-LYFT-02; EV-R-20250213-013-a, EV-R-20250213-018-a | IMG-4fff8ff4668c, IMG-850ae62a6980 | First pullback to a rising VWAP after the open run; green tape; 2-minute bar low near 13 | Long 13, stop 12.98, all out near 13.25; price kept rising | "easy sit trend long"; the exit "without any reason" was on9 |
-| 2025-07-15 | CAN | TRD-20250715-CAN-01; EV-R-20250716-015-a, EV-R-20250716-018-a, EV-R-20250716-020-a, EV-R-20250716-024-a | IMG-195c5e350ace, IMG-305bf9ed6109, IMG-c3c464d42de7 | Day 2 after a super-strong day 1; plan was a day-1-high breakout; the open dropped fast from 0.94 to 0.88 into day-1 support 0.90/0.88 | Heavy dip buy (60-70k, unit not stated); reduced and re-added; held towards the day high | "this 1.5k almost all my profit"; "not easy trade for beginner" |
+| 2025-07-15 | CAN | TRD-20250715-CAN-01; EV-R-20250716-015-a, EV-R-20250716-018-a, EV-R-20250716-020-a, EV-R-20250716-024-a | IMG-195c5e350ace, IMG-305bf9ed6109, IMG-c3c464d42de7 | Day 2 after a super-strong day 1; plan was a day-1-high breakout; the open dropped fast from 0.94 to 0.88 into day-1 support 0.90/0.88 | Heavy dip buy (60-70k, unit not stated); reduced and re-added; held towards the day high | "this 1.5k almost all my profit"; ‘not easy trade for beginner’ |
 
 ## 21. Failed historical examples
 
@@ -206,12 +206,12 @@ Results are documented for 6 of 27 trades. Five are wins, listed here. The 21 tr
 | NAK 2025-07-17 | Dip buy at a daily area | No up-trend: the stock had fallen all morning; Oliver reframed it by capitulation rules (x2 volume, short buy window) | EV-R-20250718-014-a, EV-R-20250718-028-a vs EV-R-20250117-014-a |
 | CHPT 2024-09-06 | "buy the dip" | A flush bounce after he shorted a fading open, closer to [SET-CAPITULATION-LONG](SET-CAPITULATION-LONG.md); shows the dip-buy label spanned both contexts from the start | EV-R-20240909-001-a · IMG-5f92307d6aea |
 | Back-side pullback (schematic) | Pullback to support | A falling trend: "don't call it pullback trade, call it on9 trade" | EV-R-20250117-014-a · IMG-08c144b99c35 |
-| NFE 2025-09-08 | Pullbacks in a trend | A weak daily that gapped below support: pullbacks there are shorted ("short every possible short setup, pullback or breakdown") | EV-R-20250909-009-a |
+| NFE 2025-09-08 | Pullbacks in a trend | A weak daily that gapped below support: pullbacks there are shorted (‘short every possible short setup, pullback or breakdown’) | EV-R-20250909-009-a |
 | IONQ, UPST, AAOI, XPEV 2024-11-07/08 | "first pullback breakout" | Entry on the break of a pause with a 1-minute bar-low stop: breakout mechanics; see [SET-BREAKOUT-LONG](SET-BREAKOUT-LONG.md) | EV-R-20241111-015-a, EV-R-20241111-028-a |
 | OTLK 2025-08-28 | "strong opening drive, weak pullback" | The weak pullback set up a break of 0.93 with a big ask holding: a breakout, his "play of the day" | EV-R-20250829-008-a, EV-R-20250829-002-a |
 | XYZ 2025-05-02 | Pullback in a bounce | Pullback held above 50% and ranged near the range high: read as a range that breaks up; see [SET-RANGE-AT-TOP-BREAKOUT](SET-RANGE-AT-TOP-BREAKOUT.md) | EV-R-20250504-019-a |
 | AIIO 2025-09-26 | "dip buy" after a fade | A base at a low after a volume spike, labelled bouncy ball / hold ask; see [SET-BOUNCY-BALL-LONG](SET-BOUNCY-BALL-LONG.md) | EV-S-20250926-016-a · IMG-509bb79feca1 |
-| CAN, OPEN 2025-07-15 | Pullback into day-1 support | Called "a variation of the capitulation trade"; overlap case ([CON-260](#con-260--dip-buy-pullback-in-an-uptrend-or-a-capitulation-variation-re-test-of-taxonomy-con-003)) | EV-R-20250716-029-a, EV-R-20250716-032-a |
+| CAN, OPEN 2025-07-15 | Pullback into day-1 support | Called ‘a variation of the capitulation trade’; overlap case ([CON-260](#con-260--dip-buy-pullback-in-an-uptrend-or-a-capitulation-variation-re-test-of-taxonomy-con-003)) | EV-R-20250716-029-a, EV-R-20250716-032-a |
 
 ## 23. Missed opportunities
 
@@ -235,7 +235,7 @@ Results are documented for 6 of 27 trades. Five are wins, listed here. The 21 tr
 - **October-November 2024:** inside opening-drive and daily-breakout longs (RDDT "first pullback", IONQ and UPST "first pullback breakout"), in a market he called very bullish. [EXPLICIT · MEDIUM] EV-R-20241031-011-a, EV-R-20241111-015-a, EV-R-20241031-010-a
 - **January 2025:** set down as the "low float pullback trade" with four steps, the back-side warning, the psychology and the stop rule, and applied the next day on LAES. 12 of the 35 Oliver items date from this month, mostly from one review. [EXPLICIT · HIGH] EV-R-20250117-005-a, EV-R-20250120-002-a
 - **February-March 2025:** "farmer skill" dip buys (LYFT, ICCT). [EXPLICIT · MEDIUM] EV-R-20250213-009-a, EV-R-20250401-039-a
-- **July 2025:** the dip buy is reframed as a capitulation variation (CAN, OPEN); a failed dip buy follows on NAK; the low-float rule appears ("breakout long or dip long" only). [EXPLICIT · MEDIUM] EV-R-20250716-029-a, EV-R-20250718-016-a, EV-R-20250724-041-a
+- **July 2025:** the dip buy is reframed as a capitulation variation (CAN, OPEN); a failed dip buy follows on NAK; the low-float rule appears (‘breakout long or dip long’ only). [EXPLICIT · MEDIUM] EV-R-20250716-029-a, EV-R-20250718-016-a, EV-R-20250724-041-a
 - **Last use, September-October 2025:** BYND dip buy at the 2-minute bar low and MA; GPUS on the 5-minute chart; BYND first pullback holding above the premarket high. [EXPLICIT · MEDIUM] EV-R-20250930-012-a, EV-R-20251007-026-a, EV-R-20251020-012-a
 - Oliver items by month: 2024-09 1, 2024-10 4, 2024-11 2, 2025-01 12, 2025-02 2, 2025-03 1, 2025-05 1, 2025-06 1, 2025-07 6, 2025-08 1, 2025-09 2, 2025-10 2. None appear in December 2024 or April 2025.
 - The January peak looks like one teaching review, not a change in frequency. The July reframing is a change in wording, not in conditions: the conditions of January reappear in July ([CON-260](#con-260--dip-buy-pullback-in-an-uptrend-or-a-capitulation-variation-re-test-of-taxonomy-con-003)). [INFERRED · MEDIUM] EV-R-20250117-005-a, EV-R-20250716-025-a
@@ -260,7 +260,7 @@ Results are documented for 6 of 27 trades. Five are wins, listed here. The 21 tr
 - **Entries and stops: MEDIUM.** Six entry forms are documented, most from one trade each; exact stop prices exist for two trades (LYFT, LICY).
 - **Exits and management: MEDIUM.** Targets and exits are documented for LYFT, LICY, CAN and FUBO. Sizing logic is largely unstated.
 - **Examples: LOW.** 21 of 27 trades have no documented result, and two of the six with results do not meet the setup's conditions.
-- **Timing of the evidence.** 34 of 35 items are review-channel posts written after the session. The ten DURING_EXECUTION items are retrospective accounts of execution; contemporaneous material is limited to intraday screenshots (for example the LYFT status line at 10:48) and one live-room post.
+- **Timing of the evidence.** 34 of 35 items are review-channel posts written after the session. The ten DURING_EXECUTION items are retrospective accounts of execution; material from the session itself is limited to intraday screenshots (for example the LYFT status line at 10:48) and one live-room post.
 - **Extraction uncertainty.** The digest's label match pulls in breakout-type "first pullback breakout" trades and capitulation-type dip buys. These are separated in sections 11 and 22.
 - **Open questions:** the stop in the knife-catch form; whether tape confirmation is required before entry or only validates it afterwards; how far below the support a false breakdown may go before it counts as a real break.
 
@@ -270,28 +270,28 @@ Results are documented for 6 of 27 trades. Five are wins, listed here. The 21 tr
 - **Position A: with-trend pullback** (2025-01-16, 2025-02-12, 2025-03-31, 2025-07-23). "1 bullish trend (Must be)"; "farmer skill to buy the dip" in a strong LYFT; "the easiest long the dip, is the Strrong up leg, and first pullback"; "confirm daily is strong intraday is strong ... 2 dip long". EV-R-20250117-005-a, EV-R-20250117-014-a, EV-R-20250213-009-a, EV-R-20250401-039-a, EV-R-20250724-041-a.
 - **Position B: capitulation variation** (2025-07-15). "呢D dip buy ,其實係capitulation trade 既一種變化 ... 買入點打法差唔多, 不過緊加微觀" (these dip buys are really a variation of the capitulation trade; the entry approach is about the same, but even more micro). OPEN is described as "over extended, speed up into support". EV-R-20250716-029-a, EV-R-20250716-032-a, EV-R-20250716-015-a.
 - **Test.** The July cases meet every January condition, read on a multi-day scale. CAN had a super-strong day 1 (trend; "接飛刀前, 你要知道本身隻野係強", before catching a falling knife you must know the stock is strong). It had a named support (day-1 support 0.90/0.88), a fast drop ("the speed and slope is everything"), a stop-run wick through 0.90 that closed back above it (a false breakdown, IMG-305bf9ed6109) and a tape read ("你要知道盤點打"). EV-R-20250716-025-a, EV-R-20250716-015-a.
-  - What differs is the entry mechanics: he buys into the panic low on tape and scales in and out ("more micro"), rather than waiting for the false breakdown and a clean bounce.
+  - What differs is the entry mechanics: he buys into the panic low on tape and scales in and out (‘more micro’), rather than waiting for the false breakdown and a clean bounce.
   - The label "dip buy" was already used in September 2024 for a flush bounce in a fading stock (CHPT, EV-R-20240909-001-a).
   - When the strong-stock condition was missing (NAK, 2025-07-17), the dip buy failed and he judged it by capitulation criteria (x2 volume, short buy window). EV-R-20250718-016-a, EV-R-20250718-028-a.
 - **Conclusion.** Not a conflict in method. "Dip buy" names an entry tactic: buy a fast drop into a clear support and get out if there is no immediate bounce. He applies it to two contexts.
   - In a proven-strong stock it is this setup.
   - When the drop itself is the over-extended exhaustion move, it belongs to the capitulation family ([SET-CAPITULATION-LONG](SET-CAPITULATION-LONG.md)).
   - The July 2025 cases sit in the overlap: strong on the daily, capitulation-like on the intraday. That is why both names fit.
-  - Proven prior strength is what separates them. This agrees with the "EXPLAINED in part" reading in [Setup_Taxonomy.md](../Setup_Taxonomy.md) and in the capitulation-long entry, and adds the NAK and CHPT cases.
+  - Proven prior strength is what separates them. This agrees with the ‘EXPLAINED in part’ reading in [Setup_Taxonomy.md](../Setup_Taxonomy.md) and in the capitulation-long entry, and adds the NAK and CHPT cases.
 - **Status: EXPLAINED.** [INFERRED · MEDIUM] Rests on one January review, one July review and three trades.
 
 ### CON-261 · Up-trend requirement versus the LAES dip long under a faded daily
 - **Position A:** "don't do that pullback trade in back side (weak stock or bearish stock)" (2025-01-16). EV-R-20250117-014-a.
-- **Position B:** the next session (2025-01-17) he took the LAES dip long "using the same method". On its daily chart the stock had faded from a spike to about 11 back to about 4.8, under a falling 10 EMA. EV-R-20250120-002-a · IMG-3c749e11682f.
+- **Position B:** the next session (2025-01-17) he took the LAES dip long ‘using the same method’. On its daily chart the stock had faded from a spike to about 11 back to about 4.8, under a falling 10 EMA. EV-R-20250120-002-a · IMG-3c749e11682f.
 - **Explanation.** His stated daily read was "daily chart pre market break prior bar high, ready to go", and the intraday structure was a "powerful up move" (EV-R-20250120-006-a, EV-R-20250120-008-a). He defines back side by a turn through the prior daily bar together with lower highs and lower lows intraday (EV-R-20250426-007-a; KR-0111 in [Market_Context.md](../Market_Context.md)), not by the moving-average trend. A premarket break of the prior bar high is the opposite signal.
-- **Status: EXPLAINED.** [INFERRED · MEDIUM] One case; the chart reading is from the chart record, not re-measured.
+- **Status: EXPLAINED.** [INFERRED · LOW] One case. The daily chart was re-checked on audit: price is above the prior bar high but under a falling 10 EMA.
 
 ### CON-262 · "Fast pullback" versus "weak pullback"
 - **Position A:** "fast pullback is important" because shorts hold quick, untaken profits (2025-01-16); "2 fast drop" (2025-01-17); "the speed and slope is everything" (2025-07-15). EV-R-20250117-022-a, EV-R-20250120-008-a, EV-R-20250716-015-a.
 - **Position B:** a "weak pullback" is read as strength and as the reason to buy:
   - FUBO "the pullback only above 4.90 ... weak pullback" (2025-01-08);
   - LICY "when the pullback is so weak" (2025-01-15);
-  - TIGR's A+ "strong intraday up-leg with a weak pullback" (2024-10-03);
+  - TIGR's A+ ‘strong intraday up-leg with a weak pullback’ (2024-10-03);
   - OTLK "strong opening drive, weak pullback" (2025-08-28);
   - UNCY "given the weak pullback" (2025-06-10).
   - EV-R-20250109-022-a, EV-R-20250116-041-a, EV-R-20241004-016-a, EV-R-20250829-008-a, EV-R-20250611-012-a.

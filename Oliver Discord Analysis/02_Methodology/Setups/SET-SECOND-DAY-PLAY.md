@@ -52,7 +52,7 @@ It was a named playbook item from August 2024 ("Playbook: Seond day play"), and 
   - "Consolidation Above Day 1 High" (TIGR). [EXPLICIT · MEDIUM] EV-R-20241005-004-a
   - "this is Day 2, gap up above day 1 high" (CAPR). [EXPLICIT · MEDIUM] EV-R-20240926-017-a
   - "day 1 is down, and next day gap up above day 1 high" (NIO, a "Good gap"). [EXPLICIT · MEDIUM] EV-R-20250912-012-a
-  - "daily breakout day 2" (PONY). [EXPLICIT · MEDIUM] EV-R-20250508-004-a
+  - ‘daily breakout day 2’ (PONY). [EXPLICIT · MEDIUM] EV-R-20250508-004-a
 - Reversal form: "day 2 can't push back after breakout day 1 low and come back to day 1 range" (WOLF, long). [EXPLICIT · MEDIUM] EV-R-20250401-042-a
 - Bare day counts: "day 2" (MLGO, ALTS, BURU) and watchlist notes "C, day2" (ENVX, AVTR). [EXPLICIT · MEDIUM] EV-R-20250523-013-a, EV-R-20250904-004-a, EV-R-20251016-043-a, EV-R-20250805-001-a
 - The scanner window "Second Day Play" in his Trade Ideas layout. [OBSERVED · MEDIUM] EV-S-20241231-001-f
@@ -121,14 +121,14 @@ It was a named playbook item from August 2024 ("Playbook: Seond day play"), and 
   - break of the premarket high (Unity). [EXPLICIT · MEDIUM] EV-R-20240914-004-a
   - break of the Day-1 high (PRQR). [EXPLICIT · MEDIUM] EV-R-20241018-007-a
   - consolidation above the Day-1 high (TIGR). [EXPLICIT · MEDIUM] EV-R-20241005-004-a
-  - "the 1min bar break high" at the open when the first bar is a range bar or a red bar (NIO; the rule of an outside room he was studying). [EXPLICIT · MEDIUM] EV-R-20250912-014-a, EV-R-20250912-006-a
+  - ‘the 1min bar break high’ at the open when the first bar is a range bar or a red bar (NIO; the rule of an outside room he was studying). [EXPLICIT · MEDIUM] EV-R-20250912-014-a, EV-R-20250912-006-a
   - tight opening-range breakout (BURU). [EXPLICIT · MEDIUM] EV-R-20251016-043-a
   - hitting a big ask at a whole number (MLGO $2). [EXPLICIT · MEDIUM] EV-R-20250523-014-a
 - **Short:**
   - break of the Day-1 low after a small bounce at the level (IQ). [EXPLICIT · MEDIUM] EV-R-20240826-009-a
   - break of the Day-1 low (JBLU). [EXPLICIT · HIGH] EV-R-20241031-004-a
   - bouncy ball near a Day-1 level, then the break (GPUS 0.55, filled 0.56). [EXPLICIT · HIGH] EV-R-20251010-002-a, EV-R-20251010-012-a, EV-R-20251010-057-a
-- **Reversal:** long when the Day-1-low break fails and price is back in the Day-1 range. WOLF's actual entry was the 2.6 breakout. [EXPLICIT · HIGH] EV-R-20250401-042-a, EV-R-20250401-044-a
+- **Reversal:** long when the Day-1-low break fails and price is back in the Day-1 range. WOLF's actual entry was the 2.6 breakout. [EXPLICIT · MEDIUM] EV-R-20250401-042-a, EV-R-20250401-044-a
 
 ## 12. Entry timing
 - Mostly at or soon after the open, from alerts set at the Day-1 levels:
@@ -240,7 +240,7 @@ Results are documented for 4 of Oliver's 17 trades, all wins; 13 have no documen
 - EV-R-20250401-042-a: WOLF reclaim of the Day-1 range (reversal).
 - EV-R-20250523-013-a: noticed because it was traded the day before.
 - EV-R-20250716-004-a, EV-R-20250716-009-a: CAN plan versus actual open.
-- EV-R-20250925-031-a: "often what I earn is their Day 2".
+- EV-R-20250925-031-a: ‘often what I earn is their Day 2’.
 - EV-R-20251010-002-a, EV-R-20251010-012-a: GPUS second-day short at the Day-1 level.
 - EV-R-20251016-043-a: BURU Day-2 tight opening-range breakout.
 - EV-S-20241231-001-f: "Second Day Play" scanner window.
@@ -255,7 +255,7 @@ Results are documented for 4 of Oliver's 17 trades, all wins; 13 have no documen
 
 ## Contradictions
 - No new contradiction found. Searched: day 2, second-day and day-1 terms with loss, mistake and "don't" words, and the Day-1 turn versus Day-2 statements.
-- The apparent conflict between "the first day breaking the prior bar low is the best attack day" and "often what I earn is their Day 2" (taxonomy CON-005) is re-tested and reconciled in [SET-DAILY-OVEREXTENDED-TURN](SET-DAILY-OVEREXTENDED-TURN.md): the two match once the days are aligned to the bars. This entry adds no new evidence against that conclusion. EV-R-20250925-031-a
+- The apparent conflict between ‘the first day breaking the prior bar low is the best attack day’ and ‘often what I earn is their Day 2’ (taxonomy CON-005) is re-tested and reconciled in [SET-DAILY-OVEREXTENDED-TURN](SET-DAILY-OVEREXTENDED-TURN.md): the two match once the days are aligned to the bars. This entry adds no new evidence against that conclusion. EV-R-20250925-031-a
 
 ## Related documents
 - [Setup_Taxonomy.md](../Setup_Taxonomy.md) (MOD-DAY-2, CON-005) · [SET-MULTIDAY-BREAKOUT](SET-MULTIDAY-BREAKOUT.md) · [SET-DAILY-OVEREXTENDED-TURN](SET-DAILY-OVEREXTENDED-TURN.md) · [SET-PULLBACK-LONG](SET-PULLBACK-LONG.md) · [SET-SUPPORT-LONG](SET-SUPPORT-LONG.md) · [SET-BREAKOUT-LONG](SET-BREAKOUT-LONG.md) · [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md) · [SET-ANTI](SET-ANTI.md)

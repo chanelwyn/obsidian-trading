@@ -16,7 +16,7 @@ tags: [oliver-research, setup]
 ---
 # ANTI (SET-ANTI)
 
-ANTI is a reversal setup that Oliver took from the course material 關鍵買賣點 ("key buy/sell points") and introduced as a "new setup" on 2025-01-21 with RGTI. The thesis: once a stock has capitulated and is over-extended, a big pullback stops the momentum; the next bounce back towards the high, on low volume, forms a lower high, and that first lower high is the best place to short. He presents it as the alternative to shorting the top of a capitulation ("wait for the turn"), and in October 2025 he restricted it to stocks whose daily chart is also over-extended. The long mirror (first higher low after a sell-off) is shown once (WBA). Documented use is thin: one definition post, one taken trade with a stated win (PSKY), two missed examples (RR, DVLT) and a disputed "Anti Trade" label on a losing RR trade.
+ANTI is a reversal setup that Oliver took from the course material 關鍵買賣點 (‘key buy/sell points’) and introduced as a "new setup" on 2025-01-21 with RGTI. The thesis: once a stock has capitulated and is over-extended, a big pullback stops the momentum; the next bounce back towards the high, on low volume, forms a lower high, and that first lower high is the best place to short. He presents it as the alternative to shorting the top of a capitulation (‘wait for the turn’), and in October 2025 he restricted it to stocks whose daily chart is also over-extended. The long mirror (first higher low after a sell-off) is shown once (WBA). Documented use is thin: one definition post, one taken trade with a stated win (PSKY), two missed examples (RR, DVLT) and a disputed "Anti Trade" label on a losing RR trade.
 
 | Fact | Value |
 |---|---|
@@ -33,13 +33,13 @@ ANTI is a reversal setup that Oliver took from the course material 關鍵買賣�
 | Overall confidence | MEDIUM |
 
 ## 1. Setup name
-- "ANTI setup", from 關鍵買賣點 ("key buy/sell points"), introduced as "new setup i want to talk about". [EXPLICIT · HIGH] EV-R-20250122-025-a
+- "ANTI setup", from 關鍵買賣點 (‘key buy/sell points’), introduced as "new setup i want to talk about". [EXPLICIT · HIGH] EV-R-20250122-025-a
 - Later wording: "Anti concept" (2025-08-13) and "first lower high short -> so called Anti in 關鍵買賣點" (2025-10-07). [EXPLICIT · MEDIUM] EV-R-20250814-021-a, EV-R-20251008-046-a
 
 ## 2. Alternative terminology
 - "lower high turn": Oliver says Lance "always talk about this lower high turn" when introducing ANTI. [EXPLICIT · HIGH] EV-R-20250122-032-a
 - "first lower high short"; on the same day he calls the RR and DVLT examples "Bounce short or called lower high short", so ANTI is the first, earliest form of the bounce short (see [SET-BOUNCE-SHORT](SET-BOUNCE-SHORT.md)). [EXPLICIT · MEDIUM] EV-R-20251008-043-a, EV-R-20251008-046-a
-- "Form Higher lower" (PDD, 2024-08-26), one of his "two bounce setups", is matched here as the long mirror. Membership is researcher inference: the ANTI name appears only from 2025-01-21. [INFERRED · LOW] EV-R-20240827-006-a
+- "Form Higher lower" (PDD, 2024-08-26), one of his ‘two bounce setups’, is matched here as the long mirror. Membership is researcher inference: the ANTI name appears only from 2025-01-21. [INFERRED · LOW] EV-R-20240827-006-a
 - "Anti" also appears in two titles of losing trades whose meaning is uncertain: "3-April-2025 UAA Anti Opening drive: Don't Trade what you think" and "25-Sept-2025 Anti Trade RR". See CON-215 and the CON-006 conclusion below. [CONTRADICTED · LOW] EV-R-20250404-001-a, EV-R-20250925-023-a
 
 ## 3. Underlying trading thesis
@@ -135,7 +135,7 @@ Oliver's four points (2025-01-21), as stated. Points 1-3 are restated in other w
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
 | 2025-08-13 | PSKY | TRD-20250813-PSKY-03; EV-R-20250814-021-a, EV-R-20250814-025-a, EV-R-20250814-027-a, EV-R-20250814-029-a | IMG-f9aa20ac958a, IMG-0952f436aae7 | Parabolic climb; first big red bar broke the prior bar low; plan: wait for the lower high, then short the resistance or the range-low breakdown | Shorted the breakdown twice; stated win, amount not given | "大家睇我好似賺好多, 但其實我都好廢" (you think I made a lot, but actually I was useless): size too big, exited too early; "if second short can hold, that would be 35k" (EV-R-20250814-037-a) |
-| 2024-08-26 | PDD (long mirror, membership inferred) | TRD-20240826-PDD-01; EV-R-20240827-006-a, EV-R-20240827-008-a | IMG-d060b085dc8b | Gap down and slide with no bounce; higher low and a small base on the 10 EMA | Long in the base, out around 100-101; stated main profit of the day | "I think I win just because of luck" (trade record) |
+| 2024-08-26 | PDD (long mirror, membership inferred) | TRD-20240826-PDD-01; EV-R-20240827-006-a, EV-R-20240827-008-a | IMG-d060b085dc8b | Gap down and slide with no bounce; higher low and a small base on the 10 EMA | Long in the base, out around 100-101; stated main profit of the day | "I think I win just because of luck" (trade record); later softened to "may be 5050" (EV-R-20240827-011-a) |
 
 ## 21. Failed historical examples
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
@@ -161,7 +161,7 @@ Trades with no documented result (counted, not listed): 5 of 8 — RGTI spots 2-
 - Entry choice is discretionary: short the lower-high resistance or wait for the range-low breakdown; PSKY took the breakdown. [EXPLICIT · MEDIUM] EV-R-20250814-026-a, EV-R-20250814-027-a, EV-R-20250814-029-a
 - Long mirror: the same logic after a heavy-volume drop (WBA), a higher low instead of a lower high. Shown once, no trade. [EXPLICIT · MEDIUM] EV-R-20250122-040-a, TRD-20250121-WBA-01
 - Daily over-extension is weighed as expected value, not applied as a hard rule. [EXPLICIT · MEDIUM] EV-R-20251008-053-a
-- Oliver's October 2025 rule-of-thumb post lists "capitulation, lower-high short or higher-low long" as the plays for an extended run, i.e. ANTI is one choice among several at that stage. [INFERRED · MEDIUM] EV-R-20251008-062-a · Charts: IMG-dfd2f9a574d4
+- Oliver's October 2025 rule-of-thumb post lists ‘capitulation, lower-high short or higher-low long’ as the plays for an extended run, i.e. ANTI is one choice among several at that stage. [INFERRED · MEDIUM] EV-R-20251008-062-a · Charts: IMG-dfd2f9a574d4
 
 ## 25. Evolution over time
 - 2024-08 to 2024-09, before the name: "Form Higher lower" bounce long (PDD); "wait it form LH" after losing on front-side shorts. [EXPLICIT · MEDIUM] EV-R-20240827-006-a, EV-R-20241001-019-a, EV-R-20241001-014-a
@@ -199,10 +199,10 @@ Trades with no documented result (counted, not listed): 5 of 8 — RGTI spots 2-
 ### CON-215 · "Anti" as a setup name versus "Anti" as a title on losing trades
 - **Position A:** "ANTI setup from 關鍵買賣點" is a defined short-the-first-lower-high setup (2025-01-21, restated 2025-10-07). EV-R-20250122-025-a, EV-R-20251008-046-a
 - **Position B:** two losing trades carry "Anti" in their titles: "3-April-2025 UAA Anti Opening drive: Don't Trade what you think", posted with "i upload my review of how to lose so much on patreon" (message R-20250404-002), and "25-Sept-2025 Anti Trade RR", a Day-3 short that lost. Both read like lesson titles about a trade not to repeat. EV-R-20250404-001-a, EV-R-20250925-023-a
-- **Possible explanation:** "Anti" may be used in titles for a counter-move or "anti-example" trade, separate from the course setup; or the RR title may mean an attempted ANTI short in the wrong context. The UAA review content is on Patreon, outside the archive, so the title cannot be tested.
+- **Possible explanation:** "Anti" may be used in titles for a counter-move or ‘anti-example’ trade, separate from the course setup; or the RR title may mean an attempted ANTI short in the wrong context. The UAA review content is on Patreon, outside the archive, so the title cannot be tested.
 - **Status:** OPEN.
 
-### CON-216 · "Spot 1 is ideal" versus his own entries at spots 2-3 and on the breakdown
+### CON-216 · ‘Spot 1 is ideal’ versus his own entries at spots 2-3 and on the breakdown
 - **Position A:** spot 1 (the lower high) has the highest expected value. EV-R-20250122-034-a, EV-R-20250122-036-a
 - **Position B:** on the RGTI example he entered at spots 2 and 3; on PSKY he planned both but took "the breakdown" (closer to spot 2). EV-R-20250122-036-a, EV-R-20250814-029-a
 - **Possible explanation:** plan versus execution. He names spot 1 as ideal with hindsight on RGTI; the breakdown entry gives confirmation at the cost of room. Not a change of rule.

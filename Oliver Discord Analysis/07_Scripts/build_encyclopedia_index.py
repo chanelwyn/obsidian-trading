@@ -100,6 +100,11 @@ def main():
          "- Examples separate what was known before the decision from what happened afterwards, and a trade "
          "counts as a success or failure example only when its result is documented. Most trades have no "
          "documented result, so the entries say little about how often a setup works.",
+         "- Reported results are selective. Across all setups, wins outnumber losses by about four to one among the "
+         "trades with a stated result, while Oliver puts his own win rate at \"3x%\" in May 2025 and \"40-50%\" for "
+         "one month in September 2025 (EV-R-20250507-045-a, EV-S-20250927-005-a). An entry with wins and no "
+         "documented loss (bouncy ball, second-day play, opening-range break, support long, failed opening drive, "
+         "range scalp) says nothing about its real success rate.",
          "- This is a reconstruction of a documented discretionary method for study, not trading advice.", "",
          "## Setups at a glance", "",
          "| Setup | Direction | Confidence | Evidence (Oliver) | Trades | Period | Fields UNKNOWN | Contradictions |",

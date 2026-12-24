@@ -7,6 +7,8 @@ separate *_Holdout files so the training files stay unchanged).
 What it does
 - Chart records: applies reviewer corrections (08_Intermediate/Chart_Analysis/corrections_*.jsonl),
   recording every change in `corrections_applied`.
+- `capture_timing` "intraday" becomes "unknown" when every linked message was posted with the market
+  closed (nothing in the archive shows when such a screenshot was taken; DECISIONS.md D-021).
 - Text and document records: applies auditor corrections (Agent_Reports/*_corrections.jsonl).
   Record-level "drop or mark duplicate" corrections move a record to Evidence_Superseded.jsonl.
   Free-text corrections to analysis.md are logged, not applied (analysis.md is not canonical data).
@@ -126,6 +128,20 @@ def acr_verdicts() -> dict:
     return out
 
 
+def downgrade_capture_timing(rec: dict, phase: dict) -> bool:
+    """'intraday' needs a message posted in PRE or RTH; otherwise the capture time is unknown."""
+    if rec.get("capture_timing") != "intraday":
+        return False
+    phases = [phase[m] for m in rec.get("message_ids") or [] if m in phase]
+    if not phases or any(p in ("PRE", "RTH") for p in phases):
+        return False
+    rec["capture_timing"] = "unknown"
+    rec.setdefault("corrections_applied", []).append(
+        {"field": "capture_timing", "reviewer": "merge_extraction.py (rule)", "source": "DECISIONS.md D-021",
+         "reason": "was 'intraday'; every linked message was posted with the market closed", "old_mismatch": False})
+    return True
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--include-holdout", action="store_true",
@@ -134,6 +150,7 @@ def main() -> None:
 
     status = task_status()
     splits = ["training"] + (["holdout"] if a.include_holdout else [])
+    phase = {m["message_id"]: m["et_phase"] for m in jl(DATA / "Messages.jsonl")}
     log = {"batches": {}, "corrections": {"chart_applied": 0, "chart_old_mismatch": 0, "text_applied": 0,
                                            "text_skipped": [], "superseded": []},
            "evidence_id_remaps": {}, "trade_multi_account": [], "session_multi_account": [],
@@ -159,6 +176,7 @@ def main() -> None:
                 c["_source"] = cf.name
                 corr[c["img_id"]].append(c)
         charts = []
+        capture_downgraded = 0
         for b in batches:
             if b["kind"] != "visual":
                 continue
@@ -180,6 +198,7 @@ def main() -> None:
                     log["corrections"]["chart_old_mismatch"] += int(bool(mismatch))
                 if applied:
                     r["corrections_applied"] = applied
+                capture_downgraded += downgrade_capture_timing(r, phase)
                 charts.append(r)
         charts.sort(key=lambda r: (r.get("batch_id", ""), r["img_id"]))
         wjl(DATA / f"Chart_Records{suffix}.jsonl", charts)
@@ -349,7 +368,8 @@ def main() -> None:
         wjl(DATA / f"Escalations{suffix}.jsonl", esc)
 
         log[f"counts{suffix}"] = {
-            "batches_merged": len(batches), "chart_records": len(charts), "evidence": len(ev_main),
+            "batches_merged": len(batches), "chart_records": len(charts),
+            "capture_timing_downgraded": capture_downgraded, "evidence": len(ev_main),
             "evidence_superseded": len(ev_sup), "trades": len(trades), "sessions": len(sessions),
             "qa_pairs": sum(len(r["qa_pairs"]) for r in per_batch.values()), "documents": len(docs),
             "escalations": len(esc), "escalations_by_status": dict(Counter(e.get("status") for e in esc)),

@@ -112,9 +112,9 @@ This entry groups the textbook reversal shapes Oliver names now and then: a doub
 ## 20. Successful historical examples
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2025-01-22 | KULR | TRD-20250122-KULR-01; EV-R-20250123-019-a, EV-R-20250123-021-a | IMG-93c1e491600d | Opening drive made two equal highs about 12 minutes apart | Shorted the double top, took profit at support; win inferred from his wording, small | "300-400" per trade, nothing he especially liked |
+| 2025-01-22 | KULR | TRD-20250122-KULR-01; EV-R-20250123-019-a, EV-R-20250123-021-a | IMG-93c1e491600d | Opening drive made two near-equal highs about 10 minutes apart | Shorted the double top, took profit at support; win inferred from his wording, small | "300-400" per trade, nothing he especially liked |
 
-Trades with no documented result (counted, not listed): BILI double top (graded "Easy Play"), CPNG triple bottom (one of "the two easiest"), SMR double bottom, UAMY 123 low (hypothetical). The ROKU result (mixed) belongs to a "short every breakdown" plan, not to the double top; the QBTS head-and-shoulders win is a student trade.
+Trades with no documented result (counted, not listed): BILI double top (graded "Easy Play"), CPNG triple bottom (one of ‘the two easiest’), SMR double bottom, UAMY 123 low (hypothetical). The ROKU result (mixed) belongs to a "short every breakdown" plan, not to the double top; the QBTS head-and-shoulders win is a student trade.
 
 ## 21. Failed historical examples
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
@@ -136,7 +136,7 @@ Trades with no documented result (counted, not listed): BILI double top (graded 
 - 123 low: "of course 我好少打呢種, 不過need to database, may be later can play, who knows" (of course I rarely play this kind, but it needs to go in the database; maybe later). [EXPLICIT · MEDIUM] EV-R-20251022-025-a
 
 ## 25. Evolution over time
-- First use 2024-08-19 (ASTS head and shoulders, failed); double tops in October 2024 and January 2025; bottoms in November 2024 and January 2025; the 123 low added on 2025-10-21 as a 關鍵買賣點 turn pattern "for the database". [EXPLICIT · MEDIUM] EV-R-20240820-004-a, EV-R-20241004-004-a, EV-R-20250123-019-a, EV-R-20251022-013-a
+- First use 2024-08-19 (ASTS head and shoulders, failed); double tops in October 2024 and January 2025; bottoms in November 2024 and January 2025; the 123 low added on 2025-10-21 as a 關鍵買賣點 turn pattern ‘for the database’. [EXPLICIT · MEDIUM] EV-R-20240820-004-a, EV-R-20241004-004-a, EV-R-20250123-019-a, EV-R-20251022-013-a
 - Oliver evidence by trading month: 2024-08 3, 2024-10 2, 2024-11 1, 2025-01 2, 2025-10 3. No trend; thin evidence.
 
 ## 26. Supporting evidence references
@@ -159,7 +159,7 @@ Trades with no documented result (counted, not listed): BILI double top (graded 
 
 ## Contradictions
 
-### CON-220 · UAMY 2025-10-21: "don't rush in without capitulation" versus a 123 low long on the same stock
+### CON-220 · UAMY 2025-10-21: ‘don't rush in without capitulation’ versus a 123 low long on the same stock
 - **Position A:** "over extended 唔等於Capitulation ... price 沒有x2 ... vol 沒有x2 ... 就咁沖入去好難會有大幅同快既反彈" (over-extended is not capitulation; no price x2, no volume x2; rushing in rarely gives a big, fast bounce). EV-R-20251022-005-a
 - **Position B:** in the same review the 123 low (two failed breakdowns) is presented as a turn pattern with a target at the 20 EMA or VWAP. EV-R-20251022-013-a, EV-R-20251022-022-a
 - **Possible explanation:** setup difference. Position A rejects a capitulation buy; Position B supplies the missing exhaustion evidence from price structure instead of volume, and aims for a smaller target (20 EMA or VWAP) than a capitulation bounce. He also says he rarely plays it (EV-R-20251022-025-a).

@@ -110,7 +110,7 @@ Viewed for this entry: BBY (IMG-fd4f2fbd1f6c) and RGTI (IMG-d0b140e5faae).
 
 ## 13. Invalidation conditions
 
-- UNKNOWN: no stated rule for a range that breaks (searched the digest). TVGN's "or when the range breaks out" suggests that a break turns the trade into a breakout long; this is an inference. [INFERRED · LOW] EV-R-20241024-021-a
+- UNKNOWN: no stated rule for a range that breaks (searched the digest). TVGN's ‘or when the range breaks out’ suggests that a break turns the trade into a breakout long; this is an inference. [INFERRED · LOW] EV-R-20241024-021-a
 
 ## 14. Stop placement
 
@@ -118,7 +118,7 @@ Viewed for this entry: BBY (IMG-fd4f2fbd1f6c) and RGTI (IMG-d0b140e5faae).
 
 ## 15. Risk considerations
 
-- Small size by design: BBY "small size"; "each scalp worth tens to a hundred-odd dollars" (OPEN: "每下都100 幾十", each one a hundred-odd or tens of dollars). [EXPLICIT · MEDIUM] EV-R-20250305-025-a, EV-R-20250714-009-a
+- Small size by design: BBY "small size"; ‘each scalp worth tens to a hundred-odd dollars’ (OPEN: "每下都100 幾十", each one a hundred-odd or tens of dollars). [EXPLICIT · MEDIUM] EV-R-20250305-025-a, EV-R-20250714-009-a
 - Scalping can bleed. PGY: "keep scalping, keep failing, earn some lose little game ... no any real money". SOUN: two trades could have made about 1.5k "but I keep losing it from scalping , the slippage not kidding". Neither is labelled a range scalp. [EXPLICIT · MEDIUM] EV-R-20241113-025-a, EV-R-20250218-030-a
 - Size makes small moves pay: "this is the beauty of sizing up". See KR-0620 and KR-0622 in [Risk_Management.md](../Risk_Management.md). [EXPLICIT · MEDIUM] EV-R-20250617-013-a, EV-R-20250617-014-a
 
@@ -184,9 +184,9 @@ No losing range scalp is documented (searched the digest's 5 trades). The neares
 - EV-R-20250305-025-a: scalping easy chop in small size after a loss at the open.
 - EV-R-20250321-028-a: PDD "range play ... not any meaningful ... put bid on bottom and ask on top".
 - EV-R-20241220-016-a: RGTI "range low long, range high short ... keep eating some scalping".
-- EV-R-20250714-008-a, EV-R-20250714-009-a: OPEN "area scalp", about 4k, "nothing worth discussing".
+- EV-R-20250714-008-a, EV-R-20250714-009-a: OPEN "area scalp", about 4k, ‘nothing worth discussing’.
 - EV-R-20241024-021-a: TVGN range low or range breakout long.
-- EV-R-20241024-023-a: the 2021-style "strongest range low or break range high long".
+- EV-R-20241024-023-a: the 2021-style ‘strongest range low or break range high long’.
 - EV-R-20241115-035-a: a confirmed small move in a liquid stock beats a large move with slippage.
 - EV-R-20241113-025-a, EV-R-20250218-030-a: scalps that bleed.
 - EV-R-20250617-013-a: "the beauty of sizing up".
@@ -198,7 +198,7 @@ No losing range scalp is documented (searched the digest's 5 trades). The neares
 | Definition | MEDIUM | Consistent wording on five intraday dates |
 | Conditions | LOW | Only the visible range is documented |
 | Entries | MEDIUM | Edge orders stated twice and marked once |
-| Stops and exits | LOW | No stop; exits only "at the other edge" |
+| Stops and exits | LOW | No stop; exits only ‘at the other edge’ |
 | Examples | LOW | Three wins, two with amounts; no losses documented |
 
 - Six evidence items on six dates; none posted during the session.

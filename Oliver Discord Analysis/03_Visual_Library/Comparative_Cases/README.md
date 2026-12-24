@@ -23,9 +23,9 @@ All cases come from the training period (trading dates 2024-08-19 to 2025-11-13)
 ## Method
 
 1. **Candidate search.** Leads came from the 22 setup entries in [02_Methodology/Setups](../../02_Methodology/Setup_Encyclopedia.md), especially their example, counterexample and contradiction sections, and from the trade and chart digests (`trades_digest.tsv`, `charts_digest.tsv`) queried with `07_Scripts/query.py`.
-2. **Pair criteria.** Both sides share a setup or a chart picture and differ in decision (taken, rejected or missed; early or late; grade or size) or in outcome. Both sides must be documented in Oliver's own messages. Same-day pairs are preferred; pairs across dates are labelled "researcher-made" in the confidence reason.
+2. **Pair criteria.** Both sides share a setup or a chart picture and differ in decision (taken, rejected or missed; early or late; grade or size) or in outcome. Both sides must be documented in Oliver's own messages. Same-day pairs are preferred; pairs across dates are labelled ‘researcher-made’ in the confidence reason.
 3. **Verification.** Every quote was checked against `01_Data/Messages.jsonl`; every trade, evidence and chart ID was resolved with `07_Scripts/query.py`; every chart on both sides was viewed before it was described. Chart links point to the original images in the archive; no image was copied.
-4. **Decision-time versus afterwards.** Each case keeps what was visible before the decision apart from what happened afterwards. Most decision-time descriptions come from reviews posted after the session, so they are retrospective accounts of the decision state; the "Support timing" line gives the temporal classes of the cited evidence and the posting time in US Eastern time.
+4. **Decision-time versus afterwards.** Each case keeps what was visible before the decision apart from what happened afterwards. Most decision-time descriptions come from reviews posted after the session, so they are retrospective accounts of the decision state; the ‘Support timing’ line gives the temporal classes of the cited evidence and the posting time in US Eastern time.
 5. **Recognisable beforehand.** YES: the separating variable was observable with information available at the decision. PARTLY: some of it was. NO: only outcome information separates the cases. The verdict uses no outcome information.
 6. **Classification and confidence** apply to the claim that the named variable separates the pair, not to the trade result. HIGH is used only where Oliver states the variable on two or more separate dates; LOW where one side's evidence is thin.
 7. **Case order.** Case A is the better outcome (similar setups), the valid entry, the earlier entry, the successful breakout or reversal, the taken trade, the higher-conviction trade, or the better decision. Case B is the other side.
@@ -53,7 +53,7 @@ No category was skipped: each has at least three defensible pairs.
 |---|---|---|---|---|---|
 | [CC-001](Similar_Setups_Different_Outcomes.md#cc-001--ogn-versus-arvn-two-gap-down-opening-drive-shorts-on-the-same-morning) | Similar setups with different outcomes | OGN versus ARVN: two gap-down opening-drive shorts on the same morning | Daily support location, confirmed by the premarket structure. | YES | HIGH |
 | [CC-002](Similar_Setups_Different_Outcomes.md#cc-002--hims-versus-zone-shorting-an-opening-drive-up-into-premarket-resistance-after-a-gap-down) | Similar setups with different outcomes | HIMS versus ZONE: shorting an opening drive up into premarket resistance after a gap down | News and gap size overrode an intraday short he still called technically fine ("actually 技術上intraday 咁short 無乜問題"). | YES | MEDIUM |
-| [CC-003](Similar_Setups_Different_Outcomes.md#cc-003--envx-versus-tdoc-and-vtrs-gap-down-names-read-as-short-every-bouncy-ball) | Similar setups with different outcomes | ENVX versus TDOC and VTRS: gap-down names read as "short every bouncy ball" | Daily room to target. | YES | MEDIUM |
+| [CC-003](Similar_Setups_Different_Outcomes.md#cc-003--envx-versus-tdoc-and-vtrs-gap-down-names-read-as-short-every-bouncy-ball) | Similar setups with different outcomes | ENVX versus TDOC and VTRS: gap-down names read as ‘short every bouncy ball’ | Daily room to target. | YES | MEDIUM |
 | [CC-004](Similar_Setups_Different_Outcomes.md#cc-004--qbts-versus-rr-day-3-bounce-shorts-after-a-daily-turn) | Similar setups with different outcomes | QBTS versus RR Day 3: bounce shorts after a daily turn | Higher-timeframe extension overrode a textbook 2-minute picture. | YES | MEDIUM |
 | [CC-005](Similar_Setups_Different_Outcomes.md#cc-005--smr-on-consecutive-days-a-held-break-versus-a-random-exit) | Similar setups with different outcomes | SMR on consecutive days: a held break versus a random exit | Exit discipline. | PARTLY | MEDIUM |
 | [CC-006](Valid_vs_Invalid_Entries.md#cc-006--can-versus-nak-dip-buys-into-support-two-days-apart) | Valid versus invalid entries | CAN versus NAK: dip buys into support two days apart | Prior strength plus the volume and price climax at support. | YES | MEDIUM |
@@ -82,7 +82,7 @@ No category was skipped: each has at least three defensible pairs.
 
 ## Recurring separating variables
 
-Each pair was coded against the variables below. "Separates" counts every pair where the variable is one of the named separating variables; "Dominant" counts pairs where it was the dominant signal.
+Each pair was coded against the variables below. "Separates" counts every pair where the variable is one of the named separating variables; ‘Dominant’ counts pairs where it was the dominant signal.
 
 | Code | Variable | Separates (pairs) | Dominant in |
 |---|---|---|---|
@@ -114,22 +114,22 @@ What this suggests for the decision framework (INFERRED from the pattern of pair
 
 ## Contradictions
 
-### CON-284 · "I earn on Day 2" versus a very strong first-day-turn bias
+### CON-284 · ‘I earn on Day 2’ versus a very strong first-day-turn bias
 - **Position A:** his edge on over-extended runners is Day 2, because the Day-1 turn is hard to catch: "好多時, 我賺既係佢地既day 2 ... 呢個day 1 turn 我係賺唔到 ... day 1 turn 好難捉" (often what I earn is their Day 2 ... this Day-1 turn I cannot make money on ... the Day-1 turn is hard to catch) (RR, 2025-09-25). EV-R-20250925-031-a
 - **Position B:** "I have Very Strong bias short ... I saw so many time, first day turn, 90% going down" (CRML, 2025-10-15, lost through a chase), and RZLV on 2025-09-11, a first-turn short he called "the pecfect picture daily capi + opening drive failed short" (won). EV-R-20251016-003-a, EV-R-20250912-020-a
-- **Possible explanation:** the Day-1 turn works only with a fresh failure trigger at the top (RZLV) and fails when chased (CRML; CC-007, CC-028), which may be what "hard to catch" means. Not stated by Oliver. Related to the day-count question in the taxonomy (CON-005).
+- **Possible explanation:** the Day-1 turn works only with a fresh failure trigger at the top (RZLV) and fails when chased (CRML; CC-007, CC-028), which may be what ‘hard to catch’ means. Not stated by Oliver. Related to the day-count question in the taxonomy (CON-005).
 - **Status:** OPEN.
 
-### CON-285 · "Wait for volume x2" versus a loss taken on volume x2
+### CON-285 · ‘Wait for volume x2’ versus a loss taken on volume x2
 - **Position A:** "如果只打最best capitulation, 可以等到vol x2 之後先嘗試出手" (if I only play the best capitulations, I can wait for volume x2 before trying) (NAK, 2025-07-17); "price and vol spike x2 ... then target ema 20" (2025-10-08). EV-R-20250718-028-a, EV-R-20251009-022-a
 - **Position B:** on GPUS (2025-10-09) he went long after the first volume-doubling bar ("我留意到vol x2 ... 開始打反彈"), and a second x2 flush hit him: "仆街 vol 再x2 ... 一秒輸1k". EV-R-20251010-017-a, EV-R-20251010-020-a, EV-R-20251010-025-a
 - **Possible explanation:** x2 is necessary but not sufficient. He names the right side of the V as the missing piece on the same evening (EV-R-20251010-025-a) and as an explicit condition on 2025-10-30 (EV-R-20251031-006-a); the winning GPUS trade four days later also had a daily support under the flush (CC-018).
 - **Status:** OPEN.
 
-### CON-286 · "Short every setup" versus "don't chase shorting in day 3"
+### CON-286 · ‘Short every setup’ versus "don't chase shorting in day 3"
 - **Position A:** once the daily has turned, short every setup: "FUBO daily 決定了Short every possible setup" (2025-01-10); "if you spot stock over extended, and turn , you can just stupidly short every breakdown" (PSKY, 2025-08-13); "for every bouncy ball , I just try short it" (ENVX, 2024-10-31). EV-R-20250111-003-a, EV-R-20250814-042-a, EV-R-20241101-003-a
 - **Position B:** "anyway, today lesson summary : don't chase shorting in day 3 over extended down move" (RR, 2025-09-25). EV-R-20250926-019-a
-- **Possible explanation:** day count and room. Position A cases were early in the down move with daily room; RR was Day 3 with the move already extended on the daily and 15-minute charts (CC-004). Oliver does not state where "every setup" ends. Related: CON-006, CON-215.
+- **Possible explanation:** day count and room. Position A cases were early in the down move with daily room; RR was Day 3 with the move already extended on the daily and 15-minute charts (CC-004). Oliver does not state where ‘every setup’ ends. Related: CON-006, CON-215.
 - **Status:** OPEN.
 
 ### CON-287 · A capitulation short praised versus a capitulation short called idiotic

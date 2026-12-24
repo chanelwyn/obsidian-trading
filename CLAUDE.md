@@ -37,6 +37,11 @@ python3 merge_extraction.py    # merge agent outputs into 01_Data
 python3 build_index.py         # Knowledge_Index.sqlite (rebuildable, FTS5)
 python3 validate.py            # schema, references, coverage -> COVERAGE_REPORT.md
 python3 check_links.py         # Markdown link check
+python3 check_methodology.py --all      # IDs, holdout leaks and block format in the documents
+python3 check_quotes.py --strict        # "double quotes" must be the archive's own words
+python3 fill_support_timing.py --check  # support-timing lines match the cited evidence
+python3 doc_counts.py --check           # counts quoted in the documents are current
+python3 privacy_scan.py --strict        # no student handle in any output
 ```
 
 ### Recovery after interruption or context compaction
