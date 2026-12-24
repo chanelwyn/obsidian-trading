@@ -187,7 +187,7 @@ Results are documented for 3 of 18 trades, all wins. The 15 trades with unknown 
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2025-01-08 | FUBO | TRD-20250108-FUBO-03 (first attempt); EV-R-20250109-019-a | IMG-1af37e0fbabd | The stock had undercut the prior daily bar low and would not fall further; $5 was the key level | First long on the $5 break failed and was stopped (size of the loss not stated); the re-entry on the weak pullback became "the main trade" | "first try to break $5 long ... fail then stop ... then it is important to observe how it pullback" |
+| 2025-01-08 | FUBO | TRD-20250108-FUBO-02 (first attempt); re-entry TRD-20250108-FUBO-03; EV-R-20250109-019-a | IMG-1af37e0fbabd | The stock had undercut the prior daily bar low and would not fall further; $5 was the key level | First long on the $5 break failed and was stopped (size of the loss not stated); the re-entry on the weak pullback became "the main trade" | "first try to break $5 long ... fail then stop ... then it is important to observe how it pullback" |
 
 - No complete support-long trade with a documented loss exists. The BURU outcome of 2025-10-22 is ambiguous (see the escalation file for this task). Searched: all 18 matched trades and Oliver evidence with support, false-breakdown or reclaim terms combined with loss, stop or mistake words.
 

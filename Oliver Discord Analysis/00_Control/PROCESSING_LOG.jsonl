@@ -152,3 +152,6 @@
 {"ts": "2026-12-24T23:05:04+00:00", "event": "task_set", "ids": ["P8-AI-A"], "status": "COMPLETED", "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"}
 {"ts": "2026-12-24T23:05:04+00:00", "event": "task_set", "ids": ["P8-AI-B"], "status": "COMPLETED", "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"}
 {"ts": "2026-12-24T23:05:04+00:00", "event": "task_set", "ids": ["P7-NEW"], "status": "COMPLETED", "note": "both documents complete; stopped by the usage limit at 19:32Z before the taxonomy entry, which the coordinator wrote"}
+{"ts": "2026-12-24T23:12:13+00:00", "event": "task_start", "ids": ["P7-EVO"], "agent": "chronology-analyst", "model": "sonnet", "effort": "high", "via": "custom"}
+{"ts": "2026-12-24T23:12:13+00:00", "event": "task_start", "ids": ["P8-DRILL-1", "P8-DRILL-2"], "agent": "education-designer", "model": "sonnet", "effort": "high", "via": "custom"}
+{"ts": "2026-12-24T23:12:13+00:00", "event": "task_start", "ids": ["P8-PACK", "P9-INC"], "agent": "data-engineer", "model": "sonnet", "effort": "medium", "via": "custom"}

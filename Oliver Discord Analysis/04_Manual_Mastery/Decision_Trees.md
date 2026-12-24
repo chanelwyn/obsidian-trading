@@ -71,6 +71,7 @@ flowchart TD
 | Vertical daily run, not turned | Wait (KR-0026) | high |
 | Big event yesterday | [Second day play](../02_Methodology/Setups/SET-SECOND-DAY-PLAY.md), [Multi-day breakout or breakdown](../02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md) | medium |
 | Gap or first minutes | [Opening drive](../02_Methodology/Setups/SET-OPENING-DRIVE.md), [Failed opening drive](../02_Methodology/Setups/SET-OPENING-DRIVE-FAILED.md), [Opening range break](../02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md) | medium |
+| Small gap down just after a heavy-volume breakout day | [Trapped gap](../02_Methodology/Setups/SET-TRAPPED-GAP.md) | low, **new** |
 | Accelerating move | [Capitulation](../02_Methodology/Setups/SET-CAPITULATION.md), then [short](../02_Methodology/Setups/SET-CAPITULATION-SHORT.md) or [long](../02_Methodology/Setups/SET-CAPITULATION-LONG.md) | medium to high |
 | Small bars above support | [Bouncy ball](../02_Methodology/Setups/SET-BOUNCY-BALL.md), [short form](../02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md) | medium |
 | Small bars under the high | [Range-at-top breakout](../02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md), [Bouncy ball long](../02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md) | medium to high |
@@ -80,7 +81,7 @@ flowchart TD
 | Range after a big move | [Range scalp](../02_Methodology/Setups/SET-RANGE-SCALP.md), low grade | low |
 | Daily chart or level not visible | **Not enough information:** look for them (KR-0024, KR-0036) | |
 
-Newer ideas that also give candidates: trapped buyers' stops (KR-1320), trapped shorts after a collapse or on day 3 (KR-1321, KR-1340), a habit of one stock (KR-1331), a measured move to an exhaustion area (KR-1325). All **new**.
+Newer ideas that also give candidates: trapped shorts, after a collapse that holds or once the day-2 high breaks (KR-1321), an early entry over a shared pullback high before the day-1 high (KR-1340), a habit of one stock (KR-1331), a measured move to an area where the fall may end (KR-1325). All **new**.
 
 ## b. Trade, wait or pass
 
@@ -171,7 +172,7 @@ flowchart TD
   N0["News read and gap located on the daily?"]
   N0 -->|"no"| NI["Not enough information: look for the news and the daily level. KR-0028"]
   N0 -->|"yes"| N1["What is it?"]
-  N1 -->|"offering"| N2["Priced offering?"]
+  N1 -->|"offering"| N2["Does the headline name a price?"]
   N1 -->|"deal news that caps the move"| X1["Pass. KR-0710. medium"]
   N1 -->|"huge gap down"| X2["Plan the long side too. Let the open decide. KR-0029, KR-1308. medium"]
   N1 -->|"bad news, daily support breaks"| X3["SET-BREAKDOWN-SHORT / SET-OPENING-DRIVE. KR-0028. high"]
@@ -181,15 +182,15 @@ flowchart TD
   N1 -->|"news and a flush"| X7["Harder case: wait for the volume bar. KR-1326. new"]
   N1 -->|"gap under breakout buyers' stops"| X8["Short bias at the open. KR-1320. new"]
   N2 -->|"yes"| X9["Offering price is a target and turning area. KR-0404, KR-1322, KR-1323. medium"]
-  N2 -->|"at the market"| X10["No level from it. Weigh size and float. KR-1322. new"]
+  N2 -->|"no"| X10["No level from it. Weigh size against value and float. KR-1322. new"]
 ```
 
 **Text version**
 
 | Case | Lean | Sure | Source |
 |---|---|---|---|
-| Priced offering | The price is a target and turning area; do not chase past it | medium | KR-0404, KR-1322, KR-1323 |
-| At-the-market offering | No level from the headline; weigh size against float | new | KR-0216, KR-1322 |
+| Offering, headline names a price | The price is a target and turning area; do not chase past it | medium | KR-0404, KR-1322, KR-1323 |
+| Offering, no price in the headline | No level from it; weigh the offer against market value and float. The words ‘at the market’ do not decide this: one such headline still named a price | new | KR-0216, KR-1322 |
 | Deal news that caps the move | Pass | medium | KR-0710 |
 | Gap down of about 30% or more | Plan the long too; the open decides; read news before any short | medium | KR-0029, KR-1308 |
 | Bad news and daily support breaks | [Breakdown short](../02_Methodology/Setups/SET-BREAKDOWN-SHORT.md) or [Opening drive](../02_Methodology/Setups/SET-OPENING-DRIVE.md) | high | KR-0028 |

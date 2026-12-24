@@ -106,7 +106,7 @@ The first two rows changed after December 2025 ([rule check](../06_Validation/Ho
 ### News
 
 - Read it by setup. Breakout longs want news. Capitulation prefers none (KR-0028).
-- An offering at a set price gives a level. An at-the-market offering does not (KR-1322).
+- Offering: does the headline name a price? A named price gives a level. Without one, weigh the offer against market value and float (KR-1322).
 - Use [tree (d)](Decision_Trees.md).
 
 ### Level, plan and trigger

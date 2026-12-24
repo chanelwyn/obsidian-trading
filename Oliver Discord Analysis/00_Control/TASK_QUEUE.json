@@ -1465,6 +1465,28 @@
       ]
     },
     {
+      "task_id": "P7-EVO",
+      "kind": "synthesis",
+      "role": "chronology-analyst",
+      "status": "IN_PROGRESS",
+      "depends_on": [
+        "P7-NEW"
+      ],
+      "description": "Strategy evolution December 2025 to June 2026",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "chronology-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T23:12:13+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
       "task_id": "P7-NEW",
       "kind": "synthesis",
       "role": "methodology-researcher",
@@ -1577,6 +1599,52 @@
       ]
     },
     {
+      "task_id": "P8-DRILL-1",
+      "kind": "education",
+      "role": "education-designer",
+      "status": "IN_PROGRESS",
+      "depends_on": [
+        "P8-LIB-1",
+        "P8-LIB-2"
+      ],
+      "description": "Drill: name the setup, 24 charts",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "education-designer",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T23:12:13+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P8-DRILL-2",
+      "kind": "education",
+      "role": "education-designer",
+      "status": "IN_PROGRESS",
+      "depends_on": [
+        "P8-LIB-1",
+        "P8-LIB-2"
+      ],
+      "description": "Drill: look-alikes, 12 pairs",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "education-designer",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T23:12:13+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
       "task_id": "P8-EDU-A",
       "kind": "production",
       "role": "education-designer",
@@ -1685,6 +1753,46 @@
           "status": "COMPLETED",
           "finished": "2026-12-24T23:05:04+00:00",
           "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
+        }
+      ]
+    },
+    {
+      "task_id": "P8-PACK",
+      "kind": "engineering",
+      "role": "data-engineer",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "Blind-test packet builder in the repository, reproduces the charts",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "data-engineer",
+          "model": "sonnet",
+          "effort": "medium",
+          "via": "custom",
+          "started": "2026-12-24T23:12:13+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P9-INC",
+      "kind": "engineering",
+      "role": "data-engineer",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "Update tool for new exports and build graph",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "data-engineer",
+          "model": "sonnet",
+          "effort": "medium",
+          "via": "custom",
+          "started": "2026-12-24T23:12:13+00:00",
+          "status": "IN_PROGRESS"
         }
       ]
     },
@@ -6684,5 +6792,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T23:05:04+00:00"
+  "updated_at": "2026-12-24T23:12:13+00:00"
 }
