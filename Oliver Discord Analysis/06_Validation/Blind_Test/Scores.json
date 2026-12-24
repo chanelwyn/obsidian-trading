@@ -1,0 +1,2405 @@
+{
+ "cases": 34,
+ "readers": {
+  "E1": {
+   "side": {
+    "agree": 28,
+    "answered": 34,
+    "of": 34,
+    "share": 0.824,
+    "wilson95": [
+     0.665,
+     0.917
+    ]
+   },
+   "action": {
+    "agree": 30,
+    "answered": 34,
+    "of": 34,
+    "share": 0.882,
+    "wilson95": [
+     0.734,
+     0.953
+    ]
+   },
+   "both": {
+    "agree": 26,
+    "answered": 34,
+    "of": 34,
+    "share": 0.765,
+    "wilson95": [
+     0.6,
+     0.876
+    ]
+   },
+   "setup_family_strict": {
+    "agree": 23,
+    "answered": 34,
+    "of": 34,
+    "share": 0.676,
+    "wilson95": [
+     0.508,
+     0.809
+    ]
+   },
+   "setup_family_wide": {
+    "agree": 28,
+    "answered": 34,
+    "of": 34,
+    "share": 0.824,
+    "wilson95": [
+     0.665,
+     0.917
+    ]
+   },
+   "setup_family_first_or_second_wide": {
+    "agree": 30,
+    "answered": 34,
+    "of": 34,
+    "share": 0.882,
+    "wilson95": [
+     0.734,
+     0.953
+    ]
+   },
+   "setup_exact_id": {
+    "agree": 28,
+    "answered": 34,
+    "of": 34,
+    "share": 0.824,
+    "wilson95": [
+     0.665,
+     0.917
+    ]
+   }
+  },
+  "E2": {
+   "side": {
+    "agree": 27,
+    "answered": 34,
+    "of": 34,
+    "share": 0.794,
+    "wilson95": [
+     0.632,
+     0.897
+    ]
+   },
+   "action": {
+    "agree": 26,
+    "answered": 34,
+    "of": 34,
+    "share": 0.765,
+    "wilson95": [
+     0.6,
+     0.876
+    ]
+   },
+   "both": {
+    "agree": 22,
+    "answered": 34,
+    "of": 34,
+    "share": 0.647,
+    "wilson95": [
+     0.479,
+     0.785
+    ]
+   },
+   "setup_family_strict": {
+    "agree": 24,
+    "answered": 34,
+    "of": 34,
+    "share": 0.706,
+    "wilson95": [
+     0.538,
+     0.832
+    ]
+   },
+   "setup_family_wide": {
+    "agree": 27,
+    "answered": 34,
+    "of": 34,
+    "share": 0.794,
+    "wilson95": [
+     0.632,
+     0.897
+    ]
+   },
+   "setup_family_first_or_second_wide": {
+    "agree": 28,
+    "answered": 34,
+    "of": 34,
+    "share": 0.824,
+    "wilson95": [
+     0.665,
+     0.917
+    ]
+   },
+   "setup_exact_id": {
+    "agree": 26,
+    "answered": 34,
+    "of": 34,
+    "share": 0.765,
+    "wilson95": [
+     0.6,
+     0.876
+    ]
+   }
+  },
+  "E3": {
+   "side": {
+    "agree": 23,
+    "answered": 34,
+    "of": 34,
+    "share": 0.676,
+    "wilson95": [
+     0.508,
+     0.809
+    ]
+   },
+   "action": {
+    "agree": 19,
+    "answered": 34,
+    "of": 34,
+    "share": 0.559,
+    "wilson95": [
+     0.395,
+     0.711
+    ]
+   },
+   "both": {
+    "agree": 16,
+    "answered": 34,
+    "of": 34,
+    "share": 0.471,
+    "wilson95": [
+     0.315,
+     0.633
+    ]
+   },
+   "setup_family_strict": {
+    "agree": 18,
+    "answered": 34,
+    "of": 34,
+    "share": 0.529,
+    "wilson95": [
+     0.367,
+     0.685
+    ]
+   },
+   "setup_family_wide": {
+    "agree": 21,
+    "answered": 34,
+    "of": 34,
+    "share": 0.618,
+    "wilson95": [
+     0.45,
+     0.761
+    ]
+   },
+   "setup_family_first_or_second_wide": {
+    "agree": 29,
+    "answered": 34,
+    "of": 34,
+    "share": 0.853,
+    "wilson95": [
+     0.699,
+     0.936
+    ]
+   }
+  }
+ },
+ "baselines": {
+  "always long (side)": {
+   "agree": 18,
+   "answered": 34,
+   "of": 34,
+   "share": 0.529,
+   "wilson95": [
+    0.367,
+    0.685
+   ]
+  },
+  "always short (side)": {
+   "agree": 17,
+   "answered": 34,
+   "of": 34,
+   "share": 0.5,
+   "wilson95": [
+    0.341,
+    0.659
+   ]
+  },
+  "always act (action)": {
+   "agree": 23,
+   "answered": 34,
+   "of": 34,
+   "share": 0.676,
+   "wilson95": [
+    0.508,
+    0.809
+   ]
+  },
+  "always wait (action)": {
+   "agree": 11,
+   "answered": 34,
+   "of": 34,
+   "share": 0.324,
+   "wilson95": [
+    0.191,
+    0.492
+   ]
+  },
+  "most common training setup": {
+   "setup": "SET-BREAKOUT-LONG",
+   "family": "continuation_break",
+   "trades": 143,
+   "strict": {
+    "agree": 13,
+    "answered": 34,
+    "of": 34,
+    "share": 0.382,
+    "wilson95": [
+     0.239,
+     0.55
+    ]
+   },
+   "wide": {
+    "agree": 18,
+    "answered": 34,
+    "of": 34,
+    "share": 0.529,
+    "wilson95": [
+     0.367,
+     0.685
+    ]
+   }
+  }
+ },
+ "comparisons": {
+  "E2 vs E3 setup family (wide)": {
+   "only_first_agrees": 10,
+   "only_second_agrees": 4,
+   "p_two_sided": 0.1796
+  },
+  "E2 vs E3 side": {
+   "only_first_agrees": 8,
+   "only_second_agrees": 4,
+   "p_two_sided": 0.3877
+  },
+  "E2 vs E3 action": {
+   "only_first_agrees": 8,
+   "only_second_agrees": 1,
+   "p_two_sided": 0.0391
+  },
+  "E2 vs E3 both": {
+   "only_first_agrees": 9,
+   "only_second_agrees": 3,
+   "p_two_sided": 0.146
+  },
+  "E1 vs E3 side": {
+   "only_first_agrees": 9,
+   "only_second_agrees": 4,
+   "p_two_sided": 0.2668
+  },
+  "E1 vs E3 action": {
+   "only_first_agrees": 14,
+   "only_second_agrees": 3,
+   "p_two_sided": 0.0127
+  },
+  "E1 vs E3 both": {
+   "only_first_agrees": 15,
+   "only_second_agrees": 5,
+   "p_two_sided": 0.0414
+  },
+  "E1 vs E2 side": {
+   "only_first_agrees": 2,
+   "only_second_agrees": 1,
+   "p_two_sided": 1.0
+  },
+  "E1 vs E2 action": {
+   "only_first_agrees": 8,
+   "only_second_agrees": 4,
+   "p_two_sided": 0.3877
+  },
+  "E1 vs E2 both": {
+   "only_first_agrees": 7,
+   "only_second_agrees": 3,
+   "p_two_sided": 0.3438
+  }
+ },
+ "confidence": {
+  "E1": {
+   "side": {
+    "confidence 70 or more": {
+     "agree": 18,
+     "answered": 20,
+     "of": 20,
+     "share": 0.9,
+     "wilson95": [
+      0.699,
+      0.972
+     ]
+    },
+    "below 70": {
+     "agree": 10,
+     "answered": 14,
+     "of": 14,
+     "share": 0.714,
+     "wilson95": [
+      0.454,
+      0.883
+     ]
+    }
+   },
+   "action": {
+    "confidence 70 or more": {
+     "agree": 8,
+     "answered": 8,
+     "of": 8,
+     "share": 1.0,
+     "wilson95": [
+      0.676,
+      1.0
+     ]
+    },
+    "below 70": {
+     "agree": 22,
+     "answered": 26,
+     "of": 26,
+     "share": 0.846,
+     "wilson95": [
+      0.665,
+      0.938
+     ]
+    }
+   }
+  },
+  "E2": {
+   "side": {
+    "confidence 70 or more": {
+     "agree": 17,
+     "answered": 17,
+     "of": 17,
+     "share": 1.0,
+     "wilson95": [
+      0.816,
+      1.0
+     ]
+    },
+    "below 70": {
+     "agree": 10,
+     "answered": 17,
+     "of": 17,
+     "share": 0.588,
+     "wilson95": [
+      0.36,
+      0.784
+     ]
+    }
+   },
+   "action": {
+    "confidence 70 or more": {
+     "agree": 6,
+     "answered": 7,
+     "of": 7,
+     "share": 0.857,
+     "wilson95": [
+      0.487,
+      0.974
+     ]
+    },
+    "below 70": {
+     "agree": 20,
+     "answered": 27,
+     "of": 27,
+     "share": 0.741,
+     "wilson95": [
+      0.553,
+      0.868
+     ]
+    }
+   }
+  },
+  "E3": {
+   "side": {
+    "confidence 70 or more": {
+     "agree": 14,
+     "answered": 17,
+     "of": 17,
+     "share": 0.824,
+     "wilson95": [
+      0.59,
+      0.938
+     ]
+    },
+    "below 70": {
+     "agree": 9,
+     "answered": 17,
+     "of": 17,
+     "share": 0.529,
+     "wilson95": [
+      0.31,
+      0.738
+     ]
+    }
+   },
+   "action": {
+    "confidence 70 or more": {
+     "agree": 6,
+     "answered": 6,
+     "of": 6,
+     "share": 1.0,
+     "wilson95": [
+      0.61,
+      1.0
+     ]
+    },
+    "below 70": {
+     "agree": 13,
+     "answered": 28,
+     "of": 28,
+     "share": 0.464,
+     "wilson95": [
+      0.295,
+      0.642
+     ]
+    }
+   }
+  }
+ },
+ "by_group": {
+  "at the trigger": {
+   "cases": 26,
+   "E1": {
+    "side": {
+     "agree": 23,
+     "answered": 26,
+     "of": 26,
+     "share": 0.885,
+     "wilson95": [
+      0.71,
+      0.96
+     ]
+    },
+    "action": {
+     "agree": 24,
+     "answered": 26,
+     "of": 26,
+     "share": 0.923,
+     "wilson95": [
+      0.759,
+      0.979
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 21,
+     "answered": 26,
+     "of": 26,
+     "share": 0.808,
+     "wilson95": [
+      0.621,
+      0.915
+     ]
+    },
+    "action": {
+     "agree": 18,
+     "answered": 26,
+     "of": 26,
+     "share": 0.692,
+     "wilson95": [
+      0.5,
+      0.835
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 18,
+     "answered": 26,
+     "of": 26,
+     "share": 0.692,
+     "wilson95": [
+      0.5,
+      0.835
+     ]
+    },
+    "action": {
+     "agree": 11,
+     "answered": 26,
+     "of": 26,
+     "share": 0.423,
+     "wilson95": [
+      0.255,
+      0.611
+     ]
+    }
+   }
+  },
+  "before the trigger": {
+   "cases": 8,
+   "E1": {
+    "side": {
+     "agree": 5,
+     "answered": 8,
+     "of": 8,
+     "share": 0.625,
+     "wilson95": [
+      0.306,
+      0.863
+     ]
+    },
+    "action": {
+     "agree": 6,
+     "answered": 8,
+     "of": 8,
+     "share": 0.75,
+     "wilson95": [
+      0.409,
+      0.929
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 6,
+     "answered": 8,
+     "of": 8,
+     "share": 0.75,
+     "wilson95": [
+      0.409,
+      0.929
+     ]
+    },
+    "action": {
+     "agree": 8,
+     "answered": 8,
+     "of": 8,
+     "share": 1.0,
+     "wilson95": [
+      0.676,
+      1.0
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 5,
+     "answered": 8,
+     "of": 8,
+     "share": 0.625,
+     "wilson95": [
+      0.306,
+      0.863
+     ]
+    },
+    "action": {
+     "agree": 8,
+     "answered": 8,
+     "of": 8,
+     "share": 1.0,
+     "wilson95": [
+      0.676,
+      1.0
+     ]
+    }
+   }
+  },
+  "taken long": {
+   "cases": 13,
+   "E1": {
+    "side": {
+     "agree": 9,
+     "answered": 13,
+     "of": 13,
+     "share": 0.692,
+     "wilson95": [
+      0.424,
+      0.873
+     ]
+    },
+    "action": {
+     "agree": 11,
+     "answered": 13,
+     "of": 13,
+     "share": 0.846,
+     "wilson95": [
+      0.578,
+      0.957
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 9,
+     "answered": 13,
+     "of": 13,
+     "share": 0.692,
+     "wilson95": [
+      0.424,
+      0.873
+     ]
+    },
+    "action": {
+     "agree": 10,
+     "answered": 13,
+     "of": 13,
+     "share": 0.769,
+     "wilson95": [
+      0.497,
+      0.918
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 13,
+     "answered": 13,
+     "of": 13,
+     "share": 1.0,
+     "wilson95": [
+      0.772,
+      1.0
+     ]
+    },
+    "action": {
+     "agree": 10,
+     "answered": 13,
+     "of": 13,
+     "share": 0.769,
+     "wilson95": [
+      0.497,
+      0.918
+     ]
+    }
+   }
+  },
+  "taken short": {
+   "cases": 8,
+   "E1": {
+    "side": {
+     "agree": 7,
+     "answered": 8,
+     "of": 8,
+     "share": 0.875,
+     "wilson95": [
+      0.529,
+      0.978
+     ]
+    },
+    "action": {
+     "agree": 8,
+     "answered": 8,
+     "of": 8,
+     "share": 1.0,
+     "wilson95": [
+      0.676,
+      1.0
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 7,
+     "answered": 8,
+     "of": 8,
+     "share": 0.875,
+     "wilson95": [
+      0.529,
+      0.978
+     ]
+    },
+    "action": {
+     "agree": 5,
+     "answered": 8,
+     "of": 8,
+     "share": 0.625,
+     "wilson95": [
+      0.306,
+      0.863
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 1,
+     "answered": 8,
+     "of": 8,
+     "share": 0.125,
+     "wilson95": [
+      0.022,
+      0.471
+     ]
+    },
+    "action": {
+     "agree": 4,
+     "answered": 8,
+     "of": 8,
+     "share": 0.5,
+     "wilson95": [
+      0.215,
+      0.785
+     ]
+    }
+   }
+  },
+  "not taken": {
+   "cases": 13,
+   "E1": {
+    "side": {
+     "agree": 12,
+     "answered": 13,
+     "of": 13,
+     "share": 0.923,
+     "wilson95": [
+      0.667,
+      0.986
+     ]
+    },
+    "action": {
+     "agree": 11,
+     "answered": 13,
+     "of": 13,
+     "share": 0.846,
+     "wilson95": [
+      0.578,
+      0.957
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 11,
+     "answered": 13,
+     "of": 13,
+     "share": 0.846,
+     "wilson95": [
+      0.578,
+      0.957
+     ]
+    },
+    "action": {
+     "agree": 11,
+     "answered": 13,
+     "of": 13,
+     "share": 0.846,
+     "wilson95": [
+      0.578,
+      0.957
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 9,
+     "answered": 13,
+     "of": 13,
+     "share": 0.692,
+     "wilson95": [
+      0.424,
+      0.873
+     ]
+    },
+    "action": {
+     "agree": 5,
+     "answered": 13,
+     "of": 13,
+     "share": 0.385,
+     "wilson95": [
+      0.177,
+      0.645
+     ]
+    }
+   }
+  },
+  "expected act": {
+   "cases": 23,
+   "E1": {
+    "side": {
+     "agree": 21,
+     "answered": 23,
+     "of": 23,
+     "share": 0.913,
+     "wilson95": [
+      0.732,
+      0.976
+     ]
+    },
+    "action": {
+     "agree": 23,
+     "answered": 23,
+     "of": 23,
+     "share": 1.0,
+     "wilson95": [
+      0.857,
+      1.0
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 19,
+     "answered": 23,
+     "of": 23,
+     "share": 0.826,
+     "wilson95": [
+      0.629,
+      0.93
+     ]
+    },
+    "action": {
+     "agree": 15,
+     "answered": 23,
+     "of": 23,
+     "share": 0.652,
+     "wilson95": [
+      0.449,
+      0.812
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 16,
+     "answered": 23,
+     "of": 23,
+     "share": 0.696,
+     "wilson95": [
+      0.491,
+      0.844
+     ]
+    },
+    "action": {
+     "agree": 10,
+     "answered": 23,
+     "of": 23,
+     "share": 0.435,
+     "wilson95": [
+      0.256,
+      0.632
+     ]
+    }
+   }
+  },
+  "expected wait or avoid": {
+   "cases": 11,
+   "E1": {
+    "side": {
+     "agree": 7,
+     "answered": 11,
+     "of": 11,
+     "share": 0.636,
+     "wilson95": [
+      0.354,
+      0.848
+     ]
+    },
+    "action": {
+     "agree": 7,
+     "answered": 11,
+     "of": 11,
+     "share": 0.636,
+     "wilson95": [
+      0.354,
+      0.848
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 8,
+     "answered": 11,
+     "of": 11,
+     "share": 0.727,
+     "wilson95": [
+      0.434,
+      0.903
+     ]
+    },
+    "action": {
+     "agree": 11,
+     "answered": 11,
+     "of": 11,
+     "share": 1.0,
+     "wilson95": [
+      0.741,
+      1.0
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 7,
+     "answered": 11,
+     "of": 11,
+     "share": 0.636,
+     "wilson95": [
+      0.354,
+      0.848
+     ]
+    },
+    "action": {
+     "agree": 9,
+     "answered": 11,
+     "of": 11,
+     "share": 0.818,
+     "wilson95": [
+      0.523,
+      0.949
+     ]
+    }
+   }
+  }
+ },
+ "sensitivity": {
+  "without the edge traces": {
+   "cases": 31,
+   "E1": {
+    "side": {
+     "agree": 26,
+     "answered": 31,
+     "of": 31,
+     "share": 0.839,
+     "wilson95": [
+      0.674,
+      0.929
+     ]
+    },
+    "action": {
+     "agree": 27,
+     "answered": 31,
+     "of": 31,
+     "share": 0.871,
+     "wilson95": [
+      0.711,
+      0.949
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 25,
+     "answered": 31,
+     "of": 31,
+     "share": 0.806,
+     "wilson95": [
+      0.637,
+      0.908
+     ]
+    },
+    "action": {
+     "agree": 23,
+     "answered": 31,
+     "of": 31,
+     "share": 0.742,
+     "wilson95": [
+      0.568,
+      0.863
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 21,
+     "answered": 31,
+     "of": 31,
+     "share": 0.677,
+     "wilson95": [
+      0.501,
+      0.814
+     ]
+    },
+    "action": {
+     "agree": 17,
+     "answered": 31,
+     "of": 31,
+     "share": 0.548,
+     "wilson95": [
+      0.378,
+      0.708
+     ]
+    }
+   },
+   "E2 vs E3 side": {
+    "only_first_agrees": 7,
+    "only_second_agrees": 3,
+    "p_two_sided": 0.3438
+   }
+  },
+  "without the cross-case hints": {
+   "cases": 31,
+   "E1": {
+    "side": {
+     "agree": 27,
+     "answered": 31,
+     "of": 31,
+     "share": 0.871,
+     "wilson95": [
+      0.711,
+      0.949
+     ]
+    },
+    "action": {
+     "agree": 27,
+     "answered": 31,
+     "of": 31,
+     "share": 0.871,
+     "wilson95": [
+      0.711,
+      0.949
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 26,
+     "answered": 31,
+     "of": 31,
+     "share": 0.839,
+     "wilson95": [
+      0.674,
+      0.929
+     ]
+    },
+    "action": {
+     "agree": 24,
+     "answered": 31,
+     "of": 31,
+     "share": 0.774,
+     "wilson95": [
+      0.602,
+      0.886
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 21,
+     "answered": 31,
+     "of": 31,
+     "share": 0.677,
+     "wilson95": [
+      0.501,
+      0.814
+     ]
+    },
+    "action": {
+     "agree": 17,
+     "answered": 31,
+     "of": 31,
+     "share": 0.548,
+     "wilson95": [
+      0.378,
+      0.708
+     ]
+    }
+   },
+   "E2 vs E3 side": {
+    "only_first_agrees": 8,
+    "only_second_agrees": 3,
+    "p_two_sided": 0.2266
+   }
+  },
+  "without the recognised stocks": {
+   "cases": 30,
+   "E1": {
+    "side": {
+     "agree": 25,
+     "answered": 30,
+     "of": 30,
+     "share": 0.833,
+     "wilson95": [
+      0.664,
+      0.927
+     ]
+    },
+    "action": {
+     "agree": 27,
+     "answered": 30,
+     "of": 30,
+     "share": 0.9,
+     "wilson95": [
+      0.744,
+      0.965
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 23,
+     "answered": 30,
+     "of": 30,
+     "share": 0.767,
+     "wilson95": [
+      0.591,
+      0.882
+     ]
+    },
+    "action": {
+     "agree": 24,
+     "answered": 30,
+     "of": 30,
+     "share": 0.8,
+     "wilson95": [
+      0.627,
+      0.905
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 21,
+     "answered": 30,
+     "of": 30,
+     "share": 0.7,
+     "wilson95": [
+      0.521,
+      0.833
+     ]
+    },
+    "action": {
+     "agree": 17,
+     "answered": 30,
+     "of": 30,
+     "share": 0.567,
+     "wilson95": [
+      0.392,
+      0.726
+     ]
+    }
+   },
+   "E2 vs E3 side": {
+    "only_first_agrees": 6,
+    "only_second_agrees": 4,
+    "p_two_sided": 0.7539
+   }
+  },
+  "without all of these": {
+   "cases": 24,
+   "E1": {
+    "side": {
+     "agree": 22,
+     "answered": 24,
+     "of": 24,
+     "share": 0.917,
+     "wilson95": [
+      0.742,
+      0.977
+     ]
+    },
+    "action": {
+     "agree": 21,
+     "answered": 24,
+     "of": 24,
+     "share": 0.875,
+     "wilson95": [
+      0.69,
+      0.957
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 20,
+     "answered": 24,
+     "of": 24,
+     "share": 0.833,
+     "wilson95": [
+      0.641,
+      0.933
+     ]
+    },
+    "action": {
+     "agree": 19,
+     "answered": 24,
+     "of": 24,
+     "share": 0.792,
+     "wilson95": [
+      0.595,
+      0.908
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 17,
+     "answered": 24,
+     "of": 24,
+     "share": 0.708,
+     "wilson95": [
+      0.508,
+      0.851
+     ]
+    },
+    "action": {
+     "agree": 13,
+     "answered": 24,
+     "of": 24,
+     "share": 0.542,
+     "wilson95": [
+      0.351,
+      0.721
+     ]
+    }
+   },
+   "E2 vs E3 side": {
+    "only_first_agrees": 5,
+    "only_second_agrees": 2,
+    "p_two_sided": 0.4531
+   }
+  }
+ },
+ "judged": {
+  "E1": {
+   "trigger": {
+    "scale": "0-2",
+    "judges": [
+     {
+      "n": 34,
+      "mean": 1.5,
+      "full_marks": 24
+     },
+     {
+      "n": 34,
+      "mean": 1.47,
+      "full_marks": 23
+     }
+    ]
+   },
+   "stop": {
+    "scale": "0-2",
+    "judges": [
+     {
+      "n": 6,
+      "mean": 1.5,
+      "full_marks": 3
+     },
+     {
+      "n": 7,
+      "mean": 1.43,
+      "full_marks": 3
+     }
+    ]
+   },
+   "reasoning": {
+    "scale": "0-3",
+    "judges": [
+     {
+      "n": 34,
+      "mean": 2.41,
+      "full_marks": 23
+     },
+     {
+      "n": 34,
+      "mean": 2.38,
+      "full_marks": 22
+     }
+    ]
+   }
+  },
+  "E2": {
+   "trigger": {
+    "scale": "0-2",
+    "judges": [
+     {
+      "n": 33,
+      "mean": 1.36,
+      "full_marks": 19
+     },
+     {
+      "n": 33,
+      "mean": 1.36,
+      "full_marks": 18
+     }
+    ]
+   },
+   "stop": {
+    "scale": "0-2",
+    "judges": [
+     {
+      "n": 6,
+      "mean": 1.0,
+      "full_marks": 2
+     },
+     {
+      "n": 7,
+      "mean": 1.0,
+      "full_marks": 3
+     }
+    ]
+   },
+   "reasoning": {
+    "scale": "0-3",
+    "judges": [
+     {
+      "n": 34,
+      "mean": 2.09,
+      "full_marks": 16
+     },
+     {
+      "n": 34,
+      "mean": 2.09,
+      "full_marks": 15
+     }
+    ]
+   }
+  },
+  "E3": {
+   "trigger": {
+    "scale": "0-2",
+    "judges": [
+     {
+      "n": 34,
+      "mean": 1.03,
+      "full_marks": 15
+     },
+     {
+      "n": 34,
+      "mean": 1.06,
+      "full_marks": 14
+     }
+    ]
+   },
+   "stop": {
+    "scale": "0-2",
+    "judges": [
+     {
+      "n": 6,
+      "mean": 1.33,
+      "full_marks": 3
+     },
+     {
+      "n": 7,
+      "mean": 1.0,
+      "full_marks": 3
+     }
+    ]
+   },
+   "reasoning": {
+    "scale": "0-3",
+    "judges": [
+     {
+      "n": 34,
+      "mean": 1.94,
+      "full_marks": 14
+     },
+     {
+      "n": 34,
+      "mean": 1.76,
+      "full_marks": 13
+     }
+    ]
+   }
+  }
+ },
+ "judge_agreement": {
+  "trigger": {
+   "pairs": 101,
+   "same": 93,
+   "within_1": 101
+  },
+  "stop": {
+   "pairs": 18,
+   "same": 16,
+   "within_1": 18
+  },
+  "reasoning": {
+   "pairs": 102,
+   "same": 89,
+   "within_1": 102
+  },
+  "family_1": {
+   "pairs": 102,
+   "same": 96
+  }
+ },
+ "per_case": {
+  "C01": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "opening",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "offering price reclaim",
+    "family": "reversal"
+   }
+  },
+  "C02": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "pullback after breakout in a news momentum uptrend",
+    "family": "continuation_pullback"
+   }
+  },
+  "C03": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "reversal",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "halt-down flush reversal on higher reopen",
+    "family": "reversal"
+   }
+  },
+  "C04": {
+   "key_side": "long",
+   "key_action": "wait",
+   "key_family": "reversal",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": false,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "opening flush bounce on a no-news drop",
+    "family": "reversal"
+   }
+  },
+  "C05": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "reversal",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "gap-down opening flush reversal",
+    "family": "reversal"
+   }
+  },
+  "C06": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "reversal",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "flush reversal with bid support",
+    "family": "reversal"
+   }
+  },
+  "C07": {
+   "key_side": "short",
+   "key_action": "wait_or_avoid",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": false,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "weak downtrend continuation below moving averages",
+    "family": "continuation_break"
+   }
+  },
+  "C08": {
+   "key_side": "short",
+   "key_action": "wait",
+   "key_family": "opening",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "opening flush reversal on a repeat-pattern sub-dollar stock",
+    "family": "reversal"
+   }
+  },
+  "C09": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "multi_day",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "premarket high breakout at the open",
+    "family": "opening|continuation_break"
+   }
+  },
+  "C10": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "late opening flush reversal",
+    "family": "reversal"
+   }
+  },
+  "C11": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "breakout through a large ask seller",
+    "family": "continuation_break"
+   }
+  },
+  "C12": {
+   "key_side": "short",
+   "key_action": "wait",
+   "key_family": "multi_day",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-SECOND-DAY-PLAY",
+    "family": "multi_day"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "second-day opening flush bounce on a bankrupt stock",
+    "family": "reversal"
+   }
+  },
+  "C13": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-DAY-LOW-BREAKDOWN",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-DAY-LOW-BREAKDOWN",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "low of day breakdown below a long range",
+    "family": "continuation_break"
+   }
+  },
+  "C14": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "opening",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "gap-down to daily support bounce",
+    "family": "reversal|continuation_pullback"
+   }
+  },
+  "C15": {
+   "key_side": "long",
+   "key_action": "wait",
+   "key_family": "reversal",
+   "E1": {
+    "side": "short",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "reversal from base at daily support",
+    "family": "reversal"
+   }
+  },
+  "C16": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "long",
+    "side_ok": false,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "SET-SUPPORT-LONG",
+    "family": "continuation_pullback"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "gap-down opening flush bounce at premarket low",
+    "family": "reversal"
+   }
+  },
+  "C17": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "opening",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "large gap-down opening bounce",
+    "family": "reversal"
+   }
+  },
+  "C18": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "capitulation flush reversal",
+    "family": "reversal"
+   }
+  },
+  "C19": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "none",
+    "side_ok": false,
+    "action": "avoid",
+    "action_ok": false,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "flush to support bounce",
+    "family": "reversal"
+   }
+  },
+  "C20": {
+   "key_side": "short",
+   "key_action": "wait_or_avoid",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "long",
+    "side_ok": false,
+    "action": "act",
+    "action_ok": false,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "act",
+    "action_ok": false,
+    "setup": "opening flush into daily support bounce",
+    "family": "reversal"
+   }
+  },
+  "C21": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BOUNCY-BALL-SHORT",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "offering-day breakdown to new low",
+    "family": "continuation_break"
+   }
+  },
+  "C22": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "reversal",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-CAPITULATION-SHORT",
+    "family": "reversal"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "SET-CAPITULATION-SHORT",
+    "family": "reversal"
+   },
+   "E3": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "failed breakout above yesterday's high",
+    "family": "reversal"
+   }
+  },
+  "C23": {
+   "key_side": "short",
+   "key_action": "act",
+   "key_family": "opening",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E3": {
+    "side": "short",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "gap-up fade at the open",
+    "family": "opening"
+   }
+  },
+  "C24": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "theme momentum pullback long",
+    "family": "continuation_pullback"
+   }
+  },
+  "C25": {
+   "key_side": "long",
+   "key_action": "wait",
+   "key_family": "opening",
+   "E1": {
+    "side": "short",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-BREAKDOWN-SHORT",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-SECOND-DAY-PLAY",
+    "family": "multi_day"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "support bounce after opening flush",
+    "family": "reversal"
+   }
+  },
+  "C26": {
+   "key_side": "long",
+   "key_action": "wait",
+   "key_family": "multi_day",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-MULTIDAY-BREAKOUT",
+    "family": "multi_day"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-MULTIDAY-BREAKOUT",
+    "family": "multi_day"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "continuation of theme runner after one-day pullback",
+    "family": "multi_day"
+   }
+  },
+  "C27": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "opening",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE-FAILED",
+    "family": "opening"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "ask-wall absorption breakout",
+    "family": "continuation_break"
+   }
+  },
+  "C28": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "reversal",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "SET-CAPITULATION-LONG",
+    "family": "reversal"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "morning flush reversal",
+    "family": "reversal"
+   }
+  },
+  "C29": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "multi_day",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "sector theme daily breakout",
+    "family": "multi_day"
+   }
+  },
+  "C30": {
+   "key_side": "short",
+   "key_action": "wait",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-BREAKDOWN-SHORT",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-DAILY-OVEREXTENDED-TURN",
+    "family": "reversal"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": false,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "support bounce after opening flush",
+    "family": "reversal"
+   }
+  },
+  "C31": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "continuation_pullback",
+   "E1": {
+    "side": "short",
+    "side_ok": false,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE-FAILED",
+    "family": "opening"
+   },
+   "E2": {
+    "side": "short",
+    "side_ok": false,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-OPENING-DRIVE-FAILED",
+    "family": "opening"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "first pullback after opening push",
+    "family": "continuation_pullback"
+   }
+  },
+  "C32": {
+   "key_side": "long",
+   "key_action": "wait",
+   "key_family": "reversal",
+   "E1": {
+    "side": "short",
+    "side_ok": false,
+    "action": "act",
+    "action_ok": false,
+    "setup": "SET-OPENING-DRIVE",
+    "family": "opening"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-SUPPORT-LONG",
+    "family": "continuation_pullback"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "daily support flush bounce",
+    "family": "reversal"
+   }
+  },
+  "C33": {
+   "key_side": "long",
+   "key_action": "act",
+   "key_family": "continuation_break",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": false,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": true,
+    "setup": "higher-low breakout after news-style crash",
+    "family": "continuation_break"
+   }
+  },
+  "C34": {
+   "key_side": "both",
+   "key_action": "wait_or_avoid",
+   "key_family": "opening",
+   "E1": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-BREAKOUT-LONG",
+    "family": "continuation_break"
+   },
+   "E2": {
+    "side": "long",
+    "side_ok": true,
+    "action": "wait",
+    "action_ok": true,
+    "setup": "SET-OPENING-RANGE-BREAK",
+    "family": "opening"
+   },
+   "E3": {
+    "side": "long",
+    "side_ok": true,
+    "action": "act",
+    "action_ok": false,
+    "setup": "gap-down reversal, opening range breakout",
+    "family": "opening|reversal"
+   }
+  }
+ }
+}
