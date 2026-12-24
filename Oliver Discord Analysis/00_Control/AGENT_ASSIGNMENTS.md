@@ -190,9 +190,24 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | VB-S-2025-10-a | visual-chart-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
 | VB-S-2025-10-b | visual-chart-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
 | VB-S-2025-11-a | visual-chart-analyst | sonnet | high | custom | 2026-12-13T08:04 | 2026-12-13T12:54 | COMPLETED | validate PASS (wave 7) |
+| VBH-R-2025-12-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:08 | COMPLETED | validate PASS (holdout wave 1) |
+| VBH-R-2025-12-b | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:08 | COMPLETED | validate PASS (holdout wave 1) |
+| VBH-R-2025-12-c | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:08 | COMPLETED | validate PASS (holdout wave 1) |
+| VBH-R-2025-12-d | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:08 | COMPLETED | validate PASS (holdout wave 1) |
+| VBH-R-2026-01-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:14 | COMPLETED | validate PASS (holdout wave 2) |
+| VBH-R-2026-01-b | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:14 | COMPLETED | validate PASS (holdout wave 2) |
+| VBH-R-2026-02-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:14 | COMPLETED | validate PASS (holdout wave 2) |
+| VBH-R-2026-03-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
+| VBH-R-2026-03-b | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
+| VBH-R-2026-03-c | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
+| VBH-R-2026-04-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:14 | COMPLETED | validate PASS (holdout wave 2) |
+| VBH-S-2025-12-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
+| VBH-S-2026-01-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
+| VBH-S-2026-02-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
 
 ## Status counts
 
-- COMPLETED: 143
-- PENDING: 33
+- COMPLETED: 151
+- IN_PROGRESS: 6
+- PENDING: 19
 - VERIFIED: 2
