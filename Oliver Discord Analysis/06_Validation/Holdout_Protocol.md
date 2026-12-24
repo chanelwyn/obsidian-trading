@@ -127,4 +127,8 @@ The result is recorded in [Holdout_Evaluation.md](Holdout_Evaluation.md) whateve
 
 ## 10. Changes after commitment
 
-None yet.
+Made on 24 December 2026, after the holdout was read and **before the cases were drawn**:
+
+1. **Daily-chart decisions** (three qualify) are always shown at the trigger. Four to eight daily bars earlier he was not watching the stock, so that moment would test nothing.
+2. **Decisions with several entries** use the first marked bar.
+3. **‘Stated decision’** is read strictly. A chart with ‘short’ or ‘long’ written on it does not qualify when no message says that he took, missed, waited for or passed on the trade. This leaves out 62 of his chart examples and keeps the answer key to what he says he did.

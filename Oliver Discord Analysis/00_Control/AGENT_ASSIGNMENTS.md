@@ -101,14 +101,14 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | TBH-R-2026-02-a | journal-analyst | sonnet | high | custom | 2026-12-24T13:05 | 2026-12-24T13:13 | COMPLETED | validate PASS (holdout text wave 1) |
 | TBH-R-2026-03-a | journal-analyst | sonnet | high | custom | 2026-12-24T13:05 | 2026-12-24T13:13 | COMPLETED | validate PASS (holdout text wave 1) |
 | TBH-R-2026-04-a | journal-analyst | sonnet | high | custom | 2026-12-24T13:05 | 2026-12-24T13:13 | COMPLETED | validate PASS (holdout text wave 1) |
-| TBH-S-2025-12-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 |  | IN_PROGRESS |  |
-| TBH-S-2026-01-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 |  | IN_PROGRESS |  |
-| TBH-S-2026-02-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 |  | IN_PROGRESS |  |
-| TBH-S-2026-03-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 |  | IN_PROGRESS |  |
-| TBH-S-2026-03-b | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 |  | IN_PROGRESS |  |
-| TBH-S-2026-04-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 |  | IN_PROGRESS |  |
-| TBH-S-2026-05-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 |  | IN_PROGRESS |  |
-| TBH-S-2026-06-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 |  | IN_PROGRESS |  |
+| TBH-S-2025-12-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 | 2026-12-24T13:21 | COMPLETED | validate PASS (holdout text wave 2) |
+| TBH-S-2026-01-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 | 2026-12-24T13:21 | COMPLETED | validate PASS (holdout text wave 2) |
+| TBH-S-2026-02-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 | 2026-12-24T13:21 | COMPLETED | validate PASS (holdout text wave 2) |
+| TBH-S-2026-03-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 | 2026-12-24T13:21 | COMPLETED | validate PASS (holdout text wave 2) |
+| TBH-S-2026-03-b | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 | 2026-12-24T13:21 | COMPLETED | validate PASS (holdout text wave 2) |
+| TBH-S-2026-04-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 | 2026-12-24T13:21 | COMPLETED | validate PASS (holdout text wave 2) |
+| TBH-S-2026-05-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 | 2026-12-24T13:21 | COMPLETED | validate PASS (holdout text wave 2) |
+| TBH-S-2026-06-a | trading-room-analyst | sonnet | high | custom | 2026-12-24T13:13 | 2026-12-24T13:21 | COMPLETED | validate PASS (holdout text wave 2) |
 | VB-R-2024-08-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
@@ -226,6 +226,5 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 
 ## Status counts
 
-- COMPLETED: 168
-- IN_PROGRESS: 8
+- COMPLETED: 176
 - VERIFIED: 2

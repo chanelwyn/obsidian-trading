@@ -114,7 +114,40 @@
   "VB-S-2025-09-c": "COMPLETED",
   "VB-S-2025-10-a": "COMPLETED",
   "VB-S-2025-10-b": "COMPLETED",
-  "VB-S-2025-11-a": "COMPLETED"
+  "VB-S-2025-11-a": "COMPLETED",
+  "TBH-R-2025-12-a": "COMPLETED",
+  "TBH-R-2025-12-b": "COMPLETED",
+  "TBH-R-2026-01-a": "COMPLETED",
+  "TBH-R-2026-02-a": "COMPLETED",
+  "TBH-R-2026-03-a": "COMPLETED",
+  "TBH-R-2026-04-a": "COMPLETED",
+  "TBH-S-2025-12-a": "COMPLETED",
+  "TBH-S-2026-01-a": "COMPLETED",
+  "TBH-S-2026-02-a": "COMPLETED",
+  "TBH-S-2026-03-a": "COMPLETED",
+  "TBH-S-2026-03-b": "COMPLETED",
+  "TBH-S-2026-04-a": "COMPLETED",
+  "TBH-S-2026-05-a": "COMPLETED",
+  "TBH-S-2026-06-a": "COMPLETED",
+  "VBH-R-2025-12-a": "COMPLETED",
+  "VBH-R-2025-12-b": "COMPLETED",
+  "VBH-R-2025-12-c": "COMPLETED",
+  "VBH-R-2025-12-d": "COMPLETED",
+  "VBH-R-2026-01-a": "COMPLETED",
+  "VBH-R-2026-01-b": "COMPLETED",
+  "VBH-R-2026-02-a": "COMPLETED",
+  "VBH-R-2026-03-a": "COMPLETED",
+  "VBH-R-2026-03-b": "COMPLETED",
+  "VBH-R-2026-03-c": "COMPLETED",
+  "VBH-R-2026-04-a": "COMPLETED",
+  "VBH-S-2025-12-a": "COMPLETED",
+  "VBH-S-2026-01-a": "COMPLETED",
+  "VBH-S-2026-02-a": "COMPLETED",
+  "VBH-S-2026-03-a": "COMPLETED",
+  "VBH-S-2026-03-b": "COMPLETED",
+  "VBH-S-2026-03-c": "COMPLETED",
+  "VBH-S-2026-05-a": "COMPLETED",
+  "VBH-S-2026-06-a": "COMPLETED"
  },
  "corrections": {
   "chart_applied": 199,
@@ -172,13 +205,7 @@
     "why": "analysis.md or batch not merged"
    }
   ],
-  "superseded": [
-   "EV-S-20250105-006-a",
-   "EV-S-20250105-010-a",
-   "EV-S-20250105-016-a",
-   "EV-S-20250105-017-a",
-   "EV-S-20250105-001-a"
-  ]
+  "superseded": []
  },
  "evidence_id_remaps": {
   "DB-S-02": {
@@ -317,6 +344,63 @@
    "batches": [
     "TB-R-2025-10-a",
     "TB-S-2025-10-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20251217-IRBT-01",
+   "batches": [
+    "TBH-R-2025-12-a",
+    "TBH-S-2025-12-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260129-GUTS-01",
+   "batches": [
+    "TBH-R-2026-01-a",
+    "TBH-S-2026-01-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260129-JOBY-01",
+   "batches": [
+    "TBH-R-2026-01-a",
+    "TBH-S-2026-01-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260129-JOBY-02",
+   "batches": [
+    "TBH-R-2026-01-a",
+    "TBH-S-2026-01-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260317-TME-01",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260318-NFE-01",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260319-DVLT-01",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a",
+    "TBH-S-2026-03-b"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260319-HUMA-01",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a"
    ]
   }
  ],
@@ -495,6 +579,63 @@
     "TB-R-2025-10-b",
     "TB-S-2025-10-a"
    ]
+  },
+  {
+   "session_id": "SES-20251208",
+   "batches": [
+    "TBH-R-2025-12-a",
+    "TBH-S-2025-12-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251209",
+   "batches": [
+    "TBH-R-2025-12-a",
+    "TBH-S-2025-12-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251217",
+   "batches": [
+    "TBH-R-2025-12-a",
+    "TBH-S-2025-12-a"
+   ]
+  },
+  {
+   "session_id": "SES-20260129",
+   "batches": [
+    "TBH-R-2026-01-a",
+    "TBH-S-2026-01-a"
+   ]
+  },
+  {
+   "session_id": "SES-20260210",
+   "batches": [
+    "TBH-R-2026-02-a",
+    "TBH-S-2026-02-a"
+   ]
+  },
+  {
+   "session_id": "SES-20260317",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a"
+   ]
+  },
+  {
+   "session_id": "SES-20260318",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a"
+   ]
+  },
+  {
+   "session_id": "SES-20260319",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a",
+    "TBH-S-2026-03-b"
+   ]
   }
  ],
  "qa_duplicates": [],
@@ -531,6 +672,37 @@
   "evidence_by_author_role": {
    "oliver": 2310,
    "student": 264
+  }
+ },
+ "counts_Holdout": {
+  "batches_merged": 33,
+  "chart_records": 284,
+  "capture_timing_downgraded": 0,
+  "evidence": 483,
+  "evidence_superseded": 0,
+  "trades": 137,
+  "sessions": 61,
+  "qa_pairs": 48,
+  "documents": 0,
+  "escalations": 29,
+  "escalations_by_status": {
+   "OPEN": 29
+  },
+  "evidence_by_classification": {
+   "EXPLICIT": 425,
+   "INFERRED": 3,
+   "OBSERVED": 16,
+   "CONTEXT_DEPENDENT": 22,
+   "UNVERIFIED": 17
+  },
+  "evidence_by_confidence": {
+   "MEDIUM": 448,
+   "LOW": 27,
+   "HIGH": 8
+  },
+  "evidence_by_author_role": {
+   "oliver": 470,
+   "student": 13
   }
  }
 }

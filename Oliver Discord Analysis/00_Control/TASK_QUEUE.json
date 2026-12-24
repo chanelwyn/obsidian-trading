@@ -2736,9 +2736,15 @@
     },
     {
       "task_id": "TBH-S-2025-12-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:21:00+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 2)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "holdout",
@@ -2754,15 +2760,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:13:48+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:21:00+00:00",
+          "note": "validate PASS (holdout text wave 2)"
         }
       ]
     },
     {
       "task_id": "TBH-S-2026-01-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:21:00+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 2)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "holdout",
@@ -2778,15 +2792,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:13:48+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:21:00+00:00",
+          "note": "validate PASS (holdout text wave 2)"
         }
       ]
     },
     {
       "task_id": "TBH-S-2026-02-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:21:00+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 2)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "holdout",
@@ -2802,15 +2824,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:13:48+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:21:00+00:00",
+          "note": "validate PASS (holdout text wave 2)"
         }
       ]
     },
     {
       "task_id": "TBH-S-2026-03-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:21:00+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 2)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "holdout",
@@ -2828,15 +2858,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:13:48+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:21:00+00:00",
+          "note": "validate PASS (holdout text wave 2)"
         }
       ]
     },
     {
       "task_id": "TBH-S-2026-03-b",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:21:00+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 2)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "holdout",
@@ -2854,15 +2892,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:13:48+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:21:00+00:00",
+          "note": "validate PASS (holdout text wave 2)"
         }
       ]
     },
     {
       "task_id": "TBH-S-2026-04-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:21:00+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 2)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "holdout",
@@ -2876,15 +2922,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:13:48+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:21:00+00:00",
+          "note": "validate PASS (holdout text wave 2)"
         }
       ]
     },
     {
       "task_id": "TBH-S-2026-05-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:21:00+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 2)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "holdout",
@@ -2900,15 +2954,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:13:48+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:21:00+00:00",
+          "note": "validate PASS (holdout text wave 2)"
         }
       ]
     },
     {
       "task_id": "TBH-S-2026-06-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:21:00+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 2)"
+        }
+      ],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "holdout",
@@ -2924,7 +2986,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:13:48+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:21:00+00:00",
+          "note": "validate PASS (holdout text wave 2)"
         }
       ]
     },
@@ -6004,5 +6068,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T13:13:48+00:00"
+  "updated_at": "2026-12-24T13:21:00+00:00"
 }
