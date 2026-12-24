@@ -37,7 +37,7 @@ This is research for study. It is not trading advice and makes no performance cl
 - **IDs.** Messages `R-YYYYMMDD-NNN` (review channel) and `S-YYYYMMDD-NNN` (student room); evidence `EV-<message>-<letter>`; images `IMG-<sha12>`; trades `TRD-YYYYMMDD-TICKER-NN`; sessions `SES-YYYYMMDD`; principles `KR-NNNN`; contradictions `CON-NNN`; comparative cases `CC-NNN`. Formats are in [RESEARCH_SCHEMA.md](00_Control/RESEARCH_SCHEMA.md).
 - **Classification:** EXPLICIT (Oliver states it), OBSERVED (his documented behaviour), INFERRED (researcher reading), CONTEXT_DEPENDENT, CONTRADICTED or UNVERIFIED. **Confidence:** HIGH, MEDIUM or LOW, always with a reason.
 - **Timing.** Discord timestamps are Hong Kong time; markets are US Eastern. Posting date, trading date and chart date are kept apart, and each principle counts how much of its support describes the decision as it was made, how much was said after the fact, and how much was posted live.
-- **Quotation marks.** "Double marks" hold words that occur in the archive. ‘Single marks’ hold a translation from Cantonese, a condensed statement or a label.
+- **Quotation marks.** Double quotation marks hold words that occur in the archive. ‘Single marks’ hold a translation from Cantonese, a condensed statement or a label.
 - **To check a claim:** `python3 07_Scripts/show.py --msg R-20250228-010` prints the original message with its neighbours and image descriptions; `python3 07_Scripts/query.py ev EV-R-20250228-010-a` prints an evidence record.
 
 ## Counts (training split)
