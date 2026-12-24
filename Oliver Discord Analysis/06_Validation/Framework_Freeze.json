@@ -1,0 +1,260 @@
+{
+  "frozen_at": "2026-12-24T09:01:03+00:00",
+  "git_commit": "5efd851835a9c6ae9895f9b23431411aed732ab0",
+  "scope": [
+    "02_Methodology",
+    "03_Visual_Library",
+    "00_Control/RESEARCH_SCHEMA.md"
+  ],
+  "framework_sha256": "5f638a842c5eaf42fe02e68d0289400f61e1f1192b6bac23191a9b38c875d03e",
+  "file_count": 49,
+  "bytes": 2231715,
+  "how_to_check": "python3 07_Scripts/freeze_framework.py --verify",
+  "files": [
+    {
+      "path": "Oliver Discord Analysis/00_Control/RESEARCH_SCHEMA.md",
+      "sha256": "b4221d9ade5d6f439189979cfd2890697ea071c1b300211ead7878c220e0d134",
+      "bytes": 17692
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Decision_Hierarchy.md",
+      "sha256": "2e25b51c715ff0057403ad1cd35f914fb73c925d7676109ed43ba722df71be60",
+      "bytes": 59705
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Discretionary_Reasoning.md",
+      "sha256": "b9ceef26877a3e43ee28edaf300160133087b6772b43723aa649aa3c78a49ef8",
+      "bytes": 40390
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Entry_Logic.md",
+      "sha256": "e74cbfddf2ab1ba7e3a4e4fa156068e9434c1ad5ab52c99fdc65fd2b56a55f98",
+      "bytes": 70186
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Exceptions_and_Contradictions.md",
+      "sha256": "c6e399c95efebf4cf19b71fee60b2570a5faab4fba110f0821839f235148f782",
+      "bytes": 84654
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Exit_Logic.md",
+      "sha256": "7475dcf92f9c03f4ee7ade11cd40cc8cd1886462ee18057bf948b742ef1cf12c",
+      "bytes": 48409
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Market_Context.md",
+      "sha256": "067df32fa0e6fa780f66d0e08f02e352855490de757511bd0a2d161ebd6c638b",
+      "bytes": 70466
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Master_Rulebook.md",
+      "sha256": "9b9c48ece16e99a2913b59ce0b924e499f5171c238b2c970eeaae8cace2f3647",
+      "bytes": 124603
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/No_Trade_Conditions.md",
+      "sha256": "5c5412fd7757fee938d9794dc94f3ed9482c47237db731c427fc842d66b0eb11",
+      "bytes": 77178
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Psychology.md",
+      "sha256": "e568a16772aec4b395b2d360ca0a1ea8801d648ca3d5e22b6b39320709d0e122",
+      "bytes": 69115
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Risk_Management.md",
+      "sha256": "c6f523fc02992145188da1d50a8e4985e87068f37c5a0847a67d68cd71cd7118",
+      "bytes": 73110
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setup_Encyclopedia.md",
+      "sha256": "c27ed6b0c72decc50f47bc6f92c17fbf0d8df991bf138d9c56b5c8e21c32f3c0",
+      "bytes": 38712
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setup_Taxonomy.md",
+      "sha256": "b1c79acefbe97df1c08c2765a98811a246a29552859fe4fbe35f6c83c5313f9b",
+      "bytes": 67301
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-ANTI.md",
+      "sha256": "67206b3a134c3fdc72f219af9736f1b7fec12b11b11cee5621e45c42ce36a749",
+      "bytes": 26962
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-BOUNCE-SHORT.md",
+      "sha256": "b819d7edcfadb6e4b4a543e10e424100d70dfca858e7bc4b2b1ad6b44557f13b",
+      "bytes": 28326
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md",
+      "sha256": "a1929c0633b78f0e2a19991f9c21831913b9ca09807ff9deaf46131d0cdfd143",
+      "bytes": 25711
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md",
+      "sha256": "5330a8e022d5a7dc696957bfa865f1380b046f797d525814102bd67b1fe2d5f2",
+      "bytes": 28513
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-BOUNCY-BALL.md",
+      "sha256": "ff907bfbc3a3f0ffb8dc671bcbd34c0c73b1fb861fb91aa76313bd0dc6e217e4",
+      "bytes": 58200
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-BREAKDOWN-SHORT.md",
+      "sha256": "a408742a4f10843959a7276d4783301ebec21fe4e3e41cf16c2ff1234f30273a",
+      "bytes": 67880
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-BREAKOUT-LONG.md",
+      "sha256": "b0699d29f98690d2ffb5981cc55dad675c9dd5804c04a5377e7ea0ce91c5a9ea",
+      "bytes": 59191
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-CAPITULATION-LONG.md",
+      "sha256": "7859bd05ce20ef5a77cfa3aa44e33804df66ad2eee795f8e678f0634ac4508dd",
+      "bytes": 32920
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-CAPITULATION-SHORT.md",
+      "sha256": "b114a20359f387cc7dce2a3b708eaa94b93208882bdfe3c8401e8240ba537533",
+      "bytes": 31022
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-CAPITULATION.md",
+      "sha256": "b49383ca69edb87d8a2cc4681ef80d0d0431a073098fe39511ff7181f6dd5744",
+      "bytes": 53028
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md",
+      "sha256": "ed5bd62093450eefb7dc5eec17686a0faec4bf92d8ed70ef6220972744a90aa1",
+      "bytes": 40910
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-DAY-LOW-BREAKDOWN.md",
+      "sha256": "b7f3d44ef06a3f4a56b377abab8e5414788c1f46ce0cf57652f5b2a5702d9583",
+      "bytes": 24849
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md",
+      "sha256": "5dc4ea56056ae19e5b627e0dbdf182b54be05a977a287398b1fe171fb16f4bf2",
+      "bytes": 33015
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-OPENING-DRIVE-FAILED.md",
+      "sha256": "2bffd57786de5bb780f3e33866f6a4428908ce2b2e50869fd5c281d90d8e2dbb",
+      "bytes": 28068
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-OPENING-DRIVE.md",
+      "sha256": "a6c09f70090b6cec21a75bde1d99399aa86790543282c7dc86dff89ea05db967",
+      "bytes": 43875
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md",
+      "sha256": "a1c659d6c6eefa2cb56ac155c43c72fd67cfe2d49a8e19cf818c5299215fea1b",
+      "bytes": 23783
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-PULLBACK-LONG.md",
+      "sha256": "ed247ac63cdb5613ec9dafae82165983317b61c095cbeb6196cdd0bb54e6780e",
+      "bytes": 40817
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md",
+      "sha256": "e6f33ae9a32673634ebd692f8e3c55a11cd46d0a3a869a27ccab06a73170ab0f",
+      "bytes": 35068
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-RANGE-SCALP.md",
+      "sha256": "f1111c52fb3d3a3e1eef9e070a9f4d606adbfb78724e5352d9614b3e448dc036",
+      "bytes": 17896
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-REVERSAL-PATTERN.md",
+      "sha256": "80fbd17fc7cf6e9a349a4b3e42b0f13744a582d9b015cd6e4b411686d37bd72c",
+      "bytes": 17584
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-SECOND-DAY-PLAY.md",
+      "sha256": "883bc95920b9acccc165f8bc4c72fde811b01a980fe4731aa65b7dcc7869499f",
+      "bytes": 30203
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Setups/SET-SUPPORT-LONG.md",
+      "sha256": "2732b5843fb25a89d6ba3b6dfd1e14d74cc9cca63abd197d8dbfdf1f4ae0e12b",
+      "bytes": 30676
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Stock_Selection.md",
+      "sha256": "2e9b8cc30b10365a463f37f9cc7743f35f10964898c75f30f2ff6da4021334e2",
+      "bytes": 84245
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Strategy_Evolution.md",
+      "sha256": "d91154b2b7cae00bdeac1093f70f42b4f3c2cc020c6ee8da3ffe4d47f09ff0ef",
+      "bytes": 95516
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Trade_Management.md",
+      "sha256": "6dac4fdaefd27d8f2f0d7a32ec5dca038a244d2ad49b50a9051cc54bdb1fda94",
+      "bytes": 39323
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/Trading_Glossary.md",
+      "sha256": "a56232356c72fdbaffe576c83738309cdb6e34e1fffd329408656a25fe4b08de",
+      "bytes": 162727
+    },
+    {
+      "path": "Oliver Discord Analysis/02_Methodology/setup_taxonomy.json",
+      "sha256": "5e6880fdde1fa2170477f00193bd2b7da310b4980f3eecfd6cdcaaf0442206a3",
+      "bytes": 87180
+    },
+    {
+      "path": "Oliver Discord Analysis/03_Visual_Library/Comparative_Cases/Breakouts_Successful_vs_Failed.md",
+      "sha256": "98e76eaf1026097b796d5227e69c5f2898b2692667412ac8d57a8b455c4f5308",
+      "bytes": 15168
+    },
+    {
+      "path": "Oliver Discord Analysis/03_Visual_Library/Comparative_Cases/Decision_Quality_vs_Outcome.md",
+      "sha256": "b0fe7050797131f03b36806bcacc063742180cf80a32e3d3b506547f9b25083c",
+      "bytes": 14730
+    },
+    {
+      "path": "Oliver Discord Analysis/03_Visual_Library/Comparative_Cases/Early_vs_Late_Entries.md",
+      "sha256": "9f2bab2c0e97430de78e3aa05a10c57d2133fd557ae6b66350bcde5aef5bec02",
+      "bytes": 14347
+    },
+    {
+      "path": "Oliver Discord Analysis/03_Visual_Library/Comparative_Cases/High_vs_Low_Conviction.md",
+      "sha256": "a7fff993d53f02a933b0a66220894c91e476b78807d2c0e775ebcc74003724d8",
+      "bytes": 12215
+    },
+    {
+      "path": "Oliver Discord Analysis/03_Visual_Library/Comparative_Cases/README.md",
+      "sha256": "10af9fa626bdf321181f8f45499cb00692718132d9eead3e7027c1d95669b11d",
+      "bytes": 22490
+    },
+    {
+      "path": "Oliver Discord Analysis/03_Visual_Library/Comparative_Cases/Reversals_Successful_vs_Failed.md",
+      "sha256": "72f5ff47a9c745d25c604dc3401e1ef1675a7214fa73accd979108d160ea3bd9",
+      "bytes": 14970
+    },
+    {
+      "path": "Oliver Discord Analysis/03_Visual_Library/Comparative_Cases/Similar_Setups_Different_Outcomes.md",
+      "sha256": "1638b90cab38e8533f49b64c7d424c430e64f09be01eb4749451170400098fdb",
+      "bytes": 20967
+    },
+    {
+      "path": "Oliver Discord Analysis/03_Visual_Library/Comparative_Cases/Taken_vs_Rejected.md",
+      "sha256": "04857981bbb94bc4fa3b45c42871d99ef124da3ff73ec06314fa6b91afc3484d",
+      "bytes": 13559
+    },
+    {
+      "path": "Oliver Discord Analysis/03_Visual_Library/Comparative_Cases/Valid_vs_Invalid_Entries.md",
+      "sha256": "c7f0db2b7a925fb6bf8de6cc275e2fa3de4f607a941c4cb493c80245af6b40aa",
+      "bytes": 14260
+    }
+  ]
+}

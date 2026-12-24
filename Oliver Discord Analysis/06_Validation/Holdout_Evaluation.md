@@ -12,10 +12,10 @@ tags: [oliver-research, validation, holdout]
 
 | Item | Value |
 |---|---|
-| Frozen at | {{FROZEN_AT}} |
-| Git commit of the frozen framework | `{{COMMIT}}` |
-| Files | {{N}} ({{SCOPE}}) |
-| SHA-256 over all files | `{{HASH}}` |
+| Frozen at | 2026-12-24T09:01:03+00:00 |
+| Git commit of the frozen framework | `5efd851835a9c6ae9895f9b23431411aed732ab0` |
+| Files | 49 (`02_Methodology/`, `03_Visual_Library/`, `RESEARCH_SCHEMA.md`) |
+| SHA-256 over all files | `5f638a842c5eaf42fe02e68d0289400f61e1f1192b6bac23191a9b38c875d03e` |
 | Hash of each file | [Framework_Freeze.json](Framework_Freeze.json) |
 | Check | `python3 07_Scripts/freeze_framework.py --verify` |
 | Test rules, fixed before the holdout was opened | [Holdout_Protocol.md](Holdout_Protocol.md) |
