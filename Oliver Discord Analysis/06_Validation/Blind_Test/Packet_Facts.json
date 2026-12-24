@@ -1,0 +1,612 @@
+{
+ "C01": {
+  "time_now": "09:32",
+  "facts": [
+   {
+    "text": "News: the company announced a share offering. The offer price is near 11.35.",
+    "sources": [
+     "R-20260130-018",
+     "R-20260130-019"
+    ]
+   },
+   {
+    "text": "Before the open the stock gaps down about 15%.",
+    "sources": [
+     "IMG-868a1d6874ab"
+    ]
+   },
+   {
+    "text": "Among today's stocks that gap down, it has one of the two highest premarket volumes.",
+    "sources": [
+     "IMG-868a1d6874ab",
+     "R-20260130-003"
+    ]
+   }
+  ],
+  "charts": [
+   "C01_chart1.png"
+  ]
+ },
+ "C02": {
+  "time_now": "10:18",
+  "facts": [
+   {
+    "text": "News at 07:30: positive early-stage trial results for a new drug.",
+    "sources": [
+     "IMG-ded893f69a9c",
+     "R-20251209-004"
+    ]
+   }
+  ],
+  "charts": [
+   "C02_chart1.png"
+  ]
+ },
+ "C03": {
+  "time_now": "09:46",
+  "facts": [
+   {
+    "text": "Since the open, trading has been halted three times while the price was falling. After the first two halts the price reopened lower.",
+    "sources": [
+     "R-20251203-006",
+     "R-20251203-008"
+    ]
+   },
+   {
+    "text": "The third halt came near 1.80 to 1.85. The stock has just reopened at 2.00. The last bar is the reopening bar.",
+    "sources": [
+     "R-20251203-009",
+     "IMG-1c8b91c7b500"
+    ]
+   }
+  ],
+  "charts": [
+   "C03_chart1.png",
+   "C03_chart2.png"
+  ]
+ },
+ "C04": {
+  "time_now": "09:30",
+  "facts": [
+   {
+    "text": "News: none found this morning.",
+    "sources": [
+     "R-20260325-005",
+     "R-20260325-007"
+    ]
+   }
+  ],
+  "charts": [
+   "C04_chart1.png",
+   "C04_chart2.png"
+  ]
+ },
+ "C05": {
+  "time_now": "09:32",
+  "facts": [
+   {
+    "text": "Yesterday's close was about 12.13. Today the stock gaps down.",
+    "sources": [
+     "IMG-b73afd5f9d33"
+    ]
+   }
+  ],
+  "charts": [
+   "C05_chart1.png",
+   "C05_chart2.png"
+  ]
+ },
+ "C06": {
+  "time_now": "09:46",
+  "facts": [
+   {
+    "text": "The stock usually trades with a wide spread and a lot of slippage.",
+    "sources": [
+     "R-20260312-012"
+    ]
+   },
+   {
+    "text": "Order book: a bid at 5.50 that had gone is back.",
+    "sources": [
+     "R-20260312-008"
+    ]
+   }
+  ],
+  "charts": [
+   "C06_chart1.png"
+  ]
+ },
+ "C07": {
+  "time_now": "10:26",
+  "facts": [
+   {
+    "text": "News: no information.",
+    "sources": []
+   }
+  ],
+  "charts": [
+   "C07_chart1.png"
+  ]
+ },
+ "C08": {
+  "time_now": "09:22",
+  "facts": [
+   {
+    "text": "Since December this stock has fallen right after the open on most days, mainly when it traded below 1 dollar.",
+    "sources": [
+     "R-20260116-006",
+     "R-20260116-007",
+     "R-20260116-008"
+    ]
+   }
+  ],
+  "charts": [
+   "C08_chart1.png"
+  ]
+ },
+ "C09": {
+  "time_now": "09:34",
+  "facts": [
+   {
+    "text": "News: no information.",
+    "sources": []
+   }
+  ],
+  "charts": [
+   "C09_chart1.png",
+   "C09_chart2.png"
+  ]
+ },
+ "C10": {
+  "time_now": "09:52",
+  "facts": [
+   {
+    "text": "Yesterday the stock fell from the open on large volume, from about 0.67 to below 0.60 within ten minutes.",
+    "sources": [
+     "IMG-624217c8cdac"
+    ]
+   }
+  ],
+  "charts": [
+   "C10_chart1.png"
+  ]
+ },
+ "C11": {
+  "time_now": "09:34",
+  "facts": [
+   {
+    "text": "Order book: since before the open a seller has been holding the ask at 21.60. The same seller was still there after the open.",
+    "sources": [
+     "R-20260227-004",
+     "R-20260227-005"
+    ]
+   }
+  ],
+  "charts": [
+   "C11_chart1.png"
+  ]
+ },
+ "C12": {
+  "time_now": "09:24",
+  "facts": [
+   {
+    "text": "News: the company announced bankruptcy yesterday, and the stock gapped down about 80%. It then moved sideways all day.",
+    "sources": [
+     "R-20251217-002",
+     "R-20251217-005",
+     "R-20251217-006"
+    ]
+   }
+  ],
+  "charts": [
+   "C12_chart1.png",
+   "C12_chart2.png"
+  ]
+ },
+ "C13": {
+  "time_now": "13:22",
+  "facts": [
+   {
+    "text": "It is the second day of the move: the stock was already active yesterday.",
+    "sources": [
+     "R-20260418-014"
+    ]
+   }
+  ],
+  "charts": [
+   "C13_chart1.png"
+  ]
+ },
+ "C14": {
+  "time_now": "09:30, at the open",
+  "facts": [
+   {
+    "text": "Today the stock gaps down. It has just opened at 16.70. Yesterday's close was 18.90.",
+    "sources": [
+     "IMG-58999ea7f6d7",
+     "R-20260226-002"
+    ]
+   },
+   {
+    "text": "No intraday chart is available.",
+    "sources": []
+   }
+  ],
+  "charts": [
+   "C14_chart1.png"
+  ]
+ },
+ "C15": {
+  "time_now": "10:36",
+  "facts": [
+   {
+    "text": "Yesterday's close was about 8.43. Today the stock gapped down.",
+    "sources": [
+     "IMG-be5f71412fa0"
+    ]
+   }
+  ],
+  "charts": [
+   "C15_chart1.png",
+   "C15_chart2.png"
+  ]
+ },
+ "C16": {
+  "time_now": "09:32",
+  "facts": [
+   {
+    "text": "Before the open the stock gaps down about 63%.",
+    "sources": [
+     "IMG-868a1d6874ab"
+    ]
+   },
+   {
+    "text": "Among today's stocks that gap down, it has one of the two highest premarket volumes.",
+    "sources": [
+     "IMG-868a1d6874ab",
+     "R-20260130-003"
+    ]
+   }
+  ],
+  "charts": [
+   "C16_chart1.png"
+  ]
+ },
+ "C17": {
+  "time_now": "09:30, at the open",
+  "facts": [
+   {
+    "text": "Today the stock gaps down. It is about to open near 12.81. Yesterday's close was about 15.09.",
+    "sources": [
+     "IMG-0afc9e02e6c1",
+     "R-20260318-014"
+    ]
+   },
+   {
+    "text": "It is listed on the NYSE, where the first trade can come some seconds after 09:30.",
+    "sources": [
+     "R-20260318-020"
+    ]
+   },
+   {
+    "text": "No intraday chart is available.",
+    "sources": []
+   }
+  ],
+  "charts": [
+   "C17_chart1.png"
+  ]
+ },
+ "C18": {
+  "time_now": "11:54",
+  "facts": [
+   {
+    "text": "News: no information.",
+    "sources": []
+   }
+  ],
+  "charts": [
+   "C18_chart1.png"
+  ]
+ },
+ "C19": {
+  "time_now": "12:40",
+  "facts": [
+   {
+    "text": "News: no information.",
+    "sources": []
+   }
+  ],
+  "charts": [
+   "C19_chart1.png"
+  ]
+ },
+ "C20": {
+  "time_now": "09:44",
+  "facts": [
+   {
+    "text": "The stock was not on the premarket list. A scanner brought it up at 09:42.",
+    "sources": [
+     "S-20260319-046",
+     "S-20260319-049"
+    ]
+   },
+   {
+    "text": "On the daily chart the recent range low is 1.03.",
+    "sources": [
+     "R-20260319-004"
+    ]
+   }
+  ],
+  "charts": [
+   "C20_chart1.png",
+   "C20_chart2.png"
+  ]
+ },
+ "C21": {
+  "time_now": "13:56",
+  "facts": [
+   {
+    "text": "News at 08:32: a share offering of 125 million US dollars, priced at the market. That is about 21% of the market value.",
+    "sources": [
+     "IMG-16a0c022b999",
+     "R-20260317-007",
+     "R-20260317-012",
+     "R-20260317-014"
+    ]
+   },
+   {
+    "text": "The float is about 167 million shares. Yesterday's close was 3.84.",
+    "sources": [
+     "R-20260317-010",
+     "R-20260317-015"
+    ]
+   }
+  ],
+  "charts": [
+   "C21_chart1.png"
+  ]
+ },
+ "C22": {
+  "time_now": "10:26",
+  "facts": [
+   {
+    "text": "The company announced bankruptcy two days ago.",
+    "sources": [
+     "R-20251217-005"
+    ]
+   },
+   {
+    "text": "Yesterday's high in regular hours was 1.04.",
+    "sources": [
+     "IMG-32698a981529"
+    ]
+   }
+  ],
+  "charts": [
+   "C22_chart1.png",
+   "C22_chart2.png"
+  ]
+ },
+ "C23": {
+  "time_now": "09:32",
+  "facts": [
+   {
+    "text": "Today the stock gaps up without news. In the previous session it also gapped up without news and then gave all of it back.",
+    "sources": [
+     "R-20260113-018",
+     "R-20260113-019"
+    ]
+   },
+   {
+    "text": "In December it fell after the open day after day.",
+    "sources": [
+     "R-20260113-011",
+     "R-20260113-012"
+    ]
+   }
+  ],
+  "charts": [
+   "C23_chart1.png",
+   "C23_chart2.png"
+  ]
+ },
+ "C24": {
+  "time_now": "12:18",
+  "facts": [
+   {
+    "text": "Robotics stocks are the theme of the day after a government headline.",
+    "sources": [
+     "R-20251204-041"
+    ]
+   },
+   {
+    "text": "The float is small.",
+    "sources": [
+     "R-20251205-001",
+     "R-20251205-040"
+    ]
+   }
+  ],
+  "charts": [
+   "C24_chart1.png",
+   "C24_chart2.png"
+  ]
+ },
+ "C25": {
+  "time_now": "09:18",
+  "facts": [
+   {
+    "text": "The area around 0.85 is also a support area on the daily chart.",
+    "sources": [
+     "IMG-46a95fba6f91",
+     "R-20251224-007"
+    ]
+   }
+  ],
+  "charts": [
+   "C25_chart1.png",
+   "C25_chart2.png"
+  ]
+ },
+ "C26": {
+  "time_now": "09:20",
+  "facts": [
+   {
+    "text": "Two days ago the stock rose about 70% on very large volume, after a government headline about robotics.",
+    "sources": [
+     "IMG-8fa91a2d3b59",
+     "R-20251209-006"
+    ]
+   },
+   {
+    "text": "Yesterday it pulled back. The float is small.",
+    "sources": [
+     "R-20251208-007",
+     "R-20251205-040"
+    ]
+   }
+  ],
+  "charts": [
+   "C26_chart1.png",
+   "C26_chart2.png"
+  ]
+ },
+ "C27": {
+  "time_now": "09:34",
+  "facts": [
+   {
+    "text": "Order book: a seller held the ask at 10.80 until it gave way. After that a seller held the ask at 11.00.",
+    "sources": [
+     "R-20260410-003",
+     "R-20260410-004"
+    ]
+   }
+  ],
+  "charts": [
+   "C27_chart1.png"
+  ]
+ },
+ "C28": {
+  "time_now": "10:04",
+  "facts": [
+   {
+    "text": "Order flow: nothing stands out.",
+    "sources": [
+     "R-20260321-004"
+    ]
+   }
+  ],
+  "charts": [
+   "C28_chart1.png"
+  ]
+ },
+ "C29": {
+  "time_now": "during the session",
+  "facts": [
+   {
+    "text": "News this morning: a government headline about robotics. Several robotics stocks are up.",
+    "sources": [
+     "R-20251204-029",
+     "R-20251204-041"
+    ]
+   },
+   {
+    "text": "Yesterday's close was 1.95. Today the stock opened at 2.18, the low so far is 2.12 and the price is now 2.51.",
+    "sources": [
+     "IMG-8fa91a2d3b59",
+     "R-20251204-062"
+    ]
+   },
+   {
+    "text": "No intraday chart is available.",
+    "sources": []
+   }
+  ],
+  "charts": [
+   "C29_chart1.png"
+  ]
+ },
+ "C30": {
+  "time_now": "09:20",
+  "facts": [
+   {
+    "text": "News: no information.",
+    "sources": []
+   }
+  ],
+  "charts": [
+   "C30_chart1.png",
+   "C30_chart2.png"
+  ]
+ },
+ "C31": {
+  "time_now": "09:44",
+  "facts": [
+   {
+    "text": "Yesterday the stock fell from about 1.12 at midday to a low near 0.89 and bounced late in the day.",
+    "sources": [
+     "IMG-dcbaaf8486eb"
+    ]
+   }
+  ],
+  "charts": [
+   "C31_chart1.png"
+  ]
+ },
+ "C32": {
+  "time_now": "09:35",
+  "facts": [
+   {
+    "text": "A very large and liquid company.",
+    "sources": [
+     "R-20260424-004"
+    ]
+   },
+   {
+    "text": "On the daily chart there is a support area between 221 and 223.5.",
+    "sources": [
+     "R-20260424-008"
+    ]
+   },
+   {
+    "text": "Order flow: nothing stands out.",
+    "sources": [
+     "R-20260424-012"
+    ]
+   }
+  ],
+  "charts": [
+   "C32_chart1.png",
+   "C32_chart2.png"
+  ]
+ },
+ "C33": {
+  "time_now": "10:06",
+  "facts": [
+   {
+    "text": "News: no information.",
+    "sources": []
+   }
+  ],
+  "charts": [
+   "C33_chart1.png"
+  ]
+ },
+ "C34": {
+  "time_now": "09:38",
+  "facts": [
+   {
+    "text": "Today the stock gaps down by more than a third. Yesterday's close was about 21.55.",
+    "sources": [
+     "IMG-e41206685fc9",
+     "R-20260310-003"
+    ]
+   }
+  ],
+  "charts": [
+   "C34_chart1.png",
+   "C34_chart2.png"
+  ]
+ }
+}

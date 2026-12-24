@@ -1,0 +1,1412 @@
+{
+ "note": "Written before any answer was collected. Side, action and moment come from Draw.json; the other fields quote or restate the messages listed.",
+ "cases": {
+  "C01": {
+   "decision": "TRD-20260129-JOBY-01",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "09:30",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-OPENING-DRIVE",
+   "setups_accepted": [
+    "SET-OPENING-DRIVE"
+   ],
+   "family_primary": "opening",
+   "families_accepted": [
+    "opening"
+   ],
+   "setup_basis": "label",
+   "setup_words": "offering news + opening drive go down (R-20260130-018); I missed the short side (R-20260130-015)",
+   "trigger": "at the open, as price leaves the premarket range downwards",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "offering news",
+    "opening drive down",
+    "premarket volume far above the other down gappers",
+    "a range set before the open"
+   ],
+   "message_ids": [
+    "R-20260130-003",
+    "R-20260130-004",
+    "R-20260130-015",
+    "R-20260130-018"
+   ],
+   "evidence_ids": [
+    "EV-R-20260130-015-a"
+   ]
+  },
+  "C02": {
+   "decision": "TRD-20251208-WVE-01",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "10:16",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-BOUNCY-BALL-LONG",
+   "setups_accepted": [
+    "SET-BOUNCY-BALL-LONG",
+    "SET-RANGE-AT-TOP-BREAKOUT",
+    "SET-BREAKOUT-LONG"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break"
+   ],
+   "setup_basis": "label",
+   "setup_words": "Up a lot, but can't pullback , and breakout with vol spike (R-20251209-010)",
+   "trigger": "break of the small pause near the high, with a volume spike",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "up a lot and cannot pull back",
+    "volume spike on the break",
+    "game-changing news"
+   ],
+   "message_ids": [
+    "R-20251209-004",
+    "R-20251209-009",
+    "R-20251209-010"
+   ],
+   "evidence_ids": [
+    "EV-R-20251209-003-a",
+    "EV-R-20251209-004-a",
+    "EV-R-20251209-009-a"
+   ]
+  },
+  "C03": {
+   "decision": "TRD-20251202-ABTC-01",
+   "group": "taken_long",
+   "moment": "trigger",
+   "decision_bar_et": "09:44",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-CAPITULATION-LONG",
+   "setups_accepted": [
+    "SET-CAPITULATION-LONG",
+    "SET-CAPITULATION"
+   ],
+   "family_primary": "reversal",
+   "families_accepted": [
+    "reversal"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "3 halt; open 2, then 2 hold and go up long any thing near 2 then stop 1.99 (R-20251203-010)",
+   "trigger": "the reopening price of 2 holds, or the first dip that bounces",
+   "waiting_for": null,
+   "stop": "just under the reopening price (1.99), later 1.9",
+   "grade": null,
+   "reasons": [
+    "three halts down in a row, a bounce is likely",
+    "the last reopening was higher than the halt price",
+    "the reopening price holds"
+   ],
+   "message_ids": [
+    "R-20251203-006",
+    "R-20251203-007",
+    "R-20251203-009",
+    "R-20251203-010",
+    "R-20251203-013"
+   ],
+   "evidence_ids": [
+    "EV-R-20251203-004-a",
+    "EV-R-20251203-006-a",
+    "EV-R-20251203-005-a",
+    "EV-R-20251203-010-a",
+    "EV-R-20251203-011-a",
+    "EV-R-20251203-011-b",
+    "EV-R-20251203-013-a"
+   ]
+  },
+  "C04": {
+   "decision": "TRD-20260324-IBRX-02",
+   "group": "taken_long",
+   "moment": "before",
+   "decision_bar_et": "09:44",
+   "bars_earlier": 8,
+   "side": "long",
+   "expected_action": "wait",
+   "setup_primary": "SET-CAPITULATION-LONG",
+   "setups_accepted": [
+    "SET-CAPITULATION-LONG",
+    "SET-CAPITULATION"
+   ],
+   "family_primary": "reversal",
+   "families_accepted": [
+    "reversal"
+   ],
+   "setup_basis": "label",
+   "setup_words": "capitulation (R-20260325-011, R-20260325-031)",
+   "trigger": "a bar with double volume in the second leg down, then the break of the prior 2-minute bar high",
+   "waiting_for": "a much deeper fall after the open and a bar with about double the volume",
+   "stop": "none on the first two lots, then the low of the day",
+   "grade": null,
+   "reasons": [
+    "the down leg is not sustainable",
+    "daily support near 7.79",
+    "double-volume bar as the signal"
+   ],
+   "message_ids": [
+    "R-20260325-013",
+    "R-20260325-016",
+    "R-20260325-031",
+    "R-20260325-055"
+   ],
+   "evidence_ids": [
+    "EV-R-20260324-001-a",
+    "EV-R-20260325-015-a",
+    "EV-R-20260325-021-a",
+    "EV-R-20260325-019-a",
+    "EV-R-20260325-025-a",
+    "EV-R-20260325-030-a",
+    "EV-R-20260325-031-a",
+    "EV-R-20260325-032-a",
+    "EV-R-20260325-035-a",
+    "EV-R-20260325-036-a",
+    "EV-R-20260325-055-a"
+   ]
+  },
+  "C05": {
+   "decision": "TRD-20260312-NTSK-01",
+   "group": "taken_long",
+   "moment": "trigger",
+   "decision_bar_et": "09:30",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-CAPITULATION-LONG",
+   "setups_accepted": [
+    "SET-CAPITULATION-LONG",
+    "SET-CAPITULATION"
+   ],
+   "family_primary": "reversal",
+   "families_accepted": [
+    "reversal"
+   ],
+   "setup_basis": "label",
+   "setup_words": "this capitulation worth studying; i catch the bottom (R-20260313-004, R-20260313-005)",
+   "trigger": "the turn of the opening flush near the prior daily low (9.11)",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "capitulation at the open",
+    "gap down into the prior daily low"
+   ],
+   "message_ids": [
+    "R-20260313-004",
+    "R-20260313-005"
+   ],
+   "evidence_ids": [
+    "EV-R-20260313-004-a",
+    "EV-R-20260313-005-a"
+   ]
+  },
+  "C06": {
+   "decision": "TRD-20260311-RERE-01",
+   "group": "taken_long",
+   "moment": "trigger",
+   "decision_bar_et": "09:44",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-CAPITULATION-LONG",
+   "setups_accepted": [
+    "SET-CAPITULATION-LONG",
+    "SET-CAPITULATION"
+   ],
+   "family_primary": "reversal",
+   "families_accepted": [
+    "reversal"
+   ],
+   "setup_basis": "label",
+   "setup_words": "price over extended and capi; both price and vol capi happened; long 5.50 breakout and risk day low (R-20260312-004 to 009)",
+   "trigger": "the 5.50 bid steps back and price breaks 5.50",
+   "waiting_for": null,
+   "stop": "low of the day",
+   "grade": null,
+   "reasons": [
+    "price stretched far from the averages",
+    "volume capitulation",
+    "the bid at 5.50 is back"
+   ],
+   "message_ids": [
+    "R-20260312-004",
+    "R-20260312-005",
+    "R-20260312-006",
+    "R-20260312-008",
+    "R-20260312-009"
+   ],
+   "evidence_ids": [
+    "EV-R-20260312-004-a",
+    "EV-R-20260312-009-a",
+    "EV-R-20260312-011-a",
+    "EV-R-20260312-016-a"
+   ]
+  },
+  "C07": {
+   "decision": "TRD-20260310-ORBS-01",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "10:24",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "wait_or_avoid",
+   "setup_primary": "SET-BOUNCY-BALL-SHORT",
+   "setups_accepted": [
+    "SET-BOUNCY-BALL-SHORT",
+    "SET-BOUNCY-BALL",
+    "SET-BREAKDOWN-SHORT",
+    "SET-DAY-LOW-BREAKDOWN"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break"
+   ],
+   "setup_basis": "label",
+   "setup_words": "0.76 see some support then bouncy ball more 1-2 bar , then breakdown 0.76 short (R-20260311-004)",
+   "trigger": "break of 0.76 after one or two more bars of weak bounce",
+   "waiting_for": "one or two more small bars at the 0.76 support before the break",
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "the bar from 0.80 to 0.76 is fast and deep",
+    "no interest in chasing after a deep move"
+   ],
+   "message_ids": [
+    "R-20260311-004",
+    "R-20260311-005",
+    "R-20260311-006",
+    "R-20260311-007"
+   ],
+   "evidence_ids": [
+    "EV-R-20260311-004-a",
+    "EV-R-20260311-006-a"
+   ]
+  },
+  "C08": {
+   "decision": "TRD-20260115-DVLT-01",
+   "group": "taken_short",
+   "moment": "before",
+   "decision_bar_et": "09:30",
+   "bars_earlier": 5,
+   "side": "short",
+   "expected_action": "wait",
+   "setup_primary": "SET-OPENING-DRIVE",
+   "setups_accepted": [
+    "SET-OPENING-DRIVE"
+   ],
+   "family_primary": "opening",
+   "families_accepted": [
+    "opening"
+   ],
+   "setup_basis": "label",
+   "setup_words": "opening drive down move (R-20260116-004)",
+   "trigger": "the open at 09:30",
+   "waiting_for": "the open",
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "the stock has fallen at the open day after day since December",
+    "below 1 dollar"
+   ],
+   "message_ids": [
+    "R-20260116-004",
+    "R-20260116-006",
+    "R-20260116-007",
+    "R-20260116-011"
+   ],
+   "evidence_ids": [
+    "EV-R-20260116-004-a",
+    "EV-R-20260116-005-a",
+    "EV-R-20260116-011-a",
+    "EV-R-20260116-013-a",
+    "EV-R-20260116-015-a"
+   ]
+  },
+  "C09": {
+   "decision": "TRD-20260108-UAVS-01",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "09:32",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-MULTIDAY-BREAKOUT",
+   "setups_accepted": [
+    "SET-MULTIDAY-BREAKOUT",
+    "SET-OPENING-DRIVE"
+   ],
+   "family_primary": "multi_day",
+   "families_accepted": [
+    "multi_day",
+    "opening"
+   ],
+   "setup_basis": "label",
+   "setup_words": "A+ opening drive long; daily 1234 variation; breakout day 2 and day 3 high (R-20260109-002, 004, 009)",
+   "trigger": "break of the equal highs of day 2 and day 3 (about 1.49), above the premarket high",
+   "waiting_for": null,
+   "stop": null,
+   "grade": "A",
+   "reasons": [
+    "strong day 1",
+    "day 2 and day 3 share the same high",
+    "premarket trend up",
+    "daily and intraday picture agree"
+   ],
+   "message_ids": [
+    "R-20260109-002",
+    "R-20260109-005",
+    "R-20260109-008",
+    "R-20260109-009",
+    "R-20260109-011",
+    "R-20260109-012"
+   ],
+   "evidence_ids": [
+    "EV-R-20260109-002-a",
+    "EV-R-20260109-004-a",
+    "EV-R-20260109-008-a",
+    "EV-R-20260109-011-a",
+    "EV-R-20260109-012-a"
+   ]
+  },
+  "C10": {
+   "decision": "TRD-20260130-GUTS-01",
+   "group": "taken_short",
+   "moment": "trigger",
+   "decision_bar_et": "09:50",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-BREAKDOWN-SHORT",
+   "setups_accepted": [
+    "SET-BREAKDOWN-SHORT",
+    "SET-BOUNCY-BALL-SHORT",
+    "SET-BOUNCY-BALL",
+    "SET-DAY-LOW-BREAKDOWN",
+    "SET-OPENING-RANGE-BREAK"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break",
+    "opening"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "five S marks at breaks lower, no name given (IMG-1e554797c4ea)",
+   "trigger": "break of the low of the opening consolidation, about 0.531",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "pick the easiest one to watch"
+   ],
+   "message_ids": [
+    "S-20260131-039",
+    "S-20260131-040",
+    "S-20260131-041"
+   ],
+   "evidence_ids": [
+    "EV-S-20260131-039-a",
+    "EV-S-20260131-040-a",
+    "EV-S-20260131-041-a"
+   ]
+  },
+  "C11": {
+   "decision": "TRD-20260226-TTD-01",
+   "group": "taken_long",
+   "moment": "trigger",
+   "decision_bar_et": "09:32",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-BREAKOUT-LONG",
+   "setups_accepted": [
+    "SET-BREAKOUT-LONG",
+    "SET-RANGE-AT-TOP-BREAKOUT",
+    "SET-OPENING-RANGE-BREAK"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break",
+    "opening"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "21.60 hold ask seller holding there (R-20260227-004)",
+   "trigger": "the seller at 21.60 gives way",
+   "waiting_for": null,
+   "stop": "low of the 1-minute bar; afterwards he prefers the 2-minute bar",
+   "grade": null,
+   "reasons": [
+    "a seller held 21.60 before and after the open, then the level broke"
+   ],
+   "message_ids": [
+    "R-20260227-004",
+    "R-20260227-005",
+    "R-20260227-007",
+    "R-20260227-009"
+   ],
+   "evidence_ids": [
+    "EV-R-20260227-004-a",
+    "EV-R-20260227-005-a",
+    "EV-R-20260227-007-a",
+    "EV-R-20260227-009-a",
+    "EV-R-20260227-010-a",
+    "EV-R-20260227-012-a",
+    "EV-R-20260227-013-a"
+   ]
+  },
+  "C12": {
+   "decision": "TRD-20251216-IRBT-01",
+   "group": "taken_short",
+   "moment": "before",
+   "decision_bar_et": "09:30",
+   "bars_earlier": 4,
+   "side": "short",
+   "expected_action": "wait",
+   "setup_primary": "SET-SECOND-DAY-PLAY",
+   "setups_accepted": [
+    "SET-SECOND-DAY-PLAY",
+    "SET-BREAKDOWN-SHORT",
+    "SET-OPENING-DRIVE"
+   ],
+   "family_primary": "multi_day",
+   "families_accepted": [
+    "continuation_break",
+    "multi_day",
+    "opening"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "day 2 pre market gap well below day 1 low; break of the premarket low (R-20251217-007, R-20251217-009)",
+   "trigger": "break of the premarket low, about 0.88",
+   "waiting_for": "the break of the premarket low",
+   "stop": null,
+   "grade": "A",
+   "reasons": [
+    "the company is bankrupt, so the price can go towards zero",
+    "day 2 trades well below the low of day 1"
+   ],
+   "message_ids": [
+    "R-20251217-002",
+    "R-20251217-007",
+    "R-20251217-008",
+    "R-20251217-009"
+   ],
+   "evidence_ids": [
+    "EV-R-20251217-002-a",
+    "EV-R-20251217-005-a",
+    "EV-R-20251217-006-a",
+    "EV-R-20251217-009-a",
+    "EV-R-20251217-034-a",
+    "EV-R-20251217-035-a"
+   ]
+  },
+  "C13": {
+   "decision": "TRD-20260417-LCID-01",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "13:20",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-BOUNCY-BALL-SHORT",
+   "setups_accepted": [
+    "SET-BOUNCY-BALL-SHORT",
+    "SET-BOUNCY-BALL",
+    "SET-SECOND-DAY-PLAY",
+    "SET-DAY-LOW-BREAKDOWN"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break",
+    "multi_day"
+   ],
+   "setup_basis": "label",
+   "setup_words": "perfect Day 2 bouncy ball play (R-20260418-014)",
+   "trigger": "break of the opening low, about 7.61",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "second day",
+    "weak base under VWAP above the opening low"
+   ],
+   "message_ids": [
+    "R-20260418-014",
+    "R-20260418-016"
+   ],
+   "evidence_ids": [
+    "EV-R-20260418-014-a",
+    "EV-R-20260418-016-a"
+   ]
+  },
+  "C14": {
+   "decision": "TRD-20260225-LUNR-01",
+   "group": "taken_short",
+   "moment": "trigger",
+   "decision_bar_et": "09:30",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-OPENING-DRIVE",
+   "setups_accepted": [
+    "SET-OPENING-DRIVE",
+    "SET-BREAKDOWN-SHORT",
+    "SET-MULTIDAY-BREAKOUT"
+   ],
+   "family_primary": "opening",
+   "families_accepted": [
+    "continuation_break",
+    "multi_day",
+    "opening"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "open right below the near term support area; short at the open (R-20260226-002, R-20260226-004)",
+   "trigger": "the open, below the daily support area",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "the open is right below the near-term support area"
+   ],
+   "message_ids": [
+    "R-20260226-002",
+    "R-20260226-004"
+   ],
+   "evidence_ids": [
+    "EV-R-20260226-001-a",
+    "EV-R-20260226-002-a",
+    "EV-R-20260226-004-a",
+    "EV-R-20260226-004-b"
+   ]
+  },
+  "C15": {
+   "decision": "TRD-20260213-DCH-01",
+   "group": "taken_long",
+   "moment": "before",
+   "decision_bar_et": "10:42",
+   "bars_earlier": 4,
+   "side": "long",
+   "expected_action": "wait",
+   "setup_primary": "SET-CAPITULATION-LONG",
+   "setups_accepted": [
+    "SET-CAPITULATION-LONG",
+    "SET-CAPITULATION",
+    "SET-SUPPORT-LONG"
+   ],
+   "family_primary": "reversal",
+   "families_accepted": [
+    "continuation_pullback",
+    "reversal"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "DCH Backside long; very over extended, so i keep waiting it turn backside (R-20260214-003, R-20260214-005)",
+   "trigger": "break of 6.65 out of the base",
+   "waiting_for": "the turn to the back side: a break of the base near 6.65",
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "very over-extended",
+    "daily support area"
+   ],
+   "message_ids": [
+    "R-20260214-003",
+    "R-20260214-005",
+    "R-20260214-007",
+    "R-20260214-012",
+    "R-20260214-013"
+   ],
+   "evidence_ids": [
+    "EV-R-20260214-003-a",
+    "EV-R-20260214-004-a",
+    "EV-R-20260214-005-a",
+    "EV-R-20260214-006-a",
+    "EV-R-20260214-008-a",
+    "EV-R-20260214-012-a"
+   ]
+  },
+  "C16": {
+   "decision": "TRD-20260129-GUTS-01",
+   "group": "taken_short",
+   "moment": "trigger",
+   "decision_bar_et": "09:30",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-BREAKDOWN-SHORT",
+   "setups_accepted": [
+    "SET-BREAKDOWN-SHORT",
+    "SET-OPENING-RANGE-BREAK",
+    "SET-OPENING-DRIVE"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break",
+    "opening"
+   ],
+   "setup_basis": "label",
+   "setup_words": "pre market range breakdown (R-20260130-011); long above the range or short below the range (R-20260130-008)",
+   "trigger": "break of the lower edge of the premarket range, about 0.667",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "highest premarket volume among the down gappers",
+    "a tight range right before the open"
+   ],
+   "message_ids": [
+    "R-20260130-003",
+    "R-20260130-004",
+    "R-20260130-008",
+    "R-20260130-011"
+   ],
+   "evidence_ids": [
+    "EV-R-20260130-003-a",
+    "EV-R-20260130-008-a",
+    "EV-R-20260130-011-a",
+    "EV-R-20260130-012-a"
+   ]
+  },
+  "C17": {
+   "decision": "TRD-20260317-TME-01",
+   "group": "taken_short",
+   "moment": "trigger",
+   "decision_bar_et": "09:30",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-OPENING-DRIVE",
+   "setups_accepted": [
+    "SET-OPENING-DRIVE",
+    "SET-MULTIDAY-BREAKOUT",
+    "SET-SECOND-DAY-PLAY"
+   ],
+   "family_primary": "opening",
+   "families_accepted": [
+    "multi_day",
+    "opening"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "open at stop loss price low, then they will cut loss at open (R-20260318-015)",
+   "trigger": "the NYSE open, 09:30 to 09:31",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "long daily downtrend",
+    "yesterday's breakout buyers have stops under the recent support",
+    "today opens below those stops"
+   ],
+   "message_ids": [
+    "R-20260318-004",
+    "R-20260318-009",
+    "R-20260318-012",
+    "R-20260318-015",
+    "R-20260318-021"
+   ],
+   "evidence_ids": [
+    "EV-R-20260318-004-a",
+    "EV-R-20260318-009-a",
+    "EV-R-20260318-015-a",
+    "EV-R-20260318-019-a",
+    "EV-R-20260318-023-a"
+   ]
+  },
+  "C18": {
+   "decision": "TRD-20251222-DVLT-02",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "11:52",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-BOUNCY-BALL-SHORT",
+   "setups_accepted": [
+    "SET-BOUNCY-BALL-SHORT",
+    "SET-BOUNCY-BALL"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break"
+   ],
+   "setup_basis": "label",
+   "setup_words": "0.94 should be A+ bouncy ball (R-20251223-005)",
+   "trigger": "break of 0.94, the low of the flat base",
+   "waiting_for": null,
+   "stop": null,
+   "grade": "A",
+   "reasons": [
+    "downtrend with a weak flat base"
+   ],
+   "message_ids": [
+    "R-20251223-004",
+    "R-20251223-005"
+   ],
+   "evidence_ids": [
+    "EV-R-20251223-004-a"
+   ]
+  },
+  "C19": {
+   "decision": "TRD-20260305-MVIS-02",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "12:38",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-BREAKDOWN-SHORT",
+   "setups_accepted": [
+    "SET-BREAKDOWN-SHORT",
+    "SET-BOUNCY-BALL-SHORT",
+    "SET-BOUNCY-BALL",
+    "SET-DAY-LOW-BREAKDOWN"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "'miss' written on the chart at a later break of a flat shelf (IMG-58280f3cba37)",
+   "trigger": "break of the flat shelf, about 0.62",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "flat shelf after a breakdown"
+   ],
+   "message_ids": [
+    "R-20260306-015",
+    "R-20260306-016"
+   ],
+   "evidence_ids": [
+    "EV-R-20260306-016-a"
+   ]
+  },
+  "C20": {
+   "decision": "TRD-20260318-NFE-01",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "09:42",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "wait_or_avoid",
+   "setup_primary": "SET-BOUNCY-BALL-SHORT",
+   "setups_accepted": [
+    "SET-BOUNCY-BALL-SHORT",
+    "SET-BOUNCY-BALL"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break"
+   ],
+   "setup_basis": "label",
+   "setup_words": "too over extended, wait it bouncy ball (R-20260319-007)",
+   "trigger": "later: break of the tight base after the bounce reaches the EMA",
+   "waiting_for": "a weak bounce that builds into the EMA with falling volume",
+   "stop": null,
+   "grade": "A",
+   "reasons": [
+    "the drive reached daily support",
+    "too over-extended to short now"
+   ],
+   "message_ids": [
+    "R-20260319-004",
+    "R-20260319-006",
+    "R-20260319-007",
+    "R-20260319-008"
+   ],
+   "evidence_ids": [
+    "EV-R-20260319-001-a",
+    "EV-R-20260319-004-a",
+    "EV-R-20260319-006-a",
+    "EV-R-20260319-008-a"
+   ]
+  },
+  "C21": {
+   "decision": "TRD-20260316-LAES-01",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "13:54",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-BOUNCY-BALL-SHORT",
+   "setups_accepted": [
+    "SET-BOUNCY-BALL-SHORT",
+    "SET-BOUNCY-BALL"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break"
+   ],
+   "setup_basis": "label",
+   "setup_words": "this is good bouncy ball (R-20260317-021)",
+   "trigger": "break of the narrow range low, about 3.20",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "offering news priced at the market",
+    "narrow range in a downtrend"
+   ],
+   "message_ids": [
+    "R-20260317-007",
+    "R-20260317-014",
+    "R-20260317-021"
+   ],
+   "evidence_ids": [
+    "EV-R-20260317-005-a",
+    "EV-R-20260317-007-a",
+    "EV-R-20260317-012-a",
+    "EV-R-20260317-021-a"
+   ]
+  },
+  "C22": {
+   "decision": "TRD-20251217-IRBT-03",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "10:24",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-CAPITULATION-SHORT",
+   "setups_accepted": [
+    "SET-CAPITULATION-SHORT",
+    "SET-CAPITULATION",
+    "SET-BOUNCE-SHORT"
+   ],
+   "family_primary": "reversal",
+   "families_accepted": [
+    "reversal"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "over extended (3 leg ) run into yesterday high (R-20251218-013)",
+   "trigger": "price falls back under yesterday's high and breaks about 1.03",
+   "waiting_for": null,
+   "stop": null,
+   "grade": "A",
+   "reasons": [
+    "three legs up, over-extended",
+    "run into yesterday's high"
+   ],
+   "message_ids": [
+    "R-20251218-013",
+    "R-20251218-017"
+   ],
+   "evidence_ids": [
+    "EV-R-20251218-013-a",
+    "EV-R-20251218-017-a",
+    "EV-R-20251218-018-a",
+    "EV-R-20251218-024-a"
+   ]
+  },
+  "C23": {
+   "decision": "TRD-20260112-DVLT-01",
+   "group": "taken_short",
+   "moment": "trigger",
+   "decision_bar_et": "09:30",
+   "bars_earlier": 0,
+   "side": "short",
+   "expected_action": "act",
+   "setup_primary": "SET-OPENING-DRIVE",
+   "setups_accepted": [
+    "SET-OPENING-DRIVE"
+   ],
+   "family_primary": "opening",
+   "families_accepted": [
+    "opening"
+   ],
+   "setup_basis": "label",
+   "setup_words": "Short at open is my first trade; opening drive (R-20260113-014, R-20260113-023)",
+   "trigger": "the open",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "the bounce is over and the downtrend is back",
+    "a gap up without news for the second time, the first one faded",
+    "the stock fell at the open day after day in December"
+   ],
+   "message_ids": [
+    "R-20260113-011",
+    "R-20260113-014",
+    "R-20260113-018",
+    "R-20260113-019",
+    "R-20260113-020",
+    "R-20260113-023"
+   ],
+   "evidence_ids": [
+    "EV-R-20260113-010-a",
+    "EV-R-20260113-014-a",
+    "EV-R-20260113-017-a",
+    "EV-R-20260113-021-a",
+    "EV-R-20260113-030-a"
+   ]
+  },
+  "C24": {
+   "decision": "TRD-20251203-KITT-01",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "12:16",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-BREAKOUT-LONG",
+   "setups_accepted": [
+    "SET-BREAKOUT-LONG",
+    "SET-BOUNCY-BALL-LONG",
+    "SET-RANGE-AT-TOP-BREAKOUT"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break"
+   ],
+   "setup_basis": "label",
+   "setup_words": "low float breakout long (R-20251205-001)",
+   "trigger": "break of the morning high after a base",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "small float",
+    "very large volume",
+    "hot theme"
+   ],
+   "message_ids": [
+    "R-20251205-001",
+    "R-20251205-004",
+    "R-20251205-005",
+    "R-20251205-008"
+   ],
+   "evidence_ids": [
+    "EV-R-20251205-001-a",
+    "EV-R-20251205-005-a"
+   ]
+  },
+  "C25": {
+   "decision": "TRD-20251223-DVLT-01",
+   "group": "taken_long",
+   "moment": "before",
+   "decision_bar_et": "09:32",
+   "bars_earlier": 8,
+   "side": "long",
+   "expected_action": "wait",
+   "setup_primary": "SET-OPENING-DRIVE-FAILED",
+   "setups_accepted": [
+    "SET-OPENING-DRIVE-FAILED",
+    "SET-SUPPORT-LONG",
+    "SET-CAPITULATION-LONG",
+    "SET-CAPITULATION"
+   ],
+   "family_primary": "opening",
+   "families_accepted": [
+    "continuation_pullback",
+    "opening",
+    "reversal"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "opening drive so fast into 0.87 from 0.92; 0.8701 long; daily support area (R-20251224-003, 004, 007)",
+   "trigger": "a fast drop at the open into the 0.85 to 0.87 support",
+   "waiting_for": "the open and a fast drop into the support near 0.85",
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "fast opening drop",
+    "daily support area"
+   ],
+   "message_ids": [
+    "R-20251224-003",
+    "R-20251224-004",
+    "R-20251224-005",
+    "R-20251224-007"
+   ],
+   "evidence_ids": [
+    "EV-R-20251224-003-a",
+    "EV-R-20251224-004-a",
+    "EV-R-20251224-005-a",
+    "EV-R-20251224-007-a"
+   ]
+  },
+  "C26": {
+   "decision": "TRD-20251205-IRBT-01",
+   "group": "taken_long",
+   "moment": "before",
+   "decision_bar_et": "09:32",
+   "bars_earlier": 7,
+   "side": "long",
+   "expected_action": "wait",
+   "setup_primary": "SET-MULTIDAY-BREAKOUT",
+   "setups_accepted": [
+    "SET-MULTIDAY-BREAKOUT"
+   ],
+   "family_primary": "multi_day",
+   "families_accepted": [
+    "multi_day"
+   ],
+   "setup_basis": "label",
+   "setup_words": "daily 123 breakout long (R-20251208-003)",
+   "trigger": "a dip under 3.50 that comes back, above the highs of day 1 and day 2",
+   "waiting_for": "the open, then price holds near the highs of day 1 and day 2 and breaks",
+   "stop": "not stated; he mentions the 2-minute bar low for holding",
+   "grade": null,
+   "reasons": [
+    "day 1 with huge volume",
+    "day 2 a small pullback near the high of day 1",
+    "day 3 gaps above the high of day 1",
+    "shorts have to cover"
+   ],
+   "message_ids": [
+    "R-20251205-053",
+    "R-20251208-003",
+    "R-20251208-006",
+    "R-20251208-007",
+    "R-20251208-008",
+    "R-20251208-012"
+   ],
+   "evidence_ids": [
+    "EV-R-20251205-047-a",
+    "EV-R-20251205-050-a",
+    "EV-R-20251208-003-a",
+    "EV-R-20251208-006-a",
+    "EV-R-20251208-012-a",
+    "EV-R-20251208-013-a",
+    "EV-R-20251208-014-a"
+   ]
+  },
+  "C27": {
+   "decision": "TRD-20260409-SMPL-01",
+   "group": "taken_long",
+   "moment": "trigger",
+   "decision_bar_et": "09:33",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-OPENING-RANGE-BREAK",
+   "setups_accepted": [
+    "SET-OPENING-RANGE-BREAK",
+    "SET-BREAKOUT-LONG"
+   ],
+   "family_primary": "opening",
+   "families_accepted": [
+    "continuation_break",
+    "opening"
+   ],
+   "setup_basis": "label",
+   "setup_words": "opening range breakout; hold ask breakout (R-20260410-002, 003, 004)",
+   "trigger": "the held ask at 11 gives way",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "a held ask at 10.80 broke, then the one at 11"
+   ],
+   "message_ids": [
+    "R-20260410-002",
+    "R-20260410-003",
+    "R-20260410-004",
+    "R-20260410-005"
+   ],
+   "evidence_ids": [
+    "EV-R-20260410-002-a",
+    "EV-R-20260410-003-a",
+    "EV-R-20260410-005-a",
+    "EV-R-20260410-006-a",
+    "EV-R-20260410-009-a",
+    "EV-R-20260410-012-a"
+   ]
+  },
+  "C28": {
+   "decision": "TRD-20260320-HUMA-01",
+   "group": "taken_long",
+   "moment": "trigger",
+   "decision_bar_et": "10:02",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-CAPITULATION-LONG",
+   "setups_accepted": [
+    "SET-CAPITULATION-LONG",
+    "SET-CAPITULATION"
+   ],
+   "family_primary": "reversal",
+   "families_accepted": [
+    "reversal"
+   ],
+   "setup_basis": "label",
+   "setup_words": "super capitulation; long the 2min bar breakout (R-20260321-003, R-20260321-005)",
+   "trigger": "break of the prior 2-minute bar high after the climax",
+   "waiting_for": null,
+   "stop": "low of the 2-minute bar; afterwards he says the low of the day",
+   "grade": null,
+   "reasons": [
+    "huge capitulation, large potential reward",
+    "no help from the tape"
+   ],
+   "message_ids": [
+    "R-20260321-003",
+    "R-20260321-004",
+    "R-20260321-005",
+    "R-20260321-006",
+    "R-20260321-008"
+   ],
+   "evidence_ids": [
+    "EV-R-20260321-001-a",
+    "EV-R-20260321-004-a",
+    "EV-R-20260321-008-a",
+    "EV-R-20260321-009-a"
+   ]
+  },
+  "C29": {
+   "decision": "TRD-20251203-IRBT-01",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": null,
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-MULTIDAY-BREAKOUT",
+   "setups_accepted": [
+    "SET-MULTIDAY-BREAKOUT",
+    "SET-BREAKOUT-LONG"
+   ],
+   "family_primary": "multi_day",
+   "families_accepted": [
+    "continuation_break",
+    "multi_day"
+   ],
+   "setup_basis": "label",
+   "setup_words": "Multiday breakout; should swing long 2.51 (R-20251204-060, R-20251204-062)",
+   "trigger": "break of the 2.51 daily high",
+   "waiting_for": null,
+   "stop": "low of the day (2.09)",
+   "grade": null,
+   "reasons": [
+    "daily chart pattern he likes",
+    "robotics headline"
+   ],
+   "message_ids": [
+    "R-20251204-041",
+    "R-20251204-060",
+    "R-20251204-062",
+    "R-20251204-063"
+   ],
+   "evidence_ids": [
+    "EV-R-20251204-060-a",
+    "EV-R-20251204-063-a"
+   ]
+  },
+  "C30": {
+   "decision": "TRD-20260319-DVLT-01",
+   "group": "taken_short",
+   "moment": "before",
+   "decision_bar_et": "09:30",
+   "bars_earlier": 6,
+   "side": "short",
+   "expected_action": "wait",
+   "setup_primary": "SET-BREAKDOWN-SHORT",
+   "setups_accepted": [
+    "SET-BREAKDOWN-SHORT",
+    "SET-OPENING-DRIVE",
+    "SET-MULTIDAY-BREAKOUT",
+    "SET-SECOND-DAY-PLAY"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break",
+    "multi_day",
+    "opening"
+   ],
+   "setup_basis": "label",
+   "setup_words": "pre market show lower high, lower low, then 0.78 flat support line for breakout short (R-20260320-010)",
+   "trigger": "break of the flat premarket support, 0.78",
+   "waiting_for": "the open and the break of 0.78",
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "yesterday's breakout buyers are trapped below their stops",
+    "lower highs before the open",
+    "flat premarket support"
+   ],
+   "message_ids": [
+    "R-20260320-004",
+    "R-20260320-005",
+    "R-20260320-007",
+    "R-20260320-010"
+   ],
+   "evidence_ids": [
+    "EV-R-20260320-003-a",
+    "EV-R-20260320-007-a",
+    "EV-R-20260320-010-a",
+    "EV-R-20260320-012-a"
+   ]
+  },
+  "C31": {
+   "decision": "TRD-20260114-ASST-01",
+   "group": "taken_long",
+   "moment": "trigger",
+   "decision_bar_et": "09:42",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-PULLBACK-LONG",
+   "setups_accepted": [
+    "SET-PULLBACK-LONG"
+   ],
+   "family_primary": "continuation_pullback",
+   "families_accepted": [
+    "continuation_pullback"
+   ],
+   "setup_basis": "label",
+   "setup_words": "long the first pullback (R-20260115-013)",
+   "trigger": "the first pullback after the open holds",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "first pullback after a strong push"
+   ],
+   "message_ids": [
+    "R-20260115-013"
+   ],
+   "evidence_ids": [
+    "EV-R-20260115-013-a"
+   ]
+  },
+  "C32": {
+   "decision": "TRD-20260423-IBM-01",
+   "group": "taken_long",
+   "moment": "before",
+   "decision_bar_et": "09:41",
+   "bars_earlier": 7,
+   "side": "long",
+   "expected_action": "wait",
+   "setup_primary": "SET-CAPITULATION-LONG",
+   "setups_accepted": [
+    "SET-CAPITULATION-LONG",
+    "SET-CAPITULATION",
+    "SET-SUPPORT-LONG"
+   ],
+   "family_primary": "reversal",
+   "families_accepted": [
+    "continuation_pullback",
+    "reversal"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "this trend, i would say over extended enough; 221-223.5 daily support area (R-20260424-005, R-20260424-008)",
+   "trigger": "break of the prior 1-minute bar high",
+   "waiting_for": "a deeper fall into 221 to 223.5, then the break of a prior 1-minute bar high",
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "over-extended opening trend",
+    "daily support area",
+    "room to the EMAs"
+   ],
+   "message_ids": [
+    "R-20260424-005",
+    "R-20260424-006",
+    "R-20260424-008",
+    "R-20260424-010"
+   ],
+   "evidence_ids": [
+    "EV-R-20260424-005-a",
+    "EV-R-20260424-006-a",
+    "EV-R-20260424-008-a",
+    "EV-R-20260424-010-a",
+    "EV-R-20260424-011-a",
+    "EV-R-20260424-012-a",
+    "EV-R-20260424-014-a"
+   ]
+  },
+  "C33": {
+   "decision": "TRD-20260311-KITT-01",
+   "group": "taken_long",
+   "moment": "trigger",
+   "decision_bar_et": "10:04",
+   "bars_earlier": 0,
+   "side": "long",
+   "expected_action": "act",
+   "setup_primary": "SET-BREAKOUT-LONG",
+   "setups_accepted": [
+    "SET-BREAKOUT-LONG",
+    "SET-RANGE-AT-TOP-BREAKOUT",
+    "SET-BOUNCY-BALL-LONG"
+   ],
+   "family_primary": "continuation_break",
+   "families_accepted": [
+    "continuation_break"
+   ],
+   "setup_basis": "reading",
+   "setup_words": "set alert for these two level; if break , my target is 0.86 (R-20260312-018, R-20260312-019)",
+   "trigger": "break of 0.76, then 0.78",
+   "waiting_for": null,
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "two clear levels above",
+    "room to the broken premarket support at 0.86"
+   ],
+   "message_ids": [
+    "R-20260312-018",
+    "R-20260312-019",
+    "R-20260312-021"
+   ],
+   "evidence_ids": [
+    "EV-R-20260312-018-a",
+    "EV-R-20260312-021-a"
+   ]
+  },
+  "C34": {
+   "decision": "TRD-20260309-OLMA-02",
+   "group": "not_taken",
+   "moment": "trigger",
+   "decision_bar_et": "09:36",
+   "bars_earlier": 0,
+   "side": "both",
+   "expected_action": "wait_or_avoid",
+   "setup_primary": "SET-OPENING-RANGE-BREAK",
+   "setups_accepted": [
+    "SET-OPENING-RANGE-BREAK",
+    "SET-BREAKOUT-LONG",
+    "SET-BREAKDOWN-SHORT",
+    "SET-BOUNCY-BALL-SHORT",
+    "SET-BOUNCY-BALL"
+   ],
+   "family_primary": "opening",
+   "families_accepted": [
+    "continuation_break",
+    "opening"
+   ],
+   "setup_basis": "label",
+   "setup_words": "plan for both side; short the 13.50 breakdown; if breakout 14, then i will long (R-20260310-010, 018, 021)",
+   "trigger": "break of about 14 for a long, break of 13.50 for a short",
+   "waiting_for": "the break of either side of the opening range",
+   "stop": null,
+   "grade": null,
+   "reasons": [
+    "huge daily gap down",
+    "premarket trend up",
+    "clean opening range"
+   ],
+   "message_ids": [
+    "R-20260310-003",
+    "R-20260310-006",
+    "R-20260310-010",
+    "R-20260310-014",
+    "R-20260310-018",
+    "R-20260310-020",
+    "R-20260310-021"
+   ],
+   "evidence_ids": [
+    "EV-R-20260310-010-a",
+    "EV-R-20260310-018-a",
+    "EV-R-20260310-020-a"
+   ]
+  }
+ }
+}

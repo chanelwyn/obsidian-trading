@@ -1,7 +1,7 @@
 ---
 title: Blind Test Protocol
 type: validation
-status: fixed before the holdout was opened
+status: fixed before the holdout was opened; clarifications listed in section 10
 phase: 6
 date: 2026-12-24
 holdout_status: sealed when this page was committed
@@ -132,3 +132,13 @@ Made on 24 December 2026, after the holdout was read and **before the cases were
 1. **Daily-chart decisions** (three qualify) are always shown at the trigger. Four to eight daily bars earlier he was not watching the stock, so that moment would test nothing.
 2. **Decisions with several entries** use the first marked bar.
 3. **‘Stated decision’** is read strictly. A chart with ‘short’ or ‘long’ written on it does not qualify when no message says that he took, missed, waited for or passed on the trade. This leaves out 62 of his chart examples and keeps the answer key to what he says he did.
+
+Made on 24 December 2026, after the draw and **before any reader started**:
+
+4. **Two decision bars moved by one bar.** Measured against the time axis, the marked breakout in case C02 is the 10:16 bar (the draw said 10:14), and the range break in case C21 is the 13:54 bar (the draw said 13:52). [Draw.json](Blind_Test/Draw.json) keeps the original values; [Answer_Key.json](Blind_Test/Answer_Key.json) holds the corrected ones.
+5. **The packet.** 34 cases with 49 charts were built and none was dropped. The coordinator compared every chart with its source. Names, dates, price tags, Oliver's marks and level lines, and all later bars are gone. The last bar is shown complete, so a trigger bar that closed strongly shows a few minutes of what followed. Facts about shares to borrow and short-sale restrictions are left out, because they point to one side.
+6. **An extra answer field, `recognised`.** The reader says whether it thinks it knows the stock or the day. Cases with a correct guess are also reported separately.
+7. **Two instances per reader.** Each reader runs as two separate instances with 17 cases each (C01 to C17 and C18 to C34), because the framework and all charts together do not fit one working memory. The instructions are the same.
+8. **Setup agreement at two levels.** Strict: the first choice belongs to the family of the setup listed first in the key. Wide: it belongs to any family the key accepts, because Oliver's words sometimes fit two setups. Where he gave no name, the key marks the mapping as the coordinator's reading.
+9. **Case C34** has a plan on both sides. ‘Long’ and ‘short’ both count as the right side there, ‘none’ does not.
+10. **The control reader** gets one neutral sentence about the trader and nothing else about his method.
