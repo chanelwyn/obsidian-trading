@@ -96,6 +96,11 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | TB-S-2025-10-a | trading-room-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
 | TB-S-2025-11-a | trading-room-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
 | TBH-R-2025-12-a | journal-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
+| TBH-R-2025-12-b | journal-analyst | sonnet | high | custom | 2026-12-24T13:05 |  | IN_PROGRESS |  |
+| TBH-R-2026-01-a | journal-analyst | sonnet | high | custom | 2026-12-24T13:05 |  | IN_PROGRESS |  |
+| TBH-R-2026-02-a | journal-analyst | sonnet | high | custom | 2026-12-24T13:05 |  | IN_PROGRESS |  |
+| TBH-R-2026-03-a | journal-analyst | sonnet | high | custom | 2026-12-24T13:05 |  | IN_PROGRESS |  |
+| TBH-R-2026-04-a | journal-analyst | sonnet | high | custom | 2026-12-24T13:05 |  | IN_PROGRESS |  |
 | VB-R-2024-08-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
@@ -205,15 +210,15 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | VBH-S-2025-12-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 | 2026-12-24T09:20 | COMPLETED | validate PASS (holdout wave 3) |
 | VBH-S-2026-01-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 | 2026-12-24T09:20 | COMPLETED | validate PASS (holdout wave 3) |
 | VBH-S-2026-02-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 | 2026-12-24T09:20 | COMPLETED | validate PASS (holdout wave 3) |
-| VBH-S-2026-03-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
-| VBH-S-2026-03-b | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
-| VBH-S-2026-03-c | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
-| VBH-S-2026-05-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
-| VBH-S-2026-06-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
+| VBH-S-2026-03-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 | 2026-12-24T13:04 | COMPLETED | validate PASS; agent stopped by usage limit after its outputs were complete |
+| VBH-S-2026-03-b | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 | 2026-12-24T13:05 | COMPLETED | validate PASS; coordinator wrote the 03-b report and the single 03-c record after the usage limit |
+| VBH-S-2026-03-c | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 | 2026-12-24T13:05 | COMPLETED | validate PASS; coordinator wrote the 03-b report and the single 03-c record after the usage limit |
+| VBH-S-2026-05-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 | 2026-12-24T13:04 | COMPLETED | validate PASS; agent stopped by usage limit after its outputs were complete |
+| VBH-S-2026-06-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 | 2026-12-24T13:04 | COMPLETED | validate PASS; agent stopped by usage limit after its outputs were complete |
 
 ## Status counts
 
-- COMPLETED: 157
+- COMPLETED: 162
 - IN_PROGRESS: 6
-- PENDING: 13
+- PENDING: 8
 - VERIFIED: 2
