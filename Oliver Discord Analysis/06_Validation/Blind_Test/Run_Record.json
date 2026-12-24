@@ -1,0 +1,102 @@
+{
+ "started_utc": "2026-12-24T13:48:08Z",
+ "finished_utc": "2026-12-24T14:01:09Z",
+ "packet_commit": "9272cc5",
+ "framework_commit": "5efd851835a9c6ae9895f9b23431411aed732ab0",
+ "readers": [
+  {
+   "reader": "E1",
+   "model": "opus (harness alias)",
+   "framework": true,
+   "instances": [
+    {
+     "cases": "C01-C17",
+     "agent": "acafac7a2488f089c",
+     "tokens": 180356
+    },
+    {
+     "cases": "C18-C34",
+     "agent": "a3d6f83e67131f017",
+     "tokens": 297105
+    }
+   ]
+  },
+  {
+   "reader": "E2",
+   "model": "sonnet (harness alias)",
+   "framework": true,
+   "instances": [
+    {
+     "cases": "C01-C17",
+     "agent": "a3283a0f8b01635f0",
+     "tokens": 189272
+    },
+    {
+     "cases": "C18-C34",
+     "agent": "a9fddbf9bb6221102",
+     "tokens": 190693
+    }
+   ]
+  },
+  {
+   "reader": "E3",
+   "model": "sonnet (harness alias)",
+   "framework": false,
+   "instances": [
+    {
+     "cases": "C01-C17",
+     "agent": "a0f3385850a6ef384",
+     "tokens": 86603
+    },
+    {
+     "cases": "C18-C34",
+     "agent": "a8663f98529c56e5c",
+     "tokens": 90421
+    }
+   ]
+  }
+ ],
+ "monitor": {
+  "method": "Linux inotify, every file opened below the watched folders",
+  "watched": [
+   "the repository without .git",
+   "the working folder /tmp/oliver without the reader folders"
+  ],
+  "folders": 448,
+  "opened_during_the_test": 0,
+  "note": "the only entries are the log file itself at the start and the stop signal at the end"
+ },
+ "answers": 102,
+ "void": 0,
+ "issues_found_after_the_answers": [
+  {
+   "kind": "edge",
+   "cases": [
+    "C09",
+    "C10",
+    "C15"
+   ],
+   "note": "A thin trace of the next bar is left at the right edge of the 2-minute chart. In C10 it runs lower than the last bar. Reported by reader E1."
+  },
+  {
+   "kind": "cross-case",
+   "cases": [
+    "C16",
+    "C25",
+    "C29"
+   ],
+   "note": "Another case of the same stock, answered earlier by the same instance, shows what followed: C10 states the first minutes of the day of C16, the daily chart of C23 covers the day of C25, the daily chart of C26 covers the day of C29."
+  },
+  {
+   "kind": "recognised",
+   "reader": "E1",
+   "cases": [
+    "C12",
+    "C14",
+    "C22",
+    "C32"
+   ],
+   "note": "Correct guess of the stock. The guess in C17 was wrong. E2 and E3 reported no recognition."
+  }
+ ]
+}
