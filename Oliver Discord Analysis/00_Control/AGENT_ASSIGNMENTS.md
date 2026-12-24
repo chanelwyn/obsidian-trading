@@ -95,6 +95,7 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | TB-S-2025-09-a | trading-room-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
 | TB-S-2025-10-a | trading-room-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
 | TB-S-2025-11-a | trading-room-analyst | sonnet | high | custom | 2026-12-13T12:54 | 2026-12-13T13:09 | COMPLETED | validate PASS (wave 8) |
+| TBH-R-2025-12-a | journal-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
 | VB-R-2024-08-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-a | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
 | VB-R-2024-09-b | visual-chart-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:07 | 2026-12-12T20:27 | COMPLETED | validate PASS (v3 prompt) |
@@ -197,17 +198,22 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | VBH-R-2026-01-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:14 | COMPLETED | validate PASS (holdout wave 2) |
 | VBH-R-2026-01-b | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:14 | COMPLETED | validate PASS (holdout wave 2) |
 | VBH-R-2026-02-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:14 | COMPLETED | validate PASS (holdout wave 2) |
-| VBH-R-2026-03-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
-| VBH-R-2026-03-b | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
-| VBH-R-2026-03-c | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
+| VBH-R-2026-03-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 | 2026-12-24T09:20 | COMPLETED | validate PASS (holdout wave 3) |
+| VBH-R-2026-03-b | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 | 2026-12-24T09:20 | COMPLETED | validate PASS (holdout wave 3) |
+| VBH-R-2026-03-c | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 | 2026-12-24T09:20 | COMPLETED | validate PASS (holdout wave 3) |
 | VBH-R-2026-04-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:02 | 2026-12-24T09:14 | COMPLETED | validate PASS (holdout wave 2) |
-| VBH-S-2025-12-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
-| VBH-S-2026-01-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
-| VBH-S-2026-02-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 |  | IN_PROGRESS |  |
+| VBH-S-2025-12-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 | 2026-12-24T09:20 | COMPLETED | validate PASS (holdout wave 3) |
+| VBH-S-2026-01-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 | 2026-12-24T09:20 | COMPLETED | validate PASS (holdout wave 3) |
+| VBH-S-2026-02-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:14 | 2026-12-24T09:20 | COMPLETED | validate PASS (holdout wave 3) |
+| VBH-S-2026-03-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
+| VBH-S-2026-03-b | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
+| VBH-S-2026-03-c | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
+| VBH-S-2026-05-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
+| VBH-S-2026-06-a | visual-chart-analyst | sonnet | high | custom | 2026-12-24T09:20 |  | IN_PROGRESS |  |
 
 ## Status counts
 
-- COMPLETED: 151
+- COMPLETED: 157
 - IN_PROGRESS: 6
-- PENDING: 19
+- PENDING: 13
 - VERIFIED: 2

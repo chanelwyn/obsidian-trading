@@ -2535,8 +2535,8 @@
     },
     {
       "task_id": "TBH-R-2025-12-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "text",
       "role": "journal-analyst",
@@ -2548,7 +2548,17 @@
         "VBH-R-2025-12-c",
         "VBH-R-2025-12-d"
       ],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T09:20:41+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "TBH-R-2025-12-b",
@@ -5457,9 +5467,15 @@
     },
     {
       "task_id": "VBH-R-2026-03-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T09:20:41+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout wave 3)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
@@ -5473,15 +5489,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T09:14:45+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T09:20:41+00:00",
+          "note": "validate PASS (holdout wave 3)"
         }
       ]
     },
     {
       "task_id": "VBH-R-2026-03-b",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T09:20:41+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout wave 3)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
@@ -5495,15 +5519,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T09:14:45+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T09:20:41+00:00",
+          "note": "validate PASS (holdout wave 3)"
         }
       ]
     },
     {
       "task_id": "VBH-R-2026-03-c",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T09:20:41+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout wave 3)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
@@ -5517,7 +5549,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T09:14:45+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T09:20:41+00:00",
+          "note": "validate PASS (holdout wave 3)"
         }
       ]
     },
@@ -5553,9 +5587,15 @@
     },
     {
       "task_id": "VBH-S-2025-12-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T09:20:41+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout wave 3)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
@@ -5569,15 +5609,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T09:14:45+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T09:20:41+00:00",
+          "note": "validate PASS (holdout wave 3)"
         }
       ]
     },
     {
       "task_id": "VBH-S-2026-01-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T09:20:41+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout wave 3)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
@@ -5591,15 +5639,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T09:14:45+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T09:20:41+00:00",
+          "note": "validate PASS (holdout wave 3)"
         }
       ]
     },
     {
       "task_id": "VBH-S-2026-02-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T09:20:41+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout wave 3)"
+        }
+      ],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
@@ -5613,70 +5669,122 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T09:14:45+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T09:20:41+00:00",
+          "note": "validate PASS (holdout wave 3)"
         }
       ]
     },
     {
       "task_id": "VBH-S-2026-03-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
       "batch_file": "00_Control/batches/VBH-S-2026-03-a.json",
       "depends_on": [],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T09:20:41+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "VBH-S-2026-03-b",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
       "batch_file": "00_Control/batches/VBH-S-2026-03-b.json",
       "depends_on": [],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T09:20:41+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "VBH-S-2026-03-c",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
       "batch_file": "00_Control/batches/VBH-S-2026-03-c.json",
       "depends_on": [],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T09:20:41+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "VBH-S-2026-05-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
       "batch_file": "00_Control/batches/VBH-S-2026-05-a.json",
       "depends_on": [],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T09:20:41+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "VBH-S-2026-06-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "visual",
       "role": "visual-chart-analyst",
       "split": "holdout",
       "batch_file": "00_Control/batches/VBH-S-2026-06-a.json",
       "depends_on": [],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T09:20:41+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-24T09:14:45+00:00"
+  "updated_at": "2026-12-24T09:20:41+00:00"
 }

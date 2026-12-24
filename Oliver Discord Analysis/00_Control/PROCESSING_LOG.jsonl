@@ -125,3 +125,6 @@
 {"ts": "2026-12-24T09:08:31+00:00", "event": "task_set", "ids": ["VBH-R-2025-12-a", "VBH-R-2025-12-b", "VBH-R-2025-12-c", "VBH-R-2025-12-d"], "status": "COMPLETED", "note": "validate PASS (holdout wave 1)"}
 {"ts": "2026-12-24T09:14:45+00:00", "event": "task_set", "ids": ["VBH-R-2026-01-a", "VBH-R-2026-01-b", "VBH-R-2026-02-a", "VBH-R-2026-04-a"], "status": "COMPLETED", "note": "validate PASS (holdout wave 2)"}
 {"ts": "2026-12-24T09:14:45+00:00", "event": "task_start", "ids": ["VBH-R-2026-03-a", "VBH-R-2026-03-b", "VBH-R-2026-03-c", "VBH-S-2025-12-a", "VBH-S-2026-01-a", "VBH-S-2026-02-a"], "agent": "visual-chart-analyst", "model": "sonnet", "effort": "high", "via": "custom"}
+{"ts": "2026-12-24T09:20:41+00:00", "event": "task_set", "ids": ["VBH-R-2026-03-a", "VBH-R-2026-03-b", "VBH-R-2026-03-c", "VBH-S-2025-12-a", "VBH-S-2026-01-a", "VBH-S-2026-02-a"], "status": "COMPLETED", "note": "validate PASS (holdout wave 3)"}
+{"ts": "2026-12-24T09:20:41+00:00", "event": "task_start", "ids": ["VBH-S-2026-03-a", "VBH-S-2026-03-b", "VBH-S-2026-03-c", "VBH-S-2026-05-a", "VBH-S-2026-06-a"], "agent": "visual-chart-analyst", "model": "sonnet", "effort": "high", "via": "custom"}
+{"ts": "2026-12-24T09:20:41+00:00", "event": "task_start", "ids": ["TBH-R-2025-12-a"], "agent": "journal-analyst", "model": "sonnet", "effort": "high", "via": "custom"}
