@@ -27,7 +27,7 @@ PENDING_DIRS = ("03_Visual_Library", "04_Manual_Mastery", "05_AI_Assistant", "06
 PENDING_FILES = {"Master_Rulebook.md", "Entry_Logic.md", "Exit_Logic.md", "Trade_Management.md",
                  "Discretionary_Reasoning.md", "Decision_Hierarchy.md", "Strategy_Evolution.md",
                  "Exceptions_and_Contradictions.md", "Trading_Glossary.md", "README.md", "EXECUTIVE_SUMMARY.md",
-                 "CHANGELOG.md"}
+                 "CHANGELOG.md", "Later_Evidence.md", "SET-TRAPPED-GAP.md"}
 
 
 def slug(h):

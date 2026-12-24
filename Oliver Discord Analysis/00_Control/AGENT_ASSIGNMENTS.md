@@ -46,6 +46,28 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | P6-AUD-A | independent-auditor | opus | high | custom | 2026-12-24T08:12 | 2026-12-24T08:49 | COMPLETED | audit and chart review finished 24 Dec |
 | P6-AUD-B | independent-auditor | opus | high | custom | 2026-12-24T08:12 | 2026-12-24T08:49 | COMPLETED | audit and chart review finished 24 Dec |
 | P6-AUD-C | independent-auditor | opus | high | custom | 2026-12-24T08:12 | 2026-12-24T08:49 | COMPLETED | audit and chart review finished 24 Dec |
+| P6-BLIND-E1 | reader (type in Run_Record) | opus |  | custom | 2026-12-24T13:48 | 2026-12-24T14:01 | COMPLETED | reader with the framework, two instances; details in 06_Validation/Blind_Test/Run_Record.json; registered afterwards on  |
+| P6-BLIND-E2 | reader (type in Run_Record) | sonnet |  | custom | 2026-12-24T13:48 | 2026-12-24T14:01 | COMPLETED | reader with the framework, two instances; details in 06_Validation/Blind_Test/Run_Record.json; registered afterwards on  |
+| P6-BLIND-E3 | reader (type in Run_Record) | sonnet |  | custom | 2026-12-24T13:48 | 2026-12-24T14:01 | COMPLETED | control reader without the framework, two instances; details in 06_Validation/Blind_Test/Run_Record.json; registered aft |
+| P6-JUDGE-1 | independent-auditor | opus |  | custom | 2026-12-24T14:03 | 2026-12-24T14:07 | COMPLETED | blind judge 1; registered afterwards on 24 December; times from commits and file dates |
+| P6-JUDGE-2 | sonnet agent (type not recorded) | sonnet |  | custom | 2026-12-24T14:03 | 2026-12-24T14:07 | COMPLETED | blind judge 2; registered afterwards on 24 December; times from commits and file dates |
+| P6-RC-1 | sonnet agent (type not recorded) | sonnet |  | custom | 2026-12-24T14:12 | 2026-12-24T14:16 | COMPLETED | 06_Validation/Rule_Check/RC1.jsonl; registered afterwards on 24 December; times from commits and file dates |
+| P6-RC-2 | sonnet agent (type not recorded) | sonnet |  | custom | 2026-12-24T14:12 | 2026-12-24T14:16 | COMPLETED | 06_Validation/Rule_Check/RC2.jsonl; registered afterwards on 24 December; times from commits and file dates |
+| P6-RC-3 | sonnet agent (type not recorded) | sonnet |  | custom | 2026-12-24T14:12 | 2026-12-24T14:16 | COMPLETED | 06_Validation/Rule_Check/RC3.jsonl; registered afterwards on 24 December; times from commits and file dates |
+| P6-RC-4 | sonnet agent (type not recorded) | sonnet |  | custom | 2026-12-24T14:12 | 2026-12-24T14:16 | COMPLETED | 06_Validation/Rule_Check/RC4.jsonl; registered afterwards on 24 December; times from commits and file dates |
+| P6-RC-AUDIT | independent-auditor | opus |  | custom | 2026-12-24T14:17 | 2026-12-24T14:21 | COMPLETED | 40 sampled verdicts re-checked; registered afterwards on 24 December; times from commits and file dates |
+| P7-CMP-1 | sonnet agent (type not recorded) | sonnet |  | custom | 2026-12-24T14:12 | 2026-12-24T14:27 | COMPLETED | 08_Intermediate/Comparison/CMP-1.md; registered afterwards on 24 December; times from commits and file dates |
+| P7-CMP-2 | sonnet agent (type not recorded) | sonnet |  | custom | 2026-12-24T14:12 | 2026-12-24T14:27 | COMPLETED | 08_Intermediate/Comparison/CMP-2.md; registered afterwards on 24 December; times from commits and file dates |
+| P7-CON | sonnet agent (type not recorded) | sonnet |  | custom | 2026-12-24T18:03 | 2026-12-24T18:07 | COMPLETED | first run stopped by the usage limit at 14:34Z; registered afterwards on 24 December; times from commits and file dates |
+| P7-ESCH | agent (type not recorded) | sonnet |  | custom | 2026-12-24T18:03 | 2026-12-24T18:10 | COMPLETED | first run stopped by the usage limit at 14:34Z; registered afterwards on 24 December; times from commits and file dates |
+| P7-NEW | methodology-researcher | opus | high | custom | 2026-12-24T18:52 |  | IN_PROGRESS |  |
+| P7-SUP | contrastive-analyst | opus |  | custom | 2026-12-24T18:03 | 2026-12-24T18:42 | COMPLETED | first run stopped by the usage limit at 14:34Z; Support_After_a_Fall.md; registered afterwards on 24 December; times fro |
+| P8-AI-A | knowledge-architect | sonnet | high | custom | 2026-12-24T18:52 |  | IN_PROGRESS |  |
+| P8-AI-B | knowledge-architect | sonnet | high | custom | 2026-12-24T18:52 |  | IN_PROGRESS |  |
+| P8-EDU-A | education-designer | sonnet | high | custom | 2026-12-24T18:52 |  | IN_PROGRESS |  |
+| P8-EDU-B | education-designer | sonnet | high | custom | 2026-12-24T18:52 |  | IN_PROGRESS |  |
+| P8-LIB-1 | visual-chart-analyst | sonnet | high | custom | 2026-12-24T18:52 |  | IN_PROGRESS |  |
+| P8-LIB-2 | visual-chart-analyst | sonnet | high | custom | 2026-12-24T18:52 |  | IN_PROGRESS |  |
 | TB-R-2024-08-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
 | TB-R-2024-09-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
 | TB-R-2024-10-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
@@ -226,5 +248,6 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 
 ## Status counts
 
-- COMPLETED: 176
+- COMPLETED: 191
+- IN_PROGRESS: 7
 - VERIFIED: 2

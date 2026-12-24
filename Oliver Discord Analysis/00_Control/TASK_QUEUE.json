@@ -1073,6 +1073,566 @@
       ]
     },
     {
+      "task_id": "P6-BLIND-E1",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:01:09+00:00",
+          "status": "COMPLETED",
+          "note": "reader with the framework, two instances; details in 06_Validation/Blind_Test/Run_Record.json; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "validation",
+      "role": "blind-test reader",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "reader (type in Run_Record)",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T13:48:08+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:01:09+00:00",
+          "note": "reader with the framework, two instances; details in 06_Validation/Blind_Test/Run_Record.json; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-BLIND-E2",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:01:09+00:00",
+          "status": "COMPLETED",
+          "note": "reader with the framework, two instances; details in 06_Validation/Blind_Test/Run_Record.json; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "validation",
+      "role": "blind-test reader",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "reader (type in Run_Record)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T13:48:08+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:01:09+00:00",
+          "note": "reader with the framework, two instances; details in 06_Validation/Blind_Test/Run_Record.json; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-BLIND-E3",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:01:09+00:00",
+          "status": "COMPLETED",
+          "note": "control reader without the framework, two instances; details in 06_Validation/Blind_Test/Run_Record.json; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "validation",
+      "role": "blind-test reader",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "reader (type in Run_Record)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T13:48:08+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:01:09+00:00",
+          "note": "control reader without the framework, two instances; details in 06_Validation/Blind_Test/Run_Record.json; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-JUDGE-1",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:07:00+00:00",
+          "status": "COMPLETED",
+          "note": "blind judge 1; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "validation",
+      "role": "independent-auditor",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "independent-auditor",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T14:03:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:07:00+00:00",
+          "note": "blind judge 1; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-JUDGE-2",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:07:00+00:00",
+          "status": "COMPLETED",
+          "note": "blind judge 2; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "validation",
+      "role": "second judge",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "sonnet agent (type not recorded)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T14:03:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:07:00+00:00",
+          "note": "blind judge 2; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-RC-1",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:16:00+00:00",
+          "status": "COMPLETED",
+          "note": "06_Validation/Rule_Check/RC1.jsonl; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "validation",
+      "role": "rule check",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "sonnet agent (type not recorded)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T14:12:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:16:00+00:00",
+          "note": "06_Validation/Rule_Check/RC1.jsonl; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-RC-2",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:16:00+00:00",
+          "status": "COMPLETED",
+          "note": "06_Validation/Rule_Check/RC2.jsonl; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "validation",
+      "role": "rule check",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "sonnet agent (type not recorded)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T14:12:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:16:00+00:00",
+          "note": "06_Validation/Rule_Check/RC2.jsonl; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-RC-3",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:16:00+00:00",
+          "status": "COMPLETED",
+          "note": "06_Validation/Rule_Check/RC3.jsonl; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "validation",
+      "role": "rule check",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "sonnet agent (type not recorded)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T14:12:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:16:00+00:00",
+          "note": "06_Validation/Rule_Check/RC3.jsonl; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-RC-4",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:16:00+00:00",
+          "status": "COMPLETED",
+          "note": "06_Validation/Rule_Check/RC4.jsonl; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "validation",
+      "role": "rule check",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "sonnet agent (type not recorded)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T14:12:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:16:00+00:00",
+          "note": "06_Validation/Rule_Check/RC4.jsonl; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P6-RC-AUDIT",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:21:30+00:00",
+          "status": "COMPLETED",
+          "note": "40 sampled verdicts re-checked; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "audit",
+      "role": "independent-auditor",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "independent-auditor",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T14:17:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:21:30+00:00",
+          "note": "40 sampled verdicts re-checked; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P7-CMP-1",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:27:40+00:00",
+          "status": "COMPLETED",
+          "note": "08_Intermediate/Comparison/CMP-1.md; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "comparison",
+      "role": "comparison",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "sonnet agent (type not recorded)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T14:12:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:27:40+00:00",
+          "note": "08_Intermediate/Comparison/CMP-1.md; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P7-CMP-2",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T14:27:40+00:00",
+          "status": "COMPLETED",
+          "note": "08_Intermediate/Comparison/CMP-2.md; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "comparison",
+      "role": "comparison",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "sonnet agent (type not recorded)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T14:12:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T14:27:40+00:00",
+          "note": "08_Intermediate/Comparison/CMP-2.md; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P7-CON",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T18:07:40+00:00",
+          "status": "COMPLETED",
+          "note": "first run stopped by the usage limit at 14:34Z; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "synthesis",
+      "role": "contradiction review",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "sonnet agent (type not recorded)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T18:03:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T18:07:40+00:00",
+          "note": "first run stopped by the usage limit at 14:34Z; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P7-ESCH",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T18:10:30+00:00",
+          "status": "COMPLETED",
+          "note": "first run stopped by the usage limit at 14:34Z; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "synthesis",
+      "role": "escalation review",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "agent (type not recorded)",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T18:03:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T18:10:30+00:00",
+          "note": "first run stopped by the usage limit at 14:34Z; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P7-NEW",
+      "kind": "synthesis",
+      "role": "methodology-researcher",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "methodology-researcher",
+          "model": "opus",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T18:52:34+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P7-SUP",
+      "status": "COMPLETED",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-24T18:42:30+00:00",
+          "status": "COMPLETED",
+          "note": "first run stopped by the usage limit at 14:34Z; Support_After_a_Fall.md; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ],
+      "kind": "synthesis",
+      "role": "contrastive-analyst",
+      "split": "-",
+      "depends_on": [],
+      "runs": [
+        {
+          "agent": "contrastive-analyst",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-24T18:03:00+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-24T18:42:30+00:00",
+          "note": "first run stopped by the usage limit at 14:34Z; Support_After_a_Fall.md; registered afterwards on 24 December; times from commits and file dates"
+        }
+      ]
+    },
+    {
+      "task_id": "P8-AI-A",
+      "kind": "production",
+      "role": "knowledge-architect",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "knowledge-architect",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T18:52:34+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P8-AI-B",
+      "kind": "production",
+      "role": "knowledge-architect",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "knowledge-architect",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T18:52:34+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P8-EDU-A",
+      "kind": "production",
+      "role": "education-designer",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "education-designer",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T18:52:34+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P8-EDU-B",
+      "kind": "production",
+      "role": "education-designer",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "education-designer",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T18:52:34+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P8-LIB-1",
+      "kind": "production",
+      "role": "visual-chart-analyst",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T18:52:34+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
+      "task_id": "P8-LIB-2",
+      "kind": "production",
+      "role": "visual-chart-analyst",
+      "status": "IN_PROGRESS",
+      "depends_on": [],
+      "description": "",
+      "attempts": 1,
+      "history": [],
+      "runs": [
+        {
+          "agent": "visual-chart-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T18:52:34+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
+    },
+    {
       "task_id": "TB-R-2024-08-a",
       "status": "COMPLETED",
       "attempts": 1,
@@ -6068,5 +6628,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T13:21:00+00:00"
+  "updated_at": "2026-12-24T18:52:34+00:00"
 }
