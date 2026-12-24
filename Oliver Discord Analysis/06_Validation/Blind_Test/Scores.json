@@ -281,6 +281,26 @@
    "only_second_agrees": 4,
    "p_two_sided": 0.1796
   },
+  "E2 vs E3 trigger mark": {
+   "only_first_agrees": 13,
+   "only_second_agrees": 6,
+   "p_two_sided": 0.1671
+  },
+  "E1 vs E3 trigger mark": {
+   "only_first_agrees": 15,
+   "only_second_agrees": 6,
+   "p_two_sided": 0.0784
+  },
+  "E2 vs E3 reasoning mark": {
+   "only_first_agrees": 13,
+   "only_second_agrees": 7,
+   "p_two_sided": 0.2632
+  },
+  "E1 vs E3 reasoning mark": {
+   "only_first_agrees": 16,
+   "only_second_agrees": 4,
+   "p_two_sided": 0.0118
+  },
   "E2 vs E3 side": {
    "only_first_agrees": 8,
    "only_second_agrees": 4,
@@ -1412,6 +1432,68 @@
   "family_1": {
    "pairs": 102,
    "same": 96
+  }
+ },
+ "judged_where_side_agrees": {
+  "E1": {
+   "trigger": {
+    "n": 28,
+    "mean": 1.8
+   },
+   "reasoning": {
+    "n": 28,
+    "mean": 2.71
+   }
+  },
+  "E2": {
+   "trigger": {
+    "n": 27,
+    "mean": 1.67
+   },
+   "reasoning": {
+    "n": 27,
+    "mean": 2.48
+   }
+  },
+  "E3": {
+   "trigger": {
+    "n": 23,
+    "mean": 1.54
+   },
+   "reasoning": {
+    "n": 23,
+    "mean": 2.48
+   }
+  }
+ },
+ "grade": {
+  "cases with a stated grade": {
+   "C09": "A",
+   "C12": "A",
+   "C18": "A",
+   "C20": "A",
+   "C22": "A"
+  },
+  "E1": {
+   "C09": "B",
+   "C12": "B",
+   "C18": "B",
+   "C20": "B",
+   "C22": "B"
+  },
+  "E2": {
+   "C09": "B",
+   "C12": "B",
+   "C18": "B",
+   "C20": "B",
+   "C22": "B"
+  },
+  "E3": {
+   "C09": "B",
+   "C12": "B",
+   "C18": "C",
+   "C20": "B",
+   "C22": "B"
   }
  },
  "per_case": {

@@ -209,6 +209,21 @@ def compute():
             agr["family_1"] = {"pairs": len(fm), "same": sum(x == y for x, y in fm)}
             res["judge_agreement"] = agr
         res["comparisons"]["E2 vs E3 setup family (wide)"] = sign_test(smk["E2"]["wide"], smk["E3"]["wide"])
+        # mean of the judges per case, compared case by case (ties drop out, as in every sign test)
+        mean = {m: {r: {} for r in READERS} for m in ("trigger", "reasoning")}
+        for c in cases:
+            for letter, r in lab[c].items():
+                for m in mean:
+                    v = [j[c][letter].get(m) for j in judges]
+                    v = [x for x in v if x is not None]
+                    mean[m][r][c] = sum(v) / len(v) if v else None
+        for m, by in mean.items():
+            for a, b in (("E2", "E3"), ("E1", "E3")):
+                both = [(by[a][c], by[b][c]) for c in cases if by[a][c] is not None and by[b][c] is not None]
+                res["comparisons"][f"{a} vs {b} {m} mark"] = sign_test([x > y for x, y in both], [y > x for x, y in both])
+        res["judged_where_side_agrees"] = {
+            r: {m: {"n": len(v), "mean": round(sum(v) / len(v), 2)} for m in mean
+                for v in [[mean[m][r][c] for i, c in enumerate(cases) if mk[r]["side"][i] and mean[m][r][c] is not None]]} for r in READERS}
     for a, b in (("E2", "E3"), ("E1", "E3"), ("E1", "E2")):
         for m in ("side", "action", "both"):
             res["comparisons"][f"{a} vs {b} {m}"] = sign_test(mk[a][m], mk[b][m])
@@ -232,6 +247,9 @@ def compute():
         idx = [i for i, c in enumerate(cases) if c not in d]
         res["sensitivity"][g] = {"cases": len(idx), **{r: {m: rate([mk[r][m][i] for i in idx]) for m in ("side", "action")} for r in READERS},
                                  "E2 vs E3 side": sign_test([mk["E2"]["side"][i] for i in idx], [mk["E3"]["side"][i] for i in idx])}
+    stated = [c for c in cases if key[c].get("grade")]
+    res["grade"] = {"cases with a stated grade": {c: key[c]["grade"] for c in stated},
+                    **{r: {c: ans[r][c].get("grade") for c in stated} for r in READERS}}
     res["per_case"] = {c: {"key_side": key[c]["side"], "key_action": key[c]["expected_action"], "key_family": key[c]["family_primary"],
                            **{r: {"side": ans[r][c]["side"], "side_ok": mk[r]["side"][i], "action": ans[r][c]["action"], "action_ok": mk[r]["action"][i],
                                   "setup": ans[r][c]["setup_1"], "family": fam[r][c][0]} for r in READERS}} for i, c in enumerate(cases)}
