@@ -2535,9 +2535,15 @@
     },
     {
       "task_id": "TBH-R-2025-12-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:13:48+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 1)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "holdout",
@@ -2556,15 +2562,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T09:20:41+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:13:48+00:00",
+          "note": "validate PASS (holdout text wave 1)"
         }
       ]
     },
     {
       "task_id": "TBH-R-2025-12-b",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:13:48+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 1)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "holdout",
@@ -2583,15 +2597,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:05:33+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:13:48+00:00",
+          "note": "validate PASS (holdout text wave 1)"
         }
       ]
     },
     {
       "task_id": "TBH-R-2026-01-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:13:48+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 1)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "holdout",
@@ -2608,15 +2630,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:05:33+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:13:48+00:00",
+          "note": "validate PASS (holdout text wave 1)"
         }
       ]
     },
     {
       "task_id": "TBH-R-2026-02-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:13:48+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 1)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "holdout",
@@ -2632,15 +2662,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:05:33+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:13:48+00:00",
+          "note": "validate PASS (holdout text wave 1)"
         }
       ]
     },
     {
       "task_id": "TBH-R-2026-03-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:13:48+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 1)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "holdout",
@@ -2658,15 +2696,23 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:05:33+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:13:48+00:00",
+          "note": "validate PASS (holdout text wave 1)"
         }
       ]
     },
     {
       "task_id": "TBH-R-2026-04-a",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T13:13:48+00:00",
+          "status": "COMPLETED",
+          "note": "validate PASS (holdout text wave 1)"
+        }
+      ],
       "kind": "text",
       "role": "journal-analyst",
       "split": "holdout",
@@ -2682,14 +2728,16 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T13:05:33+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T13:13:48+00:00",
+          "note": "validate PASS (holdout text wave 1)"
         }
       ]
     },
     {
       "task_id": "TBH-S-2025-12-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "text",
       "role": "trading-room-analyst",
@@ -2698,12 +2746,22 @@
       "depends_on": [
         "VBH-S-2025-12-a"
       ],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T13:13:48+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "TBH-S-2026-01-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "text",
       "role": "trading-room-analyst",
@@ -2712,12 +2770,22 @@
       "depends_on": [
         "VBH-S-2026-01-a"
       ],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T13:13:48+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "TBH-S-2026-02-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "text",
       "role": "trading-room-analyst",
@@ -2726,12 +2794,22 @@
       "depends_on": [
         "VBH-S-2026-02-a"
       ],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T13:13:48+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "TBH-S-2026-03-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "text",
       "role": "trading-room-analyst",
@@ -2742,12 +2820,22 @@
         "VBH-S-2026-03-b",
         "VBH-S-2026-03-c"
       ],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T13:13:48+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "TBH-S-2026-03-b",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "text",
       "role": "trading-room-analyst",
@@ -2758,24 +2846,44 @@
         "VBH-S-2026-03-b",
         "VBH-S-2026-03-c"
       ],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T13:13:48+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "TBH-S-2026-04-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "text",
       "role": "trading-room-analyst",
       "split": "holdout",
       "batch_file": "00_Control/batches/TBH-S-2026-04-a.json",
       "depends_on": [],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T13:13:48+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "TBH-S-2026-05-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "text",
       "role": "trading-room-analyst",
@@ -2784,12 +2892,22 @@
       "depends_on": [
         "VBH-S-2026-05-a"
       ],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T13:13:48+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "TBH-S-2026-06-a",
-      "status": "PENDING",
-      "attempts": 0,
+      "status": "IN_PROGRESS",
+      "attempts": 1,
       "history": [],
       "kind": "text",
       "role": "trading-room-analyst",
@@ -2798,7 +2916,17 @@
       "depends_on": [
         "VBH-S-2026-06-a"
       ],
-      "blocked_until": "FRAMEWORK_FREEZE"
+      "blocked_until": "FRAMEWORK_FREEZE",
+      "runs": [
+        {
+          "agent": "trading-room-analyst",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-24T13:13:48+00:00",
+          "status": "IN_PROGRESS"
+        }
+      ]
     },
     {
       "task_id": "VB-R-2024-08-a",
@@ -5876,5 +6004,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T13:05:33+00:00"
+  "updated_at": "2026-12-24T13:13:48+00:00"
 }
