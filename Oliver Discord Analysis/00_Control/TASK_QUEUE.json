@@ -1468,11 +1468,17 @@
       "task_id": "P7-NEW",
       "kind": "synthesis",
       "role": "methodology-researcher",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T23:05:04+00:00",
+          "status": "COMPLETED",
+          "note": "both documents complete; stopped by the usage limit at 19:32Z before the taxonomy entry, which the coordinator wrote"
+        }
+      ],
       "runs": [
         {
           "agent": "methodology-researcher",
@@ -1480,7 +1486,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T18:52:34+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T23:05:04+00:00",
+          "note": "both documents complete; stopped by the usage limit at 19:32Z before the taxonomy entry, which the coordinator wrote"
         }
       ]
     },
@@ -1516,11 +1524,17 @@
       "task_id": "P8-AI-A",
       "kind": "production",
       "role": "knowledge-architect",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T23:05:04+00:00",
+          "status": "COMPLETED",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
+        }
+      ],
       "runs": [
         {
           "agent": "knowledge-architect",
@@ -1528,7 +1542,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T18:52:34+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T23:05:04+00:00",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
         }
       ]
     },
@@ -1536,11 +1552,17 @@
       "task_id": "P8-AI-B",
       "kind": "production",
       "role": "knowledge-architect",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T23:05:04+00:00",
+          "status": "COMPLETED",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
+        }
+      ],
       "runs": [
         {
           "agent": "knowledge-architect",
@@ -1548,7 +1570,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T18:52:34+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T23:05:04+00:00",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
         }
       ]
     },
@@ -1556,11 +1580,17 @@
       "task_id": "P8-EDU-A",
       "kind": "production",
       "role": "education-designer",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T23:05:04+00:00",
+          "status": "COMPLETED",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
+        }
+      ],
       "runs": [
         {
           "agent": "education-designer",
@@ -1568,7 +1598,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T18:52:34+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T23:05:04+00:00",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
         }
       ]
     },
@@ -1576,11 +1608,17 @@
       "task_id": "P8-EDU-B",
       "kind": "production",
       "role": "education-designer",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T23:05:04+00:00",
+          "status": "COMPLETED",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
+        }
+      ],
       "runs": [
         {
           "agent": "education-designer",
@@ -1588,7 +1626,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T18:52:34+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T23:05:04+00:00",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
         }
       ]
     },
@@ -1596,11 +1636,17 @@
       "task_id": "P8-LIB-1",
       "kind": "production",
       "role": "visual-chart-analyst",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T23:05:04+00:00",
+          "status": "COMPLETED",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
+        }
+      ],
       "runs": [
         {
           "agent": "visual-chart-analyst",
@@ -1608,7 +1654,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T18:52:34+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T23:05:04+00:00",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
         }
       ]
     },
@@ -1616,11 +1664,17 @@
       "task_id": "P8-LIB-2",
       "kind": "production",
       "role": "visual-chart-analyst",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-24T23:05:04+00:00",
+          "status": "COMPLETED",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
+        }
+      ],
       "runs": [
         {
           "agent": "visual-chart-analyst",
@@ -1628,7 +1682,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T18:52:34+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-24T23:05:04+00:00",
+          "note": "draft; ID, quotation, link and privacy checks pass; coordinator review follows"
         }
       ]
     },
@@ -6628,5 +6684,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T18:52:34+00:00"
+  "updated_at": "2026-12-24T23:05:04+00:00"
 }
