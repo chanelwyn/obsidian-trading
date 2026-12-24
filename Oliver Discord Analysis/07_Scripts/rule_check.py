@@ -5,6 +5,7 @@
                                 EVIDENCE.md (all holdout evidence, by trading date) and RULES_RC1.md to RULES_RC4.md
   rule_check.py                 merge 06_Validation/Rule_Check/RC*.jsonl (and Audit.jsonl) into Holdout_Rule_Check.md
   rule_check.py --check         validate the result files and compare the page with a fresh build
+  rule_check.py --audit-sample  print the items for the auditor: every 'contradicted' and 'not seen', plus a seeded random draw
 
 Items are the master rules (KR-0001 ...) and each setup's mandatory conditions (SET-ANTI-M1 ...).
 Only the standard library is used.
@@ -13,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
 import re
 import sys
 from collections import Counter, defaultdict
@@ -24,12 +26,32 @@ RC = VALIDATION / "Rule_Check"
 PAGE = VALIDATION / "Holdout_Rule_Check.md"
 VERDICTS = ("supported", "extended", "contradicted", "not_seen")
 STRENGTH = ("strong", "some", "thin", "none")
+AUDIT_SEED = 20261227
 # which agent checks what
 RULE_GROUPS = {"RC1": ("KR-0001", "KR-0031"), "RC2": ("KR-0035", "KR-0063"), "RC3": ("KR-0070", "KR-0089")}
 RC3_SETUPS = ("SET-DAILY-OVEREXTENDED-TURN", "SET-MULTIDAY-BREAKOUT", "SET-SECOND-DAY-PLAY", "SET-OPENING-DRIVE",
               "SET-OPENING-DRIVE-FAILED", "SET-OPENING-RANGE-BREAK", "SET-RANGE-SCALP")
 TIMING = {"PRE_DECISION": "before", "DURING_EXECUTION": "during", "DURING": "during", "POST_OUTCOME": "after",
           "RETROSPECTIVE": "review", "HINDSIGHT": "review"}
+
+
+INTRO = """---
+title: Holdout Rule Check
+type: validation
+status: complete
+phase: 6
+date: 2026-12-24
+tags: [oliver-research, validation, holdout]
+---
+# Holdout Rule Check
+
+The rules were frozen on evidence up to 24 November 2025. This page compares each of them with what Oliver posted from 1 December 2025 to June 2026. The result of the whole evaluation is in [Holdout_Evaluation.md](Holdout_Evaluation.md).
+
+- **Not blind.** The checkers knew the rule before they looked. They were told to ask whether an item would look different if the rule were false.
+- **Supported:** he says or does what the rule claims, and nothing goes against its core. **Extended:** the core holds and something new is added. **Contradicted:** the core cannot stand as worded. **Not seen:** nothing bears on it, which is no refutation.
+- **Strength** counts US trading dates: strong = three or more, some = two, thin = one.
+- Double quotes are his words. IDs lead to `01_Data/Evidence_Holdout.jsonl` and `01_Data/Trades_Holdout.jsonl`.
+- Built by `python3 07_Scripts/rule_check.py` from the files in `Rule_Check/`."""
 
 
 def jl(p):
@@ -88,7 +110,8 @@ def items():
             out[r["item"]] = {"group": g, "title": r["title"]}
         for s in blk["setups"]:
             for c in s["conditions"]:
-                plain = re.sub(r"\s*\[(?:EXPLICIT|OBSERVED|INFERRED|CONTEXT_DEPENDENT|CONTRADICTED|UNVERIFIED)[^\]]*\].*$", "", c["text"])
+                plain = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", c["text"])
+                plain = re.sub(r"\s*\[(?:EXPLICIT|OBSERVED|INFERRED|CONTEXT_DEPENDENT|CONTRADICTED|UNVERIFIED)[^\]]*\].*$", "", plain)
                 out[c["item"]] = {"group": g, "title": plain, "setup": s["setup"]}
     return out
 
@@ -204,14 +227,26 @@ def load():
             rows[it] = r
     bad += [f"{it}: no verdict" for it in want if it not in rows]
     audit = {a["item"]: a for a in jl(RC / "Audit.jsonl")} if (RC / "Audit.jsonl").exists() else {}
-    for it, a in audit.items():  # the auditor's verdict replaces the first one where they differ
-        if it in rows and a.get("verdict") in VERDICTS and a["verdict"] != rows[it]["verdict"]:
-            rows[it] = {**rows[it], "first_verdict": rows[it]["verdict"], "verdict": a["verdict"], **{k: a[k] for k in ("support", "against", "new", "finding", "strength") if a.get(k) is not None}}
+    for it, a in audit.items():  # the auditor's verdict and corrected fields replace the first result
+        if it in rows and a.get("verdict") in VERDICTS and not a.get("agree"):
+            r = {**rows[it], "verdict": a["verdict"], "corrected": True, **{k: a[k] for k in ("support", "against", "new", "finding", "strength") if a.get(k) is not None}}
+            if a["verdict"] != rows[it]["verdict"]:
+                r["first_verdict"] = rows[it]["verdict"]
+            rows[it] = r
+            bad += [f"{it} (audit): {x} is not a holdout record" for x in (r.get("support") or []) + (r.get("against") or []) if x not in ids]
     return want, rows, audit, bad
 
 
-def date_count(ids):
-    return len({m.group() for x in ids for m in [re.search(r"\d{8}", x)] if m})
+def audit_sample():
+    """all contradicted and not-seen items, 12 other master rules and 11 other setup conditions"""
+    first = {}
+    for p in sorted(RC.glob("RC?.jsonl")):
+        first.update({r["item"]: r["verdict"] for r in jl(p)})
+    rnd = random.Random(AUDIT_SEED)
+    out = [i for i, v in first.items() if v in ("contradicted", "not_seen")]
+    for prefix, n in (("KR-", 12), ("SET-", 11)):
+        out += rnd.sample([i for i, v in first.items() if i.startswith(prefix) and i not in out], n)
+    return sorted(out)
 
 
 def build(want, rows, audit):
@@ -221,7 +256,7 @@ def build(want, rows, audit):
         txt = r["finding"].strip()
         if r.get("new"):
             txt += " **New:** " + r["new"].strip()
-        mark = "" if it not in audit else " ✓" if not r.get("first_verdict") else f" (first verdict: {r['first_verdict']})"
+        mark = "" if it not in audit else " ✓" + (f" (first: {r['first_verdict'].replace('_', ' ')})" if r.get("first_verdict") else " (corrected)" if r.get("corrected") else "")
         cite = lambda xs: ", ".join(xs) if xs else "–"
         return f"| {it} | {title} | {r['verdict'].replace('_', ' ')}{mark} | {r['strength']} | {txt.replace('|', '/')} | {cite(r.get('support'))} | {cite(r.get('against'))} |"
 
@@ -235,12 +270,12 @@ def build(want, rows, audit):
 def page():
     want, rows, audit, bad = load()
     head, mr, sc, cnt, line = build(want, rows, audit)
-    intro = (RC / "Intro.md").read_text(encoding="utf-8").strip() if (RC / "Intro.md").exists() else "# Holdout Rule Check"
-    out = [intro, "", "## Counts", "", "| | Items | Supported | Extended | Contradicted | Not seen |", "|---|---|---|---|---|---|"]
+    out = [INTRO, "", "## Counts", "", "| | Items | Supported | Extended | Contradicted | Not seen |", "|---|---|---|---|---|---|"]
     for n, lst in (("Master rules", mr), ("Setup conditions", sc)):
         out.append(f"| {n} | {len(lst)} | " + " | ".join(str(cnt[n][v]) for v in VERDICTS) + " |")
     changed = [i for i in audit if rows.get(i, {}).get("first_verdict")]
-    out += ["", f"An independent auditor re-checked {len(audit)} items (marked ✓) against the original messages and changed {len(changed)} verdicts." if audit else
+    fixed = [i for i in audit if rows.get(i, {}).get("corrected") and i not in changed]
+    out += ["", f"An independent auditor re-checked {len(audit)} items (marked ✓) against the original messages. The verdict changed in {len(changed)} of them, and details were corrected in {len(fixed)} more." if audit else
             "No auditor re-check has been recorded yet.", "", "## Master rules", "", head] + [line(i) for i in mr if i in rows]
     out += ["", "## Mandatory conditions of the setups", ""]
     for s in dict.fromkeys(want[i]["setup"] for i in sc):
@@ -257,7 +292,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--prepare")
     ap.add_argument("--check", action="store_true")
+    ap.add_argument("--audit-sample", action="store_true")
     a = ap.parse_args()
+    if a.audit_sample:
+        print("\n".join(audit_sample()))
+        return 0
     if a.prepare:
         prepare(a.prepare)
         return 0

@@ -12,9 +12,11 @@ Examples (run from the repository root or anywhere):
   python3 .../query.py stats --label "capitulation|capi"
   python3 .../query.py labels "bouncy"
 
-The merged files contain training data only (ET trading date < 2025-12-01); holdout material is
-not merged until after the framework freeze, so nothing here can expose it. Matching is
-case-insensitive Python regex. Output is compact text for agents; use show.py for message context.
+  python3 .../query.py --allow-holdout find --text "offering price" --from 2025-12-01
+
+By default only the training data is searched (ET trading date < 2025-12-01). --allow-holdout, written
+before the command, adds the holdout files; it is meant for work after the blind test (Phase 7 on).
+Matching is case-insensitive Python regex. Output is compact text for agents; use show.py for message context.
 """
 import argparse
 import json
@@ -28,10 +30,19 @@ if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
 
 
+WITH_HOLDOUT = False
+
+
 def load(name):
-    path = DATA / name
-    with path.open(encoding="utf-8") as fh:
-        return [json.loads(x) for x in fh if x.strip()]
+    paths = [DATA / name]
+    if WITH_HOLDOUT:
+        paths.append(DATA / name.replace(".jsonl", "_Holdout.jsonl"))
+    rows = []
+    for path in paths:
+        if path.exists():
+            with path.open(encoding="utf-8") as fh:
+                rows += [json.loads(x) for x in fh if x.strip()]
+    return rows
 
 
 def clip(v, n=220):
@@ -173,7 +184,9 @@ def cmd_labels(a):
 
 
 def main():
+    global WITH_HOLDOUT
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--allow-holdout", action="store_true", help="also search the holdout files (after the blind test)")
     sp = ap.add_subparsers(dest="cmd", required=True)
     p = sp.add_parser("ev"); p.add_argument("ids", nargs="+"); p.set_defaults(fn=cmd_ev)
     p = sp.add_parser("find")
@@ -198,6 +211,7 @@ def main():
     p = sp.add_parser("labels"); p.add_argument("pattern"); p.add_argument("--limit", type=int, default=80)
     p.set_defaults(fn=cmd_labels)
     a = ap.parse_args()
+    WITH_HOLDOUT = a.allow_holdout
     a.fn(a)
 
 
