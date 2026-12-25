@@ -155,3 +155,8 @@
 {"ts": "2026-12-24T23:12:13+00:00", "event": "task_start", "ids": ["P7-EVO"], "agent": "chronology-analyst", "model": "sonnet", "effort": "high", "via": "custom"}
 {"ts": "2026-12-24T23:12:13+00:00", "event": "task_start", "ids": ["P8-DRILL-1", "P8-DRILL-2"], "agent": "education-designer", "model": "sonnet", "effort": "high", "via": "custom"}
 {"ts": "2026-12-24T23:12:13+00:00", "event": "task_start", "ids": ["P8-PACK", "P9-INC"], "agent": "data-engineer", "model": "sonnet", "effort": "medium", "via": "custom"}
+{"ts": "2026-12-25T00:00:08+00:00", "event": "task_set", "ids": ["P7-EVO"], "status": "COMPLETED", "note": "27 evolution rules rated; 13 word rows; IDs and quotes checked"}
+{"ts": "2026-12-25T00:00:08+00:00", "event": "task_set", "ids": ["P8-DRILL-1"], "status": "COMPLETED", "note": "24 charts, 21 setups; six stock-days also used in P8-DRILL-2, to be replaced"}
+{"ts": "2026-12-25T00:00:08+00:00", "event": "task_set", "ids": ["P8-DRILL-2"], "status": "COMPLETED", "note": "12 pairs, 24 charts, all opened"}
+{"ts": "2026-12-25T00:00:09+00:00", "event": "task_set", "ids": ["P8-PACK"], "status": "COMPLETED", "note": "49 of 49 charts reproduced pixel by pixel"}
+{"ts": "2026-12-25T00:00:09+00:00", "event": "task_set", "ids": ["P9-INC"], "status": "COMPLETED", "note": "tests on mutated copies passed; no script yet applies an ID remap"}

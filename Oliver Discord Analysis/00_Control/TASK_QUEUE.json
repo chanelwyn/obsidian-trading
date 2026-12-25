@@ -1468,13 +1468,19 @@
       "task_id": "P7-EVO",
       "kind": "synthesis",
       "role": "chronology-analyst",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [
         "P7-NEW"
       ],
       "description": "Strategy evolution December 2025 to June 2026",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-25T00:00:08+00:00",
+          "status": "COMPLETED",
+          "note": "27 evolution rules rated; 13 word rows; IDs and quotes checked"
+        }
+      ],
       "runs": [
         {
           "agent": "chronology-analyst",
@@ -1482,7 +1488,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T23:12:13+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-25T00:00:08+00:00",
+          "note": "27 evolution rules rated; 13 word rows; IDs and quotes checked"
         }
       ]
     },
@@ -1602,14 +1610,20 @@
       "task_id": "P8-DRILL-1",
       "kind": "education",
       "role": "education-designer",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [
         "P8-LIB-1",
         "P8-LIB-2"
       ],
       "description": "Drill: name the setup, 24 charts",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-25T00:00:08+00:00",
+          "status": "COMPLETED",
+          "note": "24 charts, 21 setups; six stock-days also used in P8-DRILL-2, to be replaced"
+        }
+      ],
       "runs": [
         {
           "agent": "education-designer",
@@ -1617,7 +1631,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T23:12:13+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-25T00:00:08+00:00",
+          "note": "24 charts, 21 setups; six stock-days also used in P8-DRILL-2, to be replaced"
         }
       ]
     },
@@ -1625,14 +1641,20 @@
       "task_id": "P8-DRILL-2",
       "kind": "education",
       "role": "education-designer",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [
         "P8-LIB-1",
         "P8-LIB-2"
       ],
       "description": "Drill: look-alikes, 12 pairs",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-25T00:00:08+00:00",
+          "status": "COMPLETED",
+          "note": "12 pairs, 24 charts, all opened"
+        }
+      ],
       "runs": [
         {
           "agent": "education-designer",
@@ -1640,7 +1662,9 @@
           "effort": "high",
           "via": "custom",
           "started": "2026-12-24T23:12:13+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-25T00:00:08+00:00",
+          "note": "12 pairs, 24 charts, all opened"
         }
       ]
     },
@@ -1760,11 +1784,17 @@
       "task_id": "P8-PACK",
       "kind": "engineering",
       "role": "data-engineer",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "Blind-test packet builder in the repository, reproduces the charts",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-25T00:00:09+00:00",
+          "status": "COMPLETED",
+          "note": "49 of 49 charts reproduced pixel by pixel"
+        }
+      ],
       "runs": [
         {
           "agent": "data-engineer",
@@ -1772,7 +1802,9 @@
           "effort": "medium",
           "via": "custom",
           "started": "2026-12-24T23:12:13+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-25T00:00:09+00:00",
+          "note": "49 of 49 charts reproduced pixel by pixel"
         }
       ]
     },
@@ -1780,11 +1812,17 @@
       "task_id": "P9-INC",
       "kind": "engineering",
       "role": "data-engineer",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "Update tool for new exports and build graph",
       "attempts": 1,
-      "history": [],
+      "history": [
+        {
+          "ts": "2026-12-25T00:00:09+00:00",
+          "status": "COMPLETED",
+          "note": "tests on mutated copies passed; no script yet applies an ID remap"
+        }
+      ],
       "runs": [
         {
           "agent": "data-engineer",
@@ -1792,7 +1830,9 @@
           "effort": "medium",
           "via": "custom",
           "started": "2026-12-24T23:12:13+00:00",
-          "status": "IN_PROGRESS"
+          "status": "COMPLETED",
+          "finished": "2026-12-25T00:00:09+00:00",
+          "note": "tests on mutated copies passed; no script yet applies an ID remap"
         }
       ]
     },
@@ -6792,5 +6832,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-24T23:12:13+00:00"
+  "updated_at": "2026-12-25T00:00:09+00:00"
 }

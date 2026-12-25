@@ -1,0 +1,752 @@
+{
+ "version": 1,
+ "description": "Build graph of the research outputs and the order of work after a new export. Read by 07_Scripts/incremental_update.py. Paths are relative to 'Oliver Discord Analysis/' except the archive; commands run from 07_Scripts.",
+ "kinds": {
+  "generated": "made by a script; never edit by hand",
+  "written": "written by an agent or the coordinator"
+ },
+ "triggers": [
+  "any",
+  "messages",
+  "added",
+  "edited",
+  "removed",
+  "shifted",
+  "lines",
+  "pseudonyms",
+  "new_authors",
+  "images_new",
+  "images_gone",
+  "renamed",
+  "documents",
+  "dependants",
+  "method",
+  "drills",
+  "other_files"
+ ],
+ "nodes": [
+  {
+   "output": "00_Control/SOURCE_MANIFEST.json, SOURCE_REVISION.json",
+   "kind": "generated",
+   "script": "build_manifest.py",
+   "inputs": [
+    "Oliver Discord Achive/"
+   ],
+   "check": null
+  },
+  {
+   "output": "01_Data/Messages.jsonl, Attachments.csv, Authors.json",
+   "kind": "generated",
+   "script": "parse_messages.py",
+   "inputs": [
+    "Oliver Discord Achive/",
+    "00_Control/SOURCE_MANIFEST.json",
+    "00_Control/author_overrides.json"
+   ],
+   "check": "incremental_update.py --strict"
+  },
+  {
+   "output": "01_Data/Review_Blocks.jsonl, Session_Skeleton.jsonl",
+   "kind": "generated",
+   "script": "build_sessions.py",
+   "inputs": [
+    "01_Data/Messages.jsonl",
+    "00_Control/session_overrides.json"
+   ],
+   "check": null
+  },
+  {
+   "output": "06_Validation/Holdout_Manifest.json",
+   "kind": "generated",
+   "script": "holdout.py",
+   "inputs": [
+    "01_Data/Messages.jsonl",
+    "01_Data/Review_Blocks.jsonl",
+    "01_Data/Session_Skeleton.jsonl",
+    "00_Control/SOURCE_MANIFEST.json"
+   ],
+   "check": null
+  },
+  {
+   "output": "08_Intermediate/_cache/ renders",
+   "kind": "generated",
+   "script": "render_media.py",
+   "inputs": [
+    "00_Control/SOURCE_MANIFEST.json"
+   ],
+   "check": null
+  },
+  {
+   "output": "00_Control/batches/, TASK_QUEUE.json",
+   "kind": "generated",
+   "script": "make_batches.py",
+   "inputs": [
+    "01_Data/Messages.jsonl",
+    "01_Data/Review_Blocks.jsonl",
+    "06_Validation/Holdout_Manifest.json",
+    "00_Control/SOURCE_MANIFEST.json"
+   ],
+   "check": null
+  },
+  {
+   "output": "08_Intermediate/**/Chart_Analysis/",
+   "kind": "written",
+   "role": "visual-chart-analyst",
+   "inputs": [
+    "00_Control/batches/",
+    "Oliver Discord Achive/"
+   ],
+   "check": "validate.py --all-batches"
+  },
+  {
+   "output": "08_Intermediate/**/Monthly_Analysis/ (review)",
+   "kind": "written",
+   "role": "journal-analyst",
+   "inputs": [
+    "00_Control/batches/",
+    "08_Intermediate/**/Chart_Analysis/"
+   ],
+   "check": "validate.py --all-batches"
+  },
+  {
+   "output": "08_Intermediate/**/Monthly_Analysis/ (student room, documents)",
+   "kind": "written",
+   "role": "trading-room-analyst",
+   "inputs": [
+    "00_Control/batches/"
+   ],
+   "check": "validate.py --all-batches"
+  },
+  {
+   "output": "01_Data/ merged records",
+   "kind": "generated",
+   "script": "merge_extraction.py",
+   "inputs": [
+    "08_Intermediate/",
+    "00_Control/batches/",
+    "00_Control/TASK_QUEUE.json"
+   ],
+   "check": "validate.py --coverage"
+  },
+  {
+   "output": "01_Data/Knowledge_Index.sqlite",
+   "kind": "generated",
+   "script": "build_index.py",
+   "inputs": [
+    "01_Data/",
+    "06_Validation/Holdout_Manifest.json"
+   ],
+   "check": null
+  },
+  {
+   "output": "01_Data/Document_Counts.json",
+   "kind": "generated",
+   "script": "doc_counts.py",
+   "inputs": [
+    "01_Data/"
+   ],
+   "check": "doc_counts.py --check"
+  },
+  {
+   "output": "08_Intermediate/Synthesis/ digests",
+   "kind": "generated",
+   "script": "build_digests.py",
+   "inputs": [
+    "01_Data/",
+    "02_Methodology/setup_taxonomy.json"
+   ],
+   "check": null
+  },
+  {
+   "output": "08_Intermediate/Synthesis/principles*, contradictions*",
+   "kind": "generated",
+   "script": "extract_principles.py",
+   "inputs": [
+    "02_Methodology/",
+    "03_Visual_Library/"
+   ],
+   "check": null
+  },
+  {
+   "output": "08_Intermediate/Synthesis/setup_sections_*.md",
+   "kind": "generated",
+   "script": "extract_setup_sections.py",
+   "inputs": [
+    "02_Methodology/Setups/"
+   ],
+   "check": null
+  },
+  {
+   "output": "02_Methodology/setup_taxonomy.json, Setup_Taxonomy.md",
+   "kind": "generated",
+   "script": "build_taxonomy.py",
+   "inputs": [
+    "08_Intermediate/Synthesis/P5-TAX/",
+    "01_Data/"
+   ],
+   "check": null
+  },
+  {
+   "output": "02_Methodology/*.md and Setups/",
+   "kind": "written",
+   "role": "methodology-researcher",
+   "inputs": [
+    "01_Data/"
+   ],
+   "check": "check_methodology.py --all"
+  },
+  {
+   "output": "02_Methodology/ support-timing lines",
+   "kind": "generated",
+   "script": "fill_support_timing.py",
+   "inputs": [
+    "01_Data/",
+    "02_Methodology/"
+   ],
+   "check": "fill_support_timing.py --check"
+  },
+  {
+   "output": "02_Methodology/Setup_Encyclopedia.md",
+   "kind": "generated",
+   "script": "build_encyclopedia_index.py",
+   "inputs": [
+    "02_Methodology/setup_taxonomy.json",
+    "02_Methodology/Setups/",
+    "01_Data/Trades.jsonl"
+   ],
+   "check": null
+  },
+  {
+   "output": "02_Methodology/ later-evidence blocks",
+   "kind": "generated",
+   "script": "integrate_later_evidence.py",
+   "inputs": [
+    "06_Validation/Rule_Check/",
+    "01_Data/"
+   ],
+   "check": null,
+   "planned": true
+  },
+  {
+   "output": "03_Visual_Library/Comparative_Cases/",
+   "kind": "generated",
+   "script": "build_comparative_cases.py",
+   "inputs": [
+    "08_Intermediate/Synthesis/P5-CONTRAST/drafts/",
+    "01_Data/Chart_Records.jsonl"
+   ],
+   "check": "check_links.py"
+  },
+  {
+   "output": "03_Visual_Library/ index and pages",
+   "kind": "generated",
+   "script": "build_chart_library.py",
+   "inputs": [
+    "08_Intermediate/Visual_Library/",
+    "01_Data/"
+   ],
+   "check": "check_links.py",
+   "planned": true
+  },
+  {
+   "output": "04_Manual_Mastery/*.md",
+   "kind": "written",
+   "role": "education-designer",
+   "inputs": [
+    "02_Methodology/"
+   ],
+   "check": "check_links.py"
+  },
+  {
+   "output": "08_Intermediate/Drills/*.jsonl",
+   "kind": "written",
+   "role": "education-designer",
+   "inputs": [
+    "01_Data/",
+    "02_Methodology/Setups/",
+    "03_Visual_Library/"
+   ],
+   "check": "drill_charts.py --check"
+  },
+  {
+   "output": "04_Manual_Mastery/Replay_Exercises/charts/",
+   "kind": "generated",
+   "script": "drill_charts.py",
+   "inputs": [
+    "08_Intermediate/Drills/",
+    "Oliver Discord Achive/"
+   ],
+   "check": "drill_charts.py --check"
+  },
+  {
+   "output": "04_Manual_Mastery/Replay_Exercises/, Answer_Keys/",
+   "kind": "generated",
+   "script": "build_replays.py",
+   "inputs": [
+    "06_Validation/Blind_Test/",
+    "08_Intermediate/Drills/"
+   ],
+   "check": "check_links.py",
+   "planned": true
+  },
+  {
+   "output": "05_AI_Assistant/*.jsonl, Setup_Definitions.json",
+   "kind": "generated",
+   "script": "build_assistant.py",
+   "inputs": [
+    "02_Methodology/",
+    "03_Visual_Library/",
+    "01_Data/",
+    "06_Validation/"
+   ],
+   "check": "build_assistant.py --check"
+  },
+  {
+   "output": "05_AI_Assistant/*.md",
+   "kind": "written",
+   "role": "knowledge-architect",
+   "inputs": [
+    "02_Methodology/",
+    "05_AI_Assistant/*.jsonl"
+   ],
+   "check": "check_links.py"
+  },
+  {
+   "output": "06_Validation/Audit_Sample.json",
+   "kind": "generated",
+   "script": "build_audit_sample.py",
+   "inputs": [
+    "01_Data/",
+    "02_Methodology/"
+   ],
+   "check": null,
+   "note": "Sample of a finished audit; rerun only for a new audit."
+  },
+  {
+   "output": "06_Validation/Framework_Freeze.json",
+   "kind": "generated",
+   "script": "freeze_framework.py",
+   "inputs": [
+    "02_Methodology/"
+   ],
+   "check": "freeze_framework.py --verify",
+   "frozen": true,
+   "note": "Historical freeze; never rewrite."
+  },
+  {
+   "output": "06_Validation/Holdout_Rule_Check.md",
+   "kind": "generated",
+   "script": "rule_check.py",
+   "inputs": [
+    "06_Validation/Rule_Check/",
+    "01_Data/"
+   ],
+   "check": "rule_check.py --check"
+  },
+  {
+   "output": "06_Validation/Blind_Test/Frame.json, Draw.json",
+   "kind": "generated",
+   "script": "blind_draw.py",
+   "inputs": [
+    "01_Data/Trades_Holdout.jsonl"
+   ],
+   "check": "blind_draw.py --check",
+   "frozen": true,
+   "note": "Stored draw of a finished test; never redraw."
+  },
+  {
+   "output": "06_Validation/Blind_Test/Packet/",
+   "kind": "generated",
+   "script": "blind_packet.py",
+   "inputs": [
+    "06_Validation/Blind_Test/Packet_Spec.json",
+    "Oliver Discord Achive/"
+   ],
+   "check": "blind_packet.py --check",
+   "frozen": true
+  },
+  {
+   "output": "06_Validation/Blind_Test/Scores.json",
+   "kind": "generated",
+   "script": "blind_score.py",
+   "inputs": [
+    "06_Validation/Blind_Test/"
+   ],
+   "check": "blind_score.py --check",
+   "frozen": true
+  }
+ ],
+ "steps": [
+  {
+   "id": "save-report",
+   "when": [
+    "any"
+   ],
+   "script": "incremental_update.py",
+   "command": "python3 incremental_update.py --json /tmp/oliver/incremental_report.json",
+   "note": "first: the rebuild overwrites the recorded state; commands run from 07_Scripts"
+  },
+  {
+   "id": "remap",
+   "when": [
+    "shifted",
+    "removed",
+    "pseudonyms"
+   ],
+   "role": "data-engineer",
+   "task": "Apply id_map and pseudonym_changes from the saved report to agent outputs, overrides and documents, all at once (no script exists); settle references to removed messages by hand"
+  },
+  {
+   "id": "manifest",
+   "when": [
+    "any"
+   ],
+   "script": "build_manifest.py",
+   "command": "python3 build_manifest.py"
+  },
+  {
+   "id": "parse",
+   "when": [
+    "messages",
+    "images_new",
+    "images_gone",
+    "renamed"
+   ],
+   "script": "parse_messages.py",
+   "command": "python3 parse_messages.py"
+  },
+  {
+   "id": "sessions",
+   "when": [
+    "messages"
+   ],
+   "script": "build_sessions.py",
+   "command": "python3 build_sessions.py",
+   "note": "stops on an override whose block ID or header moved: fix 00_Control/session_overrides.json"
+  },
+  {
+   "id": "holdout",
+   "when": [
+    "messages",
+    "images_new",
+    "images_gone"
+   ],
+   "script": "holdout.py",
+   "command": "python3 holdout.py",
+   "note": "new dates fall in the later (holdout) period; keep them apart from the finished test"
+  },
+  {
+   "id": "media",
+   "when": [
+    "images_new",
+    "documents"
+   ],
+   "script": "render_media.py",
+   "command": "python3 render_media.py"
+  },
+  {
+   "id": "batches",
+   "when": [
+    "messages",
+    "images_new",
+    "images_gone",
+    "renamed",
+    "documents"
+   ],
+   "script": "make_batches.py",
+   "command": "python3 make_batches.py"
+  },
+  {
+   "id": "reset",
+   "when": [
+    "added",
+    "edited",
+    "removed",
+    "images_new",
+    "images_gone",
+    "renamed",
+    "documents"
+   ],
+   "role": "data-engineer",
+   "task": "Set every batch whose contents changed (git diff 00_Control/batches) back to PENDING with task.py set <id> PENDING",
+   "note": "make_batches.py keeps old statuses"
+  },
+  {
+   "id": "charts",
+   "when": [
+    "images_new",
+    "images_gone"
+   ],
+   "role": "visual-chart-analyst",
+   "task": "Inspect the images of the PENDING visual batches; drop records of images that are gone"
+  },
+  {
+   "id": "review-text",
+   "when": [
+    "added",
+    "edited",
+    "removed"
+   ],
+   "role": "journal-analyst",
+   "task": "Extract the PENDING review-channel text batches"
+  },
+  {
+   "id": "room-text",
+   "when": [
+    "added",
+    "edited",
+    "removed",
+    "documents"
+   ],
+   "role": "trading-room-analyst",
+   "task": "Extract the PENDING student-room and document batches"
+  },
+  {
+   "id": "lines",
+   "when": [
+    "lines"
+   ],
+   "role": "data-engineer",
+   "task": "Refresh line_range in the agent outputs of records whose messages moved",
+   "note": "IDs may be right while line numbers are not"
+  },
+  {
+   "id": "unsupported",
+   "when": [
+    "images_gone",
+    "edited",
+    "removed"
+   ],
+   "role": "reference-validator",
+   "task": "Re-check every dependant in the saved report against the new originals"
+  },
+  {
+   "id": "validate",
+   "when": [
+    "messages",
+    "images_new",
+    "images_gone",
+    "renamed",
+    "documents"
+   ],
+   "script": "validate.py",
+   "command": "python3 validate.py --all-batches"
+  },
+  {
+   "id": "merge",
+   "when": [
+    "messages",
+    "images_new",
+    "images_gone",
+    "renamed",
+    "documents"
+   ],
+   "script": "merge_extraction.py",
+   "command": "python3 merge_extraction.py --include-holdout"
+  },
+  {
+   "id": "coverage",
+   "when": [
+    "messages",
+    "images_new",
+    "images_gone",
+    "documents"
+   ],
+   "script": "validate.py",
+   "command": "python3 validate.py --coverage"
+  },
+  {
+   "id": "index",
+   "when": [
+    "messages",
+    "images_new",
+    "images_gone",
+    "renamed",
+    "documents"
+   ],
+   "script": "build_index.py",
+   "command": "python3 build_index.py --include-holdout"
+  },
+  {
+   "id": "digests",
+   "when": [
+    "added",
+    "edited",
+    "removed",
+    "images_new"
+   ],
+   "script": "build_digests.py",
+   "command": "python3 build_digests.py"
+  },
+  {
+   "id": "method",
+   "when": [
+    "method",
+    "added"
+   ],
+   "role": "methodology-researcher",
+   "task": "Update the affected KR, CON and setup pages; record what the new evidence supports or contradicts, with confidence",
+   "note": "the frozen framework is not rewritten; mark additions as later evidence"
+  },
+  {
+   "id": "later",
+   "when": [
+    "added",
+    "method"
+   ],
+   "script": "integrate_later_evidence.py",
+   "command": "python3 integrate_later_evidence.py"
+  },
+  {
+   "id": "support",
+   "when": [
+    "method",
+    "added",
+    "shifted"
+   ],
+   "script": "fill_support_timing.py",
+   "command": "python3 fill_support_timing.py"
+  },
+  {
+   "id": "encyclopedia",
+   "when": [
+    "method",
+    "added"
+   ],
+   "script": "build_encyclopedia_index.py",
+   "command": "python3 build_encyclopedia_index.py"
+  },
+  {
+   "id": "library",
+   "when": [
+    "images_new",
+    "images_gone",
+    "renamed",
+    "method"
+   ],
+   "script": "build_chart_library.py",
+   "command": "python3 build_chart_library.py"
+  },
+  {
+   "id": "drills",
+   "when": [
+    "drills"
+   ],
+   "role": "education-designer",
+   "task": "Correct the affected drill specs and picks",
+   "note": "finished blind-test files stay as they are; note any stale source instead"
+  },
+  {
+   "id": "drill-charts",
+   "when": [
+    "drills",
+    "renamed"
+   ],
+   "script": "drill_charts.py",
+   "command": "python3 drill_charts.py"
+  },
+  {
+   "id": "replays",
+   "when": [
+    "drills"
+   ],
+   "script": "build_replays.py",
+   "command": "python3 build_replays.py"
+  },
+  {
+   "id": "assistant",
+   "when": [
+    "method",
+    "added",
+    "edited",
+    "removed",
+    "shifted"
+   ],
+   "script": "build_assistant.py",
+   "command": "python3 build_assistant.py"
+  },
+  {
+   "id": "counts",
+   "when": [
+    "messages"
+   ],
+   "script": "doc_counts.py",
+   "command": "python3 doc_counts.py --check"
+  },
+  {
+   "id": "check-method",
+   "when": [
+    "any"
+   ],
+   "script": "check_methodology.py",
+   "command": "python3 check_methodology.py --all"
+  },
+  {
+   "id": "check-quotes",
+   "when": [
+    "any"
+   ],
+   "script": "check_quotes.py",
+   "command": "python3 check_quotes.py --strict"
+  },
+  {
+   "id": "check-support",
+   "when": [
+    "any"
+   ],
+   "script": "fill_support_timing.py",
+   "command": "python3 fill_support_timing.py --check"
+  },
+  {
+   "id": "check-links",
+   "when": [
+    "any"
+   ],
+   "script": "check_links.py",
+   "command": "python3 check_links.py"
+  },
+  {
+   "id": "check-drills",
+   "when": [
+    "drills",
+    "renamed",
+    "images_gone"
+   ],
+   "script": "drill_charts.py",
+   "command": "python3 drill_charts.py --check"
+  },
+  {
+   "id": "check-assistant",
+   "when": [
+    "any"
+   ],
+   "script": "build_assistant.py",
+   "command": "python3 build_assistant.py --check"
+  },
+  {
+   "id": "privacy",
+   "when": [
+    "any"
+   ],
+   "script": "privacy_scan.py",
+   "command": "python3 privacy_scan.py --strict"
+  },
+  {
+   "id": "confirm",
+   "when": [
+    "any"
+   ],
+   "script": "incremental_update.py",
+   "command": "python3 incremental_update.py --strict",
+   "note": "should now report no change"
+  },
+  {
+   "id": "log",
+   "when": [
+    "any"
+   ],
+   "role": "coordinator",
+   "task": "Add a CHANGELOG.md entry with the new source revision"
+  }
+ ]
+}
