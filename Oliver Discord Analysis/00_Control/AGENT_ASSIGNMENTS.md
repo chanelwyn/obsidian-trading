@@ -81,8 +81,14 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | P8-LIB-1 | visual-chart-analyst | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-LIB-2 | visual-chart-analyst | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-PACK | data-engineer | sonnet | medium | custom | 2026-12-24T23:12 | 2026-12-25T00:00 | COMPLETED | 49 of 49 charts reproduced pixel by pixel |
+| P9-AUD-D1 | independent-auditor | opus |  | custom | 2026-12-25T04:11 | 2026-12-25T04:23 | COMPLETED |  |
+| P9-AUD-D2 | independent-auditor | opus |  | custom | 2026-12-25T04:11 | 2026-12-25T04:23 | COMPLETED |  |
+| P9-AUD-E | independent-auditor | opus |  | custom | 2026-12-25T04:11 | 2026-12-25T04:23 | COMPLETED |  |
+| P9-AUD-F | independent-auditor | opus |  | custom | 2026-12-25T04:11 | 2026-12-25T04:23 | COMPLETED |  |
 | P9-IDS | data-engineer | sonnet | medium | custom | 2026-12-25T00:14 | 2026-12-25T00:29 | COMPLETED |  |
 | P9-INC | data-engineer | sonnet | medium | custom | 2026-12-24T23:12 | 2026-12-25T00:00 | COMPLETED | tests on mutated copies passed; no script yet applies an ID remap |
+| P9-LEAK-1 | journal-analyst | sonnet |  | custom | 2026-12-25T04:23 | 2026-12-25T04:34 | COMPLETED |  |
+| P9-LEAK-2 | journal-analyst | sonnet |  | custom | 2026-12-25T04:23 | 2026-12-25T04:34 | COMPLETED |  |
 | TB-R-2024-08-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
 | TB-R-2024-09-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
 | TB-R-2024-10-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
@@ -263,5 +269,6 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 
 ## Status counts
 
-- COMPLETED: 213
+- COMPLETED: 219
+- PENDING: 1
 - VERIFIED: 2

@@ -139,7 +139,7 @@ The multi-day breakout is a break through daily resistance or out of a multi-day
 - No volume and a drop below the 1-minute bar. [EXPLICIT · MEDIUM] EV-R-20250507-043-a
 - Price back below the level (SNOW: "long above 115 stop below 115"). [EXPLICIT · MEDIUM] EV-R-20240926-013-a
 - A hidden seller at the next whole number. On PONY Day 2 he bought the break, the level broke, yet price would not extend while the seller held, so he flipped short. [EXPLICIT · MEDIUM] EV-R-20250508-020-a, EV-R-20250508-027-a
-- A Day-3 gap after two run-up days, on news, that prints lower highs and lower lows intraday is "classic daily turn ... -> back side", not a breakout (PONY 2025-04-25). [EXPLICIT · MEDIUM] EV-R-20250426-005-a, EV-R-20250426-007-a
+- A Day-3 gap after two run-up days, on news, that prints lower highs and lower lows intraday is "classic daily turn ... -> back side", not a breakout (PONY 2025-04-25). At the next session he no longer counted it as back side, because the prior daily bar low had held. [EXPLICIT · MEDIUM] EV-R-20250426-005-a, EV-R-20250426-007-a, EV-R-20250429-004-a
 
 ## 14. Stop placement
 - Below the daily level: SNOW 115. [EXPLICIT · MEDIUM] EV-R-20240926-013-a

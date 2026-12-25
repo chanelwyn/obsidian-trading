@@ -64,7 +64,7 @@ A multi-day reversal. A stock whose daily chart has run vertically ("daily over 
 ## 6. Higher-timeframe context
 - The run: a vertical daily move far above the averages (KULR 1.1 to 4.8 on 108.7M shares; CTMX 0.4 to 2.5; CRCL 75 to 300; RZLV "last 3 day big green bar close day high"). [EXPLICIT · HIGH] EV-R-20241227-006-a, EV-R-20250515-003-a, EV-R-20250703-002-a, EV-R-20250912-022-a
 - The turn: a break of the prior daily bar low; a big drop that does not break it is "still not back side"; a day 2 that does not break the prior bar high keeps the turn intact. See KR-0111 in [Market_Context.md](../Market_Context.md). [EXPLICIT · HIGH] EV-R-20250106-001-a, EV-R-20250429-004-a, EV-R-20241119-048-a
-- On a gap-up day the turn can be read from the intraday chart instead: "this is classic daily turn if intraday show lower high lower low, -> back side" (SMMT; CON-103 in Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250426-007-a
+- On a gap-up day he once read the turn from the intraday chart: "this is classic daily turn if intraday show lower high lower low, -> back side" (PONY, 25 April 2025). At the next session he took it back, because the prior daily bar low had not broken (CON-103 in Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250426-007-a, EV-R-20250429-004-a
 - The 15-minute and daily "big picture" decide when to stop: after two days of turn and a big drop back to the 200 MA, "唔好再係呢D area 繼續係咁short" (don't keep shorting in this area). [EXPLICIT · MEDIUM] EV-R-20250926-016-a, EV-R-20250925-044-a
 - A spike into daily resistance supports the intraday capitulation short on an over-extended daily (RGTI, about 8.85). [EXPLICIT · MEDIUM] EV-R-20250307-026-a
 
@@ -85,7 +85,7 @@ A multi-day reversal. A stock whose daily chart has run vertically ("daily over 
 
 ## 9. Mandatory conditions
 - (1) The daily chart is over-extended (a vertical run; "daily over extended" or "daily capi"). [EXPLICIT · HIGH] EV-R-20240914-007-a, EV-R-20250101-002-a, EV-R-20250107-030-a, EV-R-20250925-025-a
-- (2) The turn is confirmed: for the short side, the first break of the prior daily bar low (Lance's back side); a big red day that holds the prior bar low is "still not back side". On a gap-up day, intraday lower highs and lower lows can stand in (CON-103). [EXPLICIT · HIGH] EV-R-20241220-010-a, EV-R-20250106-001-a, EV-R-20250108-005-a, EV-R-20250429-004-a
+- (2) The turn is confirmed: for the short side, the first break of the prior daily bar low (Lance's back side); a big red day that holds the prior bar low is "still not back side". On a gap-up day a failed opening drive has stood in (RZLV 2025-09-11); intraday lower highs alone were not enough on PONY (CON-103). [EXPLICIT · HIGH] EV-R-20241220-010-a, EV-R-20250106-001-a, EV-R-20250108-005-a, EV-R-20250429-004-a
 - (3) An intraday entry in the new direction: failed opening drive, lower high and support breakdown, or opening-range breakdown. Stated as plans on 2024-10-02, 2025-04-07 and 2025-05-14. [EXPLICIT · HIGH] EV-R-20241003-004-a, EV-R-20250408-018-a, EV-R-20250515-005-a
 - Long mirror: over-extended down on the daily, then a gap down and an opening drive up, or an opening-drive capitulation that fails. [EXPLICIT · MEDIUM] EV-R-20250305-008-a, EV-R-20250605-026-a
 
@@ -140,7 +140,7 @@ A multi-day reversal. A stock whose daily chart has run vertically ("daily over 
 - PONY: "every run down i cut size, finally eat all near 8.00 ... i management so badly". [EXPLICIT · MEDIUM] EV-R-20250426-013-a, EV-R-20250426-015-a
 
 ## 18. Disqualifying conditions
-- The prior daily bar low has not broken ("still not back side"; Lance's definition, as he relays it). Exception: on gap-up days a failed drive or intraday turn can stand in (RZLV 2025-09-11; CON-103). [EXPLICIT · MEDIUM] EV-R-20250429-004-a, EV-R-20250912-020-a
+- The prior daily bar low has not broken ("still not back side"; Lance's definition, as he relays it). Exception: on a gap-up day a failed opening drive can stand in (RZLV 2025-09-11; CON-103). [EXPLICIT · MEDIUM] EV-R-20250429-004-a, EV-R-20250912-020-a
 - Not yet capitulated, still front side: OPEN "even at this point, OPEN still not capitulate"; "wait for the backside !!!!". [EXPLICIT · MEDIUM] EV-R-20250722-007-a, EV-R-20250722-004-a
 - Already fallen too far: "they all drop too much for me"; Day 3 of the down move. [EXPLICIT · MEDIUM] EV-R-20250109-002-a, EV-R-20250926-019-a
 - Gap-down names already over-extended down: no breakdown shorts "unless, they form really really bouncy ball at low" (CON-101 in Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250312-012-a
@@ -190,7 +190,7 @@ Trades with no documented result (counted, not listed): 43 of 53, mostly reviews
 | 2025-11-13 | SNDK | TRD-20251113-SNDK-01; EV-R-20251114-006-a, EV-R-20251114-008-a | IMG-9d401f26595b | Over-extended daily; plan formed afterwards: short the prior-daily-bar-low break, risk the prior bar high | The daily chart shows a -16.37% close | "I don't know how to structure day trade from the chart" (message R-20251114-005); "intraday price action so tricky" |
 
 ## 24. Exceptions and discretionary variations
-- Gap-up day: the intraday structure can confirm the turn instead of the prior bar low (SMMT; CON-103 in Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250426-007-a
+- Gap-up day: on RZLV (2025-09-11) the failed opening drive was the turn, before the prior bar low broke. On PONY (2025-04-25) he read the turn from intraday lower highs and took it back at the next session (CON-103 in Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250912-020-a, EV-R-20250426-007-a, EV-R-20250429-004-a
 - Long mirror on downside over-extension (TSLA, SOFI, SOUN, TAL, XPEV, TLRY, KDP, PONY). [EXPLICIT · HIGH] EV-R-20250312-019-a, EV-R-20250408-018-a, EV-R-20250605-026-a
 - Big picture over tape: with no real-time chart or tape on the index panic day, "consider the daily chart is A++ ... i can only do is to trust the chart". [EXPLICIT · MEDIUM] EV-R-20250408-002-a
 - Intraday capitulation near the day high after a daily capitulation and pullback (QSI). [EXPLICIT · MEDIUM] EV-R-20250101-009-a

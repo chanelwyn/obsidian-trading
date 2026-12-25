@@ -181,3 +181,15 @@
 {"ts": "2026-12-25T01:00:48+00:00", "event": "task_set", "ids": ["P8-ACCEPT-H2"], "status": "COMPLETED", "note": ""}
 {"ts": "2026-12-25T04:04:44+00:00", "event": "task_set", "ids": ["P8-ACCEPT-S3"], "status": "COMPLETED", "note": ""}
 {"ts": "2026-12-25T04:04:44+00:00", "event": "task_set", "ids": ["P8-ACCEPT-H3"], "status": "COMPLETED", "note": ""}
+{"ts": "2026-12-25T04:11:02+00:00", "event": "task_start", "ids": ["P9-AUD-D1"], "agent": "independent-auditor", "model": "opus", "effort": "", "via": "custom"}
+{"ts": "2026-12-25T04:11:02+00:00", "event": "task_start", "ids": ["P9-AUD-D2"], "agent": "independent-auditor", "model": "opus", "effort": "", "via": "custom"}
+{"ts": "2026-12-25T04:11:03+00:00", "event": "task_start", "ids": ["P9-AUD-E"], "agent": "independent-auditor", "model": "opus", "effort": "", "via": "custom"}
+{"ts": "2026-12-25T04:11:03+00:00", "event": "task_start", "ids": ["P9-AUD-F"], "agent": "independent-auditor", "model": "opus", "effort": "", "via": "custom"}
+{"ts": "2026-12-25T04:23:09+00:00", "event": "task_start", "ids": ["P9-LEAK-1"], "agent": "journal-analyst", "model": "sonnet", "effort": "", "via": "custom"}
+{"ts": "2026-12-25T04:23:10+00:00", "event": "task_start", "ids": ["P9-LEAK-2"], "agent": "journal-analyst", "model": "sonnet", "effort": "", "via": "custom"}
+{"ts": "2026-12-25T04:23:10+00:00", "event": "task_set", "ids": ["P9-AUD-D1"], "status": "COMPLETED", "note": ""}
+{"ts": "2026-12-25T04:23:10+00:00", "event": "task_set", "ids": ["P9-AUD-D2"], "status": "COMPLETED", "note": ""}
+{"ts": "2026-12-25T04:23:10+00:00", "event": "task_set", "ids": ["P9-AUD-E"], "status": "COMPLETED", "note": ""}
+{"ts": "2026-12-25T04:23:10+00:00", "event": "task_set", "ids": ["P9-AUD-F"], "status": "COMPLETED", "note": ""}
+{"ts": "2026-12-25T04:34:51+00:00", "event": "task_set", "ids": ["P9-LEAK-1"], "status": "COMPLETED", "note": ""}
+{"ts": "2026-12-25T04:34:51+00:00", "event": "task_set", "ids": ["P9-LEAK-2"], "status": "COMPLETED", "note": ""}

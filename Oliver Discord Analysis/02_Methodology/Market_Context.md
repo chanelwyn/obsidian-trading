@@ -206,7 +206,7 @@ How to read the principle blocks:
   - a big drop that never breaks the prior daily bar low is "still not back side" (PONY).
 - **Type:** context-dependent (a definition that sets the bias)
 - **Classification:** EXPLICIT · **Confidence:** HIGH — stated on six dates (November 2024 to April 2025) in consistent wording, checked in the originals.
-- **Applies when:** a stock that has been over-extended on the daily; **Does not apply / limits:** super-strong stocks can break the prior bar low and then reclaim it (KR-0117). On a gap-up day the turn may be read from the intraday structure instead (CON-103).
+- **Applies when:** a stock that has been over-extended on the daily; **Does not apply / limits:** super-strong stocks can break the prior bar low and then reclaim it (KR-0117). On a gap-up day a failed opening drive has stood in for the break (RZLV, EV-R-20250912-020-a). A turn read from intraday lower highs on PONY was taken back at the next session (CON-103).
 - **Evidence:** EV-R-20241119-048-a, EV-R-20250101-002-a, EV-R-20250106-001-a, EV-R-20250108-002-a, EV-R-20250108-005-a, EV-R-20250111-003-a, EV-R-20250429-004-a
 - **Counterexamples / exceptions:** EV-R-20250109-014-a (FUBO daily false breakdown, long); EV-R-20250107-030-a (QSI turn bar, expected breakdown did not come); CON-102, CON-103.
 - **Support timing:** decision-time accounts 3, after the fact 4, posted live 0, on 6 dates · **Period:** 2024-11-18 to 2025-04-28
@@ -553,9 +553,9 @@ These are pairwise observations, not a strict ranking; no single statement order
 
 ### CON-103 · "Back side": a prior-bar-low break or intraday lower highs?
 - **Position A (January and April 2025):** back side starts when price breaks the prior daily bar low; a big drop without that break is "still not back side" (EV-R-20250106-001-a, EV-R-20250108-002-a, EV-R-20250429-004-a).
-- **Position B (September 2024 to October 2025):** on 2024-09-30 a steady uptrend "turn to backside, become lower high lower low" (EV-R-20241001-012-a), and on 2025-10-07 "the first big red bar" can signal the turn to back side (EV-R-20251008-046-a), neither tied to a gap-up day. SMMT on day 3 with a 21% news gap up: "this is classic daily turn if intraday show lower high lower low, -> back side" (EV-R-20250426-007-a).
-- **Possible explanation:** Position B applies on a gap-up day, when the prior bar low is far below and the turn has to be read from the day's own structure. Position A is the default definition.
-- **Status:** OPEN. The gap-up-day explanation covers SMMT only, and CON-086 keeps the same term OPEN. Which marker governs on a given day is not stated.
+- **Position B (September 2024 to October 2025):** on 2024-09-30 a steady uptrend "turn to backside, become lower high lower low" (EV-R-20241001-012-a), and on 2025-10-07 "the first big red bar" can signal the turn to back side (EV-R-20251008-046-a), neither tied to a gap-up day. PONY on day 3 with a 21% news gap up: "this is classic daily turn if intraday show lower high lower low, -> back side" (EV-R-20250426-007-a).
+- **Possible explanation:** Position A is his test. On PONY he took Position B back at the next session: the stock had fallen a lot, but never below the prior daily bar low, so it was "still not back side" (EV-R-20250429-004-a). On a gap-up day the prior bar low is far below, and he has then acted on the day's own structure (RZLV 2025-09-11, a failed opening drive, EV-R-20250912-020-a).
+- **Status:** OPEN. Which marker governs on a given day is not stated, and CON-086 keeps the same term OPEN.
 - **Later evidence:** leans to one side (A: daily back side needs a prior daily bar low break). Three later dates use the prior daily bar low as the daily back-side marker. No later gap-up day tests the intraday reading, and he also uses back side for intraday turns. EV-R-20251212-004-a, EV-R-20260107-003-a, EV-R-20260305-010-a
 
 ### CON-104 · After an index drop: buy the bounce or short early?

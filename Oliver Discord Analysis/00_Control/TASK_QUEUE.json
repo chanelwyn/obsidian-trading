@@ -2068,6 +2068,128 @@
       ]
     },
     {
+      "task_id": "P9-ACR-V",
+      "kind": "audit",
+      "role": "advanced-chart-reviewer",
+      "status": "PENDING",
+      "depends_on": [],
+      "description": "Final audit: visual library pictures",
+      "attempts": 0,
+      "history": []
+    },
+    {
+      "task_id": "P9-AUD-D1",
+      "kind": "audit",
+      "role": "independent-auditor",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Final audit: later principles KR-1300 to KR-1342",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T04:23:10+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "independent-auditor",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T04:11:02+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T04:23:10+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P9-AUD-D2",
+      "kind": "audit",
+      "role": "independent-auditor",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Final audit: contradictions, later-evidence lines, rule-check verdicts",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T04:23:10+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "independent-auditor",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T04:11:02+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T04:23:10+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P9-AUD-E",
+      "kind": "audit",
+      "role": "independent-auditor",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Final audit: teaching material",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T04:23:10+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "independent-auditor",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T04:11:03+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T04:23:10+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P9-AUD-F",
+      "kind": "audit",
+      "role": "independent-auditor",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Final audit: assistant data and comparisons",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T04:23:10+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "independent-auditor",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T04:11:03+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T04:23:10+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
       "task_id": "P9-IDS",
       "kind": "engineering",
       "role": "data-engineer",
@@ -2122,6 +2244,62 @@
           "status": "COMPLETED",
           "finished": "2026-12-25T00:00:09+00:00",
           "note": "tests on mutated copies passed; no script yet applies an ID remap"
+        }
+      ]
+    },
+    {
+      "task_id": "P9-LEAK-1",
+      "kind": "audit",
+      "role": "journal-analyst",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Take outcomes out of the decision-time fields of the trades, half 1",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T04:34:51+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T04:23:09+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T04:34:51+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P9-LEAK-2",
+      "kind": "audit",
+      "role": "journal-analyst",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Take outcomes out of the decision-time fields of the trades, half 2",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T04:34:51+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "journal-analyst",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T04:23:10+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T04:34:51+00:00",
+          "note": ""
         }
       ]
     },
@@ -7121,5 +7299,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-25T04:04:44+00:00"
+  "updated_at": "2026-12-25T04:34:51+00:00"
 }

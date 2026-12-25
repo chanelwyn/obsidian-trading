@@ -3,8 +3,9 @@
 
 Usage: python3 apply_doc_edits.py FILE_doc_edits.jsonl [...] [--skip TASK:INDEX ...] [--dry-run]
 
-Each edit row is {"doc", "claim_id", "old", "new", "reason", "material"}. An edit is applied only when `old` occurs
-exactly once in the current document; anything else is reported and left alone. Every applied edit is appended to
+Each edit row is {"doc", "claim_id", "old", "new", "reason", "material"}; the final audit wrote "file" and "id" instead of
+"doc" and "claim_id". Rows about data records (a file that is not Markdown) are counted and left to other scripts. An edit is
+applied only when `old` occurs exactly once in the current document; anything else is reported and left alone. Every applied edit is appended to
 08_Intermediate/Agent_Reports/doc_edits_applied.jsonl, so the history of a document can be traced to the audit row
 that changed it. Rows already in that log are not applied again.
 """
@@ -32,7 +33,7 @@ def main():
     texts, log, bad, stats = {}, [], [], Counter()
     for name in a.files:
         path = Path(name)
-        task = path.name.replace("_doc_edits.jsonl", "")
+        task = path.name.replace("_doc_edits.jsonl", "").replace("_edits.jsonl", "")
         for i, row in enumerate(json.loads(x) for x in path.read_text(encoding="utf-8").splitlines() if x.strip()):
             edit_id = f"{task}:{i}"
             if edit_id in done:
@@ -40,6 +41,10 @@ def main():
                 continue
             if edit_id in a.skip:
                 stats["skipped"] += 1
+                continue
+            row = {"doc": row.get("file"), "claim_id": row.get("id"), **row}
+            if not row["doc"].endswith(".md"):
+                stats["data rows, not a document"] += 1
                 continue
             doc = OUTPUT_DIR / row["doc"]
             text = texts.get(doc) or doc.read_text(encoding="utf-8")
