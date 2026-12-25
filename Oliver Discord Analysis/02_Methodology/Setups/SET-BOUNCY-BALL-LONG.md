@@ -25,9 +25,9 @@ The long form mirrors the original short: after a strong move up the stock holds
 | Parent / children | parent [SET-BOUNCY-BALL](SET-BOUNCY-BALL.md); no children |
 | Period seen | label-matched: trading dates 2024-09-11 to 2025-09-24; in practice to 2025-11-13 (CYPH) |
 | Evidence (label-matched) | 17 records, all Oliver, on 11 dates; 14 retrospective, 3 during execution |
-| Trades (label-matched) | 12: missed 5, taken 3, unclear 3, watched 1 (the watched OP record has no clear direction, see CON-228 in the parent) |
+| Trades (label-matched) | 12: missed 6, taken 3, unclear 3 (the missed OP record has no clear direction, see CON-228 in the parent) |
 | Trades with a documented result (label-matched) | 0 of 12 have a result field, but two are documented in the text: QBTS 2024-12-10 ("mainly profit only this one") and CAN 2025-07-14 (stated entry 0.78, exit 0.81). Outside the label set, CYPH 2025-11-13 and XYZ 2025-05-02 are stated wins |
-| Long trades under the parent label | 23, but at least 8 are not long-form bouncy balls (gap-down support bounces, capitulation or support longs, or doubtful directions; parent CON-228) |
+| Long trades under the parent label | 20, of which at least 5 are not long-form bouncy balls (gap-down support bounces, capitulation or support longs) |
 | Chart records (label-matched) | 19 |
 | Overall confidence | MEDIUM (definition MEDIUM-HIGH; conditions and exits LOW-MEDIUM) |
 
@@ -226,7 +226,7 @@ UNKNOWN — no long-form bouncy-ball trade with a documented loss or failure in 
 | Examples | LOW | Four stated outcomes (two outside the label set), all positive and chosen by him; no failures documented |
 
 - 14 of 17 label-matched records are retrospective; the long form is mostly discussed as a missed trade.
-- Parent long-direction records include several that are not this setup (CON-228 in the parent); counts here use the label-matched set.
+- Parent long-direction records include several that are not this setup (support, gap-down and capitulation longs); counts here use the label-matched set.
 - No documented failure exists, so nothing can be said about how often it fails or how failures look.
 - Two documented outcomes (QBTS, CAN) sit in text the trade records did not score; counts of ‘documented results’ from the trade records understate what the text says.
 

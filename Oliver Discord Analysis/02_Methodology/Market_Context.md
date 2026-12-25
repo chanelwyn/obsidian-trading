@@ -81,13 +81,13 @@ How to read the principle blocks:
   - **July 2025:** insisting on being a short seller in that market "會好kick" (would really hurt). He called it "the long, capi opp market" and expected a later return to a "breakdown, bounce short market".
 - **Type:** context-dependent
 - **Classification:** EXPLICIT · **Confidence:** HIGH — stated on at least eight dates, and his documented trades move the same way.
-- **Observed:** taken trades by direction (extracted trades with status `taken`, training period, n = 287). Reviewed trades are Oliver's own selection, and direction is as extracted. Remaining trades in each quarter are unclear or both-sided.
+- **Observed:** taken trades by direction (extracted trades with status `taken`, training period, n = 288). Reviewed trades are Oliver's own selection, and direction is as extracted. Remaining trades in each quarter are unclear or both-sided.
 
   | Quarter | Taken trades | Short | Long |
   |---|---|---|---|
   | 2024-Q3 | 26 | 20 | 4 |
   | 2024-Q4 | 73 | 41 | 26 |
-  | 2025-Q1 | 67 | 28 | 34 |
+  | 2025-Q1 | 68 | 28 | 35 |
   | 2025-Q2 | 38 | 14 | 23 |
   | 2025-Q3 | 46 | 14 | 29 |
   | 2025-Q4 (October to November) | 29 | 12 | 16 |
@@ -549,7 +549,7 @@ These are pairwise observations, not a strict ranking; no single statement order
 - **Position B (September and October 2025):** he does not yet know how to handle daily over-extended up names, and "好多時, 我賺既係佢地既day 2" (many times I earn on their day 2) (EV-R-20250925-028-a). After the day-1 big-drop turn, he looks for bounce shorts in the following days with a stop at the high (EV-R-20250926-018-a). CRML, attacked on day 1, became his worst trade when the open ran against him (EV-R-20251016-008-a, EV-R-20251016-014-a).
 - **Possible explanation:** evolution (more day-2 focus by September 2025), or a difference in stock type (the January examples are quantum names with a clean prior-bar-low break). Outcomes by day are not documented, so neither position can be tested from the archive.
 - **Status:** OPEN.
-- **Later evidence:** still open. TPET was planned short only on its first red day; other later plans are day-2 shorts and a day-2 bouncy ball. Both days are still attacked. EV-R-20260305-007-a, EV-R-20260305-013-a, EV-S-20260205-003-c, EV-R-20260418-014-a
+- **Later evidence:** still open. TPET was planned short only on its first red day; later sheets plan day-2 shorts, and he reviews a day-2 bouncy ball short that he missed (LCID). Both days are still attacked. EV-R-20260305-007-a, EV-R-20260305-013-a, EV-S-20260205-003-c, EV-R-20260418-014-a
 
 ### CON-103 · "Back side": a prior-bar-low break or intraday lower highs?
 - **Position A (January and April 2025):** back side starts when price breaks the prior daily bar low; a big drop without that break is "still not back side" (EV-R-20250106-001-a, EV-R-20250108-002-a, EV-R-20250429-004-a).

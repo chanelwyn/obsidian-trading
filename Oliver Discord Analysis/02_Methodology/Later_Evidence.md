@@ -60,7 +60,7 @@ Nearly all posts were written after the session. ‘My reading’ marks what I r
 - **Support timing:** decision-time accounts 0, after the fact 10, posted live 0, on 6 dates · **Period:** 2025-10-06 to 2026-03-16
 
 ### KR-1323 · The offering price is target and turning area
-- **Statement:** "offering price always be the target". The trade is the way there, so the open should still be far from it. At the price he covers the short; a small bounce to the 10 EMA is possible. Then he leaves the stock.
+- **Statement:** "offering price always be the target". The trade is the way there, so the open should still be far from it. At the price he covers the short; he may also buy the bounce, with the 10 EMA as target (SIDU) or on a dip below the price (JOBY). Then he leaves the stock.
 - **Type:** context-dependent
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — stated on five dates; one case ran straight through.
 - **Applies when:** the price is named and the open leaves room; **Does not apply / limits:** a gap straight to the target leaves no short (DFLI). See KR-1306.
@@ -87,7 +87,7 @@ Nearly all posts were written after the session. ‘My reading’ marks what I r
 - **Support timing:** decision-time accounts 2, after the fact 2, posted live 0, on 2 dates · **Period:** 2024-10-15 to 2026-03-24
 
 ### KR-1326 · Capitulation in stages, with an easy and a hard mode
-- **Statement:** Without news a flush is "easy mode"; with news it is hard, unless he can judge the news. He then waits for a doubled-volume bar and builds in steps: first lots small enough to sit through a further fall, more on the break of a prior bar high, the largest once the turn is clear.
+- **Statement:** Without news a flush is "easy mode"; with news it is hard, unless he can judge the news. He then waits for a doubled-volume bar and builds in steps: first lots small enough to sit through a further fall, more on the break of a prior bar high, the largest once the turn is clear. On IBRX the two small lots came, by his own count, before the final volume climax.
 - **Type:** context-dependent
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — building in steps on five dates, the news point on four; the exact order rests on IBRX.
 - **Applies when:** price falls fast and far; **Does not apply / limits:** the stop, under the low of the doubled bar, starts only with the third lot.
@@ -98,7 +98,7 @@ Nearly all posts were written after the session. ‘My reading’ marks what I r
 ### KR-1327 · Stop width follows the reward still open
 - **Statement:** The more a move can still give, the more room the stop gets: after a huge capitulation "I should Risk at day Low !!", not under the last bar. Far from the target he keeps the 1-minute bar low; near it, the first bad sign is enough to cut.
 - **Type:** context-dependent
-- **Classification:** EXPLICIT · **Confidence:** MEDIUM — four dates link stop and reward, but he broke the rule on HUMA and TTD, and tight stops are his default (KR-0607).
+- **Classification:** EXPLICIT · **Confidence:** MEDIUM — four dates link stop and reward, but on HUMA and TTD he used his usual bar-low stop and wished for a wider one only afterwards; tight stops are his default (KR-0607).
 - **Applies when:** the target is still far; **Does not apply / limits:** a wider stop needs a smaller size (KR-0059).
 - **Evidence:** EV-R-20260321-008-a, EV-R-20260227-009-a, EV-R-20260227-012-a, EV-R-20260410-006-a, EV-R-20251218-002-a, EV-S-20251220-009-a, EV-S-20251220-010-a, EV-R-20241210-022-a, EV-R-20250122-013-a, EV-R-20250221-012-a · **Charts:** IMG-7ea5eb4a8edd, IMG-c54825faf6cb
 - **Counterexamples / exceptions:** on TPET the whole-dollar level allowed an exit within one cent and so more size (EV-R-20260306-010-a; CON-404). A stop two dollars away "is not my style" (CRML, EV-R-20251016-017-a).
@@ -195,19 +195,19 @@ Nearly all posts were written after the session. ‘My reading’ marks what I r
 - **Support timing:** decision-time accounts 1, after the fact 3, posted live 0, on 2 dates · **Period:** 2024-11-11 to 2026-03-20
 
 ### KR-1338 · Back side: confirmed only when the prior daily bar low breaks
-- **Statement:** A vertical daily run has turned only when the daily bar breaks the prior daily bar low: "wait daily bar really break prior daily bar low = backside". Extension alone is no short side.
-- **Type:** mandatory condition
+- **Statement:** He counts a vertical daily run as turned when the daily bar breaks the prior daily bar low: "wait daily bar really break prior daily bar low = backside". Extension alone is no short side.
+- **Type:** preference
 - **Classification:** EXPLICIT · **Confidence:** HIGH — the same test on eight dates since December 2024, half of them accounts of the decision. Before that he had lost by shorting the front side (EV-R-20241001-014-a).
 - **Applies when:** the daily chart is over-extended; **Does not apply / limits:** a capitulation short into the top, which needs a climax instead (KR-0047). He also says ‘back side’ for turns within the day (EV-R-20260214-005-a). The stop is the prior bar high; which bar is not said.
 - **Evidence:** EV-R-20241220-010-a, EV-R-20250106-001-a, EV-R-20250108-002-a, EV-R-20250111-003-a, EV-R-20250429-004-a, EV-R-20251212-004-a, EV-R-20260107-003-a, EV-R-20260305-010-a · **Charts:** IMG-c4b0114232ab, IMG-750f3ce141f6, IMG-814c5c228000
-- **Counterexamples / exceptions:** the first short mark on TPET sits just above that low, at the premarket support (EV-R-20260305-016-a).
+- **Counterexamples / exceptions:** the first short mark on TPET sits just above that low, at the premarket support (EV-R-20260305-016-a). He has also accepted earlier signs within the day: the first big red bar and then a lower high on RR and DVLT, both missed (EV-R-20251008-046-a). On PONY he called lower highs and lower lows within the day a "classic daily turn" (EV-R-20250426-007-a), but took that back at the next session because the prior daily low had held (EV-R-20250429-004-a). The break can also be false: on FUBO he bought above $5 on the day of the break (EV-R-20250109-014-a).
 - **Support timing:** decision-time accounts 4, after the fact 4, posted live 0, on 8 dates · **Period:** 2024-12-19 to 2026-03-04
 
 ### KR-1339 · When the index breaks down, search for bases that break
 - **Statement:** When SPY breaks down on the intraday and the daily chart together, he turns to stocks that can be shorted on a breakdown: "super focus on what stock can chase breakdown".
 - **Type:** context-dependent
-- **Classification:** EXPLICIT · **Confidence:** MEDIUM — one general statement (2026-02-12) and earlier cases on four dates.
-- **Applies when:** SPY loses an intraday and a daily level; **Does not apply / limits:** his charts show fresh breaks of a base, so KR-0048 stands. XYZ broke before SPY (my reading): the index guides the search and is no trigger.
+- **Classification:** EXPLICIT · **Confidence:** MEDIUM — one general statement (2026-02-12) and earlier cases on four dates, one with FXI as the index and one only a plan.
+- **Applies when:** SPY loses an intraday and a daily level; **Does not apply / limits:** his charts show fresh breaks of a base, so KR-0048 stands. XYZ broke before SPY (my reading), so there the index only guided the search. On other days it timed the short: he waited for a red SPY bar (EV-R-20250123-029-a), or shorted OGN and RGTI "far before the breakdown" while SPY fell (EV-R-20250507-008-a).
 - **Evidence:** EV-R-20260213-009-a, EV-R-20260213-011-a, EV-R-20250123-029-a, EV-R-20250405-012-a, EV-R-20250410-002-a, EV-R-20250507-008-a · **Charts:** IMG-d910be6395e9, IMG-c5b266c20780, IMG-99612865ca23
 - **Counterexamples / exceptions:** after a sharp SPY flush he bought the strongest names (EV-R-20250221-006-a), and on another weak morning the name that would not fall (SMCI, EV-R-20250305-018-a).
 - **Support timing:** decision-time accounts 3, after the fact 3, posted live 0, on 5 dates · **Period:** 2025-01-22 to 2026-02-12

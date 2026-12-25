@@ -33,7 +33,7 @@ It was a named playbook item from August 2024 ("Playbook: Seond day play"), and 
 | Oliver evidence / all evidence | 33 / 34: 31 review-channel posts, 2 live-room items (his Trade Ideas layout), 1 student playbook post |
 | Temporal class (Oliver, extraction) | 22 RETROSPECTIVE, 7 PRE_DECISION (plans and alerts told in reviews, plus the scanner layout), 3 DURING_EXECUTION, 1 POST_OUTCOME |
 | Trades by status | 19: taken 10, missed 2, rejected 0, unclear 5, student_trade 2 |
-| Trades with a documented result | Oliver: 4 of 17 (4 win). Students: 2 (1 win, 1 loss), which are not evidence of Oliver's method |
+| Trades with a documented result | Oliver: 5 of 17 (5 win). Students: 2 (1 win, 1 loss), which are not evidence of Oliver's method |
 | Chart records | 22 |
 | Overall confidence | MEDIUM |
 
@@ -184,11 +184,12 @@ It was a named playbook item from August 2024 ("Playbook: Seond day play"), and 
 - **Finding the best second-day play only in hindsight on a losing day** (Unity: "雖然呢日輸錢,不過馬後炮去睇返都有兩個Best opp", although I lost money that day, with hindsight there were two best opportunities). [EXPLICIT · MEDIUM] EV-R-20240914-003-a
 
 ## 20. Successful historical examples
-Results are documented for 4 of Oliver's 17 trades, all wins; 13 have no documented result. The two student trades are not listed.
+Results are documented for 5 of Oliver's 17 trades, all wins; 12 have no documented result. The two student trades are not listed.
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
 | 2024-09-13 | U (Unity) | TRD-20240913-U-01; EV-R-20240914-003-a, EV-R-20240914-004-a, EV-R-20240916-012-a | IMG-af4bb79ce4d1, IMG-f6d048600331 | Day 1: good news, big volume, daily resistance breakout; Day 2: gap up with a well-trending premarket | Premarket-high breakout at 09:30 (chart) | Called a hindsight "Best opp" on a losing day; later "不過星期5 隻unity 係幾好, 我都賺錢" (but Friday's Unity was pretty good, I made money too). Result LOW confidence |
+| 2024-09-24 | MNSO (short) | TRD-20240924-MNSO-01; EV-R-20240925-002-a, EV-R-20240925-003-a | IMG-6ca4108f9054 | Day 2; premarket spike, sell-off from the open, weak bounce (chart record) | Short on the day-low break about 10:06, covered on the same bar about 0.16 lower (fill marks on his chart) | "MNSO Day 2, Breakdown day low, Bouncy ball short again" |
 | 2024-10-17 | PRQR | TRD-20241017-PRQR-01; EV-R-20241018-005-a, EV-R-20241018-009-a, EV-R-20241018-011-a, EV-R-20241018-012-a | IMG-e01b14eb5193, IMG-c22acfcb196d, IMG-085d0a5c434e | Day 1 strong, closing near the high at the 4.12 line | Long heavy at about 3.75 (4,800 shares); spike through 4.12 to about 4.6; earned 800 USD | "I managed so Bad"; the 2-minute bar low would have kept him in |
 | 2025-07-15 | CAN | TRD-20250715-CAN-01; EV-R-20250716-004-a, EV-R-20250716-009-a, EV-R-20250716-018-a, EV-R-20250716-020-a | IMG-195c5e350ace, IMG-305bf9ed6109 | Day-2 plan: bouncy ball near 0.98, then the Day-1-high breakout; Day-1 support 0.90/0.88 | The open dropped fast; he dip-bought into Day-1 support and held towards the day high | "this 1.5k almost all my profit"; the entry belongs to [SET-PULLBACK-LONG](SET-PULLBACK-LONG.md) |
 | 2025-10-09 | GPUS (short) | TRD-20251009-GPUS-01; EV-R-20251010-002-a, EV-R-20251010-007-a, EV-R-20251010-012-a, EV-R-20251010-057-a | IMG-968b88014eb9, IMG-b96211b304b5, IMG-d403378c0fef | 0.55 was the Day-1 traded level, a breakout level and a support on the daily and 15-minute charts; hoped for a bouncy ball near 0.55 | Alert at 0.56; chased the short, filled at 0.5600; a one-second drop to 0.51 where he took profit | "呢一下1.7k" (this one, 1.7k) |
@@ -249,7 +250,7 @@ Results are documented for 4 of Oliver's 17 trades, all wins; 13 have no documen
 - **Definition: MEDIUM.** The day count and the use of Day-1 levels are clear and verified in the originals (R-20240826-001 to -011, R-20240914-003 to -017, R-20241018-002 to -014, R-20250925-028 to -036, R-20251010-002 to -012). But the label covers both directions and several entry types, so "second day play" works more as a frame than as one setup.
 - **Conditions: MEDIUM-HIGH.** The Day-1 event and the mapped levels are documented on many dates; the direction rule is INFERRED from examples.
 - **Entries: MEDIUM. Stops: UNKNOWN. Exits: MEDIUM.**
-- **Examples: LOW.** 4 of 17 of Oliver's trades have a documented result, all wins, one of them at LOW confidence (Unity). No documented loss.
+- **Examples: LOW.** 5 of 17 of Oliver's trades have a documented result, all wins; Unity is at LOW confidence and MNSO is read from the fill marks on his chart. No documented loss.
 - **Timing of the evidence.** All of Oliver's items are retrospective, apart from the scanner layout. The PRE_DECISION items are plans told in reviews.
 - **Overlap.** Many Day-2 trades are also breakout, breakdown, bouncy-ball or dip-buy entries; their entry and exit rules live in those entries.
 

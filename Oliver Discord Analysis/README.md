@@ -48,7 +48,7 @@ This is research for study. It is not trading advice and makes no performance cl
 | Messages | 7,234: 5,684 training, all processed; 1,550 holdout, sealed |
 | Unique images | 1,166 training, all visually inspected; 284 holdout, sealed |
 | Evidence records | 2,574 (plus 5 superseded) |
-| Trades and trade ideas | 655: 287 taken, 95 missed, 7 rejected, 11 watched, 39 hypothetical, 26 student trades, 190 unclear. Results are documented for 153; 502 have no stated result |
+| Trades and trade ideas | 656: 288 taken, 98 missed, 7 rejected, 8 watched, 39 hypothetical, 26 student trades, 190 unclear. Results are documented for 153; 503 have no stated result |
 | Sessions | 227 |
 | Principles | 255 detailed (KR-0100 to KR-1201) and 60 master rules (KR-0001 to KR-0089) |
 | Contradictions | 120 logged: 67 explained, 53 open |

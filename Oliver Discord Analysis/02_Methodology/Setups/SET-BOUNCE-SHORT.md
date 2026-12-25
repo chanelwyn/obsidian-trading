@@ -26,7 +26,7 @@ A bounce short sells a bounce that stalls at resistance in a stock that has alre
 | Related setups | [SET-ANTI](SET-ANTI.md), [SET-CAPITULATION-SHORT](SET-CAPITULATION-SHORT.md), [SET-DAILY-OVEREXTENDED-TURN](SET-DAILY-OVEREXTENDED-TURN.md), [SET-BOUNCY-BALL-SHORT](SET-BOUNCY-BALL-SHORT.md), [SET-OPENING-DRIVE-FAILED](SET-OPENING-DRIVE-FAILED.md), [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md) |
 | Period seen | 2024-08-28 to 2025-10-23 |
 | Oliver evidence / all evidence | 35 / 37 (20 trading dates) |
-| Trades by status | taken 10, missed 5, rejected 0, unclear 5, student 1 |
+| Trades by status | taken 11, missed 5, rejected 0, unclear 4, student 1 |
 | Trades with a documented result | 6 of 21: Oliver 4 wins (results inferred in the trade records from his exit wording) and 1 loss; 1 student win. PLRX: losing shorts stated without amount |
 | Chart records | 33; viewed for this entry: IMG-3623653f4357 (AIIO), IMG-8d8ec410db5e (DVLT) |
 | Support timing (Oliver items) | retrospective 27, post-outcome 4, pre-decision 3, during execution 1 |
@@ -210,8 +210,8 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 
 | No. | Condition, first words | Later | What was seen | Evidence |
 |---|---|---|---|---|
-| 1 | (1) A big up-move before, and (2) at least one crash after it: "只要呢兩個情況無發生, 都唔好撚試bounce short" … | held, on one date | TPET (4 March) has both: a run over 100% in two days, then the "first red day" with a gap down, and he planned to short every bounce pop or breakdown. | EV-R-20260305-007-a, EV-R-20260305-013-a |
-| 2 | (3) A resistance to short into (level, area or lower high), with the stop at the high. | held, on two dates | Shorts into resistance, though not labelled bounce short: a seller at 98.2 near the premarket high (NFLX, 17 April) and a 20 EMA pullback (FFAI, 22 April). No stop at the high is stated. New: The resistance can be a refreshing tape seller (NFLX) or the 20 EMA on a pullback (FFAI). | EV-R-20260418-003-a, EV-R-20260418-005-a, EV-R-20260423-003-a |
+| 1 | (1) A big up-move before, and (2) at least one crash after it: "只要呢兩個情況無發生, 都唔好撚試bounce short" … | not seen | TPET (4 March) had the run ("daily run over 100%"), but no crash is named: he cites the "first red day" and a gap down, and his first marked short comes right after the open. The pair of conditions is not mentioned. | – |
+| 2 | (3) A resistance to short into (level, area or lower high), with the stop at the high. | held, on one date | Shorts into resistance: a seller at 98.2 near the premarket high (NFLX, 17 April) and a 20 EMA pullback (FFAI, 22 April), neither labelled bounce short. TPET (4 March) was a plan to "short every pop up bounce short". A stop at the high is not seen in any later case, so only the first half of the condition is supported. New: The resistance can be a refreshing tape seller (NFLX) or the 20 EMA on a pullback (FFAI). | EV-R-20260305-013-a, EV-R-20260418-003-a, EV-R-20260418-005-a |
 | 3 | Daily over-extension is a strong preference from October 2025, stated once; not part of the … | held, on one date | TPET's "daily run over 100%" preceded his short-every-bounce plan (4 March). He does not state daily over-extension as a general bounce-short preference. | EV-R-20260305-007-a, EV-R-20260305-013-a |
 
 **Later rules that bear on it:** KR-1303 The first bounce shows who holds the level ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1306 Room: short towards the next level, not at it ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1338 Back side: confirmed only when the prior daily bar low breaks ([Later_Evidence.md](../Later_Evidence.md)).
@@ -230,7 +230,7 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 ### CON-217 · ‘I rarely play lower-high shorts’ versus a run of documented ones
 - **Position A:** "我覺得我本身好少打lower high short" (I think I rarely play lower-high shorts myself), 2025-10-07. EV-R-20251008-050-a
 - **Position B:** taken lower-high or bounce shorts on QBTS (2025-01-02), PONY (2025-04-25, 2025-05-07), AIIO (2025-09-16) and RR (2025-09-25). EV-R-20250106-018-a, EV-R-20250426-009-a, EV-R-20250508-024-a, EV-R-20250917-028-a, EV-R-20250925-051-a
-- **Possible explanation:** Oliver gives the condition in the same discussion: a lower-high short is a good chance when the daily is over-extended (EV-R-20251008-050-a), and he does not much want it when only the intraday chart is (EV-R-20251008-053-a). Relative frequency fits too: 10 of 287 taken trades carry this label. He may also mean the first-lower-high (ANTI) form after an intraday spike rather than shorts at pre-drawn levels.
+- **Possible explanation:** Oliver gives the condition in the same discussion: a lower-high short is a good chance when the daily is over-extended (EV-R-20251008-050-a), and he does not much want it when only the intraday chart is (EV-R-20251008-053-a). Relative frequency fits too: 11 of 288 taken trades carry this label. He may also mean the first-lower-high (ANTI) form after an intraday spike rather than shorts at pre-drawn levels.
 - **Status:** EXPLAINED (in part).
 
 ### CON-218 · The two keys (big up-move, then a crash) versus earlier resistance shorts without them

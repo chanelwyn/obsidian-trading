@@ -38,24 +38,24 @@ This document reconstructs how Oliver controls risk in his discretionary day tra
 
 **Evidence slice.** `topic_risk.tsv` holds 526 evidence records (485 by Oliver, 41 by students). By temporal class they are 311 RETROSPECTIVE, 78 POST_OUTCOME, 114 DURING_EXECUTION and 23 PRE_DECISION. Most DURING_EXECUTION records are review accounts of how he executed, written after the session. I also searched `evidence_digest.tsv` and `topic_psychology.tsv` by keyword (max loss, shut down, tired, overtrading, average down, size down, tier, chop, drawdown) and searched the original text with `show.py`.
 
-**Trade records** (`01_Data/Trades.jsonl`, 655 trade records; 287 have status `taken`, and all 287 rest on Oliver-authored evidence):
+**Trade records** (`01_Data/Trades.jsonl`, 656 trade records; 288 have status `taken`, and all 288 rest on Oliver-authored evidence):
 
-| Field documented in the 287 taken trades | Trades | Missing |
+| Field documented in the 288 taken trades | Trades | Missing |
 |---|---|---|
-| Numeric entry price | 120 | 167 |
-| Numeric exit price | 59 | 228 |
-| Stop rule or level stated (any form, e.g. "2-min bar low") | about 53 | about 234 |
-| Numeric stop level | 21 | 266 |
-| Size mentioned (any form, incl. "small", "huge") | 104 | 183 |
-| Numeric size (units often not stated) | 58 | 229 |
-| P&L note containing a number | 118 | 169 |
-| Result labelled (win 99, loss 26, mixed 6, scratch 2) | 133 | 154 unknown |
-| `r_multiple` filled | 0 | 287 |
-| Numeric entry + numeric stop + share size + result | 1 (TRD-20241111-CLSK-01, whose stop is the break-even stop on the remainder, not the initial stop) | 286 |
+| Numeric entry price | 120 | 168 |
+| Numeric exit price | 59 | 229 |
+| Stop rule or level stated (any form, e.g. "2-min bar low") | about 53 | about 235 |
+| Numeric stop level | 20 | 268 |
+| Size mentioned (any form, incl. "small", "huge") | 104 | 184 |
+| Numeric size (units often not stated) | 58 | 230 |
+| P&L note containing a number | 119 | 169 |
+| Result labelled (win 100, loss 26, mixed 6, scratch 2) | 134 | 154 unknown |
+| `r_multiple` filled | 0 | 288 |
+| Numeric entry + numeric stop + share size + result | 1 (TRD-20241111-CLSK-01, whose stop is the break-even stop on the remainder, not the initial stop) | 287 |
 
 Counting method: `../07_Scripts/doc_counts.py`. The ‘stop rule stated’ count uses a lenient text match and excludes entries written "not stated".
 
-**Consequences.** No win rate, average loss, R multiple or expectancy can be computed from the trade records. The 99:26 win-to-loss ratio among labelled results reflects what Oliver chose to review: he often reports losses only as day totals or names them without a trade. It is not a win rate. Oliver's own **stated** figures are: "my win rate only 3x%" (EV-R-20250507-045-a, 2025-05-06); later "now my win rate become 40-50%" after work on selectivity, with journal-app screenshots of three days showing 18, 43 and 32 trades and 41-50% winners per day (EV-S-20250927-005-a, EV-S-20250927-007-a); and "Avg loss 0.03-0.04 around not 0.02" per share (EV-S-20250927-002-a). These are his self-reports and were not recomputed.
+**Consequences.** No win rate, average loss, R multiple or expectancy can be computed from the trade records. The 100:26 win-to-loss ratio among labelled results reflects what Oliver chose to review: he often reports losses only as day totals or names them without a trade. It is not a win rate. Oliver's own **stated** figures are: "my win rate only 3x%" (EV-R-20250507-045-a, 2025-05-06); later "now my win rate become 40-50%" after work on selectivity, with journal-app screenshots of three days showing 18, 43 and 32 trades and 41-50% winners per day (EV-S-20250927-005-a, EV-S-20250927-007-a); and "Avg loss 0.03-0.04 around not 0.02" per share (EV-S-20250927-002-a). These are his self-reports and were not recomputed.
 
 **Size range (observed, qualitative).** Stated sizes run from 20 shares (ASML near 739, EV-R-20241016-018-a) to "about 70k" (TLRY, a stock under $1; EV-R-20250710-019-a). In 2024 stated sizes are mostly hundreds of shares up to about 6k. In 2025 they reach 10k-70k, especially in names under $1. Units are often not stated.
 
@@ -103,7 +103,7 @@ Counting method: `../07_Scripts/doc_counts.py`. The ‘stop rule stated’ count
 - **Statement:** When he works through per-trade risk, he multiplies size by the distance to the stop and judges whether the loss is acceptable. Examples: FUTU, where with a day-low stop at 92.99 ‘200 shares = risk 300 USD, 100 shares = risk 150 USD, totally acceptable’, so the better response to a high fill was to cut size, not to exit; AIIO, "long 9600 share 2.51 and risk 2.49, best case lose 200 USD" (slippage could make it 300-400); WOLF, "if win then may be ok 600 usd, if lose, then may be 35 usd". He corrected a student's memory of risking ‘$20 per trade / 2 cents’: his average loss is 0.03-0.04 per share.
 - **Type:** practice
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM. Three worked examples on three dates, all posted after the session (the FUTU one the next morning). No fixed per-trade dollar or percentage risk is ever stated, and "R" is not used as a unit (only "RR 1:5" once, in hindsight, EV-R-20240913-010-a).
-- **Applies when:** a fill is worse than planned, or a wider stop is needed; **Does not apply / limits:** per-trade dollar risk can be reconstructed for very few trades (a numeric stop and a share size are both on record for only 3 of 287 taken trades: TRD-20241111-CLSK-01, TRD-20250425-PONY-01 and TRD-20250926-AIIO-01).
+- **Applies when:** a fill is worse than planned, or a wider stop is needed; **Does not apply / limits:** per-trade dollar risk can be reconstructed for very few trades (a numeric stop and a share size are both on record for only 3 of 288 taken trades: TRD-20241111-CLSK-01, TRD-20250425-PONY-01 and TRD-20250926-AIIO-01).
 - **Evidence:** EV-R-20241210-014-a, EV-R-20241210-016-a, EV-S-20250927-003-a, EV-R-20250401-046-a, EV-S-20250927-001-a (student recollection, corrected), EV-S-20250927-002-a
 - **Counterexamples / exceptions:** none found. Searched for "R multiple", "1R/2R", "risk reward", "1:N".
 - **Support timing:** decision-time accounts 0, after the fact 6, posted live 0, on 3 dates · **Period:** 2024-12-09 to 2025-09-26
@@ -141,7 +141,7 @@ Counting method: `../07_Scripts/doc_counts.py`. The ‘stop rule stated’ count
 - **Statement:** For breakout longs he uses "the 1min breakout bar low as stop" (several examples on 2024-11-08). For capitulation breakdown shorts he uses "1 min bar low break as entry and 1 min bar high for stop". For level trades the stop is one cent beyond the level: short 14.58/14.59 under the 14.60 premarket high with a stop at 14.61; short M at 16.00 with a 16.01 stop; short near 15.00 with risk at 15.01; buy 129.71 with a stop at 129.69; buy 13 with a stop at 12.98 under the 2-minute bar low; long 2.51 with risk at 2.49. A large run-up in the entry bar "allow[s] me to use 1min bar low as stop" (OKLO).
 - **Type:** practice
 - **Classification:** EXPLICIT · **Confidence:** HIGH. Stated on several dates; 14 items over 12 dates, with stop prices given in his own trade accounts.
-- **Applies when:** intraday trigger-based entries; **Does not apply / limits:** numeric stops appear in only 21 of 287 taken trades, so frequency cannot be quantified. The stop distance also drives selection: ‘the 2min bar low just 0.01-0.02 below the entry price’ was a reason to take NIO (EV-R-20250605-007-a).
+- **Applies when:** intraday trigger-based entries; **Does not apply / limits:** numeric stops appear in only 20 of 288 taken trades, so frequency cannot be quantified. The stop distance also drives selection: ‘the 2min bar low just 0.01-0.02 below the entry price’ was a reason to take NIO (EV-R-20250605-007-a).
 - **Evidence:** EV-R-20241111-012-a, EV-R-20241111-028-a, EV-R-20241114-036-a, EV-R-20241114-040-a, EV-R-20241119-015-a, EV-R-20241115-015-a, EV-R-20241212-013-a, EV-R-20250213-013-a, EV-R-20250508-024-a, EV-R-20250524-005-a, EV-S-20250927-003-a, EV-R-20250917-012-a, EV-R-20250605-007-a, EV-R-20250426-009-a · **Charts:** IMG-acdf674f0b2a, IMG-692e230b886f, IMG-35d131137d13
 - **Counterexamples / exceptions:** PONY short with the stop at the lower high 8.66, a structure stop rather than one cent past the level (EV-R-20250426-009-a); QUBT short "stop day high because the risk only 0.0x" (EV-R-20241119-042-a).
 - **Support timing:** decision-time accounts 5, after the fact 9, posted live 0, on 12 dates · **Period:** 2024-11-08 to 2025-09-26
@@ -170,7 +170,7 @@ Counting method: `../07_Scripts/doc_counts.py`. The ‘stop rule stated’ count
 - **Classification:** EXPLICIT · **Confidence:** HIGH. Statements and trade accounts on 12 dates; the timeframe choice is unresolved (CON-041).
 - **Applies when:** a trade has started working; **Does not apply / limits:** full management detail is in [Trade_Management.md](Trade_Management.md). Note: the RXRX message says "min bar low" without "2", although its extraction summary says 2-minute.
 - **Evidence:** EV-R-20241017-019-a, EV-R-20241018-012-a, EV-R-20250408-009-b, EV-R-20250408-012-a, EV-R-20250607-010-a, EV-R-20250911-003-a, EV-R-20241115-009-a, EV-R-20250416-016-a, EV-R-20250522-042-a, EV-R-20241112-011-a, EV-R-20240906-002-c, EV-R-20250605-012-a, EV-R-20241106-008-a · **Charts:** IMG-f1552cd160b9, IMG-8b05530a69cd, IMG-166514c4bd65
-- **Counterexamples / exceptions:** he often exits the whole position before the bar stop is hit and calls it a mistake (CON-044).
+- **Counterexamples / exceptions:** he often exits the whole position before the bar stop is hit and calls it a mistake (EV-R-20250715-008-a; CON-044).
 - **Support timing:** decision-time accounts 6, after the fact 7, posted live 0, on 12 dates · **Period:** 2024-09-05 to 2025-09-10
 
 ### KR-0612 · If the entry location makes the proper stop too far, skip, reduce size or take a quick profit
@@ -431,7 +431,7 @@ Counts by category (32 items; #11, #17 and #18 carry two categories): SIZE 8, UN
 
 ## Open questions and evidence gaps
 
-1. **No per-trade risk data.** Only 21 of 287 taken trades have a numeric stop, 58 a numeric size, and none an R multiple. Per-trade dollar risk is worked out in only three examples (KR-0604). Win rate, expectancy, average loss and R distribution cannot be computed. Oliver's stated figures (win rate 3x%, later 40-50%; average loss 0.03-0.04 per share) remain self-reports.
+1. **No per-trade risk data.** Only 20 of 288 taken trades have a numeric stop, 58 a numeric size, and none an R multiple. Per-trade dollar risk is worked out in only three examples (KR-0604). Win rate, expectancy, average loss and R distribution cannot be computed. Oliver's stated figures (win rate 3x%, later 40-50%; average loss 0.03-0.04 per share) remain self-reports.
 2. **Units.** Most sizes and tiers (1,800, 4k, 7k, 14k, "4 tier") have no stated unit. The multiples-of-600 pattern (KR-0601) is an inference.
 3. **Max stop grade B** is never defined. Whether the cap was honoured on any day is undocumented (CON-042).
 4. **Break-even stops** appear in one of his own trades (CLSK). Whether he moves stops to break-even routinely is unknown.
@@ -454,7 +454,7 @@ The rules above were frozen on evidence up to 30 November 2025. They were compar
 | KR-0600 | **Through KR-0005.** His 4 February watchlist sheet grades names with numbers (1, 2, 3, 7), not letters. An A+ grade can rest on news knowledge (IRBT bankruptcy), implying holding rather than quick covering. | EV-R-20260109-012-a, EV-R-20251217-002-a, EV-R-20251218-017-a, EV-R-20251223-004-a |
 | KR-0617 | **Through KR-0010.** The row now reads 'Risk today: B' rather than 'max stop'. No amount, stopping use or link to losses is shown. | EV-S-20260205-003-a |
 | KR-0625, KR-0621 | **Through KR-0012.** A choppy range can end his day after a productive morning; yet a name without a smooth move can also be scalped all day in small slices. | EV-R-20251217-031-a, EV-R-20251217-033-a, EV-R-20260113-003-a, EV-S-20260320-068-a |
-| KR-0600, KR-0601, KR-0604, KR-0605, KR-0603 | **Through KR-0060.** Short-sale restriction and scarce borrow lower EV. For swings he gives a ladder of equity: 2-3%, 5%, at most 10%, or 20% for large caps. | EV-R-20260109-012-a, EV-R-20260110-008-a, EV-R-20260113-030-a, EV-S-20260131-028-b |
+| KR-0600, KR-0601, KR-0604, KR-0605, KR-0603 | **Through KR-0060.** Short-sale restriction and scarce borrow lower EV. For swings he gives a ladder of equity: 2-3%, 5%, at most 10%, or 20% for large caps. | EV-R-20260109-012-a, EV-R-20260110-008-a, EV-R-20251218-018-a, EV-R-20251204-032-a |
 | KR-0624 | **Through KR-0061.** He often enters only when he can watch the book. A held-ask break he had watched premarket can itself be the trigger for huge size. | EV-R-20260321-004-a, EV-R-20260424-012-a, EV-R-20260325-040-a, EV-S-20260127-002-a |
 | KR-0614, KR-0615 | **Through KR-0063.** In a flush he planned starter lots, a second lot lower with no new trigger, then adds only on the turn, the largest last. Add-backs are also made on pullbacks. | EV-R-20260312-021-a, EV-R-20260113-038-a, EV-R-20260310-018-a, EV-R-20260325-025-a |
 | KR-0613, KR-0618, KR-0619 | **Through KR-0071.** In a capitulation, small starter lots carried no price stop until a 2x volume bar printed, sized to sit through further fall. A one or two tick pullback is not invalidation. | EV-S-20260131-028-a, EV-R-20260113-042-a, EV-S-20260211-003-a, EV-R-20260325-031-a |

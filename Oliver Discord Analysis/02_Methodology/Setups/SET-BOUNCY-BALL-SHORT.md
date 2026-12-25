@@ -27,9 +27,9 @@ The short form is the original use of the name: after a drop (an opening flush, 
 | Parent / children | parent [SET-BOUNCY-BALL](SET-BOUNCY-BALL.md); no children |
 | Period seen | label-matched: trading dates 2024-09-24 to 2025-09-30; in practice (bare "bouncy ball" on short trades) 2024-09-05 to 2025-10-21 |
 | Evidence (label-matched) | 18 records (15 Oliver, 3 student) on 16 dates; Oliver's: 11 retrospective, 4 during execution |
-| Trades (label-matched) | 12: taken 5, missed 4, watched 1, rejected 1, student 1 (11 short records; the twelfth is the NU 2024-11-14 support long, which carries the label) |
-| Trades with a documented result (label-matched) | 2 of 12 (ZIM win; one student win) |
-| Short trades under the parent label | 40: taken 16, missed 10, unclear 9, rejected 2, watched 1, student 1, hypothetical 1; 7 with a result (6 Oliver wins, 1 student win); 33 of 40 without a documented result |
+| Trades (label-matched) | 13: taken 6, missed 4, watched 1, rejected 1, student 1 (12 short records; the thirteenth is the NU 2024-11-14 support long, which carries the label) |
+| Trades with a documented result (label-matched) | 3 of 13 (MNSO and ZIM wins; one student win) |
+| Short trades under the parent label | 42: taken 17, missed 11, unclear 9, rejected 2, watched 1, student 1, hypothetical 1; 8 with a result (7 Oliver wins, 1 student win); 34 of 42 without a documented result |
 | Chart records (label-matched) | 28 |
 | Overall confidence | MEDIUM (definition HIGH; selection rule MEDIUM, stated once directly) |
 
@@ -127,7 +127,7 @@ As in the parent entry (section 13): price rejection at the level (GPUS 0.55, NU
 
 - Trail with the 2-minute bar high ("ride with 2 min bar high", APLD). [EXPLICIT · MEDIUM] EV-R-20250416-016-a
 - Lance's split on ASTS: half at breakeven, half with a stop at the 2-minute bar high; Oliver could not hold that stock because of its spread. [EXPLICIT · LOW] EV-R-20240906-002-b, EV-R-20240906-002-c
-- UNKNOWN — initial stop price or distance for any bouncy-ball short (searched: stop fields of the 40 short trade records; topic_risk digest for "bouncy"). The base high or lower high is the natural reference for anticipation entries (SES), but Oliver does not say so.
+- UNKNOWN — initial stop price or distance for any bouncy-ball short (searched: stop fields of the 42 short trade records; topic_risk digest for "bouncy"). The base high or lower high is the natural reference for anticipation entries (SES), but Oliver does not say so.
 
 ## 15. Risk considerations
 
@@ -157,10 +157,11 @@ As in the parent entry (section 19), plus the short-side misread: NU 14.10 looke
 
 ## 20. Successful historical examples
 
-The documented short wins are all in the [parent table](SET-BOUNCY-BALL.md#20-successful-historical-examples); only ZIM carries a short-specific label.
+The documented short wins are all in the [parent table](SET-BOUNCY-BALL.md#20-successful-historical-examples); only MNSO and ZIM carry a short-specific label.
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
+| 2024-09-24 | MNSO | TRD-20240924-MNSO-01; EV-R-20240925-002-a | IMG-6ca4108f9054 | Day 2; sell-off from the open, weak bounce (chart record) | Short on the day-low break, covered on the same bar about 0.16 lower (fill marks on his chart) | "Bouncy ball short again" |
 | 2024-10-04 | ZIM | TRD-20241004-ZIM-01; EV-R-20241005-010-a | IMG-7b3a44720a70 | Downtrend into the open, flat base | Breakdown; 1.7k | "好簡單既setup" |
 | 2024-10-21 | LUMN | TRD-20241021-LUMN-01; EV-R-20241022-008-a | IMG-1e166b12cc45 | Lower high, 7.22 flat line | Short the break; $480 | "好明顯既bouncy ball" |
 | 2024-10-23 | SMR | TRD-20241023-SMR-01; EV-R-20241024-030-a | IMG-688bd24f7f0f | Base above 17.39 under VWAP | Break; only profit of the day | "classic easy stupid money" |
@@ -240,7 +241,7 @@ As in the parent entry (section 24) for the daily, premarket, day-2, index and r
 | Stops and exits | LOW | Only the 2-minute bar trail; no initial stop prices |
 | Examples | MEDIUM | Six documented wins, all chosen by him; failures aggregate or inferred |
 
-- 11 of the 15 label-matched Oliver records are retrospective; the 40 short trade records under the parent label have 33 without a result.
+- 11 of the 15 label-matched Oliver records are retrospective; of the 42 short trade records under the parent label, 34 have no result.
 - The child's label filter misses most short bouncy balls; read the parent for the full set.
 - The JOBY selection rule is from a single after-hours answer; its scope (does "gap down" include gap-downs into support?) is resolved only by combining it with other dates (CON-229).
 

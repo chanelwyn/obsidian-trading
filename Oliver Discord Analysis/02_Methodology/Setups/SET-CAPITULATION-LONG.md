@@ -25,7 +25,7 @@ The long side of [SET-CAPITULATION](SET-CAPITULATION.md): a fast, accelerating s
 | Parent / children | parent [SET-CAPITULATION](SET-CAPITULATION.md); no children |
 | Period seen | child digest: evidence trading dates 2024-11-06 to 2025-10-23 (34 dates); classified trades 2024-11-05 to 2025-10-30; the case list adds "Capitulation A+" longs from 2024-11 and 2024-12 (EV-S-20241214-002-d) |
 | Oliver evidence / all evidence | child digest 52 / 52 (retrospective 29, during execution 19, pre-decision 3, post-outcome 1); many long-side statements carry the bare "capitulation" label and sit in the parent digest |
-| Trades by status | child digest 40: taken 31, missed 5, unclear 4. Researcher-classified downside-capitulation longs across the family (one with-trend "dip buy" removed; script `dirlist.py`): 60: taken 40, unclear 7, missed 7, hypothetical 4, watched 1, rejected 1 |
+| Trades by status | child digest 40: taken 31, missed 6, unclear 3. Researcher-classified downside-capitulation longs across the family (one with-trend "dip buy" removed; list in `07_Scripts/doc_counts.py`): 60: taken 40, missed 9, unclear 6, hypothetical 4, rejected 1 |
 | Trades with a documented result | child digest 15 of 40 (win 11, loss 3, mixed 1; one of the losses, ACHR, is a short of a "capi bounce"); classified set 19 of 60 (win 14, loss 4, mixed 1). FLNC (mixed, direction inferred long) is tabled in the parent entry |
 | Chart records | 86 (child digest) |
 | Overall confidence | HIGH for the definition, conditions and targets; MEDIUM for entries and examples |
@@ -176,6 +176,8 @@ Downside-capitulation longs with a documented win (14). All results are Oliver's
 | 2025-06-20 | NCNA | TRD-20250620-NCNA-01; EV-R-20250621-013-a | IMG-ba3ea948e496 | Capitulation in a 0.07 stock | Not stated | "my capi trade idea didn't filter 0.07 stock" |
 | 2025-07-09 | BTCS | TRD-20250709-BTCS-01; EV-R-20250710-037-a, EV-R-20250710-038-a | IMG-82d697fd7339 | Open-drive sell-off from about 5.3 to 4.0; largest volume at the low, about x2; 20 EMA almost 10% away | Bounce | "BTCS also missed this one price and vol capi" |
 | 2025-07-17 | NAK | TRD-20250717-NAK-02; EV-R-20250718-026-a, EV-R-20250718-028-a | IMG-d113d04f38ab | The real x2 bar: about 1.43 to 1.10 on about 7.8M shares | Bounce | "如果只打最best capitulation, 可以等到vol x2 之後先嘗試出手" (if I only play the best capitulations, I can wait for vol x2 before trying) |
+| 2025-09-17 | QBTS | TRD-20250917-QBTS-01; EV-R-20250918-004-a, EV-R-20250918-008-a | IMG-acee29a078c2, IMG-d7acf740f2dd | His labels, posted the day after: daily capitulation plus an intraday one | The daily bar closed about 9.5% up (chart record) | "they only risk little and reward huge"; "I didn't take this, just as a notes" |
+| 2025-10-14 | BURU | TRD-20251014-BURU-02; EV-R-20251015-009-a, EV-R-20251015-014-a | IMG-8fef271d0dd9, IMG-b6f3f387de71 | After the 0.43 breakdown, a flush to about 0.38 on a 9.4M-share bar (chart record) | Reversal bar back to about 0.41 at about 09:38 (chart record) | "wtf missed the bottom" |
 | 2025-10-14 | ELBM | TRD-20251014-ELBM-01; EV-R-20251015-022-a, EV-R-20251015-026-a | IMG-9a53276ed5e5 | Strong daily; intraday capi down from about 6.2 to 4.21; a big bid at the low | V-bounce; his simulator replay made "over 20k" ("sim is just sim") | "this is also I like pattern" |
 
 ## 24. Exceptions and discretionary variations
@@ -242,7 +244,7 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 - **Position B:** "even want to take capi, still have to wait for the V turn" (2024-11-12); "buy the turn" after a failed 2-minute break (2025-04-01); after the GPUS loss, "right side of the V" (2025-10-09); FMC "No reason to play long until it make right side of V" (2025-10-30). EV-R-20241113-012-a, EV-R-20250402-018-a, EV-R-20251010-025-a, EV-R-20251031-006-a
 - **Possible explanation:** exact-low entries come with tape evidence at the low (a holding bid, green prints) and a day-low stop a few cents away, in liquid names; the right-side rule is the default without that tape read and is stressed for low-float sub-$1 names. Documented results of exact-low entries are mixed: HIMS won; CLF he called "最on9"; IOVA "both didn't hold well"; NFE "just didn't go"; SOUN, PLRX, ATYR and ABSI have no separate result.
 - **Status:** OPEN (context-dependent; no stated rule for when the tape justifies the low)
-- **Later evidence:** leans to one side (B: turn first; earlier only with small starter size). On IBRX he bought small lots before the bottom volume bar, then added after the turn. Other low buys (DVLT, PSTG) did not wait, so size is not yet a rule. EV-R-20260325-031-a, EV-R-20260325-032-a, EV-R-20260311-009-a, EV-R-20251224-004-a
+- **Later evidence:** still open. Both orders appear again. On IBRX two small lots came before the bottom volume bar and more after the turn; the small first size is the one reason he gives. DVLT and PSTG were bought at the low, ORBS after the reclaim. EV-R-20260325-031-a, EV-R-20260325-032-a, EV-R-20260311-009-a, EV-R-20251224-004-a
 
 ## Open questions and evidence gaps
 - When does the tape justify buying the exact low rather than the turn bar (CON-208)?

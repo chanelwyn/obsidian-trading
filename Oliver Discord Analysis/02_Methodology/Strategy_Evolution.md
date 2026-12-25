@@ -20,7 +20,7 @@ Conventions used throughout:
 
 - Dates are US Eastern trading dates unless marked "posted" (Discord posting date in HKT or ET, stated). A review posted on 2025-10-05 HKT about 2025-10-03 is retrospective.
 - ‘Oliver evidence’ means evidence records authored by `OLIVER` in `01_Data/Evidence.jsonl`; student-room items (`EV-S-`) written by Oliver count as Oliver evidence. Student statements are not used as evidence of method.
-- Counts come from the merged data files (2,574 evidence records, 655 trades, 227 sessions); each count states its denominator. Digest and extraction summaries were used as leads only, and every principle cites evidence IDs that were looked up in `Evidence.jsonl`. For the principles marked HIGH, at least two cited messages were re-read in the original text with `show.py`.
+- Counts come from the merged data files (2,574 evidence records, 656 trades, 227 sessions); each count states its denominator. Digest and extraction summaries were used as leads only, and every principle cites evidence IDs that were looked up in `Evidence.jsonl`. For the principles marked HIGH, at least two cited messages were re-read in the original text with `show.py`.
 - ‘Decision-time’ means `PRE_DECISION` or `DURING_EXECUTION`: the item describes what he knew or did at the time. Most were still posted after the session; *posted live* in the support timing lines counts those that were not.
 - Classification of each change: **new principle**, **market-environment effect**, **thin evidence**, or a combination, with the reason given. Absence of evidence in a month is not treated as evidence of change.
 
@@ -32,7 +32,7 @@ Conventions used throughout:
 - Capitulation moves from mostly short-the-top (2024) to mostly long-the-bottom (2025) without any statement that the short side was dropped; the last stated short-top position is that he cannot short the top (2025-10-20, KR-1109, CON-085).
 - Several apparent changes are environment effects or thin evidence: the February 2025 bouncy-ball failure ("Adapt the Market", KR-1102, CON-100 in [Market_Context.md](Market_Context.md)), the June to August 2025 drop in breakdown records, the August 2025 gap, the March and September 2025 peaks in daily over-extended records.
 - No setup is documented as formally abandoned. Labels go dormant (for example "capi short" after 2024-12-26, "easy play" after 2025-01-30) while the idea continues under other words (KR-1120).
-- The latest documented view (2025-09 to 2025-11) adds: a gap framework with numbered cases, a four-stage market model with a playbook per stage, a news check before shorting a stock that has gapped down 50% or more, and, in the last two weeks of November, swing trading with overnight holds treated as one more playbook (KR-1121 to KR-1126). The swing item rests on about two weeks of evidence and may change the decision hierarchy; it is flagged for the coordinator.
+- The latest documented view (2025-09 to 2025-11) adds: a gap framework with numbered cases, a four-stage market model with a playbook per stage, a news check before shorting a stock that has gapped down 50% or more, and, in the last two weeks of November, swing trading with overnight holds treated as one more playbook (KR-1121 to KR-1126). The swing item rests on about two weeks of evidence and may change the decision hierarchy.
 - Evidence timing is uneven: in 2025-05 only 7 of 164 dated Oliver and student items are decision-time accounts; in 2025-01 it is 120 of 257. Months with low decision-time shares give Oliver's after-the-fact account only (Section 10).
 - The QBTS replay (ESC-TB-R-2024-12-a-02) shows the 2024-12-23 session, posted three days later; see Section 6.1 and `08_Intermediate/Synthesis/P5-EVO/escalations.md`.
 - Eight contradictions with dates are kept in Section 9 (CON-080 to CON-087); five earlier ones are cross-referenced (CON-100 to CON-104 in Market_Context).
@@ -41,7 +41,7 @@ Conventions used throughout:
 
 ### 3.1 Counts by month (trading date)
 
-Source: `Evidence.jsonl`, `Sessions.jsonl`, `Trades.jsonl`. The 178 undated evidence records, the 12 trades dated before 2024-08 (a pre-archive case list with trade ids from 2019 and 2024-05) and 2 undated trades are excluded. ‘Taken by direction’ is long / short / other for trades with status `taken`; "other" includes `unknown`, `both` and `unclear`. "Raw labels" counts Oliver evidence items carrying a family of labels (the capitulation family merges "capi", "capitulation long", "daily capitulation" and similar; "bouncy ball" excludes labels ending in "short", which appear separately). Trade results are mostly undocumented: 502 of 655 trades have result `unknown` (153 have a stated result: 110 win, 34 loss, 7 mixed, 2 scratch, and stated results are biased towards trades Oliver chose to discuss), so no win rate is given or implied.
+Source: `Evidence.jsonl`, `Sessions.jsonl`, `Trades.jsonl`. The 178 undated evidence records, the 12 trades dated before 2024-08 (a pre-archive case list with trade ids from 2019 and 2024-05) and 2 undated trades are excluded. ‘Taken by direction’ is long / short / other for trades with status `taken`; "other" includes `unknown`, `both` and `unclear`. "Raw labels" counts Oliver evidence items carrying a family of labels (the capitulation family merges "capi", "capitulation long", "daily capitulation" and similar; "bouncy ball" excludes labels ending in "short", which appear separately). Trade results are mostly undocumented: 503 of 656 trades have result `unknown` (153 have a stated result: 110 win, 34 loss, 7 mixed, 2 scratch, and stated results are biased towards trades Oliver chose to discuss), so no win rate is given or implied.
 
 | Month | Oliver / student evidence | Sessions with review block / all | Trades (all) | taken | missed | unclear | other | Taken by direction (L/S/other) | Decision-time share | Most frequent raw labels (Oliver evidence items) |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -52,13 +52,13 @@ Source: `Evidence.jsonl`, `Sessions.jsonl`, `Trades.jsonl`. The 178 undated evid
 | 2024-12 | 116 / 12 | 9 / 12 | 30 | 13 | 3 | 11 | 3 | 8/4/1 | 44% (56/128) | capitulation family 10, bouncy ball 7, hold ask 4, daily over extended 3, daily breakout long 2 |
 | 2025-01 | 170 / 87 | 19 / 19 | 62 | 33 | 4 | 6 | 19 | 17/15/1 | 47% (120/257) | capitulation family 13, bouncy ball 11, opening drive 8, bounce short 5, anti setup 5 |
 | 2025-02 | 109 / 69 | 16 / 16 | 60 | 25 | 8 | 19 | 8 | 13/11/1 | 29% (52/178) | capitulation family 12, bouncy ball 10, chase short 4, lance 4, daily over extended 3 |
-| 2025-03 | 66 / 12 | 7 / 8 | 23 | 9 | 1 | 10 | 3 | 4/2/3 | 12% (9/78) | daily over extended 9, c setup 5, bouncy ball 4, capitulation family 3, breakout long 3 |
+| 2025-03 | 66 / 12 | 7 / 8 | 24 | 10 | 1 | 10 | 3 | 5/2/3 | 12% (9/78) | daily over extended 9, c setup 5, bouncy ball 4, capitulation family 3, breakout long 3 |
 | 2025-04 | 106 / 0 | 10 / 10 | 29 | 7 | 3 | 15 | 4 | 3/4/0 | 34% (36/106) | capitulation family 8, bouncy ball 6, opening drive 3, buy the turn 2, opening range 2 |
 | 2025-05 | 164 / 0 | 17 / 17 | 40 | 18 | 8 | 9 | 5 | 10/8/0 | 4% (7/164) | opening drive 12, breakout long 12, small range at top 5, capitulation family 4, bouncy ball 3 |
 | 2025-06 | 152 / 0 | 15 / 15 | 38 | 13 | 9 | 13 | 3 | 10/2/1 | 26% (39/152) | breakout long 19, capitulation family 11, min bar low 5, bouncy ball 5, daily over extended 4 |
-| 2025-07 | 221 / 5 | 14 / 14 | 39 | 19 | 6 | 11 | 3 | 13/4/2 | 11% (24/226) | capitulation family 29, bouncy ball 10, huge ask breakout 4, dip buy 4, opening drive 4 |
+| 2025-07 | 221 / 5 | 14 / 14 | 39 | 19 | 7 | 11 | 2 | 13/4/2 | 11% (24/226) | capitulation family 29, bouncy ball 10, huge ask breakout 4, dip buy 4, opening drive 4 |
 | 2025-08 | 87 / 5 | 7 / 9 | 15 | 2 | 1 | 10 | 2 | 1/1/0 | 16% (15/92) | capitulation family 5, hold bid 3, breakout long 3, opening drive 3, play of the day 2 |
-| 2025-09 | 157 / 5 | 19 / 19 | 57 | 25 | 6 | 18 | 8 | 15/9/1 | 9% (15/162) | bouncy ball 14, capitulation family 13, hold ask 9, opening drive 8, daily over extended 6 |
+| 2025-09 | 157 / 5 | 19 / 19 | 57 | 25 | 8 | 18 | 6 | 15/9/1 | 9% (15/162) | bouncy ball 14, capitulation family 13, hold ask 9, opening drive 8, daily over extended 6 |
 | 2025-10 | 229 / 9 | 21 / 21 | 68 | 23 | 10 | 22 | 13 | 15/8/0 | 20% (48/238) | capitulation family 25, opening drive 11, bounce short 9, lower high short 6, vol x2 6 |
 | 2025-11 | 58 / 0 | 6 / 7 | 10 | 6 | 1 | 0 | 3 | 1/4/1 | 9% (5/58) | breakout long 2, opening drive 1, capi leg 1, break prior daily bar low 1, bouncy ball 1 |
 
@@ -340,7 +340,7 @@ Each principle carries a **Change class** line where it describes a change: *new
 - **Statement:** On 2025-03-04: ‘rather than reviewing which trades made money, I think it is more effective to watch which setup currently makes money most easily’. On 2025-10-23 a watchlist post says the market cycles through stages 1-2-3-4, each with its own playbook (strong stage 2: breakout or pullback long; over-extended: front-side short that he 仲係做唔到 (‘still cannot do’, translated) or back-side), and on 2025-10-29 he is building "slowly" a database of news that moves a stock for the whole day.
 - **Type:** practice
 - **Classification:** EXPLICIT · **Confidence:** LOW — three single statements. The stage-model post was read in the original screenshot after the freeze (IMG-5d1f064ec92f); it confirms the summary.
-- **Change class:** new practice, thin evidence. The stage model, if confirmed by further evidence, may bear on the decision hierarchy; flagged to the coordinator.
+- **Change class:** new practice, thin evidence. The stage model, if confirmed by further evidence, may bear on the decision hierarchy.
 - **Applies when:** weekly planning; **Does not apply / limits:** the post names playbooks for a strong stage 2 and for the over-extended phase only; stages 1, 3 and 4 are not described.
 - **Evidence:** EV-R-20250305-006-a, EV-R-20251024-004-a, EV-R-20251031-009-a
 - **Counterexamples / exceptions:** none found.
@@ -521,7 +521,7 @@ Contradictions already recorded elsewhere and not repeated: CON-100 (bouncy-ball
 - **Position B (2025-11-21 and 2025-11-24):** "my swing trading style also very short timeframe, but at least I over night them"; "swing provide better EV"; "不存在 swing vs day" (EV-R-20251122-002-a, EV-R-20251125-009-a, EV-R-20251125-010-a).
 - **Possible explanation:** evolution plus an environment effect that he names, or a difference of definition (his swings are short-timeframe and conditional on early profit in both statements). Evidence covers about two weeks for position B.
 - **Status:** OPEN at the freeze.
-- **Later evidence:** settled (Day trade first; swing when day trading stops paying). He explains that he looked at swing only when day trading did not earn in November; its expected value is now far larger. He would swing again after a big market fall with a new theme. EV-S-20260320-027-a, EV-S-20260320-042-a, EV-S-20260320-048-a
+- **Later evidence:** settled (Day trade first; swing when day trading stops paying). He explains that he looked at swing only when day trading did not earn in November; the expected value of day trading is now far larger for him. He would swing again after a big market fall with a new theme. EV-S-20260320-027-a, EV-S-20260320-042-a, EV-S-20260320-048-a
 
 ### CON-083 · Trading window: end at 10:30, or trade to 1:30
 - **Position A (2025-06-04, 2025-07-11):** "i just 10:30 want to end" and "平時係我炒到1030 都限制自己" (EV-R-20250605-005-a, EV-R-20250714-012-a).
@@ -560,7 +560,7 @@ Contradictions already recorded elsewhere and not repeated: CON-100 (bouncy-ball
 
 ## 10. Temporal audit
 
-Checks run on all 2,574 evidence records, 655 trades and 227 sessions in the training data (counts only for the holdout test; no holdout content opened).
+Checks run on all 2,574 evidence records, 656 trades and 227 sessions in the training data (counts only for the holdout test; no holdout content opened).
 
 1. **Look-ahead in dates:** no evidence record has a trading date later than the ET date of its first message (0 of 2,396 dated records); no dated record, trade or session falls on a weekend; none has a trading date on or after 2025-12-01.
 2. **Posting lag (trading date to ET posting date):** of 2,185 dated Oliver records, 2,014 are 0 to 1 day, 149 are 2 to 3 days, 8 are 4 to 7 days, 13 are 8 to 30 days and 1 is over 30 days. Of 211 dated student records, 176 are 0 to 1 day, 28 are 4 to 7 days and 7 are over 30 days. In total 57 records on 24 messages lag more than 3 days. Clusters: the 2024-09-16 capitulation lesson posted 2024-09-24 (EV-R-20240925-021-a); the 2025-01-02 QBTS chain posted 2025-01-06 (EV-R-20250106-001-a to -020-a); the CRCL study for 2025-06-24 posted 2025-07-02 (EV-R-20250703-002-a; ESC-TB-R-2025-07-a-01 RESOLVED); the gap-framework examples dated 2025-07-25 to 2025-09-30 posted 2025-10-04 (EV-R-20251005-073-a is 71 days); a student-room case list dated 2025-01-08 posted 2025-01-14 (EV-S-20250115-010-a). For these, the trading date is the chart or example date; the account is retrospective.
@@ -583,7 +583,7 @@ Checks run on all 2,574 evidence records, 655 trades and 227 sessions in the tra
 - **Missing sources:** Patreon videos (for example "Market Review 18-Nov-2025", EV-R-20251119-003-a), his watchlist Discord (cited on 2024-12-23), and the QBTS reasoning "stated in watchlist discord" are not in the archive.
 - **Student-room coverage after 2025-03 is thin** (9 or fewer items per month), so live evidence for the late changes is scarce.
 - **Escalations answered here:** ESC-TB-R-2024-12-a-02, ESC-TB-R-2025-07-a-01 and ESC-TB-R-2025-01-a-01 RESOLVED; ESC-TB-R-2025-05-b-01 and ESC-TB-R-2024-09-a-01 UNRESOLVED (see `08_Intermediate/Synthesis/P5-EVO/escalations.md`).
-- **To the coordinator:** the stage model (KR-1117, KR-1121) and swing as a playbook (KR-1123) are candidate decision-hierarchy changes; the QBTS date discrepancy (EV-S-20241226-002-a, EV-S-20241226-003-a) is a data correction.
+- **Decision hierarchy:** the stage model (KR-1117, KR-1121) and swing as a playbook (KR-1123) could change it. The QBTS date discrepancy (EV-S-20241226-002-a, EV-S-20241226-003-a) was corrected in the data: the exchange is about the session of 2024-12-23.
 
 <!-- later-evidence:start evolution -->
 ## Later evidence (December 2025 to June 2026)

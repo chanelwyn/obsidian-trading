@@ -28,7 +28,7 @@ Training material only (US Eastern trading dates 2024-08-19 to 2025-11-24). The 
 - **Grades run from A+++ to C.** A+ means he ‘can Size very aggressively and hold longer’. Grades attach separately to ideas, days, charts, news and management, and they are not revised by the result (KR-1004).
 - **Conviction from agreement across layers is his A+ case. Conviction from one layer fails in both directions:** the daily without the trigger (CRML, BITF) and the trigger without the daily (HIMS, RR Day 3) (KR-1005).
 - **He frames conditions as probabilities that adjust size** ("just a prob game at the end"). That is why most links resist fixed rules (KR-1006).
-- **Limits:** 1,597 of Oliver's 2,310 evidence records are retrospective; 502 of 655 trade records have no documented result; only 7 rejected trades are recorded; and the comparative pairs were chosen where he explained a difference.
+- **Limits:** 1,597 of Oliver's 2,310 evidence records are retrospective; 503 of 656 trade records have no documented result; only 7 rejected trades are recorded; and the comparative pairs were chosen where he explained a difference.
 
 ## 1 · What dominates when signals conflict
 
@@ -176,8 +176,8 @@ The few links he treats as binary are listed in KR-0909 of [Decision_Hierarchy.m
 ## 5 · Documented limits of the reconstruction
 
 - **Mostly hindsight.** Of Oliver's 2,310 evidence records, 1,597 are retrospective, 278 post-outcome, 267 during execution and 168 pre-decision (all 2,574 records: 1,725, 286, 343 and 220). The reasoning chains are mostly his own reconstruction after the close, which can tidy the reasoning.
-- **Results are sparse and selective.** 502 of 655 trade records have no documented result. Of the 153 with one, 110 are wins, 34 losses, 7 mixed and 2 scratch. Reporting is selective, so no win rate or expectancy can be computed, and the precedence order cannot be tested against outcomes.
-- **Passes are under-recorded.** Only 7 trade records are rejections and 95 are misses, against 287 taken trades.
+- **Results are sparse and selective.** 503 of 656 trade records have no documented result. Of the 153 with one, 110 are wins, 34 losses, 7 mixed and 2 scratch. Reporting is selective, so no win rate or expectancy can be computed, and the precedence order cannot be tested against outcomes.
+- **Passes are under-recorded.** Only 7 trade records are rejections and 98 are misses, against 288 taken trades.
 - **Case selection.** The comparative pairs were chosen where Oliver explained a difference. Pairs separated by luck are under-represented, and no pair was judged unrecognisable beforehand.
 - **Units.** Sizes appear as "5k" or "9600 share"; P&L amounts are occasional; no fixed risk unit is defined.
 - **Charts.** Many charts were posted after the session, and some carry status lines later than the decision (HIVE, chain 2). This task viewed four images itself (OGN and ARVN daily, HIVE premarket, the max-stop post); other chart readings come from the chart records and the comparative cases.
@@ -269,7 +269,7 @@ Contradictions about the order of stages are in [Decision_Hierarchy.md](Decision
 - **EV is ordinal.** No probabilities, targets or stops are combined numerically anywhere in the training material.
 - **The grade scale below C,** and whether the A+/B/C++/D/F template in student documents is his, remain unresolved (ESC-DB-S-01-01).
 - **Passes.** Seven rejected-trade records are too few to test the gate list (KR-1001) against passes.
-- **Outcome validation.** Whether decisions that follow the precedence order did better cannot be measured with 504 of 655 results missing.
+- **Outcome validation.** Whether decisions that follow the precedence order did better cannot be measured while 503 of 656 trade records have no documented result.
 
 <!-- later-evidence:start topic -->
 ## Later evidence (December 2025 to June 2026)

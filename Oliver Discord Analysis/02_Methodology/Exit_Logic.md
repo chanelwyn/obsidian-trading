@@ -20,7 +20,7 @@ It does not restate the 22 setup entries. Setup-specific invalidation, stops, pr
 
 Training material only (US Eastern trading dates before 2025-12-01). This is a research reconstruction of a documented discretionary method, not advice.
 
-**Data limits.** Of the 287 trades with status `taken` in `01_Data/Trades.jsonl`, 117 have at least one documented exit, 59 have an exit price, and 14 have two or more recorded exits; 154 have no documented result. Most exit evidence is therefore Oliver's own account in review posts, not fill data. Counts come from `../07_Scripts/doc_counts.py`.
+**Data limits.** Of the 288 trades with status `taken` in `01_Data/Trades.jsonl`, 117 have at least one documented exit, 59 have an exit price, and 14 have two or more recorded exits; 154 have no documented result. Most exit evidence is therefore Oliver's own account in review posts, not fill data. Counts come from `../07_Scripts/doc_counts.py`.
 
 **Support timing** in each block counts the cited evidence items by their extraction temporal class: decision-time accounts = `PRE_DECISION` or `DURING_EXECUTION`, after the fact = `POST_OUTCOME` or `RETROSPECTIVE`. Most decision-time accounts were posted after the session closed; *posted live* counts the messages posted in the premarket or regular session of the trading day.
 
@@ -138,7 +138,7 @@ Training material only (US Eastern trading dates before 2025-12-01). This is a r
 
   Scaling out can also cost him: on OKLO "if follow lance 2min bar,,, then this should be all out 20.80 area.. / big difference".
 - **Type:** practice
-- **Classification:** OBSERVED · **Confidence:** HIGH — split exits on at least 11 dates (KR-0616) plus the OKLO and BULL ladders checked in the original messages. Only 14 of 287 taken trade records carry two or more recorded exits, so the ratio of portions is rarely known.
+- **Classification:** OBSERVED · **Confidence:** HIGH — split exits on at least 11 dates (KR-0616) plus the OKLO and BULL ladders checked in the original messages. Only 14 of 288 taken trade records carry two or more recorded exits, so the ratio of portions is rarely known.
 - **Applies when:** trades that have started working; **Does not apply / limits:** the remainder is often small and is often closed early (CON-044 in [Risk_Management.md](Risk_Management.md)); reducing into every favourable leg without a kept remainder is criticised (CON-163 in [Trade_Management.md](Trade_Management.md)).
 - **Evidence:** EV-R-20241119-018-a, EV-R-20241119-020-a, EV-R-20241119-022-a, EV-R-20250122-013-a, EV-R-20250221-014-a, EV-R-20251009-009-a, EV-R-20250504-030-a, EV-R-20241112-011-a, EV-R-20240926-014-a, EV-R-20240830-007-a · **Charts:** IMG-e09d3889706d, IMG-5b8c6896ea74
 - **Counterexamples / exceptions:** single full exits: WULF "out all 5.6 area" (EV-R-20241022-032-a); SMR closed 4,200 shares at once (TRD-20241022-SMR-01).
@@ -161,7 +161,7 @@ Training material only (US Eastern trading dates before 2025-12-01). This is a r
 ### KR-0409 · For a winning trend position the bar, not the tape, should decide the exit
 - **Statement:** On TAL and XPEV (2025-04-07) his platform lagged, so "i can't read the tape, i have no choice but to trust the bar low for stop so that i ride the whole trend !! may be this is hint tell me.. please, if holding winning position.. you don't need to watch tape for exit". He adds that if he had been able to watch the tape, "may be when i saw pnl reach 3k 5k, then i will spot tape to find a (reason) to close"; the bar stop kept him in for about 7k more. Tape exits at defined levels remain part of the method (KR-0610 in [Risk_Management.md](Risk_Management.md)): NIO "out when 5.70 big bid drop"; LICY cut when 1.06 kept re-offering; HUMA half out because the "1.65 seller holding"; NAKA sold most at the 1.45 stall for fear of the big bid dropping. See CON-161.
 - **Type:** preference (stated lesson)
-- **Classification:** EXPLICIT · **Confidence:** LOW — one explicit statement, retrospective, checked in R-20250408-012. **Extraction note:** the digest summary of EV-R-20250408-012-c says he could have made 7k more *if* he could watch the tape; the full message supports the opposite reading given here.
+- **Classification:** EXPLICIT · **Confidence:** LOW — one explicit statement, retrospective, checked in R-20250408-012. **Extraction note:** the first summary of EV-R-20250408-012-c read the message the other way round (7k more *if* he could watch the tape); it was corrected.
 - **Applies when:** trend positions already in profit; **Does not apply / limits:** level trades where one bid or ask defines the level.
 - **Evidence:** EV-R-20250408-012-a, EV-R-20250408-012-b, EV-R-20250408-012-c, EV-R-20250911-003-a, EV-R-20250116-045-a, EV-R-20251008-036-a, EV-R-20250917-033-a
 - **Counterexamples / exceptions:** the tape exits listed in the statement; NAKA and HUMA are on his own list of early exits (KR-0628), which supports the lesson.
@@ -303,8 +303,7 @@ Families follow [Setup_Taxonomy.md](Setup_Taxonomy.md). Each cell summarises the
 - **News exits.** Offering-price targets and good-news risk rest on late-2025 cases only (KR-0404, KR-0414).
 - **Measured moves.** Two retrospective cases (KR-0403).
 - **Range scalps.** Invalidation and stops are UNKNOWN ([SET-RANGE-SCALP](Setups/SET-RANGE-SCALP.md)).
-- **Fill data.** Only 59 of 287 taken trades carry an exit price; most exits are Oliver's descriptions, and the RXRX, KULR, HOND and SMR fill tables are the exceptions.
-- **Extraction correction.** EV-R-20250408-012-c's summary reverses the meaning of the TAL/XPEV message (KR-0409); the coordinator may want to correct the evidence record.
+- **Fill data.** Only 59 of 288 taken trades carry an exit price; most exits are Oliver's descriptions, and the RXRX, KULR, HOND and SMR fill tables are the exceptions.
 - **Escalations.** Verdicts on ESC-TB-R-2025-06-a-01 ("eat" for failed exits), ESC-TB-R-2025-05-a-01 (NFE "700"), ESC-TB-R-2024-08-a-01 (ASTS 33.00 stop) and ESC-TB-R-2025-01-a-04 (LICY, unresolved) are in `08_Intermediate/Synthesis/P5-EXIT/escalations.md`.
 
 <!-- later-evidence:start topic -->

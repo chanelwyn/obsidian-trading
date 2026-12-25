@@ -122,7 +122,7 @@ Trades with no documented result (counted, not listed): BILI double top (graded 
 | 2024-08-19 | ASTS | TRD-20240819-ASTS-01; EV-R-20240820-004-a, EV-R-20240820-007-a, EV-R-20240820-008-a | IMG-150a2dafbcf2, IMG-0e668da862ce | Daily over-extended up-move; expected a 15-minute head-and-shoulders under 33.5 (pre-decision) | Broke out and climbed to about 36; shorts stopped at 33.00 after two or three quick profits | "my general idea, is wrong"; "even for the idea, im wrong ... i can still make money" (no amounts) |
 
 ## 22. Similar-looking counterexamples
-- ROKU, 2024-10-31: he traded "short every breakdown" and many breakdowns failed; only afterwards did he call the 64 double top the best trade. The separating feature was failed breakdowns, which favour the top over the break. [EXPLICIT · MEDIUM] EV-R-20241101-019-a, TRD-20241031-ROKU-01
+- ROKU, 2024-10-31: he wrote "I try so many breakdown", and many of them failed; only afterwards did he call the 64 double top the best trade. The separating feature was failed breakdowns, which favour the top over the break. [EXPLICIT · MEDIUM] EV-R-20241101-019-a, TRD-20241031-ROKU-01
 - UAMY, 2025-10-21: the same stock and review first rejects a capitulation-style long ("over extended 唔等於Capitulation", no price x2 or volume x2), then offers the 123 low as the reason to buy. See [SET-CAPITULATION-LONG](SET-CAPITULATION-LONG.md). [EXPLICIT · MEDIUM] EV-R-20251022-005-a, EV-R-20251022-013-a
 - The ANTI lower high is a single failed retest after a turn, entered short; see [SET-ANTI](SET-ANTI.md). [INFERRED · LOW] EV-R-20250122-027-a
 

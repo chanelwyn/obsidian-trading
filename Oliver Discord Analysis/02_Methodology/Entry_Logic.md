@@ -25,7 +25,7 @@ Conventions:
 
   Almost every decision-time account is Oliver's own description, in the next day's review, of what he saw or did at the time. *Posted live* counts the records of either class whose message was posted in the premarket or regular session it discusses (the live room or a same-session post). The lines are computed by `07_Scripts/fill_support_timing.py`.
 - Data limits:
-  - Of 287 taken trades in `01_Data/Trades.jsonl`, 219 have at least one entry record, 120 have an entry price, 33 have a first-entry time (most read approximately from charts) and 24 have more than one entry.
+  - Of 288 taken trades in `01_Data/Trades.jsonl`, 219 have at least one entry record, 120 have an entry price, 33 have a first-entry time (most read approximately from charts) and 24 have more than one entry.
   - Order types are stated for a handful of trades only.
   - Counts below always give their denominator.
 - This is research into a documented method, not advice.
@@ -285,7 +285,7 @@ Conventions:
 - **Support timing:** decision-time accounts 2, after the fact 6, posted live 0, on 7 dates · **Period:** 2024-12-09 to 2025-10-15
 
 ### KR-0313 · Where the documented entry times fall
-- **Statement:** Of 287 taken trades, 33 have a recorded first-entry time, most read approximately from chart marks. Their distribution:
+- **Statement:** Of 288 taken trades, 33 have a recorded first-entry time, most read approximately from chart marks. Their distribution:
   - 1 at about 09:29;
   - 12 at 09:30-09:39;
   - 7 at 09:40-09:59;
@@ -295,7 +295,7 @@ Conventions:
 
   So 19 of the 33 came in the first 30 minutes and 26 before 10:30. This agrees with his stated session shape (an opening window, then a 10:30 scan; KR-0123 in [Market_Context.md](Market_Context.md)) and with the chart times in the setup entries.
 - **Type:** practice (descriptive count)
-- **Classification:** OBSERVED · **Confidence:** LOW — 33 of 287 is a small, non-random sample. Times are recorded where a chart or a message gives them, which favours charted opening trades.
+- **Classification:** OBSERVED · **Confidence:** LOW — 33 of 288 is a small, non-random sample. Times are recorded where a chart or a message gives them, which favours charted opening trades.
 - **Applies when:** describing when he enters; **Does not apply / limits:** the sample says nothing about which hours work better.
 - **Evidence:** EV-R-20250912-020-a, EV-R-20241227-009-a, EV-R-20250607-009-a, EV-R-20250708-014-a · **Trades:** TRD-20250911-RZLV-01 (09:37), TRD-20241226-KULR-01 (09:43:51), TRD-20250707-WULF-01 (about 09:42), TRD-20250606-RXRX-01 (10:56:04), TRD-20241107-NIO-03 (12:24)
 - **Counterexamples / exceptions:** not applicable.
@@ -588,7 +588,7 @@ The table compares the default entry of each family. Each row condenses sections
 3. **Recognising a held order.** The only stated cue is "10 times vol than average" (KR-0310). The video on "hold bid, refresh ecn, hunt order" he proposed on 2024-12-14 is not in the archive. See `08_Intermediate/Synthesis/P5-ENTRY/escalations.md` (ESC-DB-S-02-01).
 4. **Telling the final x2 volume bar from an earlier one** (CON-203) and **when anticipation is acceptable** (CON-141): no rule is stated.
 5. **The 1- or 2-minute trigger bar** (CON-142): the reason for the choice is not stated.
-6. **Entry times are thin.** Only 33 of 287 taken trades have a recorded time, so performance by time of day cannot be assessed (KR-0313).
+6. **Entry times are thin.** Only 33 of 288 taken trades have a recorded time, so performance by time of day cannot be assessed (KR-0313).
 7. **Tape confirmation before premarket-range breakdowns.** The student question of 2025-01-05 (EV-S-20250105-020-a) has no answer in the archive. ESC-TB-S-2025-01-a-03 remains UNRESOLVED (another tape question deferred to a monthly review that does not appear).
 8. **No starter fraction is stated** (KR-0321). Size at entry depends on grade, confirmation and recent results, and the rules for these are in [Risk_Management.md](Risk_Management.md).
 9. **Selection bias.** The cases that illustrate early entries, re-entries and overrides come from reviews he chose to write. The archive records few failed versions of the same tactics.

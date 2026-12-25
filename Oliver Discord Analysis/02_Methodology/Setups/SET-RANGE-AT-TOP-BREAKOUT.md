@@ -26,7 +26,7 @@ A breakout from a tight base at, or just under, the high after a strong up-move.
 | Parent / children | [SET-BREAKOUT-LONG](SET-BREAKOUT-LONG.md) / none |
 | Period seen | 2024-09-11 to 2025-10-06 (34 trading dates with evidence) |
 | Oliver evidence / all evidence | 51 / 51 (29 also match the parent's labels) |
-| Trades by status (42) | taken 11 · missed 11 · unclear 14 · hypothetical 5 · watched 1 |
+| Trades by status (42) | taken 11 · missed 12 · unclear 14 · hypothetical 5 |
 | Trades with a documented result | 5 of 42 (4 win, 1 mixed; all taken); 37 have no documented result |
 | Chart records | 61 |
 | Timing of Oliver's evidence | 45 retrospective, 1 post-outcome, 4 during execution, 1 pre-decision |
@@ -287,7 +287,7 @@ CLSK, NIO and RXRX carry parent labels, but their structure is this one:
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2025-03-31 | WOLF | TRD-20250331-WOLF-01; EV-R-20250401-052-a, EV-R-20250401-054-a | IMG-d301aa9c18f7 | After a fast spike from the 2.6 break to about 2.83, he planned a consolidation long for "1 or 2 more leg" | "this just can't go" | "here just win and lose ... no any meaningful pnl" (mixed) |
+| 2025-03-31 | WOLF | TRD-20250331-WOLF-02; EV-R-20250401-052-a, EV-R-20250401-054-a | IMG-d301aa9c18f7 | After a fast spike from the 2.6 break to about 2.83, he planned a consolidation long for "1 or 2 more leg" | "this just can't go" | "here just win and lose ... no any meaningful pnl" (mixed) |
 
 This is the only documented failure among 11 taken trades; 6 taken trades have no stated result.
 
@@ -379,7 +379,7 @@ The ‘known before’ column comes from retrospective reviews.
 | Base quality (depth, length, volume) | MEDIUM | Graded statements; no thresholds beyond single examples (CON-255) |
 | Timing | MEDIUM | ‘Mostly after 10:30’ is stated once and fits the examples; it conflicts with his trading hours (CON-254) |
 | Entries and stops | MEDIUM | Explicit examples on several dates, few executed |
-| Examples | LOW / MEDIUM | 11 taken trades, 5 with a result; 31 missed, unclear, hypothetical or watched |
+| Examples | LOW / MEDIUM | 11 taken trades, 5 with a result; 31 missed, unclear or hypothetical |
 
 - **Retrospective share.** 45 of 51 records are retrospective reviews, and 37 of 42 trades have no documented result.
 - **Shared label.** The bouncy-ball long covers the same price action, so the counts split one practice across two setups.

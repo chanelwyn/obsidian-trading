@@ -54,10 +54,9 @@
    "trade_status": {
     "unclear": 23,
     "taken": 72,
-    "missed": 16,
+    "missed": 17,
     "hypothetical": 7,
-    "rejected": 2,
-    "watched": 1
+    "rejected": 2
    },
    "trade_direction": {
     "unknown": 11,
@@ -330,11 +329,11 @@
    "trade_status": {
     "unclear": 24,
     "taken": 12,
-    "missed": 6,
+    "missed": 7,
     "hypothetical": 4,
     "rejected": 2,
     "student_trade": 3,
-    "watched": 2
+    "watched": 1
    },
    "trade_direction": {
     "unknown": 2,
@@ -671,9 +670,9 @@
    "trade_status": {
     "taken": 22,
     "unclear": 21,
-    "missed": 21,
+    "missed": 22,
     "hypothetical": 2,
-    "watched": 2,
+    "watched": 1,
     "student_trade": 2,
     "rejected": 2
    },
@@ -846,10 +845,9 @@
    "first_seen": "2024-09-11",
    "last_seen": "2025-09-24",
    "trade_status": {
-    "missed": 5,
+    "missed": 6,
     "unclear": 3,
-    "taken": 3,
-    "watched": 1
+    "taken": 3
    },
    "trade_direction": {
     "long": 11,
@@ -1198,10 +1196,9 @@
    "last_seen": "2025-10-06",
    "trade_status": {
     "unclear": 14,
-    "missed": 11,
+    "missed": 12,
     "taken": 11,
-    "hypothetical": 5,
-    "watched": 1
+    "hypothetical": 5
    },
    "trade_direction": {
     "long": 41,

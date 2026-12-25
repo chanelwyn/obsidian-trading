@@ -25,7 +25,7 @@ The short side of [SET-CAPITULATION](SET-CAPITULATION.md): a stock that has run 
 | Parent / children | parent [SET-CAPITULATION](SET-CAPITULATION.md); no children |
 | Period seen | child digest: evidence trading dates 2024-08-29 to 2025-10-20 (18 dates); classified trades 2024-08-29 to 2025-09-23; case list adds NVAX 2024-05-13 "Capitulation to last day pre market high" (EV-S-20241214-002-b) |
 | Oliver evidence / all evidence | child digest 28 / 28 (retrospective 14, during execution 9, pre-decision 4, post-outcome 1); most short-side statements carry the bare "capitulation" label and sit in the parent digest |
-| Trades by status | child digest 15: taken 11, unclear 3, hypothetical 1. Researcher-classified upside-capitulation shorts across the family (bounce and breakdown shorts after a downside flush, ANTI shorts and a student idea removed; script `dirlist.py`): 39: taken 27, unclear 7, missed 3, hypothetical 1, rejected 1 |
+| Trades by status | child digest 15: taken 11, unclear 3, hypothetical 1. Researcher-classified upside-capitulation shorts across the family (bounce and breakdown shorts after a downside flush, ANTI shorts and a student idea removed; list in `07_Scripts/doc_counts.py`): 39: taken 27, unclear 7, missed 3, hypothetical 1, rejected 1 |
 | Trades with a documented result | child digest 5 of 15 (win 4, loss 1); classified set 11 of 39 (win 8, loss 3). One more front-side loss, TRD-20240930-TAL-01, carries no capitulation label |
 | Chart records | 39 (child digest) |
 | Overall confidence | MEDIUM: definition and trigger HIGH; timing contested (CON-206); few documented results |
@@ -215,7 +215,7 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 | No. | Condition, first words | Later | What was seen | Evidence |
 |---|---|---|---|---|
 | 1 | As in the parent entry, plus the following. | held, on one date | Only the turn-wait part is visible: on WVE's "daily capitulation backside short" (11 December) he waits until the daily bar breaks the prior low. No intraday capitulation short appears in the holdout. | EV-R-20251212-002-a, EV-R-20251212-004-a |
-| 2 | For an A-grade or full-size short of the top, the stock must actually have capitulated. RXRX … | held, on one date | WVE (11 December), labelled "daily capitulation backside short": after a huge run he waits until the daily bar breaks the prior daily low, then shorts breakdowns. No fill stated. The IRBT "A+ short" (17 December) names over-extension, not capitulation. | EV-R-20251212-002-a, EV-R-20251212-004-a |
+| 2 | For an A-grade or full-size short of the top, the stock must actually have capitulated. RXRX … | not seen | No short of a top is documented. WVE (11 December), labelled "daily capitulation backside short", is a different trade: after a huge run he waits until the daily bar breaks the prior daily low, then shorts breakdowns. The IRBT "A+ short" (17 December) names over-extension, not capitulation. | – |
 | 3 | Above VWAP, no short without a real capitulation: as lance said, if above vwap, don't short … | not seen | Nothing states or tests the above-VWAP ban on shorting without a capitulation. | – |
 | 4 | Grade, not gate: "this also not my A setup ... because capitulation not enough"; he still … | not seen | No holdout case of an insufficient upside capitulation being graded down or scalped short. | – |
 

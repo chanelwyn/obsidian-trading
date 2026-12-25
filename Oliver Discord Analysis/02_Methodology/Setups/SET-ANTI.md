@@ -207,7 +207,7 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 | 2 | (2) "made a big pullback to stop the momentum" (in August: the big red bar that breaks the … | not seen | No Anti-labelled trade names or shows a momentum-stopping pullback. | – |
 | 3 | (3) "bounce back to near high and form lower high". | not seen | No Anti-labelled trade names a bounce to near the high forming a lower high. GPUS and IRBT higher-low longs are not labelled Anti. | – |
 | 4 | (4) "low vol bounce". | not seen | No Anti-labelled trade mentions a low-volume bounce. | – |
-| 5 | No documented trade shows all four checked before entry; the conditions come from teaching … | held, on one date | The only Anti session (DVLT, 6 January) shows no four-condition check; he wrote "don't watch the tape before I find the setup in the chart". No other holdout trade documents the checklist. | EV-R-20260107-001-a, EV-R-20260107-013-a |
+| 5 | No documented trade shows all four checked before entry; the conditions come from teaching … | not seen | The only Anti session (DVLT, 6 January) shows no four-condition check, and the review does not say what Anti means there. No other later trade documents the checklist. | – |
 
 **Later rules that bear on it:** none.
 
@@ -226,7 +226,7 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 - **Position B:** two losing trades carry "Anti" in their titles: "3-April-2025 UAA Anti Opening drive: Don't Trade what you think", posted with "i upload my review of how to lose so much on patreon" (message R-20250404-002), and "25-Sept-2025 Anti Trade RR", a Day-3 short that lost. Both read like lesson titles about a trade not to repeat. EV-R-20250404-001-a, EV-R-20250925-023-a
 - **Possible explanation:** "Anti" may be used in titles for a counter-move or ‘anti-example’ trade, separate from the course setup; or the RR title may mean an attempted ANTI short in the wrong context. The UAA review content is on Patreon, outside the archive, so the title cannot be tested.
 - **Status:** OPEN.
-- **Later evidence:** leans to one side (B: title on a losing review (weak)). The 6 January review titled Anti records a trapped, losing session and a tape mistake. It does not say what Anti means there. EV-R-20260107-001-a, EV-R-20260107-007-a, EV-R-20260107-011-a
+- **Later evidence:** still open. The 6 January review titled Anti records a trapped, losing session and a tape mistake. It does not say what Anti means there. EV-R-20260107-001-a, EV-R-20260107-007-a, EV-R-20260107-011-a
 
 ### CON-216 · ‘Spot 1 is ideal’ versus his own entries at spots 2-3 and on the breakdown
 - **Position A:** spot 1 (the lower high) has the highest expected value. EV-R-20250122-034-a, EV-R-20250122-036-a

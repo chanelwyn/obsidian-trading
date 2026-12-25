@@ -740,7 +740,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - HUMA "Tier 1 gap", 2025-10-07, ‘liked the capitulation long’: EV-R-20251008-019-a, EV-R-20251008-024-a.
 - **Possible explanation:** a setup difference. The no-news preference targets intraday capitulation reversals. Fresh-news gaps are judged as a separate family where the news itself is weighed (bounce value relative to fundamentals, KR-0215; Tier 1 gap, EV-R-20251008-003-a). The FLNC loss and his remark that he already knew the lesson fit Position A.
 - **Status:** OPEN (partly explained).
-- **Later evidence:** settled (Tradable but hard; no news is the easy case). He names the condition: without news, a tape-driven capitulation is easy mode; with news it is hard unless you are very sure of the impact. He bought IBRX after learning the news, waiting for a doubled-volume bar. EV-R-20260325-051-a, EV-R-20260325-043-a, EV-R-20260325-015-a
+- **Later evidence:** settled (Tradable but hard; no news is the easy case). He names the condition: without news, a tape-driven capitulation is easy mode; with news it is hard unless you are very sure of the impact. On IBRX he says that, once he knew the news, he waited for a doubled-volume bar. His own list of lots says that the first two of four, small and without a stop, came before it. EV-R-20260325-051-a, EV-R-20260325-031-a, EV-R-20260325-043-a, EV-R-20260325-015-a
 
 ### CON-121 · "A real news catalyst" versus no-news candidates
 - **Position A:**
@@ -814,7 +814,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - Stocks that gap down on an offering open around the offering price: EV-R-20251029-019-a.
 - **Possible explanation:** the ‘unless huge’ clause, and where the stock opens relative to the offering price, may reconcile them. Oliver described this as an observation in progress.
 - **Status:** OPEN.
-- **Later evidence:** settled (Price versus offering price decides). The offering price is the target: room above it favours continuation down; once there, no short chase and a bounce long is possible. At-the-market offerings differ and depend on float and size. EV-R-20260421-005-a, EV-R-20260421-006-a, EV-R-20260317-005-a, EV-R-20260317-021-a
+- **Later evidence:** settled (Price versus offering price decides). The offering price is the target: room above it favours continuation down; once there, no short chase and a bounce long is possible. An offering priced at the market (LAES) names no such price; he then looks at float and size. After SIDU he adds that he does not like trading offering names. EV-R-20260421-005-a, EV-R-20260421-011-a, EV-R-20260317-005-a, EV-R-20260317-021-a
 
 ## Open questions and evidence gaps
 

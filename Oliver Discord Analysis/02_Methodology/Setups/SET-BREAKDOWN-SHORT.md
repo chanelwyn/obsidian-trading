@@ -26,8 +26,8 @@ Oliver shorts a stock when price breaks a support level that traders are watchin
 | Parent / children | Parent of [SET-DAY-LOW-BREAKDOWN](SET-DAY-LOW-BREAKDOWN.md). Shares its trigger with [SET-BOUNCY-BALL](SET-BOUNCY-BALL.md) (short form) and [SET-OPENING-RANGE-BREAK](SET-OPENING-RANGE-BREAK.md) (boundary in section 22) |
 | Period seen | Trading dates 2024-08-20 to 2025-10-23 |
 | Evidence (Oliver / all) | 127 / 134 records (7 student) on 80 Oliver trading dates. 34 of the 127 are decision-time accounts (PRE_DECISION 9, DURING_EXECUTION 25); 93 are after the fact (RETROSPECTIVE 88, POST_OUTCOME 5) |
-| Trades | 107 on 72 trading dates: taken 41, unclear 41, missed 11, hypothetical 7, student 3, rejected 2, watched 2. Direction: short 103, long 2 (failed-breakdown cases), unclear 2 |
-| Trades with a documented result | 24 of 107. Taken: 15 win, 2 loss, 2 scratch, 1 mixed, 21 unknown. Unclear: 1 win. Student: 2 win, 1 loss. 83 of 107 have no documented result |
+| Trades | 108 on 73 trading dates: taken 44, unclear 39, missed 11, hypothetical 7, student 3, rejected 2, watched 2. Direction: short 104, long 2 (failed-breakdown cases), unclear 2 |
+| Trades with a documented result | 26 of 108. Taken: 17 win, 2 loss, 2 scratch, 1 mixed, 22 unknown. Unclear: 1 win. Student: 2 win, 1 loss. 82 of 108 have no documented result |
 | Chart records | 188: 2-minute 124, daily 19, 2-minute plus daily 20, 1-minute 6, other 19. Platform DAS 144 |
 | Overall confidence | HIGH for the definition, the short-bias requirement and the trigger. MEDIUM for exits and management. LOW for outcome frequencies |
 
@@ -479,13 +479,14 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
 
 ## 20. Successful historical examples
 
-This table lists Oliver's trades with a documented favourable result. Student trades with results (MRNA 2025-01-13 win, NNOX 2025-02-14 win, HOOD 2025-02-13 loss) are counted in the facts table but not listed, because they are not evidence of Oliver's method. 21 taken trades and 40 unclear trades have no documented result and are not listed.
+This table lists Oliver's trades with a documented favourable result. Student trades with results (MRNA 2025-01-13 win, NNOX 2025-02-14 win, HOOD 2025-02-13 loss) are counted in the facts table but not listed, because they are not evidence of Oliver's method. The SNAP win of 2025-04-30 (TRD-20250430-SNAP-02) is counted too, but it was the long on the failed breakdown (section 17). 22 taken trades and 38 unclear trades have no documented result and are not listed.
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
 | 2024-08-22 | SNOW | TRD-20240822-SNOW-01; EV-R-20240823-003-a | IMG-4c5db26629be | Opening range; level 120 | "short, may be 30 second, I earn around 600 usd" (R-20240823-004) | "the easiest trade I take yesterday"; every other trade that day lost (R-20240823-001, R-20240823-005) |
 | 2024-09-06 | APLD | TRD-20240906-APLD-01; EV-R-20240909-003-a | IMG-7f00000319c6 | Over-extended stock; first big red bars; entry about 4.81 | "this short around 600 usd" | "Tough Short ... (I didn't expect drop so much)"; "these two trade made my day" |
 | 2024-09-23 | LUNR | TRD-20240923-LUNR-01; EV-R-20240924-003-a | IMG-19ff05c8d856 | Day low (child setup) | 6k shares, "enough for me to win 1k" | "not a very big move"; the liquidity allowed 20k-50k shares (R-20240924-005) |
+| 2024-09-24 | MNSO | TRD-20240924-MNSO-01; EV-R-20240925-002-a, EV-R-20240925-003-a | IMG-6ca4108f9054 | Day 2; day low (child setup) after a sell-off from the open and a weak bounce (chart record) | Broke about 10:06; sold about 12.79, covered about 12.63 on the same bar (fill marks on his chart; no amount stated) | "MNSO Day 2, Breakdown day low, Bouncy ball short again" |
 | 2024-10-31 | ENVX | TRD-20241031-ENVX-01; EV-R-20241101-003-a | IMG-d75ac0d09e2d | Gap down; daily room to 8.2-8.5 | Shorted every bouncy ball and breakdown down a staircase to about 8.2 | "luckily it very weak and work" (R-20241101-007) |
 | 2024-10-31 | LI | TRD-20241031-LI-01; EV-R-20241101-012-a | IMG-f51e83677d2a | "Same logic" as ENVX; daily room to 25-24.80 | Shorted the clear intraday support breakdown; took profit at the reclaim of 25 | No grade |
 | 2024-11-15 | OKLO | TRD-20241115-OKLO-01; EV-R-20241116-016-a | IMG-8a2f5095fb82 | Premarket low | "easy opening drive breakdown pre market low short", then a capitulation long to 20 | Listed under "What I earned yesterday"; amount not stated |
@@ -497,6 +498,7 @@ This table lists Oliver's trades with a documented favourable result. Student tr
 | 2025-07-11 | OPEN | TRD-20250711-OPEN-01; EV-R-20250714-004-a | IMG-b3248715ae31 | Not stated | "before 10:30 I only do this breakdown and made 1k" | None |
 | 2025-08-13 | PSKY | TRD-20250813-PSKY-03; EV-R-20250814-029-a, EV-R-20250814-042-a | IMG-7fb4fbf43641 | Over-extended and turned | "ok, this time is short the breakdown"; two shorts (exact prices still open: ESC-TB-R-2025-08-a-01) | "if second short can hold, that would be 35k"; "if you spot stock over extended, and turn, you can just stupidly short every breakdown" |
 | 2025-09-11 | RZLV | TRD-20250911-RZLV-01; EV-R-20250912-025-a | IMG-09ae66e0658c | Daily over-extended, three big green days closing at the high, gap up and opening drive up | Short on the prior-bar break at about 7.30; covered 7.08 and 6.74; "only play 2400 and earn 1k" | "pecfect picture daily capi + opening drive failed short"; "the sad thing is, i didn't play big enough" |
+| 2025-10-14 | BURU | TRD-20251014-BURU-01; EV-R-20251015-003-a, EV-R-20251015-006-a | IMG-673a9699e394, IMG-1503fd7b6902 | Daily spike to about 0.85 on 8 October, then lower highs; gap down; 0.43 was both premarket support and the opening-range low | Broke 0.43 and flushed to about 0.38, then a long green bar back to about 0.41 (chart record) | Result inferred: he speaks of "my win again" right after describing this break (R-20251015-012) |
 | 2025-10-20 | HIVE | TRD-20251020-HIVE-01; EV-R-20251021-031-a | IMG-aeacb7811e53 | Short bias; 6.12 premarket support; no tape | Shorted 6.10 with 5k shares; "too fast too dip, eat all near 5.8" | Size kept small because there was no tape |
 
 ## 21. Failed historical examples
@@ -653,7 +655,7 @@ Oliver evidence records by month: 2024-08 6, 09 9, 10 18, 11 16, 12 5, 2025-01 1
 | Entry trigger and timing | HIGH | Many taken trades with decision-time descriptions (BEKE, MSTR, UPS, HIVE, SNAP) |
 | Invalidation and stops | MEDIUM | Consistent ‘cut if no momentum’ across three dates; stop placement varies by form (CON-238) |
 | Profit-taking and management | MEDIUM | Examples are consistent but few; no rule for when to hold longer |
-| Examples and outcomes | LOW | 24 of 107 trades have a documented result; reviews select memorable cases; no P&L statistics |
+| Examples and outcomes | LOW | 26 of 108 trades have a documented result; reviews select memorable cases; no P&L statistics |
 
 Limitations:
 
@@ -721,7 +723,7 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 
   EV-R-20241101-019-a, EV-R-20241127-016-a, EV-R-20250117-001-b, EV-R-20250329-021-a, EV-R-20240830-006-a
 - **Possible explanation:**
-  - The win-rate claim cannot be tested: 83 of 107 trades have no documented result, and reviews select their cases.
+  - The win-rate claim cannot be tested: 82 of 108 trades have no documented result, and reviews select their cases.
   - His later insistence that the stock matters more than the pattern (2025-01-28, 2025-03-31) suggests he no longer relied on the pattern alone.
 - **Status:** OPEN.
 - **Later evidence:** still open. Later reviews show both clean breakdowns and false ones. They are selected cases, so the win-rate claim remains untested. EV-R-20260319-014-a, EV-R-20251217-027-a, EV-R-20260418-010-a

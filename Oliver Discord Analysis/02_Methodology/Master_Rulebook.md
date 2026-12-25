@@ -642,7 +642,7 @@ The rules below were frozen on evidence up to 30 November 2025 and then compared
 - **Counterexamples / exceptions:** under-sizing A+ trades is a recurring mistake (KR-0089); size on poor days is disputed (CON-062, CON-301).
 - **Support timing:** decision-time accounts 2, after the fact 3, posted live 0, on 5 dates · **Period:** 2024-10-31 to 2025-03-11
 - **Detail:** KR-0600, KR-0601, KR-0604, KR-0605, KR-0603 ([Risk_Management.md](Risk_Management.md))
-- **Later evidence:** held and extended, seen on three or more dates. Short-sale restriction and scarce borrow lower EV. For swings he gives a ladder of equity: 2-3%, 5%, at most 10%, or 20% for large caps. EV-R-20260109-012-a, EV-R-20260110-008-a, EV-R-20260113-030-a, EV-S-20260131-028-b
+- **Later evidence:** held and extended, seen on three or more dates. Short-sale restriction and scarce borrow lower EV. For swings he gives a ladder of equity: 2-3%, 5%, at most 10%, or 20% for large caps. EV-R-20260109-012-a, EV-R-20260110-008-a, EV-R-20251218-018-a, EV-R-20251204-032-a
 
 ### KR-0061 · Volume, tape and the index resize a trade; they rarely decide its direction
 - **Statement:** Volume is a dial set by family. About x2 is needed for a full-size capitulation (relative volume in crowded names, KR-0047); for a breakout, "Check vol spike or not, if yes -> EV of breakout increased"; volume alone is not enough for a breakdown. Tape and the 1-minute bar break are two ways to time a turn, and tape confirms a trade rather than carrying it, because tape can deceive. Held bids and asks are leaned on with a one-tick stop or traded on their break, and "those opp you can play huge size with tape confimation".
@@ -752,7 +752,7 @@ The rules below were frozen on evidence up to 30 November 2025 and then compared
 - **Counterexamples / exceptions:** none recorded of a flip without a level or a capitulation.
 - **Support timing:** decision-time accounts 3, after the fact 1, posted live 0, on 4 dates · **Period:** 2024-09-06 to 2025-01-31
 - **Detail:** KR-0506 ([Trade_Management.md](Trade_Management.md)); KR-1002 ([Discretionary_Reasoning.md](Discretionary_Reasoning.md)); KR-0308 ([Entry_Logic.md](Entry_Logic.md))
-- **Later evidence:** held, seen on three or more dates. EV-R-20260311-009-a, EV-R-20260321-016-a, EV-R-20260310-020-a
+- **Later evidence:** held, seen on one date. EV-R-20260321-016-a, EV-R-20260311-009-a, EV-R-20260310-020-a
 
 ### KR-0076 · Halts and news change the exit
 - **Statement:** His three halt cases differ. He left RCKT before a halt ("rckt trying to halt at 2.70 , so that i out all"); he held half of NFE into one with a plan for the reopen ("if go up immediately, then hold, and stop at halt open price / if go down immediately, then cut it"); and he held PTIX through one and sold after the reopen. Strong news justifies holding on a day-low stop ("also the hold should usd the day low ... because this is strong news"). Good-news risk caps shorts after extreme gap-downs (KR-0029), and an offering price can act as a magnet target.
@@ -808,7 +808,7 @@ The rules below were frozen on evidence up to 30 November 2025 and then compared
 - **Statement:** A pass states what was missing and stands after the stock moves: PSKY had no climax ("price 沒有super big green and green ... so I didn't short any capitulation"), and the trade he took later was "this time is short the breakdown". Misses are accepted when his rule said wait, the trade needed a chase or it was outside the playbook. They are criticised when he was absent, slow or lazy ("but why I missed , because im lazy"); not being at the screen is the most common stated cause.
 - **Type:** practice (decision-quality review)
 - **Strength:** preference
-- **Classification:** EXPLICIT · **Confidence:** MEDIUM — explicit on several dates, but only 7 rejected-trade records exist, and 43 of 95 missed-trade records give no cause.
+- **Classification:** EXPLICIT · **Confidence:** MEDIUM — explicit on several dates, but only 7 rejected-trade records exist, and 45 of 98 missed-trade records give no cause.
 - **Applies when:** reviewing passes and misses; **Does not apply / limits:** passes are under-recorded compared with taken trades.
 - **Evidence:** EV-R-20250814-016-a, EV-R-20250814-029-a, EV-R-20240926-020-a, EV-R-20250131-038-a, EV-R-20250611-010-a
 - **Counterexamples / exceptions:** none recorded of a pass he regraded because of the outcome.
@@ -1001,7 +1001,7 @@ The holdout was opened after the freeze. The statuses come from the review of th
 ## Limitations of the reconstruction
 
 - **Retrospective weight.** 1,597 of Oliver's 2,310 evidence records are retrospective. Only 97 of his 2,186 dated records were posted in the premarket or regular session of the trading day; the rest were written after the close, including 392 of the 435 that describe the decision state. The share of decision-time accounts varies by month, from 7 of 164 dated items in 2025-05 to 120 of 257 in 2025-01.
-- **Outcomes are mostly missing.** 502 of 655 trade records have no documented result, so no rule here says how often anything works, and no win rate, R multiple or P&L figure is implied.
+- **Outcomes are mostly missing.** 503 of 656 trade records have no documented result, so no rule here says how often anything works, and no win rate, R multiple or P&L figure is implied.
 - **Reported wins are not a win rate.** Among taken trades with a stated result, wins outnumber losses 99 to 26, because he chooses what to review and often reports losses only as a day total. His own figures are far lower: "my win rate only 3x%" (2025-05-06, EV-R-20250507-045-a), then "now my win rate become 40-50%" for one recent month (2025-09-27, EV-S-20250927-005-a), up from the "around 30-35%" he had assumed (S-20250927-011). A setup shown here with several wins and no loss, such as the bouncy ball (8 and 0), had losses he mentions only in passing: "many loss from bouncy ball short chinese name" (EV-R-20241010-001-d).
 - **Passes are under-recorded.** Only 7 rejected-trade records exist, so the gates (KR-0002) are tested mainly against taken trades and stated reasons.
 - **The comparative pairs were chosen where Oliver explained a difference.** Counts such as the higher timeframe dominating 7 of 28 pairs describe his explanations, not his trading.

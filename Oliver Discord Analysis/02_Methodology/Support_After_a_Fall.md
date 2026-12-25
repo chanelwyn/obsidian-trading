@@ -17,7 +17,7 @@ tags: [oliver-research, methodology]
 
 The blind test showed its main gap after a hard fall near a support: Oliver bought some of these cases and shorted others, and the framework could not say why. This document compares his documented decisions in that situation: 231 decisions on 185 stock-days (training 165, holdout 66). It covers drives and flushes at the open, gaps into or below daily support, slides into the day low, later legs after a base, and passes and waits. Student trades and cases without a stated side or a documented fall are left out.
 
-All cases are in [cases.jsonl](../08_Intermediate/Synthesis/P7-SUP/cases.jsonl). I checked 49 of them on the chart (41 stock-days). Most posts were written after the session. ‘Buy’ and ‘short’ mean the side he took, planned, missed or marked; the status is unclear in 65 cases. Results are known for 64 of 129 trades taken, so nothing here is a win rate, and nothing is advice.
+All cases are in [cases.jsonl](../08_Intermediate/Synthesis/P7-SUP/cases.jsonl). I checked 49 of them on the chart (41 stock-days). Most posts were written after the session. ‘Buy’ and ‘short’ mean the side he took, planned, missed or marked; the status is unclear in 66 cases. Results are known for 64 of 128 trades taken, so nothing here is a win rate, and nothing is advice.
 
 ## Summary
 
@@ -64,20 +64,20 @@ Ask the questions in this order. Counts are buy : short over all 231 cases. They
 
 | Known before the decision | All 231 | Forming 179 | Left out 46 | Trades taken | Pointed to |
 |---|---|---|---|---|---|
-| One fast leg into a higher level that still held | 34 : 4 | 26 : 3 | 4 : 0 | 26 : 2 | buy side |
+| One fast leg into a higher level that still held | 34 : 4 | 26 : 3 | 4 : 0 | 26 : 1 | buy side |
 | Higher level lost or next one clearly lower; no leg run since the open | 0 : 18 (2) | 0 : 14 (2) | 0 : 4 | 0 : 12 (1) | short side |
 | Higher level lost, later in the day | 6 : 10 (1) | 4 : 6 (1) | 2 : 4 | 5 : 3 | short side; buys mostly after a climax or a recovery |
-| Before the open: no bounce, shelf or lower highs at the low | 0 : 22 | 0 : 17 | 0 : 5 | 0 : 11 | short side |
+| Before the open: no bounce, shelf or lower highs at the low, where this led to the decision (weak premarkets that he bought, such as EA, are under the open) | 0 : 22 | 0 : 17 | 0 : 5 | 0 : 11 | short side |
 | No selling at the open, or rising lows before it | 9 : 2 (2) | 9 : 2 (2) | 0 : 0 | 6 : 2 (1) | buy side; both shorts lost |
 | Turn sign at the low (often his trigger) | 47 : 0 | 31 : 0 | 14 : 0 | 38 : 0 | buy side |
-| Small bars at the low without a real bounce | 5 : 26 | 4 : 19 | 1 : 6 | 4 : 7 | short side, with exceptions |
+| Small bars at the low without a real bounce | 5 : 26 | 4 : 19 | 1 : 6 | 4 : 6 | short side, with exceptions |
 | Bounce failed, price back at the low | 0 : 19 | 0 : 13 | 0 : 6 | 0 : 5 | short side |
 | Volume climax | 31 : 0 | 23 : 0 | 8 : 0 | 19 : 0 | buy side |
 | Fall without a volume climax, noted by him or seen on the chart | 17 : 0 (2) | 12 : 0 (2) | 4 : 0 | 12 : 0 | no short followed; two buys lost |
-| Volume drying up, mostly in a base at the low | 4 : 8 | 2 : 5 | 2 : 2 | 3 : 3 | leans to the short side; see ‘small bars’ above |
+| Volume drying up, mostly in a base at the low | 4 : 8 | 2 : 5 | 2 : 2 | 3 : 2 | leans to the short side; see ‘small bars’ above |
 | Fast leg, no higher level named, no climax, no reaction yet | 11 : 8 | 9 : 8 | 2 : 0 | 8 : 6 | mixed; see KR-1302 |
 | Daily uptrend | 14 : 4 (1) | 12 : 2 (1) | 1 : 2 | 11 : 1 | leans to the buy side |
-| Daily downtrend | 21 : 19 (2) | 14 : 13 (2) | 5 : 5 | 14 : 9 (1) | no lean |
+| Daily downtrend | 21 : 19 (2) | 14 : 13 (2) | 5 : 5 | 14 : 8 (1) | no lean |
 | First days after a steep run | 14 : 15 (2) | 11 : 12 (2) | 3 : 3 | 8 : 7 | no lean |
 | Index strong or turning up (rarely noted) | 15 : 0 | 13 : 0 | 2 : 0 | 11 : 0 | buy side |
 | Index weak (rarely noted) | 0 : 6 | 0 : 5 | 0 : 1 | 0 : 1 | short side |
@@ -96,7 +96,7 @@ Ask the questions in this order. Counts are buy : short over all 231 cases. They
 ### KR-1301 · A fast leg into a held level favours the bounce
 - **Statement:** The faster and steeper the leg into a held level, the more he expects a bounce: "Speed and slope is most important factor to play bounce". A slow move may pass through.
 - **Type:** preference
-- **Classification:** EXPLICIT · **Confidence:** HIGH — stated on five dates; 34 : 4 in the cases.
+- **Classification:** EXPLICIT · **Confidence:** HIGH — stated on five dates; 34 : 4 in the cases, where two buys were at measured-move areas (ASML, IBRX) and two shorts came as the level gave way (PONY, GPUS).
 - **Applies when:** at a daily, prior-day, offering or measured-move level; **Does not apply / limits:** he never gives a number for ‘fast’.
 - **Evidence:** EV-S-20260130-015-a, EV-S-20260130-014-a, EV-R-20250716-012-a, EV-R-20250716-032-a, EV-R-20241213-005-a, EV-R-20250618-011-a, EV-R-20250131-026-a · **Charts:** IMG-690dde0d3a40, IMG-4a11b7c954e5
 - **Counterexamples / exceptions:** NFE (EV-R-20260319-006-a), GPUS day 2 (EV-R-20251010-002-a), PONY (EV-R-20250604-005-a); on NU he waited for the short and missed the long (EV-R-20241115-046-a).
@@ -130,10 +130,10 @@ Ask the questions in this order. Counts are buy : short over all 231 cases. They
 - **Support timing:** decision-time accounts 3, after the fact 2, posted live 0, on 5 dates · **Period:** 2024-11-26 to 2026-04-23
 
 ### KR-1305 · Volume climax: strongest buy sign, most needed without a level
-- **Statement:** Since July 2025 he wants a last bar with about double volume before buying a capitulation: "no vol, no turn". At a held daily level he has bought without it.
+- **Statement:** Since July 2025 he wants a last bar with about double volume before buying a capitulation: "no vol, no turn". At a held daily level he has bought without it, and lost on NAK and UAMY.
 - **Type:** context-dependent
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — clear on six dates, but some of his own buys differ (CON-421).
-- **Applies when:** a flush without a named higher level; **Does not apply / limits:** the first doubled bar may not be the last.
+- **Applies when:** buying a capitulation, at a daily level too; **Does not apply / limits:** large companies rarely show such a bar (CON-421); the first doubled bar may not be the last.
 - **Evidence:** EV-R-20250715-016-a, EV-R-20250718-028-a, EV-R-20250718-035-a, EV-R-20250903-004-a, EV-R-20251022-005-a, EV-R-20251031-006-a, EV-R-20260312-004-a · **Charts:** IMG-278496c134f4, IMG-cc1770782e7a
 - **Counterexamples / exceptions:** GPUS, where the next bar was larger (EV-R-20251010-017-a); IBM (EV-R-20260424-005-a).
 - **Support timing:** decision-time accounts 0, after the fact 7, posted live 0, on 6 dates · **Period:** 2025-07-14 to 2026-03-11
@@ -150,10 +150,10 @@ Ask the questions in this order. Counts are buy : short over all 231 cases. They
 ### KR-1307 · Weak premarket at the low: short the opening break
 - **Statement:** Lower highs or a flat shelf at the premarket low, without a bounce, make the opening break a short, above all below a lost daily level. Rising premarket lows speak against it.
 - **Type:** preference
-- **Classification:** EXPLICIT · **Confidence:** HIGH — stated on six dates; 0 : 22 in the cases.
+- **Classification:** EXPLICIT · **Confidence:** HIGH — stated on six dates; 0 : 22 where the weak premarket led to the decision. Buys after a weak premarket (EA, LICY, HIMS) are counted under the open.
 - **Applies when:** at the open; **Does not apply / limits:** a stock already far down at long-term support (EA, EV-R-20250124-018-a).
 - **Evidence:** EV-R-20240922-001-b, EV-R-20250124-014-a, EV-R-20250502-012-a, EV-R-20250530-010-a, EV-R-20250624-015-a, EV-R-20260320-010-a · **Charts:** IMG-df27c344465e, IMG-a987131049d2
-- **Counterexamples / exceptions:** ARVN: premarket lows held, he shorted above the level and lost (EV-R-20250502-016-a, EV-R-20250502-021-a).
+- **Counterexamples / exceptions:** ARVN: premarket lows held, he shorted above the level and lost (EV-R-20250502-016-a, EV-R-20250502-021-a). After gaps of about 40% and 24% he bought LICY and HIMS although the premarket was weak, because the open went up (EV-R-20250116-035-a, EV-R-20250226-023-a).
 - **Support timing:** decision-time accounts 3, after the fact 3, posted live 0, on 6 dates · **Period:** 2024-09-20 to 2026-03-19
 
 ### KR-1308 · Massive gap: let the open decide

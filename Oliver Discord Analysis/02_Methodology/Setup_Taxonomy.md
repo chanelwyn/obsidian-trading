@@ -587,7 +587,7 @@ daily over-extended vs daily capitulation: same playbook under both names (EV-R-
 ### CON-004 · capitulation short timing
 
 capitulation short timing: "short the top" (EV-R-20250123-024-a, EV-R-20250123-017-a, EV-R-20251021-016-a, EV-R-20240830-007-a) vs front-side shorting lost / wait for the turn (EV-R-20241001-014-a, EV-R-20250122-019-a, EV-R-20251008-046-a). OPEN, context-dependent.
-- **Later evidence:** leans to one side (Wait for the back side on daily capitulation shorts). WVE and DVLT reviews wait for the prior daily bar low to break. Against this, an intraday three-leg run into yesterday's high is graded A+ short, though he had no shares to borrow. EV-R-20251212-004-a, EV-R-20260107-003-a, EV-R-20251218-013-a, EV-R-20251218-017-a
+- **Later evidence:** leans to one side (Wait for the back side on daily capitulation shorts). The WVE review waits for the prior daily bar low to break; the DVLT review calls the stock not yet back side, though he traded it. Against this, an intraday three-leg run into yesterday's high is graded A+ short, though he had no shares to borrow. EV-R-20251212-004-a, EV-R-20260107-003-a, EV-R-20251218-013-a, EV-R-20251218-017-a
 
 ### CON-005 · daily turn timing
 

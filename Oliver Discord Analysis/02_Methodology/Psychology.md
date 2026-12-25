@@ -21,7 +21,7 @@ This document reconstructs how Oliver describes and manages his own behaviour: o
 - Almost all of the evidence is **retrospective**. Of 545 psychology, discipline and mistake records, 398 are RETROSPECTIVE, 88 POST_OUTCOME, 45 DURING_EXECUTION and 14 PRE_DECISION. Most of it is Oliver describing himself after the session. Where a principle has decision-time accounts or live posts behind it, its support timing line says so.
 - Motives: this document reports only the reasons Oliver gives himself. Where he gives none, it describes the behaviour and does not guess at a motive.
 - Lessons Oliver teaches students, lessons about his own trading, and student self-reports are kept apart (see KR-0827 to KR-0829 and ‘Student self-reports’ below).
-- Counting units: "dates" means distinct US trading dates on which Oliver documents the item, out of **217 trading dates with Oliver review-channel evidence** (2024-08-19 to 2025-11-24). "Trades" means trade records with status `taken`: there are **287**, and **86** of them carry a recorded mistake. Counts come from the merged extraction (`01_Data/Trades.jsonl`, `01_Data/Evidence.jsonl`). They are lower bounds, because many reviews say ‘many mistakes’ without itemising them.
+- Counting units: "dates" means distinct US trading dates on which Oliver documents the item, out of **217 trading dates with Oliver review-channel evidence** (2024-08-19 to 2025-11-24). "Trades" means trade records with status `taken`: there are **288**, and **86** of them carry a recorded mistake. Counts come from the merged extraction (`01_Data/Trades.jsonl`, `01_Data/Evidence.jsonl`). They are lower bounds, because many reviews say ‘many mistakes’ without itemising them.
 - Working notes, the list of messages verified and the counting method: `../08_Intermediate/Synthesis/P5-PSY/notes.md`.
 
 ## Summary
@@ -91,7 +91,7 @@ This document reconstructs how Oliver describes and manages his own behaviour: o
 - **Statement:** Oliver accepts misses explicitly in two cases: setups outside his playbook ("I'm fine to miss or lose this one, because I still lack of this skill set"; "I don't mind miss this opp") and moves he would have had to chase. When he misses an easy setup he recognises, because he was lazy, had switched off or stopped early, he calls it unacceptable.
 - **Type:** context-dependent
 - **Classification:** CONTEXT_DEPENDENT · **Confidence:** MEDIUM — both sides are stated on several dates. The distinction is the researcher's synthesis of the two sets of statements; Oliver never states it as one rule.
-- **Applies when:** reviewing missed opportunities. 95 of the 655 trade records are status `missed`. **Does not apply / limits:** the boundary between ‘outside playbook’ and ‘should have caught’ moves over time as he adds setups (e.g. long-side breakouts in 2025).
+- **Applies when:** reviewing missed opportunities. 98 of the 656 trade records are status `missed`. **Does not apply / limits:** the boundary between ‘outside playbook’ and ‘should have caught’ moves over time as he adds setups (e.g. long-side breakouts in 2025).
 - **Evidence:** accepted: EV-R-20240914-007-a, EV-R-20241016-035-a, EV-R-20250218-012-a; criticised: EV-R-20240926-020-a, EV-R-20241116-001-a ("呢D 行為真係好唔要得" = ‘this behaviour is really unacceptable’), EV-R-20250131-038-a, EV-R-20250613-001-a
 - **Counterexamples / exceptions:** EV-R-20240909-013-b: he skipped MCRB because news made him "scared to trade capitulation with news", yet says he will take such trades next time (EV-R-20240909-015-a).
 - **Support timing:** decision-time accounts 0, after the fact 7, posted live 0, on 7 dates · **Period:** 2024-09-13 to 2025-06-12
@@ -224,7 +224,7 @@ This document reconstructs how Oliver describes and manages his own behaviour: o
 - **Statement:** Oliver attributes many missed easy trades to not being at the screen or not paying attention. He switched the computer off before the move on 9 dates (e.g. "I missed it because ... I already turn off my computer"). He was "lazy" or "too slow to change stock" on 6 dates (e.g. "why I missed, because im lazy", "too lazy too slow"). He was distracted on 3 dates ("too exited.. then take the short profit, then talk in discord"; exiting CLF because his attention was on MQ; missing PLUG while trading TLRY).
 - **Type:** practice (self-diagnosed failure mode)
 - **Classification:** EXPLICIT · **Confidence:** HIGH — his own statements on 15+ separate dates.
-- **Applies when:** reviewing missed in-playbook trades. **Does not apply / limits:** the share of misses is not measured: 43 of the 95 missed-trade records give no cause, so "most" in the title is not shown. Remedies are sparse. They are: start earlier than 9:15 because "not enough time for prep", keep watching strong or high-volume names, set alerts (an alert did not help when the computer was off, 2025-10-07).
+- **Applies when:** reviewing missed in-playbook trades. **Does not apply / limits:** the share of misses is not measured: 45 of the 98 missed-trade records give no cause, so "most" in the title is not shown. Remedies are sparse. They are: start earlier than 9:15 because "not enough time for prep", keep watching strong or high-volume names, set alerts (an alert did not help when the computer was off, 2025-10-07).
 - **Evidence:** EV-R-20240822-001-a, EV-R-20240913-009-a, EV-R-20241015-002-a, EV-R-20250522-027-a, EV-R-20250611-010-a, EV-R-20250613-001-a, EV-R-20251008-057-a, EV-R-20240926-020-a, EV-R-20241008-042-a, EV-R-20241023-015-a, EV-R-20250829-004-a, EV-R-20250829-015-a, EV-R-20240909-013-a, EV-R-20241106-038-a · **Charts:** IMG-c0e587b05cd1, IMG-0e6611066d48, IMG-8e0f6a140f06
 - **Counterexamples / exceptions:** chatting in Discord kept him at the screen and let him catch a trade (EV-R-20250522-023-a), and chatting while scalping was profitable (EV-R-20250714-009-a). Chat is not uniformly harmful.
 - **Support timing:** decision-time accounts 1, after the fact 13, posted live 0, on 13 dates · **Period:** 2024-08-21 to 2025-10-07
@@ -291,7 +291,7 @@ This document reconstructs how Oliver describes and manages his own behaviour: o
 - **Statement:** Oliver says he "不嬲都好少理同check" (‘has always rarely cared about or checked’) his win rate. In May 2025 he put it at ‘30-something percent’, saying win or loss matters less than holding winners for reward-to-risk. In September 2025 he found journal-app figures of 43-45% and credited selectivity practice.
 - **Type:** preference
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — two dates. The win-rate figures are his own journal screenshots (3-month tab 45%, 1-month 43%) and the counting basis is not shown, so they are UNVERIFIED as statistics.
-- **Applies when:** self-evaluation. **Does not apply / limits:** no independent trade-level win rate can be computed from the archive. Of 287 taken trades, 154 have an unknown result.
+- **Applies when:** self-evaluation. **Does not apply / limits:** no independent trade-level win rate can be computed from the archive. Of 288 taken trades, 154 have an unknown result.
 - **Evidence:** EV-R-20250507-045-a, EV-S-20250927-005-a, EV-S-20250927-008-a, EV-S-20250927-010-a, EV-S-20250927-012-a · **Charts:** IMG-4c33babaa8ee, IMG-6b340e648cbf
 - **Counterexamples / exceptions:** none found.
 - **Support timing:** decision-time accounts 0, after the fact 5, posted live 0, on 2 dates · **Period:** 2025-05-06 to 2025-09-27
@@ -331,7 +331,7 @@ Students describe their own psychology in playbook documents and chat: a first t
 
 ## Catalogue of recurring execution and psychological mistakes
 
-Denominators: **trades** = taken trades with a recorded mistake (86 of 287 taken trades); **dates** = trading dates on which Oliver documents the mistake (out of 217 trading dates with review-channel evidence, 2024-08-19 to 2025-11-24). Categories overlap: one trade can appear in several rows. Counts are lower bounds, because Oliver often writes ‘many mistakes’ without itemising. Where a row has no trade count, the mistake is described at day level without identifiable trades. All support is retrospective unless noted.
+Denominators: **trades** = taken trades with a recorded mistake (86 of 288 taken trades); **dates** = trading dates on which Oliver documents the mistake (out of 217 trading dates with review-channel evidence, 2024-08-19 to 2025-11-24). Categories overlap: one trade can appear in several rows. Counts are lower bounds, because Oliver often writes ‘many mistakes’ without itemising. Where a row has no trade count, the mistake is described at day level without identifiable trades. All support is retrospective unless noted.
 
 | # | Mistake | Oliver's wording (original; gloss) | Documented occurrences | Documented remedy | Evidence IDs |
 |---|---|---|---|---|---|

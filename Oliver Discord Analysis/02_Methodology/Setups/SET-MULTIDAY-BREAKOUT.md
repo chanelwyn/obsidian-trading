@@ -28,7 +28,7 @@ The multi-day breakout is a break through daily resistance or out of a multi-day
 | Oliver evidence / all evidence | 39 / 39 (37 review-channel posts, 2 live-room posts) |
 | Temporal class (extraction) | 31 RETROSPECTIVE, 5 PRE_DECISION (watchlist rows, alerts and one in-session forecast), 2 POST_OUTCOME, 1 DURING_EXECUTION |
 | Trades by status | 24: taken 7, missed 6, rejected 0, unclear 9, hypothetical 2 |
-| Trades with a documented result | 5 of 24 (5 win). One of the five is a room member's trade (TRD-20250506-PONY-02), and one (Unity 2024-09-13) is labelled a second-day play; 19 have no documented result |
+| Trades with a documented result | 4 of 24 (4 win). One of the four (Unity 2024-09-13) is labelled a second-day play; 20 have no documented result. A room member's trade (TRD-20250506-PONY-02) is in the set but not counted as a result |
 | Chart records | 44 |
 | Overall confidence | MEDIUM (HIGH for the day-1/day-2/day-3 definition; LOW for outcomes) |
 
@@ -181,7 +181,7 @@ The multi-day breakout is a break through daily resistance or out of a multi-day
 - Focusing on Day 1 and Day 2 only: "normally i only focus day 1 or day 2". [EXPLICIT · MEDIUM] EV-R-20250507-024-a
 
 ## 20. Successful historical examples
-Results are documented for 5 of 24 trades. Listed here are Oliver's own trades with a documented result. Unity 2024-09-13, which he labels a second-day play, appears in [SET-SECOND-DAY-PLAY](SET-SECOND-DAY-PLAY.md). A room member's PONY breakout (TRD-20250506-PONY-02), reported by Oliver, is not evidence of his own execution.
+Results are documented for 4 of 24 trades. Listed here are Oliver's own trades with a documented result. Unity 2024-09-13, which he labels a second-day play, appears in [SET-SECOND-DAY-PLAY](SET-SECOND-DAY-PLAY.md). A room member's PONY breakout (TRD-20250506-PONY-02), reported by Oliver, is not evidence of his own execution.
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
@@ -255,7 +255,7 @@ Results are documented for 5 of 24 trades. Listed here are Oliver's own trades w
 - **Definition (day-1/day-2/day-3 and daily-level breaks): HIGH.** Stated on three dates and checked in the originals: R-20250507-019 to -044, R-20250926-019 to -030, R-20251003-001 to -018.
 - **Conditions: MEDIUM to HIGH.** The quiet Day 2 is clear. How quiet it must be, and how much of Day 1 it may give back, is not quantified.
 - **Entries: MEDIUM.** Several trigger forms, mostly one example each. **Exits: MEDIUM.** **Stops: LOW-MEDIUM.**
-- **Examples: LOW.** 5 of 24 trades have a documented result. Of Oliver's own day-3 or multi-day breakout trades, only RXRX has a documented result, and there are six documented misses.
+- **Examples: LOW.** 4 of 24 trades have a documented result. Of Oliver's own day-3 or multi-day breakout trades, only RXRX has a documented result, and there are six documented misses.
 - **Timing of the evidence.** 31 of 39 items are retrospective. The PRE_DECISION items are watchlist screenshots, an alert, and one in-session forecast (CAN, 2025-09-25).
 - **Open questions:**
   - how the short mirror is managed: no executed short with a documented result follows the CPRI rule;

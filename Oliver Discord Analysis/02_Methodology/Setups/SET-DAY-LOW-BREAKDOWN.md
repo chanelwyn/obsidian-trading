@@ -26,10 +26,10 @@ This is the [breakdown short](SET-BREAKDOWN-SHORT.md) in which the broken level 
 | Parent / children | Parent [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md); no children. Shares the day-low base with [SET-BOUNCY-BALL](SET-BOUNCY-BALL.md) (section 22) |
 | Period seen | Trading dates 2024-08-20 to 2025-10-03. The last concrete case is NUAI on 2025-09-30; the general rule was posted on 2025-10-04 ET |
 | Evidence (Oliver / all) | 18 / 21 records (3 student) on 16 trading dates. 5 decision-time accounts (DURING_EXECUTION), 13 retrospective |
-| Trades | 13 on 12 trading dates: taken 5, unclear 4, watched 2, missed 1, hypothetical 1. All short |
-| Trades with a documented result | 1 of 13 (LUNR, win). 12 have no documented result |
+| Trades | 13 on 12 trading dates: taken 6, unclear 3, watched 2, missed 1, hypothetical 1. All short |
+| Trades with a documented result | 2 of 13 (LUNR and MNSO, wins). 11 have no documented result |
 | Chart records | 20: 2-minute 15, 2-minute plus daily 3, daily 1, hand-drawn schematic 1. Platform DAS 13 |
-| Overall confidence | MEDIUM. Named on many dates and used during the session, but only one documented result, and most day-low-specific conditions are retrospective |
+| Overall confidence | MEDIUM. Named on many dates and used during the session, but only two documented results, and most day-low-specific conditions are retrospective |
 
 Counts come from a script run over `08_Intermediate/Synthesis/setup_DAY-LOW-BREAKDOWN.tsv`. Several day-low statements found by text search are cited below but sit outside that digest (for example EV-R-20250401-030-a, EV-R-20241220-027-a, EV-R-20250504-008-a). The parent digest also holds day-low records that the child's label pattern misses, such as EV-R-20250111-007-a.
 
@@ -221,8 +221,9 @@ As in the [parent entry](SET-BREAKDOWN-SHORT.md), plus:
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
 | 2024-09-23 | LUNR | TRD-20240923-LUNR-01; EV-R-20240924-003-a | IMG-19ff05c8d856 | Drifted at about 8.8-9.25 in extended hours, sold off from 09:30 and stepped down to a low of about 8.23-8.25 (chart) | Shorted the break of that low (about 8.24, about 10:29) with 6k shares: "enough for me to win 1k" | "not a very big move"; the ideal size for the stock's liquidity was 20k-50k shares |
+| 2024-09-24 | MNSO | TRD-20240924-MNSO-01; EV-R-20240925-002-a, EV-R-20240925-003-a | IMG-6ca4108f9054 | Day 2; premarket spike near 13.65, sell-off from the open to about 12.82, weak bounce to about 13.0 (chart record) | Broke the day low about 10:06; sold about 12.79, covered about 12.63 on the same bar (fill marks on his chart; no amount stated) | "Breakdown day low, Bouncy ball short again" |
 
-Four taken trades (MNSO 2024-09-24, JBLU 2024-10-30, ZI 2024-11-13, SOUN 2025-02-14) and four unclear trades have no documented result. They are not listed.
+Four taken trades (LI 2024-08-28, JBLU 2024-10-30, ZI 2024-11-13, SOUN 2025-02-14) and three unclear trades have no documented result. They are not listed.
 
 ## 21. Failed historical examples
 
@@ -283,7 +284,7 @@ Oliver evidence records by month: 2024-08 2, 09 2, 10 1, 11 2, 12 1, 2025-01 4, 
 ## 26. Supporting evidence references
 
 - EV-R-20240821-002-a: "Easiest Play: VIPS Short Day low breakdown" (first use)
-- EV-R-20240924-003-a: LUNR day-low short, the only documented result
+- EV-R-20240924-003-a: LUNR day-low short, the only result he states
 - EV-R-20241114-026-a and EV-R-20241114-029-a: ZI, "just short the day low"; fills; profit near 10.50
 - EV-R-20241127-016-a and EV-R-20241127-022-a: KSS, repeated breaks that cannot fall
 - EV-R-20250130-023-a: "just short 9 the day low breakdown ... find the Right stock"
@@ -304,7 +305,7 @@ Oliver evidence records by month: 2024-08 2, 09 2, 10 1, 11 2, 12 1, 2025-01 4, 
 | Entries | MEDIUM | First break and repeat breaks are both documented; timing rests on a few charts |
 | Stops | UNKNOWN | Nothing stated for this form |
 | Exits | LOW | Three short remarks (ZI, LUNR, SOUN) |
-| Examples and outcomes | LOW | 1 of 13 trades has a documented result; failures are pattern observations, not trades |
+| Examples and outcomes | LOW | 2 of 13 trades have a documented result; failures are pattern observations, not trades |
 
 Limitations:
 

@@ -20,7 +20,7 @@ Where profit is taken and what ends a trade is in [Exit_Logic.md](Exit_Logic.md)
 
 Training material only (US Eastern trading dates before 2025-12-01). This is a research reconstruction of a documented discretionary method, not advice.
 
-**Data limits.** Of the 287 taken trades in `01_Data/Trades.jsonl`, 105 carry a management note and 24 have two or more recorded entries. Oliver declined to publish his real execution markers because "每個出入點都有唔同既size, 有D 係open position, 有D 係add / reduce size" (‘every entry and exit has a different size; some open a position, some add or reduce size’), and said even he could not read them (QSI, 2025-01-06). Management is therefore reconstructed mostly from his words.
+**Data limits.** Of the 288 taken trades in `01_Data/Trades.jsonl`, 104 carry a management note and 24 have two or more recorded entries. Oliver declined to publish his real execution markers because "每個出入點都有唔同既size, 有D 係open position, 有D 係add / reduce size" (‘every entry and exit has a different size; some open a position, some add or reduce size’), and said even he could not read them (QSI, 2025-01-06). Management is therefore reconstructed mostly from his words.
 
 **Support timing** counts the cited evidence items by extraction temporal class, as in [Exit_Logic.md](Exit_Logic.md): decision-time accounts = `PRE_DECISION` or `DURING_EXECUTION` (mostly review accounts of execution), "after the fact" = `POST_OUTCOME` or `RETROSPECTIVE`. *Posted live* counts messages posted in the premarket or regular session of the trading day.
 
@@ -241,7 +241,7 @@ Training material only (US Eastern trading dates before 2025-12-01). This is a r
   | 8. No swing piece kept | U, BULL, CYPH | KR-0510 |
   | 9. Size discomfort cutting the hold | PSKY "too big" and "too fast" | KR-0807 |
 
-  Denominator: 86 of the 287 taken trades record a mistake; 45 of these mention an early exit, holding, cutting, management or size (keyword count on the trade records, approximate).
+  Denominator: 86 of the 288 taken trades record a mistake; 45 of these mention an early exit, holding, cutting, management or size (keyword count on the trade records, approximate).
 - **Type:** practice (stated lessons)
 - **Classification:** EXPLICIT · **Confidence:** HIGH — each kind is in his own words; kinds 1, 5 and 7 on several dates.
 - **Applies when:** reviewing management; **Does not apply / limits:** counterfactual profits in these lessons are his own estimates.

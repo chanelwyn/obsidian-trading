@@ -26,8 +26,8 @@ Buying a strong stock as it breaks a resistance level: the premarket high, the d
 | Parent / children | none / [SET-RANGE-AT-TOP-BREAKOUT](SET-RANGE-AT-TOP-BREAKOUT.md) |
 | Period seen | 2024-08-20 to 2025-11-13 (99 trading dates with evidence) |
 | Oliver evidence / all evidence | 222 / 227 (205 records match the parent's labels; 22 more match only the child's labels) |
-| Trades by status (149) | taken 58 · missed 29 · unclear 43 · hypothetical 9 · student 8 · watched 2 |
-| Trades with a documented result | 32 of 149: Oliver's taken trades 26 (23 win, 2 loss, 1 mixed), 1 third-party trade (win), 5 student trades (1 win, 3 loss, 1 mixed); 117 have no documented result |
+| Trades by status (150) | taken 59 · missed 30 · unclear 43 · hypothetical 9 · student 8 · watched 1 |
+| Trades with a documented result | 32 of 150: Oliver's taken trades 27 (24 win, 2 loss, 1 mixed), 5 student trades (1 win, 3 loss, 1 mixed); 118 have no documented result |
 | Chart records | 241 (229 from parent labels, 12 from child labels only) |
 | Timing of Oliver's evidence | 171 retrospective, 8 post-outcome, 32 during execution, 11 pre-decision |
 | Overall confidence | HIGH for the definition; MEDIUM for conditions, exits and outcomes (section 27) |
@@ -277,6 +277,7 @@ These are Oliver's taken trades with a documented win. Range-at-top wins (CLSK, 
 | 2025-01-22 | RR | TRD-20250122-RR-01; EV-R-20250123-009-a | IMG-b89d336ce5a1 | Trade-idea alert; opening-bar high 3.40 | Long the break; all out when "fast and slow"; about 400 USD | A winning trade he graded "C" and did not like: "大部分都係C trade for me" (‘most were C trades for me’) (EV-R-20250123-011-a) |
 | 2025-01-23 | ASTS | TRD-20250123-ASTS-01; EV-R-20250124-025-a | IMG-453adc487644 | Premarket resistance | "long the breakout pre market resistance ... also momentum trade" | With EA, ‘both made over 2k very soon’ |
 | 2025-03-31 | ICCT | TRD-20250331-ICCT-01; EV-R-20250401-002-a, EV-R-20250401-010-a | IMG-861aa9b0d0c5 | Low float meeting Lance's list | Breakout with volume; small size | "I earn small just because I played small" |
+| 2025-03-31 | WOLF | TRD-20250331-WOLF-01; EV-R-20250401-044-a, EV-R-20250401-045-a | IMG-bb8967b69f06 | Day 2 back into the day-1 range; stops above 2.60 | 7k shares at the 2.60 break; "earn very fast move" (no amount) | ‘Not A+, but this is an easy trade’ |
 | 2025-06-10 | UNCY | TRD-20250610-UNCY-01; EV-R-20250611-007-a | IMG-ed27406425eb | Opening range near 0.5 | Sold on the spike bar; the 2-minute bar low held to 0.71 | "the sad thing is ... eat the same bar at the spike" |
 | 2025-06-18 | ACXP | TRD-20250618-ACXP-01; EV-R-20250619-004-a, EV-R-20250619-005-a | IMG-239ddec52f5c | Level 0.72 | 0.72 to 0.74 scalp | "then 700 usd come from this" |
 | 2025-07-07 | WOLF | TRD-20250707-WOLF-01; EV-R-20250708-008-a, EV-R-20250708-009-a | IMG-f11c7e42e224 | Strong stock; huge ask at the 1.75/1.80 day high | Long as green prints took the ask; P&L row 425.28 | "the bad part is i missed ... whole move" (EV-S-20250708-003-b) |
@@ -292,9 +293,8 @@ These are Oliver's taken trades with a documented win. Range-at-top wins (CLSK, 
 | 2025-01-08 | FUBO | TRD-20250108-FUBO-02; EV-R-20250109-014-a, EV-R-20250109-019-a | IMG-1af37e0fbabd | Plan: wait for $5; "if really stand above $5 ... daily false breakdown, support play" | First $5 break failed and was stopped; a re-entry near the pullback low with an add on the next break followed (TRD-20250108-FUBO-03, result not stated) | Treated as process: "fail then stop ... then it is important to observe how it pullback" |
 | 2025-04-02 | QSG | TRD-20250402-QSG-01; EV-R-20250403-005-a, EV-R-20250403-006-a | none | Capitulation bounce; waited for the real break of 5; thought the spread was small | Long 5.36 in huge size; stopped | "that 5 breakout is my big loss"; "Classic over trading day" |
 | 2025-07-09 | TLRY (first leg) | TRD-20250709-TLRY-01; EV-R-20250710-021-a | IMG-8caf57ff3e6b | 0.6200 premarket resistance | First break was a fake; -700 USD | "然後一個假突破輸700 usd" (‘then a fake breakout lost 700 USD’); TLRY still ended "about 1.8k" |
-| 2025-03-31 | WOLF | TRD-20250331-WOLF-01; EV-R-20250401-044-a, EV-R-20250401-054-a | IMG-bb8967b69f06 | Day 2 back into the day-1 range; stops above 2.60 | 7k shares at the 2.6 break; fast first move, then a consolidation long that "just can't go" | ‘not A+, but this is easy trade’; "win and lose ... no any meaningful pnl" (mixed) |
 
-Losses are under-reported compared with wins: 23 of the 26 documented results on Oliver's taken trades are wins. ZETA's earlier losing attempts are mentioned but not itemised (EV-R-20241115-040-a). Five student trades have results (1 win, 3 losses, 1 mixed: TRD-20250115-QBTS-01, TRD-20250129-VFC-01, TRD-20250213-HOOD-01, TRD-20250212-LYFT-03, TRD-20251002-TSHA-01). They are counted, not used as evidence of Oliver's method.
+Losses are under-reported compared with wins: 24 of the 27 documented results on Oliver's taken trades are wins. ZETA's earlier losing attempts are mentioned but not itemised (EV-R-20241115-040-a). Five student trades have results (1 win, 3 losses, 1 mixed: TRD-20250115-QBTS-01, TRD-20250129-VFC-01, TRD-20250213-HOOD-01, TRD-20250212-LYFT-03, TRD-20251002-TSHA-01). They are counted, not used as evidence of Oliver's method.
 
 ## 22. Similar-looking counterexamples
 
@@ -391,10 +391,10 @@ Three records have no trading date. Trades by month follow the same shape (peak 
 | Conditions vs grade | MEDIUM | Separating base conditions from A+ requirements (section 9) is my inference from his grading |
 | Entries and stops | HIGH / MEDIUM | 1-minute breakout-bar stop and one-tick entries are explicit. Variants come from single examples |
 | Exits and management | MEDIUM | The stated holding rule conflicts with frequent spike exits (CON-250) |
-| Examples | MEDIUM | 26 of 58 taken trades have a result, 23 of them wins; amounts are rare |
+| Examples | MEDIUM | 27 of 59 taken trades have a result, 24 of them wins; amounts are rare |
 
 - **Retrospective share.** 171 of 222 Oliver records are retrospective reviews. Decision-time accounts are 32 during-execution and 11 pre-decision records.
-- **Missing outcomes.** 117 of 149 trades have no documented result, and wins are reported far more often than losses. Win counts here say nothing about expectancy.
+- **Missing outcomes.** 118 of 150 trades have no documented result, and wins are reported far more often than losses. Win counts here say nothing about expectancy.
 - **Label noise.** The label patterns catch every "breakout" word, including breakout triggers inside reversal setups (section 22) and third-party examples (Lance, SMB). Those were separated by reading, not by rule.
 - **Extraction uncertainties.** "min bar low" has no stated timeframe (ESC-TB-R-2025-05-b-01). The NIO/XPEV 8k breakout of 2024-12-09 is ambiguous (ESC-TB-R-2024-12-a-01). Whether SOUN 2025-02-18 was taken is unclear (ESC-TB-R-2025-02-a-02). The SMR circle mapping is unconfirmed (ESC-VB-R-2024-10-b-01).
 - **Open questions.**
@@ -471,7 +471,7 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
   - The March rule may be a lesson drawn after December.
   - The 12-10 trade was a fallback on a dull day ("周圍搵野炒", looking around for anything to trade).
 - **Status:** OPEN
-- **Later evidence:** leans to one side (B: gap-up breakout long after a pause day). IRBT, day 3 gapping above the day-1 high after a day-2 pullback, is called a perfect daily chart. This is not the capitulating gap-up runner that the March rule excluded. EV-R-20251208-003-a, EV-R-20251208-006-a, EV-R-20260318-029-a
+- **Later evidence:** still open. IRBT, day 3 gapping above the day-1 high after a day-2 pullback, is called a perfect daily chart, and he bought its dip, not the break. A pause day sets it apart from the capitulating gap-up runner of the March rule, so it does not answer the conflict. EV-R-20251208-003-a, EV-R-20251208-006-a, EV-R-20260318-029-a
 
 ### CON-250 · "Hold it" with the bar low vs selling into the first spike
 

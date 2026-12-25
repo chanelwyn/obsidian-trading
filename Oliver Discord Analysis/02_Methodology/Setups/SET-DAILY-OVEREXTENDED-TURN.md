@@ -26,7 +26,7 @@ A multi-day reversal. A stock whose daily chart has run vertically ("daily over 
 | Related setups | [SET-CAPITULATION](SET-CAPITULATION.md), [SET-OPENING-DRIVE-FAILED](SET-OPENING-DRIVE-FAILED.md), [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md), [SET-BOUNCE-SHORT](SET-BOUNCE-SHORT.md), [SET-ANTI](SET-ANTI.md), [SET-SECOND-DAY-PLAY](SET-SECOND-DAY-PLAY.md), [SET-MULTIDAY-BREAKOUT](SET-MULTIDAY-BREAKOUT.md) |
 | Period seen | 2024-08-19 to 2025-11-13 (plus two 2019 cases in Oliver's historical case list) |
 | Oliver evidence / all evidence | 72 / 76 (43 trading dates) |
-| Trades by status | taken 12, missed 6, rejected 2, hypothetical 4, watched 2, unclear 24, student 3 |
+| Trades by status | taken 12, missed 7, rejected 2, hypothetical 4, watched 1, unclear 24, student 3 |
 | Trades with a documented result | 10 of 53: Oliver 7 (6 wins, 1 loss), students 3 (2 wins, 1 loss). The RR Day-3 loss (TRD-20250925-RR-01) is linked under ANTI and bounce short but belongs to this context |
 | Chart records | 87; viewed for this entry: IMG-8354b2a977ae (SERV daily), IMG-7e51731bbe14 (RR daily), IMG-7d6daca91cbc (CRML daily) |
 | Support timing (Oliver items) | retrospective 62, pre-decision 8, during execution 1, post-outcome 1 |
@@ -163,7 +163,7 @@ A multi-day reversal. A stock whose daily chart has run vertically ("daily over 
 | 2025-07-29 | TLRY (long) | TRD-20250729-TLRY-01; EV-R-20250730-002-a, EV-R-20250730-010-a | IMG-852d9921d8a3 | "Classic daily capitulation" down (gap of about -20% into daily support); opening drive failed | Bought the prior-bar-high break, quick scalp to the premarket range (chart shows sells above buys) | "what i did is stilll easy" |
 | 2025-09-11 | RZLV | TRD-20250911-RZLV-01; EV-R-20250912-020-a, EV-R-20250912-022-a, EV-R-20250912-026-a | IMG-e09d3889706d, IMG-fc04b2f44d2a | Daily over-extended, gap up and an opening drive up that failed | Short 7.30 at 09:37 on the prior-bar-low break; covers at 7.08 and 6.74 | ‘perfect picture’; "didn't play big enough ... only play 2400 and earn 1k" |
 
-Trades with no documented result (counted, not listed): 43 of 53, mostly reviews and examples (24 unclear, 6 missed, 4 hypothetical, 2 watched, 2 rejected, 5 taken without result: CAPR, MSTR, TEM, PONY and VFF). Student trades (3, two wins and one loss) are not evidence of Oliver's method.
+Trades with no documented result (counted, not listed): 43 of 53, mostly reviews and examples (24 unclear, 7 missed, 4 hypothetical, 1 watched, 2 rejected, 5 taken without result: CAPR, MSTR, TEM, PONY and VFF). Student trades (3, two wins and one loss) are not evidence of Oliver's method.
 
 ## 21. Failed historical examples
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |

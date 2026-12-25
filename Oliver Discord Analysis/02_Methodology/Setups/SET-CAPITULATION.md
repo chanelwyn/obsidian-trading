@@ -27,7 +27,7 @@ This is a research reconstruction of a documented discretionary method, not advi
 | Parent / children | parent of [SET-CAPITULATION-SHORT](SET-CAPITULATION-SHORT.md) and [SET-CAPITULATION-LONG](SET-CAPITULATION-LONG.md) |
 | Period seen | evidence trading dates 2024-08-20 to 2025-11-12 (90 dates in the parent digest); Oliver's case list (posted 2024-12-14) also cites cases from 2019-10 and 2024-05 (EV-S-20241214-002-b to -e) |
 | Oliver evidence / all evidence | parent digest 214 / 219 (5 student items); family union incl. child-only label matches 229 / 234 |
-| Trades by status | parent digest 121: taken 72, unclear 24, missed 15, hypothetical 7, rejected 2, watched 1. Family union 136: taken 86, unclear 25, missed 15, hypothetical 7, rejected 2, watched 1 |
+| Trades by status | parent digest 121: taken 72, unclear 23, missed 17, hypothetical 7, rejected 2. Family union 136: taken 86, unclear 24, missed 17, hypothetical 7, rejected 2 |
 | Trades with a documented result | parent digest 35 of 121 (win 25, loss 8, mixed 2); family union 36 of 136 (win 26, loss 8, mixed 2). 50 taken trades in the union have no documented result; amounts are mostly unstated |
 | Direction of trades (union) | long 61, short 51, unclear/unknown 23, both 1; several "short" trades are bounce or breakdown shorts after a downside capitulation, not upside-capitulation shorts (see the child entries) |
 | Chart records | 204 (parent digest); 225 (family union) |
@@ -354,14 +354,14 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 - **Position B:** on NAK the volume looked big but ‘the real capitulation volume always comes later’; on GPUS the next bar printed "vol 再x2" (vol x2 again) and cost him about 1k in a second. EV-R-20250718-026-a, EV-R-20251010-020-a
 - **Explanation:** his fix is the right side of the V: let the turn show before acting. No rule is documented for telling the final x2 bar from an earlier one.
 - **Status:** OPEN
-- **Later evidence:** leans to one side (Volume x2 arms the trade; a turn confirms). RERE, ORBS and IBRX pair doubled volume with a turn trigger. IBRX shows another x2 bar can follow and that the low can be pierced first. EV-R-20260312-009-a, EV-R-20260311-009-a, EV-R-20260325-030-a, EV-R-20260325-046-a
+- **Later evidence:** leans to one side (Volume x2 arms the trade; a turn confirms). RERE, ORBS and the later IBRX lots pair doubled volume with a turn trigger; the first two small IBRX lots came before both. IBRX shows another x2 bar can follow and that the low can be pierced first. EV-R-20260312-009-a, EV-R-20260311-009-a, EV-R-20260325-031-a, EV-R-20260325-046-a
 
 ### CON-204 · "No news" as a must versus a winning capitulation long on a news gap
 - **Position A:** "no news" is one of the four must-haves (2025-07-24); "capitulation is not good , if stock have news" (2024-09-16); CODX and GEO lost or were avoided because of news. EV-R-20250725-005-a, EV-R-20240918-005-a, EV-R-20251029-038-a, EV-R-20241107-015-a
 - **Position B:** HUMA (2025-10-07) "also is a Tier 1 gap" (a fresh-news gap down, about -32%), yet he took and won the capitulation long, noting "the daily support 1.5-1.6". EV-R-20251008-019-a, EV-R-20251008-024-a, EV-R-20251008-036-a
 - **Explanation:** possibly the type of news matters: news fully priced into a large opening gap, with daily support below, versus news that keeps driving the trend intraday (CODX offering). He also says the point is to know the news ("有必要知道個news"), not only to avoid it. This explanation is INFERRED; Oliver does not state it.
 - **Status:** OPEN
-- **Later evidence:** settled (No news is preferred, not a must). News makes capitulation hard mode, to be played only if the impact can be judged. He bought IBRX knowing of the FDA warning, after waiting for doubled volume. EV-R-20260325-051-a, EV-R-20260325-015-a, EV-R-20260325-043-a
+- **Later evidence:** settled (No news is preferred, not a must). News makes capitulation hard mode, to be played only if the impact can be judged. He bought IBRX on the day of an FDA warning, which he had not seen when he first looked. He speaks of waiting for doubled volume, but by his own list the first two of four lots came before it. EV-R-20260325-051-a, EV-R-20260325-031-a, EV-R-20260325-015-a, EV-R-20260325-043-a
 
 ### CON-205 · Quick EMA/VWAP targets versus holding for more
 - **Position A:** targets are the 10 EMA, then the 20 EMA and VWAP; he takes profit at the first momentum loss. EV-R-20250402-014-a, EV-R-20251016-067-a, EV-R-20250619-008-a

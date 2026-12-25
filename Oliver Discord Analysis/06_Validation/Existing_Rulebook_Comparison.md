@@ -26,13 +26,13 @@ The archive already held an older rulebook, and the vault holds Chan's own setup
 | Verdict | Older rulebook | Chan's notes | Meaning |
 |---|---|---|---|
 | Confirmed | 126 | 78 | his posts say or show it |
-| Overstated | 59 | 59 | right in part, but stated as wider, stricter or more certain than he does |
-| Contradicted | 19 | 23 | his posts say otherwise, or the facts of the example are wrong |
-| False precision | 10 | 3 | a number, order or threshold he does not give |
-| Not found | 9 | 11 | the searches found nothing. That is no proof that he never said it |
-| Own addition | 0 | 35 | Chan's own routine. No claim about Oliver, so nothing to correct |
+| Overstated | 62 | 60 | right in part, but stated as wider, stricter or more certain than he does |
+| Contradicted | 18 | 23 | his posts say otherwise, or the facts of the example are wrong |
+| False precision | 9 | 0 | a number, order or threshold he does not give |
+| Not found | 8 | 12 | the searches found nothing. That is no proof that he never said it |
+| Own addition | 0 | 36 | Chan's own routine. No claim about Oliver, so nothing to correct |
 
-Both comparisons read messages, evidence records and chart records. They opened almost no chart images. A second reader did not repeat them, so single verdicts can be wrong. The decision-changing ones below were checked again against the rule check and the later evidence.
+Both comparisons read messages, evidence records and chart records. They opened almost no chart images. The final audit read 24 of the 432 verdicts again: 18 held, 5 were partly wrong and 1 was wrong. All six had been too strict or in the wrong category; they are corrected here, with one similar verdict from outside the sample. So expect that some of the other verdicts are too strict as well. The decision-changing ones below were checked again against the rule check and the later evidence.
 
 ## The older rulebook
 
@@ -48,14 +48,14 @@ Both comparisons read messages, evidence records and chart records. They opened 
 | A 2x volume bar is mandatory | It is his signal for a full-size capitulation. In crowded names relative volume can be enough, and waiting for it can miss the move | KR-0047, CON-401, CON-421; EV-R-20250718-028-a, EV-R-20251015-037-a |
 | A daily turn needs a failed opening drive **and** a trend turn | He numbers them as two separate best cases | KR-0026; EV-R-20241001-012-a |
 | Never catch a falling knife | He teaches the right side of the V. He also buys some fast flushes | KR-0056, CON-208; EV-R-20241113-005-a, EV-R-20241218-018-a |
-| Take half off at breakeven, trail the rest | He says this is what Lance would do and that he could not hold it | KR-0072; EV-R-20240906-002-c |
+| For ASTS, use Lance's rule: half off at breakeven, trail the rest | He says this is what Lance would do and that he could not hold it himself | KR-0072; EV-R-20240906-002-c |
 | Theme news: put up to 20% into the names that profit | He bought the leader's laggard itself, 200 shares, to avoid names already up 10% | KR-0030, KR-1333; EV-R-20251204-030-a |
 | Every direct offering is a short towards the offering price | He also warns that a huge gap down on an offering has good odds of going up | KR-0029, KR-1308, KR-1322; EV-R-20251016-084-a |
 | The DRUG break of 5 dollars was a high-win-rate buy | He wrote "actually not easy if do the breakout 5", and he missed the trade | EV-R-20241016-029-a |
 
 ### Numbers he does not give
 
-One tick beyond the prior 2-minute bar for the trail; a 30% to 40% gap as a bounce signal; half out at VWAP; ‘4 dollars from the 10 EMA’; a base of 2 to 4 minutes; ‘90% green’ tape; 100 million shares on day 1; bars of 2 million shares; ‘more than 10%’ as far from the EMA; 80% of levels formed in extended hours. Each comes from one stock on one day, or from nowhere. The method has no fixed measure for these (KR-0021, KR-0045).
+One tick beyond the prior 2-minute bar for the trail; a 30% to 40% gap as a bounce signal; half out at VWAP; ‘4 dollars from the 10 EMA’; a base of 2 to 4 minutes; ‘90% green’ tape; 100 million shares on day 1; bars of 2 million shares; 80% of levels formed in extended hours. Each comes from one stock on one day, or from nowhere. ‘About 10% from the EMA’ he does use, twice (BTCS, 9 July 2025, R-20250710-039; NFE, 18 March 2026, EV-S-20260319-072-a), but as a description and not as a threshold. The method has no fixed measure for these (KR-0021, KR-0045).
 
 ### Dates
 
