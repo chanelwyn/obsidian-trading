@@ -351,7 +351,7 @@ def main() -> None:
 
         # trade journal CSV
         with (DATA / f"Trade_Journal{suffix}.csv").open("w", encoding="utf-8", newline="") as fh:
-            w = csv.writer(fh)
+            w = csv.writer(fh, lineterminator="\n")
             w.writerow(["trade_id", "trading_date", "ticker", "direction", "status", "setup_labels_raw",
                         "entry_prices", "exit_prices", "stop", "outcome_result", "pnl_note", "evidence_ids",
                         "chart_ids", "batch_id", "other_account_batches"])

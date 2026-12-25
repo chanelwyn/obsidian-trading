@@ -17,7 +17,7 @@ What can be rebuilt by script, what can only be read again, and how to do both. 
 - Git, and Python 3.11 or newer. The pipeline uses the standard library only.
 - For the picture checks: Pillow, and numpy for the blind-test packet. The packet was made with Pillow 13.0.0, numpy 2.5.3 and FreeType 2.14.3. With other versions `blind_packet.py --check` can report differences in drawn text; all other checks do not depend on them.
 - Only to look at PDFs, the video and one HEIC photo again: `pdftoppm`, `pdftotext`, `ffmpeg` and `pillow-heif` (`render_media.py`). Without them a rebuild keeps the recorded page counts, playing times and picture sizes.
-- Windows needs nothing extra. Git may write other line ends there; the scripts allow for that.
+- Windows needs nothing extra. Git may write other line ends into the archive there; the scripts allow for that. `.gitattributes` keeps those of this folder.
 
 Tested on Linux with Python 3.11, 3.12 and 3.13, and with the Windows builds of Python 3.13 and Git 2.56 running under Wine: same files after a rebuild, all 18 checks pass. Not run on a real Windows PC or on macOS.
 
