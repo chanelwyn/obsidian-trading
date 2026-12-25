@@ -1,0 +1,7 @@
+# P5-RISK: escalations touched
+
+| ESC-ID | evidence | VERDICT | resolution |
+|---|---|---|---|
+| ESC-TB-R-2025-05-b-01 | R-20241017-020 ("stop at 2min bar low, can sit whole trend"); R-20241111-029 (1-min breakout bar low as initial stop); R-20250522-037/-045 ("for the long side, i like to use 1 min bar"); R-20250607-010 ("min bar low"); R-20250911-004 ("2min bar low close", 2025-09-10) | UNRESOLVED | Both timeframes stay in use after May 2025, and no stated condition separates them. Partial reading: the 1-minute bar is used for initial stops (KR-0608); the trailing choice is unexplained. Logged as CON-041 in Risk_Management.md. |
+| ESC-TB-R-2025-02-a-02 | R-20250219-004..006 (SOUN 11.40 breakout, "this day finally save my day"); R-20250219-008/009 (11.90 short, "make me from losing -700 become +550"); R-20250219-015..017 ("should have longed very heavy size, let say 14k … already 10:40 US time, normally I size down a lot") | UNRESOLVED | The time-of-day size-down rule is explicit (KR-0621). Whether the SOUN breakout was taken at reduced size stays ambiguous, because the "-700 to +550" save may belong to the 11.90 short. |
+| ESC-TB-R-2025-07-b-02 | R-20250724-040 ("because of yesterday i size down a lot in ixhl"); no review messages for the 2025-07-22 session exist in Messages.jsonl (the posts of 2025-07-23 HKT start with the 23-July review) | UNRESOLVED | What happened "yesterday" is not documented in the training archive. The size-down itself is used in KR-0622, KR-0628 and CON-043 without knowing its cause. |

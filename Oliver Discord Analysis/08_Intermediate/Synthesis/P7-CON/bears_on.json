@@ -1,0 +1,21 @@
+{
+  "note": "Setups on which an open or leaning contradiction bears. Read by build_assistant.py, which also takes the setups named in the contradiction block and the setup pages that cite it. Contradictions left out here concern every setup (size, stops, trigger bar, trading hours) or no setup. Assigned by the coordinator on 2026-12-25 from the text of each block.",
+  "setups": {
+    "CON-081": ["SET-DAILY-OVEREXTENDED-TURN", "SET-SECOND-DAY-PLAY"],
+    "CON-085": ["SET-CAPITULATION-SHORT"],
+    "CON-086": ["SET-DAILY-OVEREXTENDED-TURN"],
+    "CON-284": ["SET-DAILY-OVEREXTENDED-TURN", "SET-SECOND-DAY-PLAY"],
+    "CON-285": ["SET-CAPITULATION"],
+    "CON-286": ["SET-DAILY-OVEREXTENDED-TURN", "SET-BREAKDOWN-SHORT"],
+    "CON-325": ["SET-BOUNCY-BALL"],
+    "CON-326": ["SET-BOUNCE-SHORT"],
+    "CON-400": ["SET-CAPITULATION-LONG"],
+    "CON-401": ["SET-CAPITULATION-LONG"],
+    "CON-402": ["SET-OPENING-DRIVE", "SET-OPENING-RANGE-BREAK"],
+    "CON-403": ["SET-SUPPORT-LONG", "SET-BOUNCY-BALL-SHORT"],
+    "CON-405": ["SET-BOUNCY-BALL-SHORT"],
+    "CON-420": ["SET-SUPPORT-LONG", "SET-BOUNCY-BALL-SHORT"],
+    "CON-421": ["SET-CAPITULATION-LONG", "SET-SUPPORT-LONG"],
+    "CON-422": ["SET-SUPPORT-LONG", "SET-BOUNCY-BALL-SHORT"]
+  }
+}

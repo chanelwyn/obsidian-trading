@@ -1,0 +1,709 @@
+{
+ "batches": {
+  "DB-S-01": "COMPLETED",
+  "DB-S-02": "COMPLETED",
+  "DB-S-03": "COMPLETED",
+  "DB-S-04": "COMPLETED",
+  "DB-S-05": "COMPLETED",
+  "TB-R-2024-08-a": "COMPLETED",
+  "TB-R-2024-09-a": "COMPLETED",
+  "TB-R-2024-10-a": "COMPLETED",
+  "TB-R-2024-10-b": "COMPLETED",
+  "TB-R-2024-11-a": "COMPLETED",
+  "TB-R-2024-11-b": "COMPLETED",
+  "TB-R-2024-12-a": "COMPLETED",
+  "TB-R-2025-01-a": "COMPLETED",
+  "TB-R-2025-01-b": "COMPLETED",
+  "TB-R-2025-02-a": "COMPLETED",
+  "TB-R-2025-02-b": "COMPLETED",
+  "TB-R-2025-03-a": "COMPLETED",
+  "TB-R-2025-04-a": "COMPLETED",
+  "TB-R-2025-05-a": "COMPLETED",
+  "TB-R-2025-05-b": "COMPLETED",
+  "TB-R-2025-06-a": "COMPLETED",
+  "TB-R-2025-07-a": "COMPLETED",
+  "TB-R-2025-07-b": "COMPLETED",
+  "TB-R-2025-08-a": "COMPLETED",
+  "TB-R-2025-09-a": "COMPLETED",
+  "TB-R-2025-09-b": "COMPLETED",
+  "TB-R-2025-10-a": "COMPLETED",
+  "TB-R-2025-10-b": "COMPLETED",
+  "TB-R-2025-10-c": "COMPLETED",
+  "TB-R-2025-11-a": "COMPLETED",
+  "TB-S-2024-07-a": "COMPLETED",
+  "TB-S-2024-09-a": "COMPLETED",
+  "TB-S-2024-10-a": "COMPLETED",
+  "TB-S-2024-12-a": "COMPLETED",
+  "TB-S-2025-01-a": "COMPLETED",
+  "TB-S-2025-02-a": "COMPLETED",
+  "TB-S-2025-03-a": "COMPLETED",
+  "TB-S-2025-06-a": "COMPLETED",
+  "TB-S-2025-07-a": "COMPLETED",
+  "TB-S-2025-08-a": "COMPLETED",
+  "TB-S-2025-09-a": "COMPLETED",
+  "TB-S-2025-10-a": "COMPLETED",
+  "TB-S-2025-11-a": "COMPLETED",
+  "VB-R-2024-08-a": "COMPLETED",
+  "VB-R-2024-09-a": "COMPLETED",
+  "VB-R-2024-09-b": "COMPLETED",
+  "VB-R-2024-09-c": "COMPLETED",
+  "VB-R-2024-10-a": "COMPLETED",
+  "VB-R-2024-10-b": "COMPLETED",
+  "VB-R-2024-10-c": "COMPLETED",
+  "VB-R-2024-10-d": "COMPLETED",
+  "VB-R-2024-10-e": "COMPLETED",
+  "VB-R-2024-11-a": "COMPLETED",
+  "VB-R-2024-11-b": "COMPLETED",
+  "VB-R-2024-11-c": "COMPLETED",
+  "VB-R-2024-11-d": "COMPLETED",
+  "VB-R-2024-12-a": "COMPLETED",
+  "VB-R-2024-12-b": "COMPLETED",
+  "VB-R-2024-12-c": "COMPLETED",
+  "VB-R-2025-01-a": "COMPLETED",
+  "VB-R-2025-01-b": "COMPLETED",
+  "VB-R-2025-01-c": "COMPLETED",
+  "VB-R-2025-01-d": "COMPLETED",
+  "VB-R-2025-01-e": "COMPLETED",
+  "VB-R-2025-01-f": "COMPLETED",
+  "VB-R-2025-02-a": "COMPLETED",
+  "VB-R-2025-02-b": "COMPLETED",
+  "VB-R-2025-02-c": "COMPLETED",
+  "VB-R-2025-02-d": "COMPLETED",
+  "VB-R-2025-03-a": "COMPLETED",
+  "VB-R-2025-03-b": "COMPLETED",
+  "VB-R-2025-03-c": "COMPLETED",
+  "VB-R-2025-04-a": "COMPLETED",
+  "VB-R-2025-04-b": "COMPLETED",
+  "VB-R-2025-04-c": "COMPLETED",
+  "VB-R-2025-05-a": "COMPLETED",
+  "VB-R-2025-05-b": "COMPLETED",
+  "VB-R-2025-05-c": "COMPLETED",
+  "VB-R-2025-05-d": "COMPLETED",
+  "VB-R-2025-05-e": "COMPLETED",
+  "VB-R-2025-06-a": "COMPLETED",
+  "VB-R-2025-06-b": "COMPLETED",
+  "VB-R-2025-06-c": "COMPLETED",
+  "VB-R-2025-07-a": "COMPLETED",
+  "VB-R-2025-07-b": "COMPLETED",
+  "VB-R-2025-07-c": "COMPLETED",
+  "VB-R-2025-07-d": "COMPLETED",
+  "VB-R-2025-07-e": "COMPLETED",
+  "VB-R-2025-08-a": "COMPLETED",
+  "VB-R-2025-08-b": "COMPLETED",
+  "VB-R-2025-09-a": "COMPLETED",
+  "VB-R-2025-09-b": "COMPLETED",
+  "VB-R-2025-09-c": "COMPLETED",
+  "VB-R-2025-09-d": "COMPLETED",
+  "VB-R-2025-09-e": "COMPLETED",
+  "VB-R-2025-10-a": "COMPLETED",
+  "VB-R-2025-10-b": "COMPLETED",
+  "VB-R-2025-10-c": "COMPLETED",
+  "VB-R-2025-10-d": "COMPLETED",
+  "VB-R-2025-10-e": "COMPLETED",
+  "VB-R-2025-10-f": "COMPLETED",
+  "VB-R-2025-10-g": "COMPLETED",
+  "VB-R-2025-10-h": "COMPLETED",
+  "VB-R-2025-10-i": "COMPLETED",
+  "VB-R-2025-11-a": "COMPLETED",
+  "VB-S-2024-12-a": "COMPLETED",
+  "VB-S-2025-01-a": "COMPLETED",
+  "VB-S-2025-07-a": "COMPLETED",
+  "VB-S-2025-08-a": "COMPLETED",
+  "VB-S-2025-09-a": "COMPLETED",
+  "VB-S-2025-09-b": "COMPLETED",
+  "VB-S-2025-09-c": "COMPLETED",
+  "VB-S-2025-10-a": "COMPLETED",
+  "VB-S-2025-10-b": "COMPLETED",
+  "VB-S-2025-11-a": "COMPLETED",
+  "TBH-R-2025-12-a": "COMPLETED",
+  "TBH-R-2025-12-b": "COMPLETED",
+  "TBH-R-2026-01-a": "COMPLETED",
+  "TBH-R-2026-02-a": "COMPLETED",
+  "TBH-R-2026-03-a": "COMPLETED",
+  "TBH-R-2026-04-a": "COMPLETED",
+  "TBH-S-2025-12-a": "COMPLETED",
+  "TBH-S-2026-01-a": "COMPLETED",
+  "TBH-S-2026-02-a": "COMPLETED",
+  "TBH-S-2026-03-a": "COMPLETED",
+  "TBH-S-2026-03-b": "COMPLETED",
+  "TBH-S-2026-04-a": "COMPLETED",
+  "TBH-S-2026-05-a": "COMPLETED",
+  "TBH-S-2026-06-a": "COMPLETED",
+  "VBH-R-2025-12-a": "COMPLETED",
+  "VBH-R-2025-12-b": "COMPLETED",
+  "VBH-R-2025-12-c": "COMPLETED",
+  "VBH-R-2025-12-d": "COMPLETED",
+  "VBH-R-2026-01-a": "COMPLETED",
+  "VBH-R-2026-01-b": "COMPLETED",
+  "VBH-R-2026-02-a": "COMPLETED",
+  "VBH-R-2026-03-a": "COMPLETED",
+  "VBH-R-2026-03-b": "COMPLETED",
+  "VBH-R-2026-03-c": "COMPLETED",
+  "VBH-R-2026-04-a": "COMPLETED",
+  "VBH-S-2025-12-a": "COMPLETED",
+  "VBH-S-2026-01-a": "COMPLETED",
+  "VBH-S-2026-02-a": "COMPLETED",
+  "VBH-S-2026-03-a": "COMPLETED",
+  "VBH-S-2026-03-b": "COMPLETED",
+  "VBH-S-2026-03-c": "COMPLETED",
+  "VBH-S-2026-05-a": "COMPLETED",
+  "VBH-S-2026-06-a": "COMPLETED"
+ },
+ "corrections": {
+  "chart_applied": 388,
+  "chart_old_mismatch": 0,
+  "text_applied": 823,
+  "text_skipped": [
+   {
+    "record": "TB-R-2025-01-b analysis.md line 6",
+    "field": "Period summary bullet 1",
+    "why": "analysis.md or batch not merged"
+   },
+   {
+    "record": "TB-R-2025-01-a analysis.md principle 1",
+    "field": "Candidate principle 1 classification/confidence",
+    "why": "analysis.md or batch not merged"
+   },
+   {
+    "record": "TB-R-2025-01-a analysis.md principle 7",
+    "field": "Candidate principle 7 confidence",
+    "why": "analysis.md or batch not merged"
+   },
+   {
+    "record": "TB-R-2025-01-b analysis.md principle 2",
+    "field": "Candidate principle 2 confidence",
+    "why": "analysis.md or batch not merged"
+   },
+   {
+    "record": "TB-R-2025-01-b analysis.md principle 3",
+    "field": "Candidate principle 3 evidence",
+    "why": "analysis.md or batch not merged"
+   },
+   {
+    "record": "EV-S-20250115-010-c",
+    "field": "summary (last sentence)",
+    "why": "free-text field description"
+   },
+   {
+    "record": "TB-S-2025-01-a analysis.md principle 3",
+    "field": "Candidate principle 3 confidence",
+    "why": "analysis.md or batch not merged"
+   },
+   {
+    "record": "TB-S-2025-01-a analysis.md 17 Jan bullet",
+    "field": "Notable exchanges, 17 Jan",
+    "why": "analysis.md or batch not merged"
+   },
+   {
+    "record": "DB-S-01 analysis.md principle 1",
+    "field": "Candidate principle 1",
+    "why": "analysis.md or batch not merged"
+   },
+   {
+    "record": "DB-S-01 analysis.md Document 1",
+    "field": "Observations (Document 1)",
+    "why": "analysis.md or batch not merged"
+   }
+  ],
+  "superseded": []
+ },
+ "evidence_id_remaps": {
+  "DB-S-02": {
+   "EV-S-20250117-001-a": "EV-S-20250117-001-z"
+  },
+  "DB-S-03": {
+   "EV-S-20250212-001-a": "EV-S-20250212-001-z"
+  },
+  "DB-S-05": {
+   "EV-S-20250304-001-a": "EV-S-20250304-001-z",
+   "EV-S-20250226-001-a": "EV-S-20250226-001-z"
+  }
+ },
+ "trade_multi_account": [
+  {
+   "trade_id": "TRD-20240820-VIPS-01",
+   "batches": [
+    "TB-R-2024-08-a",
+    "DB-S-05"
+   ]
+  },
+  {
+   "trade_id": "TRD-20241002-TIGR-01",
+   "batches": [
+    "TB-R-2024-10-a",
+    "DB-S-01"
+   ]
+  },
+  {
+   "trade_id": "TRD-20241007-TIGR-01",
+   "batches": [
+    "TB-R-2024-10-a",
+    "DB-S-01"
+   ]
+  },
+  {
+   "trade_id": "TRD-20241028-PHUN-01",
+   "batches": [
+    "TB-R-2024-10-b",
+    "DB-S-01"
+   ]
+  },
+  {
+   "trade_id": "TRD-20241209-FUTU-01",
+   "batches": [
+    "TB-R-2024-12-a",
+    "TB-S-2024-12-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20241211-M-01",
+   "batches": [
+    "TB-R-2024-12-a",
+    "DB-S-01"
+   ]
+  },
+  {
+   "trade_id": "TRD-20241211-QBTS-01",
+   "batches": [
+    "TB-R-2024-12-a",
+    "DB-S-01"
+   ]
+  },
+  {
+   "trade_id": "TRD-20250103-SES-01",
+   "batches": [
+    "TB-R-2025-01-a",
+    "DB-S-01"
+   ]
+  },
+  {
+   "trade_id": "TRD-20250211-FLNC-01",
+   "batches": [
+    "TB-R-2025-02-a",
+    "DB-S-03"
+   ]
+  },
+  {
+   "trade_id": "TRD-20250707-SES-01",
+   "batches": [
+    "TB-R-2025-07-a",
+    "TB-S-2025-07-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20250707-WOLF-01",
+   "batches": [
+    "TB-R-2025-07-a",
+    "TB-S-2025-07-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20250707-WULF-01",
+   "batches": [
+    "TB-R-2025-07-a",
+    "TB-S-2025-07-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20250924-AIIO-01",
+   "batches": [
+    "TB-R-2025-09-a",
+    "TB-S-2025-09-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20250924-RR-01",
+   "batches": [
+    "TB-R-2025-09-a",
+    "TB-S-2025-09-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20250926-AIIO-01",
+   "batches": [
+    "TB-R-2025-09-b",
+    "TB-S-2025-09-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20250926-AIIO-02",
+   "batches": [
+    "TB-R-2025-09-b",
+    "TB-S-2025-09-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20250926-LAC-01",
+   "batches": [
+    "TB-R-2025-09-b",
+    "TB-S-2025-09-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20251007-BMEA-01",
+   "batches": [
+    "TB-R-2025-10-a",
+    "TB-S-2025-10-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20251217-IRBT-01",
+   "batches": [
+    "TBH-R-2025-12-a",
+    "TBH-S-2025-12-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260129-GUTS-01",
+   "batches": [
+    "TBH-R-2026-01-a",
+    "TBH-S-2026-01-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260129-JOBY-01",
+   "batches": [
+    "TBH-R-2026-01-a",
+    "TBH-S-2026-01-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260129-JOBY-02",
+   "batches": [
+    "TBH-R-2026-01-a",
+    "TBH-S-2026-01-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260317-TME-01",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260318-NFE-01",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260319-DVLT-01",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a",
+    "TBH-S-2026-03-b"
+   ]
+  },
+  {
+   "trade_id": "TRD-20260319-HUMA-01",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a"
+   ]
+  }
+ ],
+ "session_multi_account": [
+  {
+   "session_id": "SES-20240820",
+   "batches": [
+    "TB-R-2024-08-a",
+    "DB-S-05"
+   ]
+  },
+  {
+   "session_id": "SES-20241209",
+   "batches": [
+    "TB-R-2024-12-a",
+    "TB-S-2024-12-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250113",
+   "batches": [
+    "TB-R-2025-01-a",
+    "TB-S-2025-01-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250114",
+   "batches": [
+    "TB-R-2025-01-a",
+    "TB-S-2025-01-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250129",
+   "batches": [
+    "TB-R-2025-01-b",
+    "DB-S-03"
+   ]
+  },
+  {
+   "session_id": "SES-20250211",
+   "batches": [
+    "TB-R-2025-02-a",
+    "DB-S-03"
+   ]
+  },
+  {
+   "session_id": "SES-20250214",
+   "batches": [
+    "TB-R-2025-02-a",
+    "DB-S-05"
+   ]
+  },
+  {
+   "session_id": "SES-20250618",
+   "batches": [
+    "TB-R-2025-06-a",
+    "TB-S-2025-06-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250624",
+   "batches": [
+    "TB-R-2025-06-a",
+    "TB-R-2025-07-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250707",
+   "batches": [
+    "TB-R-2025-07-a",
+    "TB-S-2025-07-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250714",
+   "batches": [
+    "TB-R-2025-07-a",
+    "TB-S-2025-07-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250725",
+   "batches": [
+    "TB-R-2025-07-b",
+    "TB-R-2025-10-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250916",
+   "batches": [
+    "TB-R-2025-09-a",
+    "TB-R-2025-10-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250923",
+   "batches": [
+    "TB-R-2025-10-a",
+    "TB-S-2025-09-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250924",
+   "batches": [
+    "TB-R-2025-09-a",
+    "TB-S-2025-09-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250925",
+   "batches": [
+    "TB-R-2025-09-a",
+    "TB-S-2025-09-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250926",
+   "batches": [
+    "TB-R-2025-09-b",
+    "TB-S-2025-09-a"
+   ]
+  },
+  {
+   "session_id": "SES-20250930",
+   "batches": [
+    "TB-R-2025-10-a",
+    "TB-S-2025-09-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251002",
+   "batches": [
+    "TB-R-2025-10-a",
+    "TB-S-2025-10-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251003",
+   "batches": [
+    "TB-R-2025-10-a",
+    "TB-S-2025-10-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251006",
+   "batches": [
+    "TB-R-2025-10-a",
+    "TB-S-2025-10-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251007",
+   "batches": [
+    "TB-R-2025-10-a",
+    "TB-S-2025-10-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251013",
+   "batches": [
+    "TB-R-2025-10-a",
+    "TB-S-2025-10-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251016",
+   "batches": [
+    "TB-R-2025-10-b",
+    "TB-S-2025-10-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251021",
+   "batches": [
+    "TB-R-2025-10-b",
+    "TB-S-2025-10-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251208",
+   "batches": [
+    "TBH-R-2025-12-a",
+    "TBH-S-2025-12-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251209",
+   "batches": [
+    "TBH-R-2025-12-a",
+    "TBH-S-2025-12-a"
+   ]
+  },
+  {
+   "session_id": "SES-20251217",
+   "batches": [
+    "TBH-R-2025-12-a",
+    "TBH-S-2025-12-a"
+   ]
+  },
+  {
+   "session_id": "SES-20260129",
+   "batches": [
+    "TBH-R-2026-01-a",
+    "TBH-S-2026-01-a"
+   ]
+  },
+  {
+   "session_id": "SES-20260210",
+   "batches": [
+    "TBH-R-2026-02-a",
+    "TBH-S-2026-02-a"
+   ]
+  },
+  {
+   "session_id": "SES-20260317",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a"
+   ]
+  },
+  {
+   "session_id": "SES-20260318",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a"
+   ]
+  },
+  {
+   "session_id": "SES-20260319",
+   "batches": [
+    "TBH-R-2026-03-a",
+    "TBH-S-2026-03-a",
+    "TBH-S-2026-03-b"
+   ]
+  }
+ ],
+ "qa_duplicates": [],
+ "block_duplicates": [],
+ "missing_outputs": [],
+ "counts": {
+  "batches_merged": 115,
+  "chart_records": 1166,
+  "capture_timing_downgraded": 226,
+  "evidence": 2574,
+  "evidence_superseded": 5,
+  "trades": 656,
+  "sessions": 227,
+  "qa_pairs": 57,
+  "documents": 17,
+  "escalations": 73,
+  "escalations_by_status": {
+   "UNRESOLVED": 13,
+   "RESOLVED": 60
+  },
+  "evidence_by_classification": {
+   "EXPLICIT": 2091,
+   "OBSERVED": 122,
+   "UNVERIFIED": 297,
+   "INFERRED": 35,
+   "CONTEXT_DEPENDENT": 28,
+   "CONTRADICTED": 1
+  },
+  "evidence_by_confidence": {
+   "MEDIUM": 1885,
+   "LOW": 259,
+   "HIGH": 430
+  },
+  "evidence_by_author_role": {
+   "oliver": 2310,
+   "student": 264
+  }
+ },
+ "counts_Holdout": {
+  "batches_merged": 33,
+  "chart_records": 284,
+  "capture_timing_downgraded": 0,
+  "evidence": 484,
+  "evidence_superseded": 0,
+  "trades": 137,
+  "sessions": 61,
+  "qa_pairs": 48,
+  "documents": 0,
+  "escalations": 29,
+  "escalations_by_status": {
+   "RESOLVED": 11,
+   "UNRESOLVED": 18
+  },
+  "evidence_by_classification": {
+   "EXPLICIT": 425,
+   "INFERRED": 3,
+   "OBSERVED": 16,
+   "CONTEXT_DEPENDENT": 22,
+   "UNVERIFIED": 18
+  },
+  "evidence_by_confidence": {
+   "MEDIUM": 448,
+   "LOW": 28,
+   "HIGH": 8
+  },
+  "evidence_by_author_role": {
+   "oliver": 470,
+   "student": 14
+  }
+ }
+}

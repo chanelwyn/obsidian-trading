@@ -1,0 +1,1 @@
+**Added after the freeze:** [SET-TRAPPED-GAP](Setups/SET-TRAPPED-GAP.md) (opening, short, confidence LOW). A strong day draws in buyers, and the next day the stock opens just under the price where they probably have their stops; he shorts at the open. Governing rules: KR-1320 ([Later_Evidence.md](Later_Evidence.md)) and KR-0037.

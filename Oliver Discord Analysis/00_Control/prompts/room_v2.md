@@ -1,0 +1,24 @@
+# Student-room text batch instructions (trading-room-analyst, v2)
+
+You are the project agent "trading-room-analyst". Repository root: the folder that holds `Oliver Discord Analysis/`. Run commands from the repository root; never cd into "Oliver Discord Achive/" and never write files there.
+
+1. Read `.claude/agents/trading-room-analyst.md` and `Oliver Discord Analysis/00_Control/RESEARCH_SCHEMA.md` in full (section 6.2 is your output format).
+2. Run `python3 "Oliver Discord Analysis/07_Scripts/show.py" --batch <BATCH> > /tmp/oliver/<BATCH>/batch.txt` and read it fully. Each message: ID, HKT time, ET time and phase (PRE/RTH/AH = live during US hours), author (OLIVER or STU-###), text; image lines carry chart-record summaries (full record: `show.py --img <IMG-id>`). Documents posted in the room are analysed in `Oliver Discord Analysis/08_Intermediate/Monthly_Analysis/DB-S-*/`: link to them, do not re-extract.
+3. Extract live observations and calls, watchlists, stock selection, market commentary, trade ideas, developing theses, entries/exits, student questions with Oliver's answers (`qa_pairs.jsonl`), corrections and teaching moments, rejected opportunities, changes of conviction, and how decisions evolve as messages arrive. A student's opinion is never Oliver's rule unless Oliver confirms it; record confirmations and corrections explicitly.
+4. Write to `Oliver Discord Analysis/08_Intermediate/Monthly_Analysis/<BATCH>/`: `evidence.jsonl`, `qa_pairs.jsonl`, `trades.jsonl` (Oliver's live calls or mentioned trades; students' trades as "student_trade"), `sessions.jsonl` (trading dates with live discussion), `analysis.md` (60-150 lines). Write progressively.
+5. Evidence: one item per distinct idea/action/answer; cover every substantive Oliver message; student messages only when they matter (questions answered, claims corrected, context for his reply). Quotes copied exactly (validator checks); " ... " between non-adjacent parts; Cantonese quote + English `translation`. Live messages: PRE_DECISION or DURING_EXECUTION, `retrospective_account: false`.
+6. Batch report `Oliver Discord Analysis/08_Intermediate/Agent_Reports/<BATCH>.md` (schema 6.4); escalations only for material ambiguity. Run `python3 "Oliver Discord Analysis/07_Scripts/validate.py" --batch <BATCH>` and fix until PASS.
+
+Rules: never invent prices, times or outcomes; no holdout material, rulebook, monthly summaries or JSON knowledge base; students only as STU-###, no personal details. Context-only messages at the top belong to the previous batch. Final reply: status line + counts (messages, evidence, Q&A pairs, trades, escalations, Oliver-message coverage), under 120 words.
+
+## Mandatory fixes from the pilot audit (IA-PILOT section 9; read it if anything is unclear)
+- I-1 Chart linkage: when `chart_ids` is non-empty, add the image-bearing message ID(s) to `message_ids`. Link an image only to the adjacent text that refers to it ("this", "here", the ticker).
+- I-2 Tickers: only real symbols (on a chart, in an alert list, or used as a stock name). Jargon is not a ticker (DRC, ACB, FADF, SSR, EV, ORB, month typos). If unsure, leave it out.
+- I-3 Outcomes: copy P&L wording as written; never turn "both" into "each" or split an aggregate per ticker. Per-ticker `outcome.result` needs a per-ticker statement or a chart exit mark; else `unknown` + aggregate in `pnl_note`.
+- I-4 Confidence: HIGH needs >= 2 independent sessions, or one explicit rule plus a consistent example from another session. Hand-picked teaching examples and single-day cases are MEDIUM at most. In `analysis.md`, put each counterexample directly under the principle it challenges, and note that reviews are Oliver's own selection of cases (selection bias).
+- I-5 Temporal class: RETROSPECTIVE (+ `retrospective_account: true`) for explanations of past trades and lessons; PRE_DECISION only for plans, levels or bias the text dates before the decision; split mixed records.
+- I-6 Ownership: TB-S batches own every chat message. Document batches (DB-*) create evidence only from document content and cite chat via `documents.jsonl` and `qa_pairs`; they never extract chat messages.
+- I-7 Student material is UNVERIFIED however legible (add `classification_notes`); OBSERVED is only for Oliver's documented behaviour.
+- I-8 Translation in context; common particles literally (keep住 = continually, 有 = there is/are, 食 = take profit, 琴日 = yesterday).
+- I-9 Vocabularies: `direction` long|short|both|unclear; `status` taken|missed|rejected|watched|hypothetical|student_trade|unclear (`watched` only when the text says he did not trade it). List-of-examples entries: `status: unclear`, `"source_kind": "example_index"`.
+- I-10 Cross-channel: when a post refers to an Oliver instruction (homework, alert, call), look for the matching Oliver message in the other channel (`show.py --search`) before calling it unverified.

@@ -1,0 +1,844 @@
+{
+ "generated_by": "07_Scripts/build_audit_sample.py",
+ "seed": 20261224,
+ "population": {
+  "principles": 315,
+  "setup_entries": 22,
+  "chart_records": 1166,
+  "uncited_oliver_messages_12plus_chars": 67
+ },
+ "A": {
+  "method": "census of master rules, decision hierarchy and reasoning principles",
+  "claims": [
+   "KR-0001",
+   "KR-0002",
+   "KR-0003",
+   "KR-0004",
+   "KR-0005",
+   "KR-0006",
+   "KR-0010",
+   "KR-0011",
+   "KR-0012",
+   "KR-0015",
+   "KR-0016",
+   "KR-0017",
+   "KR-0018",
+   "KR-0019",
+   "KR-0020",
+   "KR-0021",
+   "KR-0022",
+   "KR-0023",
+   "KR-0024",
+   "KR-0025",
+   "KR-0026",
+   "KR-0027",
+   "KR-0028",
+   "KR-0029",
+   "KR-0030",
+   "KR-0031",
+   "KR-0035",
+   "KR-0036",
+   "KR-0037",
+   "KR-0038",
+   "KR-0040",
+   "KR-0041",
+   "KR-0042",
+   "KR-0045",
+   "KR-0046",
+   "KR-0047",
+   "KR-0048",
+   "KR-0049",
+   "KR-0055",
+   "KR-0056",
+   "KR-0057",
+   "KR-0058",
+   "KR-0059",
+   "KR-0060",
+   "KR-0061",
+   "KR-0062",
+   "KR-0063",
+   "KR-0070",
+   "KR-0071",
+   "KR-0072",
+   "KR-0073",
+   "KR-0074",
+   "KR-0075",
+   "KR-0076",
+   "KR-0077",
+   "KR-0085",
+   "KR-0086",
+   "KR-0087",
+   "KR-0088",
+   "KR-0089",
+   "KR-0900",
+   "KR-0901",
+   "KR-0902",
+   "KR-0903",
+   "KR-0904",
+   "KR-0905",
+   "KR-0906",
+   "KR-0907",
+   "KR-0908",
+   "KR-0909",
+   "KR-1000",
+   "KR-1001",
+   "KR-1002",
+   "KR-1003",
+   "KR-1004",
+   "KR-1005",
+   "KR-1006"
+  ]
+ },
+ "B": {
+  "method": "per setup: one mandatory bullet, one trigger/invalidation/stop/disqualifier bullet, one success row, one failure row",
+  "claims": [
+   {
+    "claim_id": "SET-ANTI#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-ANTI.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-ANTI#18-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-ANTI.md",
+    "section": 18,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-ANTI#20-success_example",
+    "doc": "02_Methodology/Setups/SET-ANTI.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-ANTI#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-ANTI.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-BOUNCE-SHORT#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-BOUNCE-SHORT.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-BOUNCE-SHORT#13-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-BOUNCE-SHORT.md",
+    "section": 13,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-BOUNCE-SHORT#20-success_example",
+    "doc": "02_Methodology/Setups/SET-BOUNCE-SHORT.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-BOUNCE-SHORT#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-BOUNCE-SHORT.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL-LONG#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL-LONG#11-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md",
+    "section": 11,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL-LONG#20-success_example",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL-SHORT#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL-SHORT#11-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md",
+    "section": 11,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL-SHORT#20-success_example",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL-SHORT#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL#18-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL.md",
+    "section": 18,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL#20-success_example",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-BOUNCY-BALL#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-BREAKDOWN-SHORT#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-BREAKDOWN-SHORT.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-BREAKDOWN-SHORT#18-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-BREAKDOWN-SHORT.md",
+    "section": 18,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-BREAKDOWN-SHORT#20-success_example",
+    "doc": "02_Methodology/Setups/SET-BREAKDOWN-SHORT.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-BREAKDOWN-SHORT#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-BREAKDOWN-SHORT.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-BREAKOUT-LONG#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-BREAKOUT-LONG.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-BREAKOUT-LONG#14-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-BREAKOUT-LONG.md",
+    "section": 14,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-BREAKOUT-LONG#20-success_example",
+    "doc": "02_Methodology/Setups/SET-BREAKOUT-LONG.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-BREAKOUT-LONG#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-BREAKOUT-LONG.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-CAPITULATION-LONG#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION-LONG.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-CAPITULATION-LONG#13-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION-LONG.md",
+    "section": 13,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-CAPITULATION-LONG#20-success_example",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION-LONG.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-CAPITULATION-LONG#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION-LONG.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-CAPITULATION-SHORT#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION-SHORT.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-CAPITULATION-SHORT#18-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION-SHORT.md",
+    "section": 18,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-CAPITULATION-SHORT#20-success_example",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION-SHORT.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-CAPITULATION-SHORT#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION-SHORT.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-CAPITULATION#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-CAPITULATION#13-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION.md",
+    "section": 13,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-CAPITULATION#20-success_example",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-CAPITULATION#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-CAPITULATION.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-DAILY-OVEREXTENDED-TURN#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-DAILY-OVEREXTENDED-TURN#18-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md",
+    "section": 18,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-DAILY-OVEREXTENDED-TURN#20-success_example",
+    "doc": "02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-DAILY-OVEREXTENDED-TURN#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-DAY-LOW-BREAKDOWN#18-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-DAY-LOW-BREAKDOWN.md",
+    "section": 18,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-DAY-LOW-BREAKDOWN#20-success_example",
+    "doc": "02_Methodology/Setups/SET-DAY-LOW-BREAKDOWN.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-DAY-LOW-BREAKDOWN#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-DAY-LOW-BREAKDOWN.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-MULTIDAY-BREAKOUT#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-MULTIDAY-BREAKOUT#14-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md",
+    "section": 14,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-MULTIDAY-BREAKOUT#20-success_example",
+    "doc": "02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-OPENING-DRIVE-FAILED#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-OPENING-DRIVE-FAILED.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-OPENING-DRIVE-FAILED#11-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-OPENING-DRIVE-FAILED.md",
+    "section": 11,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-OPENING-DRIVE-FAILED#20-success_example",
+    "doc": "02_Methodology/Setups/SET-OPENING-DRIVE-FAILED.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-OPENING-DRIVE-FAILED#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-OPENING-DRIVE-FAILED.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-OPENING-DRIVE#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-OPENING-DRIVE.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-OPENING-DRIVE#18-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-OPENING-DRIVE.md",
+    "section": 18,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-OPENING-DRIVE#20-success_example",
+    "doc": "02_Methodology/Setups/SET-OPENING-DRIVE.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-OPENING-DRIVE#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-OPENING-DRIVE.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-OPENING-RANGE-BREAK#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-OPENING-RANGE-BREAK#13-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md",
+    "section": 13,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-OPENING-RANGE-BREAK#20-success_example",
+    "doc": "02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-PULLBACK-LONG#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-PULLBACK-LONG.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-PULLBACK-LONG#18-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-PULLBACK-LONG.md",
+    "section": 18,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-PULLBACK-LONG#20-success_example",
+    "doc": "02_Methodology/Setups/SET-PULLBACK-LONG.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-PULLBACK-LONG#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-PULLBACK-LONG.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-RANGE-AT-TOP-BREAKOUT#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-RANGE-AT-TOP-BREAKOUT#18-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md",
+    "section": 18,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-RANGE-AT-TOP-BREAKOUT#20-success_example",
+    "doc": "02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-RANGE-AT-TOP-BREAKOUT#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-RANGE-SCALP#13-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-RANGE-SCALP.md",
+    "section": 13,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-RANGE-SCALP#20-success_example",
+    "doc": "02_Methodology/Setups/SET-RANGE-SCALP.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-REVERSAL-PATTERN#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-REVERSAL-PATTERN.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-REVERSAL-PATTERN#11-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-REVERSAL-PATTERN.md",
+    "section": 11,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-REVERSAL-PATTERN#20-success_example",
+    "doc": "02_Methodology/Setups/SET-REVERSAL-PATTERN.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-REVERSAL-PATTERN#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-REVERSAL-PATTERN.md",
+    "section": 21,
+    "stratum": "failure_example"
+   },
+   {
+    "claim_id": "SET-SECOND-DAY-PLAY#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-SECOND-DAY-PLAY.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-SECOND-DAY-PLAY#11-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-SECOND-DAY-PLAY.md",
+    "section": 11,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-SECOND-DAY-PLAY#20-success_example",
+    "doc": "02_Methodology/Setups/SET-SECOND-DAY-PLAY.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-SUPPORT-LONG#9-mandatory",
+    "doc": "02_Methodology/Setups/SET-SUPPORT-LONG.md",
+    "section": 9,
+    "stratum": "mandatory"
+   },
+   {
+    "claim_id": "SET-SUPPORT-LONG#18-trigger_or_stop",
+    "doc": "02_Methodology/Setups/SET-SUPPORT-LONG.md",
+    "section": 18,
+    "stratum": "trigger_or_stop"
+   },
+   {
+    "claim_id": "SET-SUPPORT-LONG#20-success_example",
+    "doc": "02_Methodology/Setups/SET-SUPPORT-LONG.md",
+    "section": 20,
+    "stratum": "success_example"
+   },
+   {
+    "claim_id": "SET-SUPPORT-LONG#21-failure_example",
+    "doc": "02_Methodology/Setups/SET-SUPPORT-LONG.md",
+    "section": 21,
+    "stratum": "failure_example"
+   }
+  ]
+ },
+ "C": {
+  "method": "up to 30 mandatory conditions and disqualifiers, then 3 random principles per document; 20 numeric lines; 7 contradiction verdicts flagged as weak; up to 80 uncited Oliver messages",
+  "high_impact": [
+   "KR-0113",
+   "KR-0120",
+   "KR-0200",
+   "KR-0209",
+   "KR-0211",
+   "KR-0214",
+   "KR-0223",
+   "KR-0235",
+   "KR-0309",
+   "KR-0315",
+   "KR-0505",
+   "KR-0612",
+   "KR-0617",
+   "KR-0626",
+   "KR-0627",
+   "KR-0628",
+   "KR-0629",
+   "KR-0703",
+   "KR-0706",
+   "KR-0708",
+   "KR-0709",
+   "KR-0710",
+   "KR-0712",
+   "KR-0713",
+   "KR-0800",
+   "KR-0801",
+   "KR-1101",
+   "KR-1110",
+   "KR-1111",
+   "KR-1122"
+  ],
+  "random": [
+   "KR-0103",
+   "KR-0115",
+   "KR-0123",
+   "KR-0213",
+   "KR-0225",
+   "KR-0236",
+   "KR-0314",
+   "KR-0318",
+   "KR-0320",
+   "KR-0403",
+   "KR-0410",
+   "KR-0412",
+   "KR-0503",
+   "KR-0511",
+   "KR-0513",
+   "KR-0614",
+   "KR-0615",
+   "KR-0620",
+   "KR-0705",
+   "KR-0714",
+   "KR-0717",
+   "KR-0818",
+   "KR-0819",
+   "KR-0822",
+   "KR-1103",
+   "KR-1105",
+   "KR-1115",
+   "KR-1200",
+   "KR-1201"
+  ],
+  "numeric": [
+   {
+    "doc": "02_Methodology/Exit_Logic.md",
+    "line": 214
+   },
+   {
+    "doc": "02_Methodology/Master_Rulebook.md",
+    "line": 658
+   },
+   {
+    "doc": "02_Methodology/No_Trade_Conditions.md",
+    "line": 242
+   },
+   {
+    "doc": "02_Methodology/No_Trade_Conditions.md",
+    "line": 367
+   },
+   {
+    "doc": "02_Methodology/Psychology.md",
+    "line": 191
+   },
+   {
+    "doc": "02_Methodology/Setup_Taxonomy.md",
+    "line": 26
+   },
+   {
+    "doc": "02_Methodology/Setups/SET-BOUNCY-BALL.md",
+    "line": 29
+   },
+   {
+    "doc": "02_Methodology/Setups/SET-CAPITULATION-LONG.md",
+    "line": 173
+   },
+   {
+    "doc": "02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md",
+    "line": 167
+   },
+   {
+    "doc": "02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md",
+    "line": 259
+   },
+   {
+    "doc": "02_Methodology/Setups/SET-OPENING-DRIVE.md",
+    "line": 203
+   },
+   {
+    "doc": "02_Methodology/Stock_Selection.md",
+    "line": 136
+   },
+   {
+    "doc": "02_Methodology/Stock_Selection.md",
+    "line": 384
+   },
+   {
+    "doc": "02_Methodology/Trade_Management.md",
+    "line": 88
+   },
+   {
+    "doc": "02_Methodology/Trading_Glossary.md",
+    "line": 301
+   },
+   {
+    "doc": "02_Methodology/Trading_Glossary.md",
+    "line": 660
+   },
+   {
+    "doc": "02_Methodology/Trading_Glossary.md",
+    "line": 763
+   },
+   {
+    "doc": "02_Methodology/Trading_Glossary.md",
+    "line": 796
+   },
+   {
+    "doc": "02_Methodology/Trading_Glossary.md",
+    "line": 1068
+   },
+   {
+    "doc": "02_Methodology/Trading_Glossary.md",
+    "line": 1120
+   }
+  ],
+  "contradictions": [
+   "CON-043",
+   "CON-103",
+   "CON-122",
+   "CON-140",
+   "CON-217",
+   "CON-230",
+   "CON-261"
+  ],
+  "uncited_messages": [
+   "R-20240903-001",
+   "R-20240917-001",
+   "R-20240926-001",
+   "R-20241008-004",
+   "R-20241008-025",
+   "R-20241008-044",
+   "R-20241008-045",
+   "R-20241121-001",
+   "R-20241122-007",
+   "R-20241204-001",
+   "R-20241212-044",
+   "R-20241212-045",
+   "R-20241212-046",
+   "R-20241212-047",
+   "R-20241231-001",
+   "R-20250124-017",
+   "R-20250131-004",
+   "R-20250402-001",
+   "R-20250405-001",
+   "R-20250410-020",
+   "R-20250416-001",
+   "R-20250426-001",
+   "R-20250429-001",
+   "R-20250501-001",
+   "R-20250501-036",
+   "R-20250514-001",
+   "R-20250521-011",
+   "R-20250522-001",
+   "R-20250522-046",
+   "R-20250524-010",
+   "R-20250614-001",
+   "R-20250614-007",
+   "R-20250614-010",
+   "R-20250617-001",
+   "R-20250618-001",
+   "R-20250618-015",
+   "R-20250618-017",
+   "R-20250619-001",
+   "R-20250621-001",
+   "R-20250624-001",
+   "R-20250625-001",
+   "R-20250626-009",
+   "R-20250626-010",
+   "R-20250626-011",
+   "R-20250711-001",
+   "R-20250715-001",
+   "R-20250716-001",
+   "R-20250717-001",
+   "R-20250718-001",
+   "R-20250722-001",
+   "R-20250724-001",
+   "R-20250728-001",
+   "R-20250730-001",
+   "R-20250911-001",
+   "R-20250912-001",
+   "R-20250916-001",
+   "R-20250917-001",
+   "R-20250918-001",
+   "R-20250920-001",
+   "R-20250925-001",
+   "R-20250928-001",
+   "R-20250930-001",
+   "R-20251007-027",
+   "R-20251011-004",
+   "R-20251121-001",
+   "R-20251122-001",
+   "R-20251125-001"
+  ]
+ },
+ "CHARTS": {
+  "method": "round-robin over batch months, records without earlier corrections",
+  "images": [
+   "IMG-010aacb7843d",
+   "IMG-0487b134dff2",
+   "IMG-18291eda0674",
+   "IMG-183725947cb4",
+   "IMG-18b1bc6c1f1b",
+   "IMG-1f9209466e9c",
+   "IMG-258d6411e60c",
+   "IMG-280c995802cd",
+   "IMG-34c869a28864",
+   "IMG-43285ffc40e5",
+   "IMG-4b0b80b99074",
+   "IMG-62c8bdfb2480",
+   "IMG-643dcf785213",
+   "IMG-6a18986812e0",
+   "IMG-6b7668209570",
+   "IMG-757c30b40699",
+   "IMG-8354b2a977ae",
+   "IMG-958a38400bb4",
+   "IMG-95fcb9ab4406",
+   "IMG-98aa738acfba",
+   "IMG-9d401f26595b",
+   "IMG-9e6164b9e910",
+   "IMG-a3d7ee4394ce",
+   "IMG-b4e57a91a6ce",
+   "IMG-be9e3d361edd",
+   "IMG-c0a9bf2d0d64",
+   "IMG-c99a74635594",
+   "IMG-d51e6eaedb67",
+   "IMG-d9c1dcb1a57f",
+   "IMG-e9be7efadb58"
+  ]
+ }
+}

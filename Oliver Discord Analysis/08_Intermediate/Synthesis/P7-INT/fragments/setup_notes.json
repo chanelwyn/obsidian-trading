@@ -1,0 +1,15 @@
+{
+ "SET-BOUNCY-BALL": [
+  {"after": "\"Bouncy ball\" is Oliver's own name", "note": "for the short, a gap down or an over-extended daily is a preference, not a requirement (section 28)."},
+  {"after": "- Direction-specific context (gap down", "note": "for the short this is a preference (section 28)."},
+  {"after": "- Neither a gap down nor a daily over-extended uptrend (short)", "note": "this alone no longer rules a stock out (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a"}
+ ],
+ "SET-BOUNCY-BALL-SHORT": [
+  {"after": "The short form is the original use of the name:", "note": "the limit to gap-down stocks and daily over-extended uptrends is a preference, not a requirement (section 28)."},
+  {"after": "- Only two contexts qualify:", "note": "read it as a preference. NFE (daily downtrend, no gap down) and DVLT (a gap up that had faded) were outside both contexts (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a"},
+  {"after": "As in the parent entry (section 18):", "note": "a stock with neither a gap down nor a daily over-extended uptrend is no longer ruled out for that reason alone (section 28)."}
+ ],
+ "SET-OPENING-RANGE-BREAK": [
+  {"after": "- The daily sets the side and the opening range supplies the level.", "note": "he also plans both sides and takes the one that breaks, so the daily's side is a preference (section 28). EV-R-20260130-008-a, EV-R-20260310-010-a"}
+ ]
+}

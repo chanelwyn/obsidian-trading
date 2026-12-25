@@ -1,0 +1,45 @@
+{
+ "setup_id": "SET-TRAPPED-GAP",
+ "name": "Trapped gap (stops triggered at the open)",
+ "direction": "short",
+ "family": "opening",
+ "parent": null,
+ "aliases": [
+  "gap analysis",
+  "stop loss trigger",
+  "case 1 (TME post, distance between open and stops)",
+  "trapped buyers"
+ ],
+ "label_patterns": [
+  "\\bgap analysis\\b",
+  "\\bstop loss trigger"
+ ],
+ "working_definition": "A strong day on heavy volume draws in new buyers. The next day the stock opens just under the price where those buyers probably have their stops. He shorts at the open or at the break of the premarket low, because the stop orders then reach the market together. ‘Trapped gap’ is the name on Chan's setup card; Oliver files the trade under \"gap analysis\".",
+ "distinguishing_features": [
+  "Asks who has just bought and where they get out; an opening drive asks whether gap, daily trend and premarket agree (EV-R-20260318-009-a, EV-R-20260226-004-a)",
+  "The open lies just under the likely stops, 3 to 13% in the documented cases (my measurement); far below them the holders may wait or buy more (EV-R-20260318-015-a)",
+  "The stops can only fire once the regular session opens; some NYSE stocks open late (EV-R-20260318-019-a)",
+  "At a daily support close below he takes the other side: HUMA, PSTG (EV-R-20251008-024-a, EV-R-20251204-020-a)",
+  "A 'Tier 1 gap' or 'professional gap' names the kind of gap, not this trade (EV-R-20251008-003-a, EV-R-20251204-006-a)"
+ ],
+ "related_setups": [
+  "SET-OPENING-DRIVE",
+  "SET-BREAKDOWN-SHORT",
+  "SET-OPENING-RANGE-BREAK",
+  "SET-CAPITULATION-LONG"
+ ],
+ "key_evidence_ids": [
+  "EV-R-20260318-009-a",
+  "EV-R-20260318-015-a",
+  "EV-R-20260318-019-a",
+  "EV-R-20260320-003-a",
+  "EV-R-20260320-007-a",
+  "EV-R-20260320-010-a",
+  "EV-R-20251008-006-a",
+  "EV-R-20240925-018-a"
+ ],
+ "confidence": "LOW",
+ "confidence_reason": "The idea is stated in his own words on seven stocks and six dates, but only two trades in one week show the marked stop price, both told afterwards, without fills, stop or cover.",
+ "added_in": "phase 7 (after the framework freeze)",
+ "note": "Written by the coordinator from the notes of P7-NEW; the agent was stopped by the usage limit after the setup page was finished."
+}

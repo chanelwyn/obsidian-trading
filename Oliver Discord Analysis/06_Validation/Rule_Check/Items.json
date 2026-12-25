@@ -1,0 +1,607 @@
+{
+  "KR-0001": {
+    "group": "RC1",
+    "title": "Nine stages, two routes into a trade, and loops back"
+  },
+  "KR-0002": {
+    "group": "RC1",
+    "title": "Gates and dials: few conditions remove a trade, most only resize it"
+  },
+  "KR-0003": {
+    "group": "RC1",
+    "title": "Precedence in conflicts: tradability, then the daily, then the level and trigger; live price can veto"
+  },
+  "KR-0004": {
+    "group": "RC1",
+    "title": "Expected value is the common currency, and conditions are probabilities that set size"
+  },
+  "KR-0005": {
+    "group": "RC1",
+    "title": "Letter grades measure how big and how long a trade can be played, and they survive the outcome"
+  },
+  "KR-0006": {
+    "group": "RC1",
+    "title": "Waiting is a decision at every stage, and each wait names what ends it"
+  },
+  "KR-0010": {
+    "group": "RC1",
+    "title": "Set the day's loss budget before the open"
+  },
+  "KR-0011": {
+    "group": "RC1",
+    "title": "His state changes size and selection, not direction"
+  },
+  "KR-0012": {
+    "group": "RC1",
+    "title": "When to stop for the day: the cap, a drawdown, fatigue, or nothing by about 10:30"
+  },
+  "KR-0015": {
+    "group": "RC1",
+    "title": "Adapt to the market: no playbook works in every regime"
+  },
+  "KR-0016": {
+    "group": "RC1",
+    "title": "The long/short balance follows the regime and his short access"
+  },
+  "KR-0017": {
+    "group": "RC1",
+    "title": "The earnings cycle and hot themes set the setup menu"
+  },
+  "KR-0018": {
+    "group": "RC1",
+    "title": "The opportunity set grades the day and sets aggression"
+  },
+  "KR-0019": {
+    "group": "RC1",
+    "title": "Market-wide conditions change size and side, rarely participation"
+  },
+  "KR-0020": {
+    "group": "RC1",
+    "title": "Play your own \"easy mode\" and keep outside ideas small"
+  },
+  "KR-0021": {
+    "group": "RC1",
+    "title": "Trade the right stock: easy and in play"
+  },
+  "KR-0022": {
+    "group": "RC1",
+    "title": "Tradability is the first gate"
+  },
+  "KR-0023": {
+    "group": "RC1",
+    "title": "Liquidity sets the size a name can carry"
+  },
+  "KR-0024": {
+    "group": "RC1",
+    "title": "The daily chart sets the side and outranks the premarket"
+  },
+  "KR-0025": {
+    "group": "RC1",
+    "title": "Room to the next daily level and the gap's location set the value"
+  },
+  "KR-0026": {
+    "group": "RC1",
+    "title": "Daily over-extension and the \"back side\""
+  },
+  "KR-0027": {
+    "group": "RC1",
+    "title": "The day count changes the play"
+  },
+  "KR-0028": {
+    "group": "RC1",
+    "title": "News is a standing input, read by setup"
+  },
+  "KR-0029": {
+    "group": "RC1",
+    "title": "Extreme gap-downs are long candidates; checking the news before shorting them is a late lesson"
+  },
+  "KR-0030": {
+    "group": "RC1",
+    "title": "The group leader frames the name, and relative strength picks it"
+  },
+  "KR-0031": {
+    "group": "RC1",
+    "title": "Two routes to a candidate: the premarket list and live discovery"
+  },
+  "KR-0035": {
+    "group": "RC2",
+    "title": "Write the plan before the open: levels, scenarios, named triggers and alerts"
+  },
+  "KR-0036": {
+    "group": "RC2",
+    "title": "No defined level, no trade"
+  },
+  "KR-0037": {
+    "group": "RC2",
+    "title": "The premarket is read through the daily"
+  },
+  "KR-0038": {
+    "group": "RC2",
+    "title": "Name the target and the room to it before entry"
+  },
+  "KR-0040": {
+    "group": "RC2",
+    "title": "The open tests the plan, and live price at the level can veto it"
+  },
+  "KR-0041": {
+    "group": "RC2",
+    "title": "The index times and vetoes entries; after a shock it frames the stock"
+  },
+  "KR-0042": {
+    "group": "RC2",
+    "title": "Time of day: the opening window, then alerts and the 10:30 scan"
+  },
+  "KR-0045": {
+    "group": "RC2",
+    "title": "Chart first: tape is read inside a chart setup, never instead of it"
+  },
+  "KR-0046": {
+    "group": "RC2",
+    "title": "The setup's own structure must form before the trigger"
+  },
+  "KR-0047": {
+    "group": "RC2",
+    "title": "A capitulation needs a climax, then a turn"
+  },
+  "KR-0048": {
+    "group": "RC2",
+    "title": "Do not chase: a move that has already happened is not entered"
+  },
+  "KR-0049": {
+    "group": "RC2",
+    "title": "Shorting a top: from the top itself to the first lower high"
+  },
+  "KR-0055": {
+    "group": "RC2",
+    "title": "Wait for the trigger"
+  },
+  "KR-0056": {
+    "group": "RC2",
+    "title": "Entering before the break is a documented variant, not the rule"
+  },
+  "KR-0057": {
+    "group": "RC2",
+    "title": "The stop sits at the trigger structure"
+  },
+  "KR-0058": {
+    "group": "RC2",
+    "title": "One-minute or two-minute bar: no stated rule"
+  },
+  "KR-0059": {
+    "group": "RC2",
+    "title": "Put the entry where the stop can be closest; a far stop costs the full size"
+  },
+  "KR-0060": {
+    "group": "RC2",
+    "title": "Size by grade and EV, inside the liquidity cap"
+  },
+  "KR-0061": {
+    "group": "RC2",
+    "title": "Volume, tape and the index resize a trade; they rarely decide its direction"
+  },
+  "KR-0062": {
+    "group": "RC2",
+    "title": "Speed and fills shape the entry"
+  },
+  "KR-0063": {
+    "group": "RC2",
+    "title": "Build the position in steps, and add only on a fresh trigger in your favour"
+  },
+  "KR-0070": {
+    "group": "RC3",
+    "title": "One running EV check decides hold, add, reduce or exit"
+  },
+  "KR-0071": {
+    "group": "RC3",
+    "title": "Invalidation exits are taken at once"
+  },
+  "KR-0072": {
+    "group": "RC3",
+    "title": "Default exit: bank the speed, split the position, trail the bar"
+  },
+  "KR-0073": {
+    "group": "RC3",
+    "title": "Holding winners versus banking the first spike is unresolved"
+  },
+  "KR-0074": {
+    "group": "RC3",
+    "title": "Re-enter only on a fresh trigger, and stop when breaks keep failing"
+  },
+  "KR-0075": {
+    "group": "RC3",
+    "title": "Flip only when a level answers"
+  },
+  "KR-0076": {
+    "group": "RC3",
+    "title": "Halts and news change the exit"
+  },
+  "KR-0077": {
+    "group": "RC3",
+    "title": "Intraday by default; overnight holds are the newest and thinnest change"
+  },
+  "KR-0085": {
+    "group": "RC3",
+    "title": "Review every session in writing, with separate grades for idea and management"
+  },
+  "KR-0086": {
+    "group": "RC3",
+    "title": "Judge the process, not the P&L"
+  },
+  "KR-0087": {
+    "group": "RC3",
+    "title": "A pass names its missing condition; misses are graded by cause"
+  },
+  "KR-0088": {
+    "group": "RC3",
+    "title": "The review changes the next session"
+  },
+  "KR-0089": {
+    "group": "RC3",
+    "title": "Check against the named recurring errors"
+  },
+  "SET-DAILY-OVEREXTENDED-TURN-M1": {
+    "group": "RC3",
+    "title": "(1) The daily chart is over-extended (a vertical run; \"daily over extended\" or \"daily capi\").",
+    "setup": "SET-DAILY-OVEREXTENDED-TURN"
+  },
+  "SET-DAILY-OVEREXTENDED-TURN-M2": {
+    "group": "RC3",
+    "title": "(2) The turn is confirmed: for the short side, the first break of the prior daily bar low (Lance's back side); a big red day that holds the prior bar low is \"still not back side\". On a gap-up day, intraday lower highs and lower lows can stand in (CON-103).",
+    "setup": "SET-DAILY-OVEREXTENDED-TURN"
+  },
+  "SET-DAILY-OVEREXTENDED-TURN-M3": {
+    "group": "RC3",
+    "title": "(3) An intraday entry in the new direction: failed opening drive, lower high and support breakdown, or opening-range breakdown. Stated as plans on 2024-10-02, 2025-04-07 and 2025-05-14.",
+    "setup": "SET-DAILY-OVEREXTENDED-TURN"
+  },
+  "SET-DAILY-OVEREXTENDED-TURN-M4": {
+    "group": "RC3",
+    "title": "Long mirror: over-extended down on the daily, then a gap down and an opening drive up, or an opening-drive capitulation that fails.",
+    "setup": "SET-DAILY-OVEREXTENDED-TURN"
+  },
+  "SET-MULTIDAY-BREAKOUT-M1": {
+    "group": "RC3",
+    "title": "**A defined daily level or multi-day range, named in advance.** Every documented case names one: 25 (Unity), 115 (SNOW), 0.93 and 0.98 (CAN), 214.46 (CRCL), 18.47 (JOBY), 21 (CPRI), $14 (NU), 9.50 (QBTS).",
+    "setup": "SET-MULTIDAY-BREAKOUT"
+  },
+  "SET-MULTIDAY-BREAKOUT-M2": {
+    "group": "RC3",
+    "title": "**For the day-3 form, a strong high-volume Day 1 and a quiet Day 2** (small range, or a low-volume pullback or range) that keeps most of the move. Stated on three dates.",
+    "setup": "SET-MULTIDAY-BREAKOUT"
+  },
+  "SET-MULTIDAY-BREAKOUT-M3": {
+    "group": "RC3",
+    "title": "**An intraday break that agrees with the daily one.** He calls this \"align with intraday\". The intraday trigger can be a different nearby level (RXRX 5.10 against a daily line at 5.06).",
+    "setup": "SET-MULTIDAY-BREAKOUT"
+  },
+  "SET-OPENING-DRIVE-M1": {
+    "group": "RC3",
+    "title": "A gap, and agreement between the daily and the premarket. For his opening-drive plays, a gap through a daily level in the daily trend's direction plus a premarket pointing the same way; KR-0120 rates this a mandatory condition. He wrote \"Normally\", so it is his usual pattern, not an exhaustive rule. Exception taken and won: EA 2025-01-23, long against a weak premarket and a daily breakdown gap (section 24).",
+    "setup": "SET-OPENING-DRIVE"
+  },
+  "SET-OPENING-DRIVE-M2": {
+    "group": "RC3",
+    "title": "A premarket level for the break to act on: premarket support or low, a premarket higher low, a premarket high or flat top. ARVN shows the condition is binding: \"for oepning drive breakdown pre market support / ARVN if breakdown 6, then is ok\".",
+    "setup": "SET-OPENING-DRIVE"
+  },
+  "SET-OPENING-DRIVE-M3": {
+    "group": "RC3",
+    "title": "No other mandatory condition is documented. Volume, float, price and time limits are not stated for this setup (searched OD digest and open-related evidence).",
+    "setup": "SET-OPENING-DRIVE"
+  },
+  "SET-OPENING-DRIVE-FAILED-M1": {
+    "group": "RC3",
+    "title": "An opening drive that fails. The entry comes after the failure, not into the drive (\"Short into the failed opening drive\"). Variant: a short into the drive at a premarket or daily resistance (HIMS 2024-10-03; ZONE 2025-11-10, lost).",
+    "setup": "SET-OPENING-DRIVE-FAILED"
+  },
+  "SET-OPENING-DRIVE-FAILED-M2": {
+    "group": "RC3",
+    "title": "A level where the failure happens: premarket resistance or support, the prior daily bar high, a support zone. Every example names or draws one.",
+    "setup": "SET-OPENING-DRIVE-FAILED"
+  },
+  "SET-OPENING-DRIVE-FAILED-M3": {
+    "group": "RC3",
+    "title": "Daily over-extension is how he plans most cases, but the HIMS and ZONE gap fades show it is not required for the short fade; it stays a strong preference (section 24).",
+    "setup": "SET-OPENING-DRIVE-FAILED"
+  },
+  "SET-OPENING-RANGE-BREAK-M1": {
+    "group": "RC3",
+    "title": "An opening range with a clear edge, and a break of that edge.",
+    "setup": "SET-OPENING-RANGE-BREAK"
+  },
+  "SET-OPENING-RANGE-BREAK-M2": {
+    "group": "RC3",
+    "title": "A daily bias that the break agrees with. When the range contradicted the daily (FUBO 2025-01-08), he did not short. One documented trade does not follow the daily trend: BURU 2025-10-15, long after the daily \"drop a lot\" (section 24).",
+    "setup": "SET-OPENING-RANGE-BREAK"
+  },
+  "SET-SECOND-DAY-PLAY-M1": {
+    "group": "RC3",
+    "title": "**A Day-1 event the stock is known for:** a news gap, big volume, a daily break, a large drop or a turn. Stated or shown on several dates (2024-08-23, 2024-09-13, 2024-10-17, 2025-05-22, 2025-09-25).",
+    "setup": "SET-SECOND-DAY-PLAY"
+  },
+  "SET-SECOND-DAY-PLAY-M2": {
+    "group": "RC3",
+    "title": "**Day-1 reference levels mapped before the open.** Examples: the Day-1 low (IQ 2.53, alert at 2.50), Day-1 support and resistance (CAN), the Day-1 traded level (GPUS 0.55, alert at 0.56), the prior-day high (PONY 14.4) and the Day-1 close (OKLO).",
+    "setup": "SET-SECOND-DAY-PLAY"
+  },
+  "SET-SECOND-DAY-PLAY-M3": {
+    "group": "RC3",
+    "title": "**Direction is set by Day 1's character and the Day-2 price action at the Day-1 level, not fixed in advance.** When Day 2 does not follow the plan, the planned trigger is dropped (CAN, WOLF).",
+    "setup": "SET-SECOND-DAY-PLAY"
+  },
+  "SET-RANGE-SCALP-M1": {
+    "group": "RC3",
+    "title": "A visible range with a defined top and bottom; he draws or marks both edges in BBY, PDD and RGTI.",
+    "setup": "SET-RANGE-SCALP"
+  },
+  "SET-RANGE-SCALP-M2": {
+    "group": "RC3",
+    "title": "Nothing else is stated. Range width, duration and number of touches are UNKNOWN (searched the digest).",
+    "setup": "SET-RANGE-SCALP"
+  },
+  "SET-CAPITULATION-M1": {
+    "group": "RC4",
+    "title": "**A real price capitulation, not just distance.** \"you have to make sure the stock really panic and capitulate\" (2025-04-01); over-extension alone is not enough (2025-10-21, 2025-10-30). Stated on four dates, all in reviews.",
+    "setup": "SET-CAPITULATION"
+  },
+  "SET-CAPITULATION-M2": {
+    "group": "RC4",
+    "title": "**A volume capitulation (about x2-x3), for a full-size or A-grade trade.** \"Capitulation must look at Vol !! ... now i only wait the vol spike x2 x3 , then i play the turn ... no vol, no turn\" (2025-09-02); \"now i trade capitualtion , always look for the 2x vol as a signal\" (2025-07-14); PSKY rejected for lack of it. Live support: on 2025-09-24, posted in the room during the session, \"now im waiting asst nrgv to capi ... waiting vol bar x2 ... then i will find spot to long\". Strictness varies with liquidity and size (CON-202).",
+    "setup": "SET-CAPITULATION"
+  },
+  "SET-CAPITULATION-M3": {
+    "group": "RC4",
+    "title": "**No stock-specific news, or at least known news that does not drive the trend.** A must in the 2025-07-24 list and a lesson from 2024-09-16 onward; HUMA, a news gap with daily support, is the documented exception (CON-204).",
+    "setup": "SET-CAPITULATION"
+  },
+  "SET-CAPITULATION-M4": {
+    "group": "RC4",
+    "title": "**A daily level at the extreme (resistance for upside, support for downside), stated as a must for a \"good\" capitulation.** \"一個好既capitulation 我發現一定一定要哂呢4點\" (a good capitulation, I find, must have all these 4 points). In practice several taken trades name no daily level (ABR, CORT, HUMA's intraday entry, KULR), so this works as a grade condition rather than a gate.",
+    "setup": "SET-CAPITULATION"
+  },
+  "SET-CAPITULATION-M5": {
+    "group": "RC4",
+    "title": "**A turn signal before entry.** \"even want to take capi, still have to wait for the V turn ... right side of the V concept !!!\" (2024-11-12), restated after the GPUS loss (2025-10-09) and for FMC (2025-10-30). The signal may be the tape at the extreme for a tape reader or a bar break for everyone else (section 11; CON-206 in the short entry).",
+    "setup": "SET-CAPITULATION"
+  },
+  "SET-CAPITULATION-SHORT-M1": {
+    "group": "RC4",
+    "title": "As in the parent entry, plus the following.",
+    "setup": "SET-CAPITULATION-SHORT"
+  },
+  "SET-CAPITULATION-SHORT-M2": {
+    "group": "RC4",
+    "title": "**For an A-grade or full-size short of the top, the stock must actually have capitulated.** RXRX and ABSI were shorted on 2025-01-22 without enough capitulation (see ‘Grade, not gate’ below). \"My lesson is that last day I keep shorting front side lost a lot ... because the stock did't capitulate\"; TAL: shorting while it was rising (translated) lost big.",
+    "setup": "SET-CAPITULATION-SHORT"
+  },
+  "SET-CAPITULATION-SHORT-M3": {
+    "group": "RC4",
+    "title": "**Above VWAP, no short without a real capitulation:** \"as lance said, if above vwap, don't short it unless it really capitulate\".",
+    "setup": "SET-CAPITULATION-SHORT"
+  },
+  "SET-CAPITULATION-SHORT-M4": {
+    "group": "RC4",
+    "title": "**Grade, not gate:** \"this also not my A setup ... because capitulation not enough\"; he still scalped RXRX and ABSI for small amounts that day. Insufficient capitulation lowers size and grade rather than banning the trade.",
+    "setup": "SET-CAPITULATION-SHORT"
+  },
+  "SET-CAPITULATION-LONG-M1": {
+    "group": "RC4",
+    "title": "As in the parent entry (real price capitulation; volume x2 for full size; known news that does not drive the trend; a turn signal), with these long-side specifics.",
+    "setup": "SET-CAPITULATION-LONG"
+  },
+  "SET-CAPITULATION-LONG-M2": {
+    "group": "RC4",
+    "title": "**A floor beneath:** daily support is a ‘common point’ of the good cases and its absence makes the EV \"so low\"; a long-term downtrend with fresh bad news is a no. Practice varies (ABR and CORT name no daily level), so this works as a grade condition.",
+    "setup": "SET-CAPITULATION-LONG"
+  },
+  "SET-CAPITULATION-LONG-M3": {
+    "group": "RC4",
+    "title": "**Do not buy before the turn shows:** \"the breakdown 2 min prior bar low, can't push lower alert me to long and buy the turn\"; \"No reason to play long until it make right side of V, higher low , higher high, then risk low of the day\". This is his default, not a gate: he took at least six exact-low entries (CON-208, open).",
+    "setup": "SET-CAPITULATION-LONG"
+  },
+  "SET-ANTI-M1": {
+    "group": "RC4",
+    "title": "(1) \"stock need capitulation, make over extended so that the stock have room to turn\".",
+    "setup": "SET-ANTI"
+  },
+  "SET-ANTI-M2": {
+    "group": "RC4",
+    "title": "(2) \"made a big pullback to stop the momentum\" (in August: the big red bar that breaks the prior bar low; in October: the first big red bar).",
+    "setup": "SET-ANTI"
+  },
+  "SET-ANTI-M3": {
+    "group": "RC4",
+    "title": "(3) \"bounce back to near high and form lower high\".",
+    "setup": "SET-ANTI"
+  },
+  "SET-ANTI-M4": {
+    "group": "RC4",
+    "title": "(4) \"low vol bounce\".",
+    "setup": "SET-ANTI"
+  },
+  "SET-ANTI-M5": {
+    "group": "RC4",
+    "title": "No documented trade shows all four checked before entry; the conditions come from teaching posts written after the session.",
+    "setup": "SET-ANTI"
+  },
+  "SET-BOUNCE-SHORT-M1": {
+    "group": "RC4",
+    "title": "(1) A big up-move before, and (2) at least one crash after it: \"只要呢兩個情況無發生, 都唔好撚試bounce short\" (as long as these two things have not happened, don't f---ing try a bounce short); \"呢個係steven dux 教\" (Steven Dux teaches this). The January 2025 wording is the same pair (\"when something capi upside, and pullback huge\"). Stated on two dates, both in reviews; earlier practice differs (CON-218).",
+    "setup": "SET-BOUNCE-SHORT"
+  },
+  "SET-BOUNCE-SHORT-M2": {
+    "group": "RC4",
+    "title": "(3) A resistance to short into (level, area or lower high), with the stop at the high.",
+    "setup": "SET-BOUNCE-SHORT"
+  },
+  "SET-BOUNCE-SHORT-M3": {
+    "group": "RC4",
+    "title": "Daily over-extension is a strong preference from October 2025, stated once; not part of the September 2025 keys.",
+    "setup": "SET-BOUNCE-SHORT"
+  },
+  "SET-REVERSAL-PATTERN-M1": {
+    "group": "RC4",
+    "title": "123 low: a first breakdown and a second breakdown that both fail immediately at the bottom. Stated once.",
+    "setup": "SET-REVERSAL-PATTERN"
+  },
+  "SET-REVERSAL-PATTERN-M2": {
+    "group": "RC4",
+    "title": "Double top: a defined resistance level tested twice (BILI 28, KULR equal highs). Drawn from two examples, not stated as a rule.",
+    "setup": "SET-REVERSAL-PATTERN"
+  },
+  "SET-REVERSAL-PATTERN-M3": {
+    "group": "RC4",
+    "title": "Head and shoulders, double or triple bottom: UNKNOWN — no conditions stated (searched as in section 4).",
+    "setup": "SET-REVERSAL-PATTERN"
+  },
+  "SET-BOUNCY-BALL-M1": {
+    "group": "RC4",
+    "title": "A prior move in the trade's direction: intraday weakness or a downtrend for the short (the Chinese-name losses were \"outside my playbook, because all chinese name didn't show weakness in intraday, no down trend\"; \"之前果D 都無down trend\" — ‘the earlier ones had no downtrend’), a strong move up for the long (\"Strong Upmove\"; \"up move, bouncy ball at high\").",
+    "setup": "SET-BOUNCY-BALL"
+  },
+  "SET-BOUNCY-BALL-M2": {
+    "group": "RC4",
+    "title": "The counter-move must be weak: \"can't bounce\" (short) or \"can't pullback\" (long). This is the defining feature rather than an extra confirmation.",
+    "setup": "SET-BOUNCY-BALL"
+  },
+  "SET-BOUNCY-BALL-M3": {
+    "group": "RC4",
+    "title": "A level whose break is the trigger (day low, premarket low, prior-day low, flat line, flat top, range high or low).",
+    "setup": "SET-BOUNCY-BALL"
+  },
+  "SET-BOUNCY-BALL-M4": {
+    "group": "RC4",
+    "title": "The stock is in play (rule 1 he broke on 2024-10-08/09; WRD graded C for not being in play).",
+    "setup": "SET-BOUNCY-BALL"
+  },
+  "SET-BOUNCY-BALL-M5": {
+    "group": "RC4",
+    "title": "For the short form, a gap down or a daily over-extended uptrend (stated once, 2025-09-30; see the short entry).",
+    "setup": "SET-BOUNCY-BALL"
+  },
+  "SET-BOUNCY-BALL-SHORT-M1": {
+    "group": "RC4",
+    "title": "Gap down or daily over-extended uptrend. Stated once (2025-09-30); HE 2024-09-24 was taken from an intraday run-up rather than a gap down (section 24).",
+    "setup": "SET-BOUNCY-BALL-SHORT"
+  },
+  "SET-BOUNCY-BALL-SHORT-M2": {
+    "group": "RC4",
+    "title": "Intraday weakness or downtrend before the base.",
+    "setup": "SET-BOUNCY-BALL-SHORT"
+  },
+  "SET-BOUNCY-BALL-SHORT-M3": {
+    "group": "RC4",
+    "title": "A weak bounce or base that \"can't bounce\" at a support level.",
+    "setup": "SET-BOUNCY-BALL-SHORT"
+  },
+  "SET-BOUNCY-BALL-SHORT-M4": {
+    "group": "RC4",
+    "title": "The stock is in play and can be shorted.",
+    "setup": "SET-BOUNCY-BALL-SHORT"
+  },
+  "SET-BOUNCY-BALL-LONG-M1": {
+    "group": "RC4",
+    "title": "A strong prior move up (\"Strong Upmove\"; \"up move, bouncy ball at high\"; \"Strong intraday\").",
+    "setup": "SET-BOUNCY-BALL-LONG"
+  },
+  "SET-BOUNCY-BALL-LONG-M2": {
+    "group": "RC4",
+    "title": "A clear consolidation at the high; without it there is no trade (\"so choppy and no clear consolidation at high, no chance for me to setup breakout trade (i need bouncy ball breakout long ideally)\").",
+    "setup": "SET-BOUNCY-BALL-LONG"
+  },
+  "SET-BOUNCY-BALL-LONG-M3": {
+    "group": "RC4",
+    "title": "A level to break (flat top, day high, premarket high, daily resistance).",
+    "setup": "SET-BOUNCY-BALL-LONG"
+  },
+  "SET-BREAKDOWN-SHORT-M1": {
+    "group": "RC4",
+    "title": "**A short bias formed before the break,** from the daily chart, news or the premarket: - \"when you form the short bias / then the breakdown support is easy to spot / just as lance, short every possible break\" (2025-01-07); - \"if you spot a weak stock, with a huge potential\" (2025-01-28); - HIVE \"that make me think Short bias, i will short any look like short opp\" (R-20251021-030); - in the APLS checklist, steps 1-3 come before step 4.",
+    "setup": "SET-BREAKDOWN-SHORT"
+  },
+  "SET-BREAKDOWN-SHORT-M2": {
+    "group": "RC4",
+    "title": "**The right stock** (section 5; KR-0214 in Stock_Selection.md). Stated on 2025-01-28 and 2025-03-31.",
+    "setup": "SET-BREAKDOWN-SHORT"
+  },
+  "SET-BREAKDOWN-SHORT-M3": {
+    "group": "RC4",
+    "title": "**A defined support level and an actual break of it.** The entry comes on the break, unlike the bounce short, which enters into the bounce: - \"breakdown any support short (can be day low, pre market low, bouncy ball low, 總之down trend breakdown support)\"; - \"every low as support, e.g day low, pre market low\"; - \"short every intraday support breakdown\".",
+    "setup": "SET-BREAKDOWN-SHORT"
+  },
+  "SET-BREAKOUT-LONG-M1": {
+    "group": "RC4",
+    "title": "**A strong stock.** The intraday move should be strong, and ideally the daily too. Stated on 2024-10-16, 2025-05-16, 2025-05-19 and 2025-07-23 (\"confirm daily is strong intraday is strong\").",
+    "setup": "SET-BREAKOUT-LONG"
+  },
+  "SET-BREAKOUT-LONG-M2": {
+    "group": "RC4",
+    "title": "**A defined level, and entry only once it breaks.** - Asked live at 10:26 ET which print is the entry on a level held as the ask many times, he answered \"after the breakout\". - For a 1.50 breakout: \"1.51 long\". - Other examples: \"long the real break 170\"; \"long above 115 stop below 115\". - R-20250924 and R-20250927 Q&A were checked. - Entering inside a tight base before the break is a stated variation (section 24).",
+    "setup": "SET-BREAKOUT-LONG"
+  },
+  "SET-BREAKOUT-LONG-M3": {
+    "group": "RC4",
+    "title": "**Momentum must follow at once**, or he cuts (section 13). This is a management rule after entry, stated for a multi-day breakout.",
+    "setup": "SET-BREAKOUT-LONG"
+  },
+  "SET-BREAKOUT-LONG-M4": {
+    "group": "RC4",
+    "title": "**A tight stop at the trigger structure** (section 14).",
+    "setup": "SET-BREAKOUT-LONG"
+  },
+  "SET-BREAKOUT-LONG-M5": {
+    "group": "RC4",
+    "title": "**What I treat as grade, not gate.** News, a strong sector, daily alignment, a volume spike and a tight base at the high are the A+ checklist. They are not conditions for every breakout, because he takes and grades lower ones. NU was ‘a good momentum play (But not A+, may be only B-)’. WOLF was \"i don't this is A+, but this is easy trade for me\".",
+    "setup": "SET-BREAKOUT-LONG"
+  },
+  "SET-RANGE-AT-TOP-BREAKOUT-M1": {
+    "group": "RC4",
+    "title": "**A strong up-move before the base.**",
+    "setup": "SET-RANGE-AT-TOP-BREAKOUT"
+  },
+  "SET-RANGE-AT-TOP-BREAKOUT-M2": {
+    "group": "RC4",
+    "title": "**A shallow base at or near the high.** \"can't pullback at all\"; \"form very tigh range just near at high\" (R-20250520-015, checked).",
+    "setup": "SET-RANGE-AT-TOP-BREAKOUT"
+  },
+  "SET-RANGE-AT-TOP-BREAKOUT-M3": {
+    "group": "RC4",
+    "title": "**An identifiable top to the base** (flat top, last bar high, day high) that serves as the trigger.",
+    "setup": "SET-RANGE-AT-TOP-BREAKOUT"
+  },
+  "SET-RANGE-AT-TOP-BREAKOUT-M4": {
+    "group": "RC4",
+    "title": "Depth is graded, not fixed (CON-255). Length is a matter of judgement (section 7).",
+    "setup": "SET-RANGE-AT-TOP-BREAKOUT"
+  },
+  "SET-PULLBACK-LONG-M1": {
+    "group": "RC4",
+    "title": "**An up-trending, strong stock.** He states this on three dates in different words: - \"1 bullish trend (Must be)\" and \"don't do that pullback trade in back side (weak stock or bearish stock)\" (2025-01-16); - \"接飛刀前, 你要知道本身隻野係強\" (before catching a falling knife you must know the stock itself is strong; 2025-07-15); - \"confirm daily is strong intraday is strong\" (2025-07-23). -",
+    "setup": "SET-PULLBACK-LONG"
+  },
+  "SET-PULLBACK-LONG-M2": {
+    "group": "RC4",
+    "title": "**A clear support area that the pullback reaches.** He states it as \"form intraday support area\" and \"intraday support\" (2025-01-16, 2025-01-17), and as \"你要知道咩位係明確support\" (you must know which level is clear support; 2025-07-15).",
+    "setup": "SET-PULLBACK-LONG"
+  },
+  "SET-PULLBACK-LONG-M3": {
+    "group": "RC4",
+    "title": "**Speed for the at-support entry.** The pullback into the area should be fast: \"fast pullback is important\", \"2 fast drop\", and on CAN \"the speed and slope is everything\" (R-20250716-014). The weak-pullback breakout variant does not need this (CON-262).",
+    "setup": "SET-PULLBACK-LONG"
+  },
+  "SET-SUPPORT-LONG-M1": {
+    "group": "RC4",
+    "title": "**A defined level known in advance.** Every documented case names it: $5, 14, 12, 9.2, 0.95, 0.55, 0.32, premarket support, the day-1 range.",
+    "setup": "SET-SUPPORT-LONG"
+  },
+  "SET-SUPPORT-LONG-M2": {
+    "group": "RC4",
+    "title": "**The level holds, or is reclaimed and held.** \"if really stand above $5\" (2025-01-08); \"if you fucking hold above 12, then i long mindset\" (2025-02-12).",
+    "setup": "SET-SUPPORT-LONG"
+  },
+  "SET-SUPPORT-LONG-M3": {
+    "group": "RC4",
+    "title": "**After a failed breakdown, a strong rejection rather than a weak bounce near the low.** He states this as a rule (2025-05-02) and applies it on 2025-10-08 (\"price rejection\", not \"bouncy ball\").",
+    "setup": "SET-SUPPORT-LONG"
+  }
+}

@@ -1,0 +1,16 @@
+{"block_id": "RB-20240903-01", "block_type": "announcement", "trading_dates": [], "assignment_basis": "no trading date: logistics note (no journal or trading tomorrow; back on Thursday)", "confidence": "HIGH"}
+{"block_id": "RB-20240905-01", "block_type": "daily_review", "trading_dates": ["2024-09-04"], "assignment_basis": "header '04-Sept-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240906-01", "block_type": "daily_review", "trading_dates": ["2024-09-05"], "assignment_basis": "header '05-Sept-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240909-01", "block_type": "daily_review", "trading_dates": ["2024-09-06"], "assignment_basis": "header '06-Sept-2024' (posted on the following Monday HKT)", "confidence": "HIGH"}
+{"block_id": "RB-20240912-01", "block_type": "daily_review", "trading_dates": ["2024-09-11"], "assignment_basis": "header '11-Sept-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240913-01", "block_type": "daily_review", "trading_dates": ["2024-09-12"], "assignment_basis": "header '12-Sept-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240914-01", "block_type": "daily_review", "trading_dates": ["2024-09-13"], "assignment_basis": "headerless; '尋日嘅review' video note plus Patreon title 'Oliver Review 13-Sept-2024' and chart dates 9/13 (Unity, ORCL)", "confidence": "HIGH"}
+{"block_id": "RB-20240916-01", "block_type": "continuation", "trading_dates": ["2024-09-13"], "assignment_basis": "headerless; text cue '星期5' (Friday) plus chart dates 9/13 (CORZ, CCCC, ENVX) and the Unity remark; second pass at the 13 Sep session after RB-20240914-01", "confidence": "HIGH"}
+{"block_id": "RB-20240917-01", "block_type": "announcement", "trading_dates": [], "assignment_basis": "no trading date: announcement that the review of 16 Sept 2024 will be uploaded tomorrow (see RB-20240918-01)", "confidence": "HIGH"}
+{"block_id": "RB-20240918-01", "block_type": "daily_review", "trading_dates": ["2024-09-16"], "assignment_basis": "header '16-Sept-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240922-01", "block_type": "daily_review", "trading_dates": ["2024-09-20"], "assignment_basis": "header '20-Sept-2024'; also contains an undated MRNA past example", "confidence": "HIGH"}
+{"block_id": "RB-20240924-01", "block_type": "daily_review", "trading_dates": ["2024-09-23"], "assignment_basis": "header '23-Sept-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240925-01", "block_type": "daily_review", "trading_dates": ["2024-09-24"], "assignment_basis": "header '24-Sept-2024'; ORCL playbook slide is dated 16 Sep", "confidence": "HIGH"}
+{"block_id": "RB-20240926-01", "block_type": "daily_review", "trading_dates": ["2024-09-25"], "assignment_basis": "header '25-Sept-2024'; '琴日' in R-20240926-009 = yesterday relative to the HKT post", "confidence": "HIGH"}
+{"block_id": "RB-20240927-01", "block_type": "daily_review", "trading_dates": ["2024-09-26"], "assignment_basis": "header '26-Sept-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20241001-01", "block_type": "daily_review", "trading_dates": ["2024-09-30"], "assignment_basis": "header '30-Sept-2024'; lesson refers back to last Thursday (26 Sep) and Monday (30 Sep)", "confidence": "HIGH"}

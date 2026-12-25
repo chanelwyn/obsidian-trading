@@ -1,0 +1,38 @@
+{
+  "batch_id": "VBH-S-2026-03-c",
+  "kind": "visual",
+  "channel": "S",
+  "split": "holdout",
+  "month": "2026-03",
+  "n_images": 1,
+  "images": [
+    {
+      "img_id": "IMG-acb65c0a91a6",
+      "path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-31135998db2b3801.png",
+      "view_path": "Oliver Discord Achive/Oliver MTJ - Trading - my-students.txt_Files/image-31135998db2b3801.png",
+      "width": 340,
+      "height": 728,
+      "first_message_id": "S-20260328-003",
+      "message_ids": [
+        "S-20260328-003"
+      ],
+      "block_id": null,
+      "context_message_ids": [
+        "S-20260326-012",
+        "S-20260326-013",
+        "S-20260326-014",
+        "S-20260328-001",
+        "S-20260328-002",
+        "S-20260328-003",
+        "S-20260328-004",
+        "S-20260405-001",
+        "S-20260406-001",
+        "S-20260406-002",
+        "S-20260411-001"
+      ]
+    }
+  ],
+  "role": "visual-chart-analyst",
+  "output": "Oliver Discord Analysis/08_Intermediate/Holdout/Chart_Analysis/VBH-S-2026-03-c.jsonl",
+  "report": "Oliver Discord Analysis/08_Intermediate/Holdout/Agent_Reports/VBH-S-2026-03-c.md"
+}

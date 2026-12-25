@@ -1,0 +1,8 @@
+{"block_id": "RB-20260410-01", "block_type": "daily_review", "trading_dates": ["2026-04-09"], "assignment_basis": "chart date 4/09 + posted 00:27 ET 10 April, after that session (no date header)", "confidence": "HIGH", "batch_id": "TBH-R-2026-04-a"}
+{"block_id": "RB-20260414-01", "block_type": "daily_review", "trading_dates": ["2026-04-13"], "assignment_basis": "header", "confidence": "HIGH", "batch_id": "TBH-R-2026-04-a"}
+{"block_id": "RB-20260415-01", "block_type": "daily_review", "trading_dates": ["2026-04-14"], "assignment_basis": "header", "confidence": "HIGH", "batch_id": "TBH-R-2026-04-a"}
+{"block_id": "RB-20260418-01", "block_type": "daily_review", "trading_dates": ["2026-04-17"], "assignment_basis": "header", "confidence": "HIGH", "batch_id": "TBH-R-2026-04-a"}
+{"block_id": "RB-20260421-01", "block_type": "daily_review", "trading_dates": ["2026-04-20"], "assignment_basis": "header", "confidence": "HIGH", "batch_id": "TBH-R-2026-04-a"}
+{"block_id": "RB-20260422-01", "block_type": "daily_review", "trading_dates": ["2026-04-21"], "assignment_basis": "header", "confidence": "HIGH", "batch_id": "TBH-R-2026-04-a"}
+{"block_id": "RB-20260423-01", "block_type": "daily_review", "trading_dates": ["2026-04-22"], "assignment_basis": "header", "confidence": "HIGH", "batch_id": "TBH-R-2026-04-a"}
+{"block_id": "RB-20260424-01", "block_type": "daily_review", "trading_dates": ["2026-04-23"], "assignment_basis": "header", "confidence": "HIGH", "batch_id": "TBH-R-2026-04-a"}

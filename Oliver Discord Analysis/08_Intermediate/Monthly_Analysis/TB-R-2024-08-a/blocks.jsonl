@@ -1,0 +1,10 @@
+{"block_id": "RB-20240820-01", "block_type": "daily_review", "trading_dates": ["2024-08-19"], "assignment_basis": "header '19-Aug-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240821-01", "block_type": "daily_review", "trading_dates": ["2024-08-20"], "assignment_basis": "header '20-Aug-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240822-01", "block_type": "daily_review", "trading_dates": ["2024-08-21"], "assignment_basis": "header '21-Aug-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240823-01", "block_type": "daily_review", "trading_dates": ["2024-08-22"], "assignment_basis": "header '22-Aug-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240826-01", "block_type": "daily_review", "trading_dates": ["2024-08-23"], "assignment_basis": "header '23-Aug-2024' (posted on a later HKT day; weekend review lag)", "confidence": "HIGH"}
+{"block_id": "RB-20240827-01", "block_type": "daily_review", "trading_dates": ["2024-08-26"], "assignment_basis": "header '26-Aug-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240828-01", "block_type": "daily_review", "trading_dates": ["2024-08-27"], "assignment_basis": "header '27-Aug-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240829-01", "block_type": "daily_review", "trading_dates": ["2024-08-28"], "assignment_basis": "header '28-Aug-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240830-01", "block_type": "daily_review", "trading_dates": ["2024-08-29"], "assignment_basis": "header '29-Aug-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20240831-01", "block_type": "daily_review", "trading_dates": ["2024-08-30"], "assignment_basis": "header '30-Aug-2024'", "confidence": "HIGH"}

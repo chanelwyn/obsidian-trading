@@ -1,0 +1,2921 @@
+{
+ "version": "1.0",
+ "task_id": "P5-TAX",
+ "source_revision": "42f680f4f13a4145918362d4f4d87f0d69590d54",
+ "generated_by": "07_Scripts/build_taxonomy.py from 08_Intermediate/Synthesis/P5-TAX (methodology-researcher)",
+ "label_matching": "Python re.search with re.IGNORECASE on each raw label; chart records matched on the JSON dump of interpretation.setup_candidates; a label can match several setups and modifiers",
+ "setups": [
+  {
+   "setup_id": "SET-CAPITULATION",
+   "name": "Capitulation (intraday exhaustion reversal)",
+   "direction": "either",
+   "family": "reversal",
+   "parent": null,
+   "aliases": [
+    "capitulation",
+    "capi",
+    "capitulation trade",
+    "capitulate",
+    "intraday capitulation",
+    "price capitulation",
+    "vol capitulation"
+   ],
+   "label_patterns": [
+    "(?<!daily )(?<!dailly )\\bcapi(?!tal)"
+   ],
+   "working_definition": "An intraday exhaustion move: price accelerates in one direction with each bar bigger than the last and volume expanding (Oliver's 'price x2, vol x2'), until the last buyers or sellers are used up. The trade is the reversal after the exhaustion: short after an upside capitulation, long after a downside one. Oliver separates capitulation from mere over-extension: a stretched move made of small bars is 'price acceptance', not capitulation.",
+   "distinguishing_features": [
+    "Bars get bigger and volume roughly doubles near the extreme; small bars = price acceptance (EV-R-20250212-048-a, EV-R-20251022-005-a)",
+    "A+ grade: 'running higher, more vol, move more' (EV-R-20250123-017-a); 'capitulation not enough' = not an A setup (EV-R-20250123-015-a)",
+    "Entry on the turn, not into the move: 1-minute bar low break for a short (EV-R-20241114-048-a), failed break of the 2-minute prior bar low for a long (EV-R-20250402-018-a)",
+    "'Upside' / 'downside' name the direction of the capitulating move, not the trade (EV-R-20250730-004-a)",
+    "One of Oliver's two bounce setups in Aug 2024, next to 'Form Higher lower' (EV-R-20240827-006-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m",
+    "D"
+   ],
+   "related_setups": [
+    "SET-DAILY-OVEREXTENDED-TURN",
+    "SET-ANTI",
+    "SET-BOUNCE-SHORT",
+    "SET-PULLBACK-LONG",
+    "SET-OPENING-DRIVE-FAILED"
+   ],
+   "evidence_count": 219,
+   "oliver_evidence_count": 214,
+   "trade_count": 121,
+   "chart_count": 204,
+   "distinct_dates": 100,
+   "first_seen": "2019-10-01",
+   "last_seen": "2025-11-12",
+   "trade_status": {
+    "unclear": 23,
+    "taken": 72,
+    "missed": 17,
+    "hypothetical": 6,
+    "student_trade": 1,
+    "rejected": 2
+   },
+   "trade_direction": {
+    "unknown": 11,
+    "unclear": 12,
+    "short": 47,
+    "long": 50,
+    "both": 1
+   },
+   "later": {
+    "evidence_count": 23,
+    "oliver_evidence_count": 23,
+    "trade_count": 17,
+    "chart_count": 35,
+    "distinct_dates": 15,
+    "first_seen": "2025-12-15",
+    "last_seen": "2026-04-23",
+    "trade_status": {
+     "missed": 1,
+     "unclear": 7,
+     "taken": 8,
+     "hypothetical": 1
+    },
+    "trade_direction": {
+     "unclear": 1,
+     "long": 16
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20240827-006-a",
+    "EV-R-20250123-017-a",
+    "EV-R-20250123-015-a",
+    "EV-R-20250212-048-a",
+    "EV-R-20251022-005-a",
+    "EV-R-20250730-004-a",
+    "EV-S-20241231-001-b",
+    "EV-S-20241231-001-c"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Named on many separate dates; the defining conditions are stated directly on 2025-01-22, 2025-02-11 and 2025-10-21 and were checked in the original messages; decision-time accounts exist.",
+   "notes": "Parent of the short and long forms. The bare label 'capitulation'/'capi' carries no direction. Oliver's Trade Ideas scans named after it use 5-day falls or rises of at least 10% (EV-S-20241231-001-b/-c). His playbook case list (S-20241214-002, posted 2024-12-14) also cites historical cases back to 2019; first_seen/last_seen cover the archive window only."
+  },
+  {
+   "setup_id": "SET-CAPITULATION-SHORT",
+   "name": "Capitulation short (upside capitulation, short the top or turn)",
+   "direction": "short",
+   "family": "reversal",
+   "parent": "SET-CAPITULATION",
+   "aliases": [
+    "capi short",
+    "capitulation short",
+    "capitulation upside",
+    "top capi short",
+    "short the top",
+    "short the turn",
+    "capi upmove short"
+   ],
+   "label_patterns": [
+    "(?<!daily )\\bcapi(?!tal)\\w*\\s*\\(?\\s*(short|up-?\\s?side)",
+    "\\bcapi(?!tal)\\w* (upmove|up-?move)",
+    "\\bcapi(?!tal)\\w* (near day high|to resistance|to last day pre ?-?market high)",
+    "top capi|short (at )?the top|shorting the top|catch the top|blow-?off",
+    "short (some )?the turn",
+    "fast up ?-?move short"
+   ],
+   "working_definition": "Short after an upside capitulation: a stock that has run hard intraday (often also daily over-extended) makes a final burst with bigger bars and heavier volume, and Oliver shorts the top or the first turn, typically on the break of a 1-minute bar low. Shorting a strong stock on the 'front side', before exhaustion shows, is the failure he warns about.",
+   "distinguishing_features": [
+    "Needs visible exhaustion at the top (A+ = runs higher on more volume, bigger move; EV-R-20250123-017-a)",
+    "Trigger: break of the 1-minute bar low after the capi (EV-R-20241114-048-a, EV-R-20241114-036-a)",
+    "Differs from ANTI, which waits for the first lower high after the turn (EV-R-20250122-019-a, EV-R-20251008-046-a)",
+    "Differs from front-side shorting of a strong runner, which lost (EV-R-20241001-014-a); see CON-004"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m",
+    "D"
+   ],
+   "related_setups": [
+    "SET-ANTI",
+    "SET-BOUNCE-SHORT",
+    "SET-DAILY-OVEREXTENDED-TURN",
+    "SET-OPENING-DRIVE-FAILED"
+   ],
+   "evidence_count": 28,
+   "oliver_evidence_count": 28,
+   "trade_count": 15,
+   "chart_count": 39,
+   "distinct_dates": 21,
+   "first_seen": "2024-05-13",
+   "last_seen": "2025-10-20",
+   "trade_status": {
+    "taken": 11,
+    "hypothetical": 1,
+    "unclear": 3
+   },
+   "trade_direction": {
+    "unknown": 1,
+    "short": 14
+   },
+   "later": {
+    "evidence_count": 0,
+    "oliver_evidence_count": 0,
+    "trade_count": 0,
+    "chart_count": 0,
+    "distinct_dates": 0,
+    "first_seen": null,
+    "last_seen": null,
+    "trade_status": {},
+    "trade_direction": {}
+   },
+   "key_evidence_ids": [
+    "EV-R-20250123-017-a",
+    "EV-R-20241114-048-a",
+    "EV-R-20241114-036-a",
+    "EV-R-20240830-007-a",
+    "EV-R-20250123-024-a",
+    "EV-R-20251021-016-a",
+    "EV-R-20241001-014-a",
+    "EV-R-20250122-019-a"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Conditions and trigger stated directly on separate dates (2024-11-13, 2025-01-22, 2025-10-20), checked in the original messages, with trades described from decision time; the timing tension with 'wait for the turn' is logged as CON-004.",
+   "notes": "Matched labels include 'short the top' and 'keep shorting the top' (RXRX, ABSI 2025-01-22), which Oliver described as his method that day (EV-R-20250123-024-a) while also saying the capitulation was not enough for an A setup (EV-R-20250123-015-a)."
+  },
+  {
+   "setup_id": "SET-CAPITULATION-LONG",
+   "name": "Capitulation long (downside capitulation, buy the bottom or turn)",
+   "direction": "long",
+   "family": "reversal",
+   "parent": "SET-CAPITULATION",
+   "aliases": [
+    "capitulation long",
+    "capi long",
+    "capi bounce",
+    "capitulation bounce",
+    "capitulation downside",
+    "buy the turn",
+    "bottom long",
+    "flush long",
+    "dip buy"
+   ],
+   "label_patterns": [
+    "(?<!daily )\\bcapi(?!tal)\\w*\\s*\\(?\\s*(long|down-?\\s?side|drop)",
+    "\\bcapi(?!tal)\\w* bounce(?! back to open)",
+    "\\bcapi(?!tal)\\w* (into|to) daily support|capi(?!tal)\\w* intraday down",
+    "buy the (capi|turn)",
+    "long the (exact )?bottom|bottom long|bottom bounce|flush long",
+    "\\bdip buy"
+   ],
+   "working_definition": "Long after a downside capitulation: a fast, accelerating sell-off with expanding volume, ideally into daily support, exhausts the sellers. Oliver buys the turn, for example when a break of the 2-minute prior bar low cannot push lower, and targets a reversion to the 10 EMA, 20 EMA or VWAP.",
+   "distinguishing_features": [
+    "Speed of the drop is the attraction (EV-R-20250131-026-a); daily support under the flush adds quality (EV-R-20250108-016-a)",
+    "Volume about x2 as a signal (EV-R-20250715-016-a)",
+    "Entry: a failed break of the 2-minute prior bar low, then buy the turn (EV-R-20250402-018-a); targets 10 EMA, 20 EMA, VWAP (EV-R-20250402-014-a)",
+    "Counter-trend after exhaustion, unlike the with-trend pullback long (EV-R-20250117-014-a); Oliver called the July 2025 dip buys a variation of it (EV-R-20250716-029-a, CON-003)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m",
+    "15m"
+   ],
+   "related_setups": [
+    "SET-PULLBACK-LONG",
+    "SET-SUPPORT-LONG",
+    "SET-ANTI",
+    "SET-OPENING-DRIVE-FAILED"
+   ],
+   "evidence_count": 52,
+   "oliver_evidence_count": 52,
+   "trade_count": 40,
+   "chart_count": 86,
+   "distinct_dates": 40,
+   "first_seen": "2024-11-06",
+   "last_seen": "2025-10-23",
+   "trade_status": {
+    "taken": 31,
+    "unclear": 3,
+    "missed": 6
+   },
+   "trade_direction": {
+    "unknown": 1,
+    "long": 36,
+    "short": 1,
+    "unclear": 2
+   },
+   "later": {
+    "evidence_count": 2,
+    "oliver_evidence_count": 2,
+    "trade_count": 2,
+    "chart_count": 10,
+    "distinct_dates": 2,
+    "first_seen": "2026-03-20",
+    "last_seen": "2026-04-20",
+    "trade_status": {
+     "unclear": 1,
+     "hypothetical": 1
+    },
+    "trade_direction": {
+     "long": 2
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20250131-026-a",
+    "EV-R-20250108-016-a",
+    "EV-R-20250715-016-a",
+    "EV-R-20250402-018-a",
+    "EV-R-20250402-014-a",
+    "EV-R-20250716-029-a",
+    "EV-R-20240827-006-a"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Conditions stated on several separate dates (2025-01-07, 2025-01-30, 2025-04-01, 2025-07-14); entry rule checked in the original message (R-20250402-018); many taken trades with decision-time accounts.",
+   "notes": "The 'dip buy' label is matched here as well as under SET-PULLBACK-LONG because Oliver said those dip buys are 'capitulation trade 既一種變化' (a variation of the capitulation trade). Generic 'bounce long' labels (KSS, IREN, NVDA) are NOT matched here; they sit under MOD-BOUNCE."
+  },
+  {
+   "setup_id": "SET-DAILY-OVEREXTENDED-TURN",
+   "name": "Daily over-extended turn (daily capitulation playbook)",
+   "direction": "either",
+   "family": "reversal",
+   "parent": null,
+   "aliases": [
+    "daily over extended",
+    "daily over extended turn",
+    "daily capitulation",
+    "daily capi",
+    "daily capitulation playbook",
+    "daily turn",
+    "first day break prior bar low",
+    "attack day"
+   ],
+   "label_patterns": [
+    "daily over.?extend",
+    "dai?ll?y capi",
+    "daily (bar )?turn|daily back ?side",
+    "first (red )?day (turn|break prior bar low)|\\bday [12] turn|attack day",
+    "daily prior bar low break|break prior daily bar low",
+    "over ?-?extended and turn|up and turn back ?side",
+    "exhaustion gap bounce"
+   ],
+   "working_definition": "A multi-day setup in a stock whose daily chart has run vertically (daily over-extended / daily capitulation). Oliver waits for the daily turn, in Lance's terms the first day that breaks the prior daily bar low ('back side', 'attack day'), and then trades intraday with the turn: short a failed opening drive up, or short lower highs and every breakdown of support. The mirror case, an over-extended stock that gaps down and then drives up at the open, is traded long.",
+   "distinguishing_features": [
+    "Daily context first; intraday entries are failed drives or breakdowns (EV-R-20241003-004-a, EV-R-20250515-005-a)",
+    "Turn confirmed by a break of the prior daily bar low (EV-R-20241220-010-a, EV-R-20250106-001-a); not yet back side while the prior bar low holds (EV-R-20250429-004-a)",
+    "On the turn day: 'short every breakdown' / 'buy every breakout' in the new direction (EV-R-20250312-019-a)",
+    "Long version: over-extended stock gaps down, then opening drive up (EV-R-20250305-008-a)",
+    "Which day to attack is contested: Day 1 of the turn vs Day 2 (CON-005)"
+   ],
+   "typical_timeframes": [
+    "1D",
+    "2m",
+    "1m",
+    "D"
+   ],
+   "related_setups": [
+    "SET-CAPITULATION",
+    "SET-OPENING-DRIVE-FAILED",
+    "SET-BREAKDOWN-SHORT",
+    "SET-BOUNCE-SHORT",
+    "SET-ANTI",
+    "SET-SECOND-DAY-PLAY"
+   ],
+   "evidence_count": 76,
+   "oliver_evidence_count": 72,
+   "trade_count": 53,
+   "chart_count": 87,
+   "distinct_dates": 49,
+   "first_seen": "2019-11-06",
+   "last_seen": "2025-11-13",
+   "trade_status": {
+    "unclear": 24,
+    "taken": 12,
+    "missed": 7,
+    "hypothetical": 4,
+    "rejected": 2,
+    "student_trade": 3,
+    "watched": 1
+   },
+   "trade_direction": {
+    "unknown": 2,
+    "unclear": 13,
+    "short": 27,
+    "long": 11
+   },
+   "later": {
+    "evidence_count": 5,
+    "oliver_evidence_count": 5,
+    "trade_count": 2,
+    "chart_count": 5,
+    "distinct_dates": 3,
+    "first_seen": "2025-12-11",
+    "last_seen": "2026-05-29",
+    "trade_status": {
+     "unclear": 1,
+     "taken": 1
+    },
+    "trade_direction": {
+     "short": 1,
+     "unclear": 1
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20240914-007-a",
+    "EV-R-20241003-004-a",
+    "EV-R-20241220-010-a",
+    "EV-R-20250101-002-a",
+    "EV-R-20250108-005-a",
+    "EV-R-20250106-001-a",
+    "EV-R-20250312-019-a",
+    "EV-R-20250305-008-a",
+    "EV-R-20250408-001-a",
+    "EV-R-20250515-005-a",
+    "EV-R-20250925-031-a"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Named and planned explicitly on many dates from 2024-09-13 to 2025-10-20, including a PRE_DECISION plan (EV-R-20250106-001-a); plans checked in the original messages; details evolved (CON-002, CON-005).",
+   "notes": "In Sept 2024 Oliver called it 'outside my playbook, but I'm building it into my playbook' (EV-R-20240914-007-a); by 2025 it was a Patreon 'Daily Capitulation Playbook' (EV-R-20250408-001-a) and a class topic (EV-R-20250703-011-a). 'Daily over extended' also acts as a context modifier (MOD-DAILY-OVEREXTENDED) for capitulation, ANTI, bounce short and bouncy ball. Historical cases from 2019 in the case list S-20241214-002 are outside the first_seen/last_seen window."
+  },
+  {
+   "setup_id": "SET-ANTI",
+   "name": "ANTI (first lower high / higher low after a capitulation, 關鍵買賣點)",
+   "direction": "either",
+   "family": "reversal",
+   "parent": null,
+   "aliases": [
+    "Anti",
+    "Anti setup",
+    "Anti trade",
+    "Anti concept",
+    "first lower high short",
+    "lower high turn",
+    "Form Higher lower (long mirror)",
+    "關鍵買賣點 (key buy/sell points)"
+   ],
+   "label_patterns": [
+    "\\banti\\b(?!\\s*opening)",
+    "lower high turn|first lower high",
+    "form higher low|higher low long",
+    "\\bspot [123]\\b|highest ev 1>2>3",
+    "low vol bounce"
+   ],
+   "working_definition": "A setup from the course 關鍵買賣點 ('key buy/sell points'). Four conditions (stated 2025-01-21): (1) the stock has capitulated and is over-extended, so it has room to turn; (2) a big pullback stops the momentum; (3) a bounce back towards the high forms a lower high; (4) the bounce comes on low volume. Entry spots 1, 2 and 3, with expected value 1>2>3. Restated on 2025-10-07 as 'the first lower high short'. The long mirror forms a higher low after a sell-off.",
+   "distinguishing_features": [
+    "Waits for the first lower high after the turn, not the top (vs capitulation short)",
+    "Over-extension precondition; Oliver restricts lower-high shorts to daily over-extended stocks (EV-R-20251008-050-a)",
+    "The first bounce is on low volume (EV-R-20250122-027-a)",
+    "Long mirror: drop, bounce, higher low on lower pullback volume (WBA, EV-R-20250122-040-a; chart IMG-c1fa226102bf)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D"
+   ],
+   "related_setups": [
+    "SET-BOUNCE-SHORT",
+    "SET-CAPITULATION-SHORT",
+    "SET-DAILY-OVEREXTENDED-TURN",
+    "SET-REVERSAL-PATTERN"
+   ],
+   "evidence_count": 15,
+   "oliver_evidence_count": 15,
+   "trade_count": 8,
+   "chart_count": 9,
+   "distinct_dates": 5,
+   "first_seen": "2024-08-26",
+   "last_seen": "2025-10-07",
+   "trade_status": {
+    "taken": 4,
+    "missed": 3,
+    "hypothetical": 1
+   },
+   "trade_direction": {
+    "long": 1,
+    "short": 7
+   },
+   "later": {
+    "evidence_count": 3,
+    "oliver_evidence_count": 3,
+    "trade_count": 2,
+    "chart_count": 3,
+    "distinct_dates": 2,
+    "first_seen": "2026-01-05",
+    "last_seen": "2026-01-06",
+    "trade_status": {
+     "unclear": 1,
+     "taken": 1
+    },
+    "trade_direction": {
+     "long": 1,
+     "unclear": 1
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20250122-025-a",
+    "EV-R-20250122-027-a",
+    "EV-R-20250122-034-a",
+    "EV-R-20250122-036-a",
+    "EV-R-20250122-040-a",
+    "EV-R-20250814-021-a",
+    "EV-R-20251008-046-a",
+    "EV-R-20240827-006-a",
+    "EV-R-20250925-023-a",
+    "EV-R-20250926-019-a"
+   ],
+   "confidence": "MEDIUM",
+   "confidence_reason": "Explicit definition checked in the original messages (R-20250122-025 to -037) and restated on 2025-10-07, but few documented trades, almost all evidence retrospective, and one labelled trade lost against the precondition (CON-006).",
+   "notes": "Charts: IMG-ef0f78d14650 (RGTI, short-side spots 1-4) and IMG-c1fa226102bf (WBA, mirrored long side). 'Form Higher lower' (PDD, 2024-08-26; Oliver's second bounce setup, EV-R-20240827-006-a) is matched here as the long mirror: membership INFERRED, since the ANTI name appears only from 2025-01-21. 'Anti Opening drive' (UAA title, EV-R-20250404-001-a) is excluded as ambiguous. Oliver links the '123 low' to the same course (EV-R-20251022-013-a)."
+  },
+  {
+   "setup_id": "SET-BOUNCE-SHORT",
+   "name": "Bounce short (lower-high short)",
+   "direction": "short",
+   "family": "reversal",
+   "parent": null,
+   "aliases": [
+    "bounce short",
+    "lower high short",
+    "short the bounce",
+    "bounce back to EMA short",
+    "backside short",
+    "premarket resistance short",
+    "LH short"
+   ],
+   "label_patterns": [
+    "bounce\\b.{0,30}\\bshort\\b|short (on |into |at )?(the )?bounce\\b",
+    "lower high short|\\blh short",
+    "back ?side short",
+    "short (in)?to resistance|(pre ?-?market |premarket )resistance short|short (the )?(pre ?-?market |premarket )resistance",
+    "gap up near daily high"
+   ],
+   "working_definition": "Short a bounce that stalls at resistance (EMA, VWAP, a premarket line, the day high or a daily high) in a stock that has already turned down, entering at the lower high with the stop at the high. Oliver's stated keys (2025-09-17): a big up move before, then at least one crash. He plays lower-high shorts mainly when the daily chart is over-extended, rarely when only the intraday chart is.",
+   "distinguishing_features": [
+    "Preconditions: prior big up move and one crash (EV-R-20250917-021-a)",
+    "Daily over-extension required for lower-high shorts (EV-R-20251008-050-a, EV-R-20251008-053-a)",
+    "Enters into the bounce at resistance with the stop at the high (EV-R-20250106-014-a, EV-R-20250926-018-a)",
+    "ANTI is the first such short after a capitulation; a bouncy ball short enters on the break of the base instead"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "5m",
+    "15m"
+   ],
+   "related_setups": [
+    "SET-ANTI",
+    "SET-CAPITULATION-SHORT",
+    "SET-DAILY-OVEREXTENDED-TURN",
+    "SET-BOUNCY-BALL-SHORT",
+    "SET-OPENING-DRIVE-FAILED"
+   ],
+   "evidence_count": 36,
+   "oliver_evidence_count": 34,
+   "trade_count": 20,
+   "chart_count": 32,
+   "distinct_dates": 20,
+   "first_seen": "2024-08-28",
+   "last_seen": "2025-10-23",
+   "trade_status": {
+    "unclear": 4,
+    "taken": 11,
+    "student_trade": 1,
+    "missed": 4
+   },
+   "trade_direction": {
+    "short": 20
+   },
+   "later": {
+    "evidence_count": 3,
+    "oliver_evidence_count": 3,
+    "trade_count": 3,
+    "chart_count": 2,
+    "distinct_dates": 3,
+    "first_seen": "2025-12-04",
+    "last_seen": "2026-03-04",
+    "trade_status": {
+     "unclear": 3
+    },
+    "trade_direction": {
+     "short": 3
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20250917-021-a",
+    "EV-R-20251008-050-a",
+    "EV-R-20251008-053-a",
+    "EV-R-20250106-014-a",
+    "EV-R-20250926-018-a",
+    "EV-R-20250107-005-a",
+    "EV-R-20250107-007-a",
+    "EV-R-20241108-025-a"
+   ],
+   "confidence": "MEDIUM",
+   "confidence_reason": "Conditions stated directly on 2025-09-17 and 2025-10-07 (checked in the original messages), late in the period; earlier uses include resistance shorts on gap-ups near the daily high; few decision-time accounts.",
+   "notes": "Oliver says the mindset comes from Steven Dux (EV-R-20250107-007-a) and that he rarely plays lower-high shorts (R-20251008-050). Gap-up-near-daily-high shorts (EV-R-20250107-005-a) are matched here because Oliver labelled them bounce shorts."
+  },
+  {
+   "setup_id": "SET-REVERSAL-PATTERN",
+   "name": "Classic reversal chart pattern (double/triple top or bottom, head and shoulders, 123 low)",
+   "direction": "either",
+   "family": "reversal",
+   "parent": null,
+   "aliases": [
+    "double top",
+    "雙頂 (double top)",
+    "雙底 (double bottom)",
+    "3底 (triple bottom)",
+    "head and shoulder",
+    "123 low"
+   ],
+   "label_patterns": [
+    "double (top|bottom)|雙頂|雙底|3底|triple (top|bottom)|head and should|\\b123 low"
+   ],
+   "working_definition": "Textbook reversal shapes that Oliver names now and then: a double top short at resistance, double or triple bottom longs, head and shoulders, and the 123 low (two failed breakdowns at the bottom show seller exhaustion). He places the 123 low among the 關鍵買賣點 reversal patterns but says he rarely plays it.",
+   "distinguishing_features": [
+    "Shape-based rather than speed- or volume-based",
+    "123 low: first breakdown, second breakdown fails immediately, then the reversal; target 20 EMA or VWAP (EV-R-20251022-013-a, EV-R-20251022-020-a)",
+    "Oliver: 'I don't care about the name' when describing patterns (EV-R-20240912-001-b)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "15m",
+    "1D"
+   ],
+   "related_setups": [
+    "SET-ANTI",
+    "SET-CAPITULATION",
+    "SET-BOUNCE-SHORT"
+   ],
+   "evidence_count": 12,
+   "oliver_evidence_count": 11,
+   "trade_count": 8,
+   "chart_count": 13,
+   "distinct_dates": 8,
+   "first_seen": "2024-08-19",
+   "last_seen": "2025-10-21",
+   "trade_status": {
+    "taken": 6,
+    "student_trade": 1,
+    "hypothetical": 1
+   },
+   "trade_direction": {
+    "short": 5,
+    "long": 3
+   },
+   "later": {
+    "evidence_count": 0,
+    "oliver_evidence_count": 0,
+    "trade_count": 0,
+    "chart_count": 0,
+    "distinct_dates": 0,
+    "first_seen": null,
+    "last_seen": null,
+    "trade_status": {},
+    "trade_direction": {}
+   },
+   "key_evidence_ids": [
+    "EV-R-20240820-004-a",
+    "EV-R-20240820-007-a",
+    "EV-R-20241004-004-a",
+    "EV-R-20251022-013-a",
+    "EV-R-20251022-020-a",
+    "EV-R-20251022-025-a",
+    "EV-R-20240912-001-b"
+   ],
+   "confidence": "LOW",
+   "confidence_reason": "A mixed group of shapes with few dated uses; the one head-and-shoulders idea failed (EV-R-20240820-007-a) and Oliver says he rarely plays the 123 low (EV-R-20251022-025-a).",
+   "notes": "Kept as a single setup because no shape has enough evidence on its own; split it if later evidence grows."
+  },
+  {
+   "setup_id": "SET-BOUNCY-BALL",
+   "name": "Bouncy ball",
+   "direction": "either",
+   "family": "continuation_break",
+   "parent": null,
+   "aliases": [
+    "bouncy ball",
+    "bounce ball",
+    "bouncyball",
+    "bouncey ball",
+    "classic bouncy ball",
+    "daily bouncy ball"
+   ],
+   "label_patterns": [
+    "bounc\\w*\\s?ball|\\bbouncy\\b|\\bbouncey\\b"
+   ],
+   "working_definition": "Oliver's name for a stock that stalls in a tight, weak bounce or flat base against a level after a directional move (small bars that cannot bounce far) and then breaks the level in the direction of the move. The original and most frequent form is short: a weak bounce at the day low or support, then a breakdown. Oliver extends the name to a long version (a tight hold near the high, then a breakout) and to the daily chart.",
+   "distinguishing_features": [
+    "A base of small bars pinned to the level; the break of the base is the entry",
+    "Selection for the short form: gap down or daily over-extended uptrend only (EV-S-20251001-006-a)",
+    "Regime-sensitive: failed often in a strong market (EV-R-20250208-024-a, EV-R-20250211-006-a)",
+    "Not the same as price rejection at support, which is a long (EV-R-20251009-029-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m",
+    "5m"
+   ],
+   "related_setups": [
+    "SET-BREAKDOWN-SHORT",
+    "SET-DAY-LOW-BREAKDOWN",
+    "SET-RANGE-AT-TOP-BREAKOUT",
+    "SET-SUPPORT-LONG"
+   ],
+   "evidence_count": 137,
+   "oliver_evidence_count": 121,
+   "trade_count": 73,
+   "chart_count": 104,
+   "distinct_dates": 86,
+   "first_seen": "2024-09-05",
+   "last_seen": "2025-11-13",
+   "trade_status": {
+    "taken": 22,
+    "unclear": 21,
+    "missed": 23,
+    "student_trade": 3,
+    "watched": 1,
+    "rejected": 2,
+    "hypothetical": 1
+   },
+   "trade_direction": {
+    "short": 43,
+    "long": 20,
+    "both": 1,
+    "unclear": 9
+   },
+   "later": {
+    "evidence_count": 35,
+    "oliver_evidence_count": 32,
+    "trade_count": 19,
+    "chart_count": 31,
+    "distinct_dates": 18,
+    "first_seen": "2025-12-09",
+    "last_seen": "2026-06-07",
+    "trade_status": {
+     "unclear": 9,
+     "missed": 3,
+     "watched": 1,
+     "rejected": 1,
+     "student_trade": 4,
+     "hypothetical": 1
+    },
+    "trade_direction": {
+     "long": 1,
+     "short": 18
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20241015-007-a",
+    "EV-R-20240912-004-a",
+    "EV-R-20241015-010-a",
+    "EV-S-20241231-001-d",
+    "EV-S-20241231-001-e",
+    "EV-S-20251001-006-a",
+    "EV-R-20250208-024-a",
+    "EV-R-20251009-029-a",
+    "EV-R-20251022-026-a"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Named on many separate dates with direct descriptions checked in the original messages (R-20241015-007, R-20240912-004, R-20241015-010, S-20251001-006); Oliver built Trade Ideas scans under this name.",
+   "notes": "Parent label: most occurrences are the bare 'bouncy ball' with no direction. Two Trade Ideas scans named 'Bouncy Ball' (EV-S-20241231-001-d/-e). Daily bouncy ball: 'no bounce at the low for days = support not holding' (EV-R-20251022-026-a, short) and 'daily bouncy ball near high' (EV-R-20250724-003-a, long)."
+  },
+  {
+   "setup_id": "SET-BOUNCY-BALL-SHORT",
+   "name": "Bouncy ball short (weak bounce at support, then breakdown)",
+   "direction": "short",
+   "family": "continuation_break",
+   "parent": "SET-BOUNCY-BALL",
+   "aliases": [
+    "bouncy ball short",
+    "bouncy ball breakdown",
+    "bouncy ball at day low",
+    "bouncy ball breakdown short",
+    "lower high bouncy ball"
+   ],
+   "label_patterns": [
+    "bounc\\w*\\s?ball\\W{0,3}(short|break ?down|(at |near )?(the )?(day )?low\\b)",
+    "bounc\\w*\\s?ball.{0,12}break ?down",
+    "lower high bounc"
+   ],
+   "working_definition": "Short form of the bouncy ball: after a drop the stock bounces weakly and holds a tight base just above the day low or a support, and Oliver shorts the break of that base or level.",
+   "distinguishing_features": [
+    "Weak, small-bar bounce at the low (EV-R-20241015-007-a 'Bouncy ball at day low, breakdown short'; EV-R-20250131-034-a 'this crazy small bar')",
+    "Only in a gap down or a daily over-extended uptrend (EV-S-20251001-006-a)",
+    "A gap down into daily support is not an automatic short (EV-R-20250228-002-a)",
+    "Enters on the break, unlike the bounce short, which enters into the bounce"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "5m",
+    "1d"
+   ],
+   "related_setups": [
+    "SET-DAY-LOW-BREAKDOWN",
+    "SET-BREAKDOWN-SHORT",
+    "SET-BOUNCE-SHORT"
+   ],
+   "evidence_count": 18,
+   "oliver_evidence_count": 15,
+   "trade_count": 13,
+   "chart_count": 28,
+   "distinct_dates": 17,
+   "first_seen": "2024-09-24",
+   "last_seen": "2025-09-30",
+   "trade_status": {
+    "taken": 6,
+    "missed": 4,
+    "watched": 1,
+    "student_trade": 1,
+    "rejected": 1
+   },
+   "trade_direction": {
+    "short": 12,
+    "long": 1
+   },
+   "later": {
+    "evidence_count": 7,
+    "oliver_evidence_count": 6,
+    "trade_count": 3,
+    "chart_count": 13,
+    "distinct_dates": 3,
+    "first_seen": "2026-03-18",
+    "last_seen": "2026-05-20",
+    "trade_status": {
+     "unclear": 1,
+     "student_trade": 1,
+     "hypothetical": 1
+    },
+    "trade_direction": {
+     "short": 3
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20241015-007-a",
+    "EV-R-20250131-034-a",
+    "EV-R-20250416-009-a",
+    "EV-R-20250128-016-a",
+    "EV-S-20251001-006-a",
+    "EV-R-20250228-002-a",
+    "EV-R-20250211-006-a"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Direct descriptions on separate dates (2024-10-14, 2025-01-30, 2025-09-30), checked in the original messages, plus decision-time use (NVDA 2025-01-27, EV-R-20250128-016-a).",
+   "notes": "Only labels that state the short form are matched; most short bouncy balls carry the bare 'bouncy ball' label (see the parent)."
+  },
+  {
+   "setup_id": "SET-BOUNCY-BALL-LONG",
+   "name": "Bouncy ball long (tight hold near the high, then breakout)",
+   "direction": "long",
+   "family": "continuation_break",
+   "parent": "SET-BOUNCY-BALL",
+   "aliases": [
+    "bouncy ball long",
+    "bouncy ball 但是long 版本 (bouncy ball, but the long version)",
+    "bouncy ball but upside",
+    "bouncy ball at high",
+    "bouncy ball breakout long",
+    "daily bouncy ball near high"
+   ],
+   "label_patterns": [
+    "bounc\\w*\\s?ball\\W{0,3}(l+ong|breakout|but upside|(at|near) (the )?(high|top))",
+    "breakout bounc\\w*\\s?ball",
+    "\\blong version\\b"
+   ],
+   "working_definition": "Long mirror of the bouncy ball: after a strong up move the stock holds a tight range just under the high (small bars, shallow dips) and then breaks out. Oliver also reads a strong daily breakout that ranges near its high as a bouncy ball long, which overlaps with the small-range-at-top breakout.",
+   "distinguishing_features": [
+    "Named by Oliver as the long version (EV-R-20240912-004-a) and 'bouncy ball but upside' (EV-R-20241015-010-a)",
+    "Same principle in low-float stocks (EV-R-20241016-006-a)",
+    "Overlaps SET-RANGE-AT-TOP-BREAKOUT: LAES 'range near high ... can view as bouncy ball long' (EV-R-20241227-016-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m"
+   ],
+   "related_setups": [
+    "SET-RANGE-AT-TOP-BREAKOUT",
+    "SET-BREAKOUT-LONG",
+    "SET-MULTIDAY-BREAKOUT"
+   ],
+   "evidence_count": 17,
+   "oliver_evidence_count": 17,
+   "trade_count": 12,
+   "chart_count": 19,
+   "distinct_dates": 12,
+   "first_seen": "2024-09-11",
+   "last_seen": "2025-09-24",
+   "trade_status": {
+    "missed": 6,
+    "unclear": 3,
+    "taken": 3
+   },
+   "trade_direction": {
+    "long": 11,
+    "unclear": 1
+   },
+   "later": {
+    "evidence_count": 4,
+    "oliver_evidence_count": 3,
+    "trade_count": 2,
+    "chart_count": 5,
+    "distinct_dates": 3,
+    "first_seen": "2025-12-09",
+    "last_seen": "2026-06-07",
+    "trade_status": {
+     "unclear": 1,
+     "student_trade": 1
+    },
+    "trade_direction": {
+     "long": 1,
+     "short": 1
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20240912-004-a",
+    "EV-R-20241015-010-a",
+    "EV-R-20241016-006-a",
+    "EV-R-20241227-016-a",
+    "EV-R-20250709-007-a",
+    "EV-R-20250716-005-a",
+    "EV-R-20250724-003-a"
+   ],
+   "confidence": "MEDIUM",
+   "confidence_reason": "Named explicitly on separate dates (checked: R-20240912-004, R-20241015-010), but mostly in hindsight reviews of missed or unclear trades, with few taken trades.",
+   "notes": ""
+  },
+  {
+   "setup_id": "SET-BREAKDOWN-SHORT",
+   "name": "Breakdown short (short the break of a support level)",
+   "direction": "short",
+   "family": "continuation_break",
+   "parent": null,
+   "aliases": [
+    "breakdown short",
+    "breakdown",
+    "short every breakdown",
+    "short every possible break",
+    "premarket support breakdown short",
+    "prior bar low breakdown short",
+    "breakout short"
+   ],
+   "label_patterns": [
+    "(?<!false )(?<!failed )(?<!fail to )\\bbreak\\s?-?down(?! exit)",
+    "\\bbreakout short|break ?out the range low",
+    "short every (possible )?break",
+    "(day|pre ?-?market|premarket|support|range) low break(?!out)|support break(?!out)"
+   ],
+   "working_definition": "Short the break of a support level (day low, premarket low or support, opening-range low, prior bar low, flat support, round number) in a stock with a short bias: weak daily, gap down, or after a daily turn. Once the bias is set Oliver, following Lance, will 'short every possible break'; on capitulations the break of the 1-minute bar low is his entry.",
+   "distinguishing_features": [
+    "Short bias first: 'when you form the short bias, then the breakdown support is easy to spot' (EV-R-20250108-008-a); 'you need to find the right stock' (EV-R-20250130-023-a)",
+    "Bar-break trigger, e.g., the 1-minute bar low (EV-R-20241114-048-a)",
+    "Caution: some stocks break the day low repeatedly, get green prints and cannot drop (EV-R-20241127-016-a)",
+    "Opening-range breakdowns are 'actually just short every intraday support breakdown' (EV-R-20250320-007-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m",
+    "5m"
+   ],
+   "related_setups": [
+    "SET-DAY-LOW-BREAKDOWN",
+    "SET-BOUNCY-BALL-SHORT",
+    "SET-OPENING-RANGE-BREAK",
+    "SET-DAILY-OVEREXTENDED-TURN"
+   ],
+   "evidence_count": 134,
+   "oliver_evidence_count": 127,
+   "trade_count": 108,
+   "chart_count": 189,
+   "distinct_dates": 88,
+   "first_seen": "2024-08-20",
+   "last_seen": "2025-10-23",
+   "trade_status": {
+    "unclear": 39,
+    "taken": 44,
+    "hypothetical": 7,
+    "missed": 11,
+    "rejected": 2,
+    "student_trade": 3,
+    "watched": 2
+   },
+   "trade_direction": {
+    "short": 104,
+    "unclear": 2,
+    "long": 2
+   },
+   "later": {
+    "evidence_count": 18,
+    "oliver_evidence_count": 18,
+    "trade_count": 16,
+    "chart_count": 35,
+    "distinct_dates": 17,
+    "first_seen": "2025-12-11",
+    "last_seen": "2026-04-22",
+    "trade_status": {
+     "unclear": 11,
+     "taken": 2,
+     "missed": 1,
+     "watched": 1,
+     "rejected": 1
+    },
+    "trade_direction": {
+     "short": 16
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20250108-008-a",
+    "EV-R-20250111-007-a",
+    "EV-R-20241114-048-a",
+    "EV-R-20241127-016-a",
+    "EV-R-20250130-023-a",
+    "EV-R-20240922-001-b",
+    "EV-R-20250320-007-a"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Direct statements on separate dates (2024-11-13, 2024-11-26, 2025-01-07, 2025-03-19), checked in the original messages, and many taken trades with decision-time accounts.",
+   "notes": "'Breakout short' labels (TIGR, a student's HOOD trade) describe breakdowns and are matched here. 'False/failed breakdown' is excluded (support long)."
+  },
+  {
+   "setup_id": "SET-DAY-LOW-BREAKDOWN",
+   "name": "Day low breakdown",
+   "direction": "short",
+   "family": "continuation_break",
+   "parent": "SET-BREAKDOWN-SHORT",
+   "aliases": [
+    "day low breakdown",
+    "breakdown day low",
+    "short every break of day low",
+    "short day low breakdown"
+   ],
+   "label_patterns": [
+    "\\bday ?low break|break\\s?-?down (of )?(the )?day ?low|short (the )?day low|break (of )?(the )?day (of the )?low"
+   ],
+   "working_definition": "Short the break of the intraday day low, typically after a weak open, a gap up that does not run (Oct 2025 'case 3'), or once the stock is on its back side.",
+   "distinguishing_features": [
+    "Level = the session's day low (vs premarket low, opening range or prior bar)",
+    "Oliver: 'I like shorting day low breakdowns' but some stocks break it repeatedly without follow-through (EV-R-20241127-016-a)",
+    "Gap up with no run: short every break of the day low (EV-R-20251005-049-a, EV-R-20251005-069-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D"
+   ],
+   "related_setups": [
+    "SET-BREAKDOWN-SHORT",
+    "SET-BOUNCY-BALL-SHORT"
+   ],
+   "evidence_count": 21,
+   "oliver_evidence_count": 18,
+   "trade_count": 13,
+   "chart_count": 20,
+   "distinct_dates": 17,
+   "first_seen": "2024-08-20",
+   "last_seen": "2025-10-03",
+   "trade_status": {
+    "unclear": 3,
+    "taken": 6,
+    "missed": 1,
+    "watched": 2,
+    "hypothetical": 1
+   },
+   "trade_direction": {
+    "short": 13
+   },
+   "later": {
+    "evidence_count": 2,
+    "oliver_evidence_count": 2,
+    "trade_count": 2,
+    "chart_count": 3,
+    "distinct_dates": 2,
+    "first_seen": "2026-02-06",
+    "last_seen": "2026-04-22",
+    "trade_status": {
+     "unclear": 2
+    },
+    "trade_direction": {
+     "short": 2
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20240821-002-a",
+    "EV-R-20241127-016-a",
+    "EV-R-20250128-016-a",
+    "EV-R-20250130-023-a",
+    "EV-R-20251005-049-a",
+    "EV-R-20251005-069-a"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Named directly on many separate dates from 2024-08-19 ('Easiest Play: VIPS Short Day low breakdown', checked) to 2025-09-30, with decision-time use.",
+   "notes": ""
+  },
+  {
+   "setup_id": "SET-BREAKOUT-LONG",
+   "name": "Breakout long (buy the break of resistance)",
+   "direction": "long",
+   "family": "continuation_break",
+   "parent": null,
+   "aliases": [
+    "breakout long",
+    "breakout",
+    "long breakout",
+    "premarket high breakout",
+    "day high breakout",
+    "hold ask breakout",
+    "huge ask breakout",
+    "a+ breakout"
+   ],
+   "label_patterns": [
+    "^(?!.*big dog).*?(?<!failed )(?<!false )\\bbreak\\s?-?out(?! short)(?! the range low)",
+    "\\bbreak (above|day high|prior (day|bar) high|pre ?-?market (high|and)|\\$?\\d)",
+    "(day high|resistance|pre ?-?market high|premarket high|pm high|key level|prior day high|daily) break\\b(?!\\s?-?down)",
+    "\\$?\\d+(\\.\\d+)? break\\b(?!\\s?-?down)",
+    "buy (every|the) break|long every possible long|long the (breakout|normal resistance)"
+   ],
+   "working_definition": "Buy the break of a resistance (premarket high, day high, prior bar or prior-day high, daily resistance, round number) in a strong stock, ideally with volume and a supportive tape (ask held or lifted). Oliver's A+ breakout: strong sector, strong stock, daily multi-day breakout, strong opening up move, long consolidation, small range at the top, then a breakout with rising volume and momentum (EV-R-20250517-011-a).",
+   "distinguishing_features": [
+    "Strong stock and sector, daily breakout alignment (EV-R-20250517-011-a, EV-R-20250520-015-a)",
+    "A tight base at the high separates A+ breakouts from chases (see SET-RANGE-AT-TOP-BREAKOUT)",
+    "Tape: 'hold ask' / 'huge ask' breakouts",
+    "Low float: 'confirm daily is strong, intraday is strong, then only do 1 breakout 2 dip' (EV-R-20250724-041-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m",
+    "15m"
+   ],
+   "related_setups": [
+    "SET-RANGE-AT-TOP-BREAKOUT",
+    "SET-MULTIDAY-BREAKOUT",
+    "SET-BOUNCY-BALL-LONG",
+    "SET-OPENING-RANGE-BREAK",
+    "SET-PULLBACK-LONG"
+   ],
+   "evidence_count": 205,
+   "oliver_evidence_count": 200,
+   "trade_count": 143,
+   "chart_count": 229,
+   "distinct_dates": 99,
+   "first_seen": "2024-08-20",
+   "last_seen": "2025-11-13",
+   "trade_status": {
+    "missed": 25,
+    "unclear": 42,
+    "taken": 58,
+    "student_trade": 8,
+    "hypothetical": 9,
+    "watched": 1
+   },
+   "trade_direction": {
+    "long": 142,
+    "unclear": 1
+   },
+   "later": {
+    "evidence_count": 35,
+    "oliver_evidence_count": 34,
+    "trade_count": 27,
+    "chart_count": 45,
+    "distinct_dates": 26,
+    "first_seen": "2025-12-02",
+    "last_seen": "2026-06-07",
+    "trade_status": {
+     "taken": 11,
+     "unclear": 7,
+     "missed": 4,
+     "hypothetical": 2,
+     "student_trade": 3
+    },
+    "trade_direction": {
+     "long": 25,
+     "short": 2
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20250517-011-a",
+    "EV-R-20250520-015-a",
+    "EV-R-20250520-020-a",
+    "EV-R-20250607-016-a",
+    "EV-R-20250724-041-a",
+    "EV-R-20241029-017-a"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Checklists stated directly on separate dates (2025-05-16, 2025-05-19, 2025-06-06), checked in the original messages, and many taken trades with decision-time accounts.",
+   "notes": "Broad parent: many labels only say 'breakout'. 'Big dog consolidation breakout long' is an SMB setup Oliver says is not in his playbook (EV-R-20250214-010-a) and is excluded (MOD-THIRD-PARTY)."
+  },
+  {
+   "setup_id": "SET-RANGE-AT-TOP-BREAKOUT",
+   "name": "Range-at-top breakout (consolidation near the high, flat top, VCP)",
+   "direction": "long",
+   "family": "continuation_break",
+   "parent": "SET-BREAKOUT-LONG",
+   "aliases": [
+    "small range at top",
+    "range at top",
+    "consolidation at high breakout",
+    "flat top breakout",
+    "flat breakout",
+    "bull flag",
+    "VCP",
+    "tight hold at high breakout"
+   ],
+   "label_patterns": [
+    "range (at|near) (the )?(top|high)|range near (the )?range high|range at resistance",
+    "range above breakout|small range bars under resistance|higher lows under resistance",
+    "consolidation (right )?(at|near|above|below) (the )?(day )?(high|top|day 1 high)|consolidation right below|strong consolidation|consolidation long|tight hold at high|hold range at high|hold above day high",
+    "(?<!big dog )consolidation.{0,15}break ?out|range then breakout|range breakout long|up leg, range at high",
+    "flat ?-?top|flat base|flat breakout",
+    "\\bvcp\\b",
+    "bull ?flag|flag breakout|tight flag",
+    "\\bdrc breakout",
+    "bounc\\w*\\s?ball\\W{0,3}(at|near) (the )?(high|top)"
+   ],
+   "working_definition": "Breakout from a tight base just under the high after a strong up move: small-range bars or a flat top, contracting volume and shallow pullbacks, with entry on the break of the base. Oliver's VCP checklist: strong up move, volume contraction, small pullback relative to the up move, breakout with volume (EV-R-20240912-003-a).",
+   "distinguishing_features": [
+    "The base sits at or near the high (vs a pullback to support)",
+    "Volume contraction in the base, expansion on the break (EV-R-20240912-003-a)",
+    "Part of the A+ breakout checklist ('small range at top', EV-R-20250517-011-a)",
+    "Scan approach: strongest stocks from the open, then look for a range at the top and set an alert (EV-R-20250214-012-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1m",
+    "1D"
+   ],
+   "related_setups": [
+    "SET-BREAKOUT-LONG",
+    "SET-BOUNCY-BALL-LONG",
+    "SET-MULTIDAY-BREAKOUT"
+   ],
+   "evidence_count": 51,
+   "oliver_evidence_count": 51,
+   "trade_count": 42,
+   "chart_count": 61,
+   "distinct_dates": 36,
+   "first_seen": "2024-09-11",
+   "last_seen": "2025-10-06",
+   "trade_status": {
+    "unclear": 14,
+    "missed": 12,
+    "taken": 11,
+    "hypothetical": 5
+   },
+   "trade_direction": {
+    "long": 41,
+    "unclear": 1
+   },
+   "later": {
+    "evidence_count": 1,
+    "oliver_evidence_count": 1,
+    "trade_count": 1,
+    "chart_count": 4,
+    "distinct_dates": 1,
+    "first_seen": "2026-01-14",
+    "last_seen": "2026-01-14",
+    "trade_status": {
+     "taken": 1
+    },
+    "trade_direction": {
+     "long": 1
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20240912-003-a",
+    "EV-R-20241017-014-a",
+    "EV-R-20241017-015-a",
+    "EV-R-20250214-012-a",
+    "EV-R-20250517-011-a",
+    "EV-R-20241227-016-a",
+    "EV-R-20240912-001-b"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Direct descriptions on separate dates (2024-09-11, 2024-10-16, 2025-02-13, 2025-05-16), checked in the original messages, with taken trades.",
+   "notes": "'DRC breakout' labels (third-party course term) are matched here as tight-base breakouts; check them if the DRC meaning becomes clearer."
+  },
+  {
+   "setup_id": "SET-MULTIDAY-BREAKOUT",
+   "name": "Multi-day (daily) breakout or breakdown, day-3 play",
+   "direction": "either",
+   "family": "multi_day",
+   "parent": null,
+   "aliases": [
+    "multi day breakout",
+    "multiday breakout",
+    "daily breakout",
+    "daily break",
+    "day 3 play",
+    "day 1 strong, day 2 small range, day 3 breakout"
+   ],
+   "label_patterns": [
+    "multi ?-?day",
+    "daily (chart )?(resistance )?break ?out|daily break\\b(?!\\s?-?down)|daily resistance break|breakout (daily resistance|recent daily)",
+    "\\bday ?3 (play|breakout|gap up)|\\bday3 play|good day 3 example",
+    "day 1 strong.{0,40}break",
+    "daily break ?down|break ?down daily support|daily support break ?down",
+    "perfect daily setup.{0,10}breakout|swing momentum breakout"
+   ],
+   "working_definition": "A breakout through daily resistance or a multi-day range, often after a strong Day 1 on volume and a quiet Day 2 (small range or low-volume pullback): 'day 1 strong, day 2 small range, day 3 breakout'. Oliver aligns the intraday entry (premarket high break, opening drive) with the daily breakout and will 'long every possible long', cutting quickly if momentum is missing. A daily breakdown of support is the mirror case.",
+   "distinguishing_features": [
+    "Defined on the daily chart; intraday entry must align (labels 'daily breakout align with intraday')",
+    "Day 1 big volume, then low-volume pullback or range, then breakout again (EV-R-20250507-027-a, EV-R-20251003-003-a)",
+    "Aggressive repeat entries, cut if no momentum (EV-R-20250507-039-a)"
+   ],
+   "typical_timeframes": [
+    "1D",
+    "2m",
+    "2m (multi-day)",
+    "2m (header 'RUN , 2')"
+   ],
+   "related_setups": [
+    "SET-BREAKOUT-LONG",
+    "SET-SECOND-DAY-PLAY",
+    "SET-RANGE-AT-TOP-BREAKOUT",
+    "SET-OPENING-DRIVE"
+   ],
+   "evidence_count": 39,
+   "oliver_evidence_count": 39,
+   "trade_count": 24,
+   "chart_count": 44,
+   "distinct_dates": 23,
+   "first_seen": "2024-09-13",
+   "last_seen": "2025-10-06",
+   "trade_status": {
+    "taken": 7,
+    "missed": 6,
+    "unclear": 9,
+    "hypothetical": 2
+   },
+   "trade_direction": {
+    "long": 19,
+    "short": 4,
+    "unclear": 1
+   },
+   "later": {
+    "evidence_count": 5,
+    "oliver_evidence_count": 5,
+    "trade_count": 3,
+    "chart_count": 10,
+    "distinct_dates": 3,
+    "first_seen": "2025-12-03",
+    "last_seen": "2026-02-05",
+    "trade_status": {
+     "missed": 1,
+     "unclear": 2
+    },
+    "trade_direction": {
+     "long": 1,
+     "short": 2
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20241030-007-a",
+    "EV-R-20241111-025-a",
+    "EV-R-20250507-027-a",
+    "EV-R-20250507-039-a",
+    "EV-R-20251003-003-a",
+    "EV-R-20240914-004-a"
+   ],
+   "confidence": "MEDIUM",
+   "confidence_reason": "Described directly on several dates (2024-10-29, 2025-05-06, 2025-10-02) but almost entirely in retrospective reviews; few taken trades.",
+   "notes": "Direction is mostly long; the few short trades come from 'daily breakdown' labels."
+  },
+  {
+   "setup_id": "SET-PULLBACK-LONG",
+   "name": "Pullback long / dip buy (in an uptrending stock)",
+   "direction": "long",
+   "family": "continuation_pullback",
+   "parent": null,
+   "aliases": [
+    "pullback trade",
+    "first pullback",
+    "low float pullback trade",
+    "dip buy",
+    "buy the dip",
+    "dip long",
+    "farmer skill",
+    "sit trend long"
+   ],
+   "label_patterns": [
+    "^(?!.*day 1 strong).*?pull ?-?back(?! short)(?! huge)",
+    "\\bdip\\b(?! short)",
+    "farmer",
+    "sit trend long"
+   ],
+   "working_definition": "Buy a pullback in a stock that is clearly trending up: after a powerful up move it drops fast into an intraday support area (often VWAP or a prior level) and holds or makes a false breakdown; entry is on the turn back up, with a stop if there is no immediate bounce. Oliver insists the stock must be trending up; a pullback long in a back-side (weak) stock is an 'on9' (Cantonese slang: stupid) counter-trend trade.",
+   "distinguishing_features": [
+    "Must be an up-trending stock (EV-R-20250117-014-a)",
+    "Bullish trend, intraday support area, fast pullback, false breakdown or hold, entry (EV-R-20250117-005-a)",
+    "Stop if there is no immediate bounce (EV-R-20250117-030-a)",
+    "'Farmer skill': repeatedly buying dips in a strong trend (EV-R-20250213-009-a, EV-R-20250401-039-a)",
+    "July 2025 dip buys called a variation of the capitulation trade (EV-R-20250716-029-a, CON-003)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m",
+    "D"
+   ],
+   "related_setups": [
+    "SET-CAPITULATION-LONG",
+    "SET-SUPPORT-LONG",
+    "SET-BREAKOUT-LONG"
+   ],
+   "evidence_count": 35,
+   "oliver_evidence_count": 35,
+   "trade_count": 27,
+   "chart_count": 56,
+   "distinct_dates": 22,
+   "first_seen": "2024-09-06",
+   "last_seen": "2025-10-17",
+   "trade_status": {
+    "taken": 13,
+    "missed": 2,
+    "unclear": 8,
+    "hypothetical": 4
+   },
+   "trade_direction": {
+    "both": 1,
+    "long": 26
+   },
+   "later": {
+    "evidence_count": 13,
+    "oliver_evidence_count": 13,
+    "trade_count": 7,
+    "chart_count": 16,
+    "distinct_dates": 9,
+    "first_seen": "2025-12-03",
+    "last_seen": "2026-04-22",
+    "trade_status": {
+     "hypothetical": 1,
+     "missed": 1,
+     "unclear": 3,
+     "taken": 2
+    },
+    "trade_direction": {
+     "long": 6,
+     "short": 1
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20250117-005-a",
+    "EV-R-20250117-014-a",
+    "EV-R-20250117-030-a",
+    "EV-R-20250213-009-a",
+    "EV-R-20250213-013-a",
+    "EV-R-20250401-039-a",
+    "EV-R-20250724-041-a",
+    "EV-R-20250716-029-a"
+   ],
+   "confidence": "HIGH",
+   "confidence_reason": "Direct statements on separate dates (2025-01-16, 2025-03-31, 2025-07-23), checked in the original messages, plus taken trades described from decision time (e.g., LYFT 2025-02-12, EV-R-20250213-013-a).",
+   "notes": ""
+  },
+  {
+   "setup_id": "SET-SUPPORT-LONG",
+   "name": "Support long / false-breakdown long",
+   "direction": "long",
+   "family": "continuation_pullback",
+   "parent": null,
+   "aliases": [
+    "support play",
+    "support long",
+    "false breakdown",
+    "failed breakdown",
+    "price rejection",
+    "gap down into support",
+    "hold above support"
+   ],
+   "label_patterns": [
+    "support (long|play|hold)|long the support|support\\W.{0,25}\\blong\\b",
+    "(false|failed) break\\s?-?down",
+    "(?<!no )price rejection",
+    "reclaim|held level|hold above support|gap down into support"
+   ],
+   "working_definition": "Long at a support that holds: price rejection at a known level, a reclaim after a false (failed) breakdown, or a gap down into daily support. Oliver's bias follows the level: hold above it and he is in a long mindset; break it with volume and he switches to a short mindset (EV-R-20250213-007-a).",
+   "distinguishing_features": [
+    "Level-defined: intraday or daily support (EV-R-20250109-014-a 'daily false breakdown, support play')",
+    "The price action after a failed breakdown matters more than the failure itself (EV-R-20250504-008-a)",
+    "Price rejection at support is a long, not a bouncy ball (EV-R-20251009-029-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m",
+    "D"
+   ],
+   "related_setups": [
+    "SET-PULLBACK-LONG",
+    "SET-CAPITULATION-LONG",
+    "SET-BOUNCY-BALL",
+    "SET-RANGE-SCALP"
+   ],
+   "evidence_count": 26,
+   "oliver_evidence_count": 25,
+   "trade_count": 18,
+   "chart_count": 29,
+   "distinct_dates": 23,
+   "first_seen": "2024-10-28",
+   "last_seen": "2025-10-22",
+   "trade_status": {
+    "taken": 9,
+    "missed": 3,
+    "hypothetical": 3,
+    "unclear": 3
+   },
+   "trade_direction": {
+    "long": 18
+   },
+   "later": {
+    "evidence_count": 2,
+    "oliver_evidence_count": 2,
+    "trade_count": 2,
+    "chart_count": 6,
+    "distinct_dates": 2,
+    "first_seen": "2025-12-16",
+    "last_seen": "2026-03-10",
+    "trade_status": {
+     "taken": 2
+    },
+    "trade_direction": {
+     "long": 2
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20250109-014-a",
+    "EV-R-20250213-007-a",
+    "EV-R-20250504-008-a",
+    "EV-R-20251009-029-a",
+    "EV-R-20250228-002-a",
+    "EV-R-20241029-017-a"
+   ],
+   "confidence": "MEDIUM",
+   "confidence_reason": "Named explicitly on many dates but for varied situations (intraday and daily supports, reclaims); few decision-time accounts.",
+   "notes": ""
+  },
+  {
+   "setup_id": "SET-OPENING-DRIVE",
+   "name": "Opening drive",
+   "direction": "either",
+   "family": "opening",
+   "parent": null,
+   "aliases": [
+    "opening drive",
+    "opening drive up",
+    "opening drive down",
+    "opening drive long",
+    "opening drive short",
+    "short open",
+    "open breakout"
+   ],
+   "label_patterns": [
+    "(?<!anti )open\\w*\\s*drive(?!.{0,40}fail)",
+    "short (at )?(the )?open(ing)?\\b(?! range)",
+    "\\bopen(ing)? break ?down|\\bopen breakout|opening flush"
+   ],
+   "working_definition": "Trade with the first strong directional move after the 09:30 ET open when the gap and premarket set it up. A fresh-news 'Tier 1 gap' traps both long- and short-term holders and makes opening-drive momentum more likely (EV-R-20251008-003-a); a small premarket range with a steady premarket trend is Oliver's classic pre-open sign (EV-R-20250107-014-a). The same label also names the opening move itself as context for other setups.",
+   "distinguishing_features": [
+    "Trades with the drive, unlike SET-OPENING-DRIVE-FAILED, which fades it",
+    "'Opening drive can tell the truth' (EV-R-20250116-035-a)",
+    "Oct 2025 case 1: opening-drive breakdown of a premarket higher low (EV-R-20251005-043-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m",
+    "2m (inferred from bar spacing)"
+   ],
+   "related_setups": [
+    "SET-OPENING-DRIVE-FAILED",
+    "SET-OPENING-RANGE-BREAK",
+    "SET-BREAKDOWN-SHORT",
+    "SET-BREAKOUT-LONG",
+    "SET-PULLBACK-LONG"
+   ],
+   "evidence_count": 73,
+   "oliver_evidence_count": 73,
+   "trade_count": 42,
+   "chart_count": 88,
+   "distinct_dates": 53,
+   "first_seen": "2024-08-29",
+   "last_seen": "2025-11-10",
+   "trade_status": {
+    "taken": 21,
+    "unclear": 17,
+    "missed": 4
+   },
+   "trade_direction": {
+    "short": 23,
+    "both": 1,
+    "unclear": 3,
+    "long": 15
+   },
+   "later": {
+    "evidence_count": 16,
+    "oliver_evidence_count": 16,
+    "trade_count": 10,
+    "chart_count": 15,
+    "distinct_dates": 9,
+    "first_seen": "2025-12-11",
+    "last_seen": "2026-04-17",
+    "trade_status": {
+     "unclear": 5,
+     "taken": 4,
+     "missed": 1
+    },
+    "trade_direction": {
+     "long": 6,
+     "short": 4
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20251008-003-a",
+    "EV-R-20250107-014-a",
+    "EV-R-20250116-035-a",
+    "EV-R-20240922-001-b",
+    "EV-R-20251005-043-a",
+    "EV-R-20241029-017-a"
+   ],
+   "confidence": "MEDIUM",
+   "confidence_reason": "Named on many dates, but the label covers both the opening move as context and trades with it; entry rules for trading with the drive are thinly documented.",
+   "notes": "Direction follows the drive. 'Anti Opening drive' is excluded (ambiguous title only)."
+  },
+  {
+   "setup_id": "SET-OPENING-DRIVE-FAILED",
+   "name": "Failed opening drive (fade the drive once it fails)",
+   "direction": "either",
+   "family": "opening",
+   "parent": null,
+   "aliases": [
+    "opening drive failed",
+    "opening drive fail",
+    "opening drive failed long",
+    "opening drive failed short",
+    "opening drive failed turn",
+    "back through open"
+   ],
+   "label_patterns": [
+    "open\\w*\\s*drive.{0,40}fail",
+    "fail\\w*.{0,20}open\\w*\\s*drive",
+    "open\\w*\\s*drive (in)?to (pre ?-?market resistance|prior bar high|support)",
+    "back through open"
+   ],
+   "working_definition": "Trade against an opening drive once it fails: a drive up into resistance (premarket resistance, prior bar high) that fails is shorted; a drive down that fails at support is bought on the turn (e.g., the break of the prior bar high). It is plan 1 of Oliver's daily over-extended / daily capitulation playbook, 'the best case Lance really likes'.",
+   "distinguishing_features": [
+    "'If opening drive goes up -> short into the failed opening drive' (EV-R-20240914-010-a)",
+    "Daily-capi plan 1 (EV-R-20241003-004-a, EV-R-20250515-005-a)",
+    "Long side: 'opening drive failed turn long ... buy the break prior bar high' (EV-R-20250730-010-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m"
+   ],
+   "related_setups": [
+    "SET-OPENING-DRIVE",
+    "SET-DAILY-OVEREXTENDED-TURN",
+    "SET-CAPITULATION",
+    "SET-BOUNCE-SHORT"
+   ],
+   "evidence_count": 18,
+   "oliver_evidence_count": 18,
+   "trade_count": 16,
+   "chart_count": 24,
+   "distinct_dates": 15,
+   "first_seen": "2024-09-30",
+   "last_seen": "2025-09-11",
+   "trade_status": {
+    "unclear": 5,
+    "student_trade": 1,
+    "watched": 2,
+    "missed": 2,
+    "hypothetical": 1,
+    "taken": 5
+   },
+   "trade_direction": {
+    "short": 6,
+    "unclear": 1,
+    "long": 9
+   },
+   "later": {
+    "evidence_count": 0,
+    "oliver_evidence_count": 0,
+    "trade_count": 0,
+    "chart_count": 0,
+    "distinct_dates": 0,
+    "first_seen": null,
+    "last_seen": null,
+    "trade_status": {},
+    "trade_direction": {}
+   },
+   "key_evidence_ids": [
+    "EV-R-20240914-010-a",
+    "EV-R-20241003-004-a",
+    "EV-R-20241001-012-a",
+    "EV-R-20250408-018-a",
+    "EV-R-20250515-005-a",
+    "EV-R-20250730-010-a",
+    "EV-R-20250605-026-a"
+   ],
+   "confidence": "MEDIUM",
+   "confidence_reason": "Stated as a plan on several dates (2024-09-13, 2024-10-02, 2025-04-07, 2025-05-14, 2025-07-29), but every Oliver evidence item for it is retrospective.",
+   "notes": ""
+  },
+  {
+   "setup_id": "SET-OPENING-RANGE-BREAK",
+   "name": "Opening range breakout / breakdown",
+   "direction": "either",
+   "family": "opening",
+   "parent": null,
+   "aliases": [
+    "opening range breakout",
+    "opening range breakdown",
+    "opening range low breakdown",
+    "tight opening range breakout",
+    "ORB"
+   ],
+   "label_patterns": [
+    "open(ing)? range|\\borb\\b"
+   ],
+   "working_definition": "Trade the break of the early-session range (sometimes the premarket range or a 30-minute range): long the opening-range breakout in a strong stock, short the opening-range low breakdown in a weak or daily-capitulated one. Oliver treats the breakdown as one case of shorting every intraday support breakdown.",
+   "distinguishing_features": [
+    "Level = the opening range (vs day low or premarket low)",
+    "'These are kind of opening range breakdown ... but actually just short every intraday support breakdown' (EV-R-20250320-007-a)",
+    "Daily-capi plan 2: opening range, then breakdown of the range short (EV-R-20250515-005-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D",
+    "1m"
+   ],
+   "related_setups": [
+    "SET-BREAKDOWN-SHORT",
+    "SET-BREAKOUT-LONG",
+    "SET-OPENING-DRIVE"
+   ],
+   "evidence_count": 22,
+   "oliver_evidence_count": 22,
+   "trade_count": 15,
+   "chart_count": 27,
+   "distinct_dates": 20,
+   "first_seen": "2024-08-22",
+   "last_seen": "2025-10-15",
+   "trade_status": {
+    "taken": 6,
+    "unclear": 7,
+    "missed": 1,
+    "hypothetical": 1
+   },
+   "trade_direction": {
+    "short": 9,
+    "long": 5,
+    "unclear": 1
+   },
+   "later": {
+    "evidence_count": 9,
+    "oliver_evidence_count": 9,
+    "trade_count": 5,
+    "chart_count": 10,
+    "distinct_dates": 6,
+    "first_seen": "2025-12-04",
+    "last_seen": "2026-04-09",
+    "trade_status": {
+     "taken": 3,
+     "student_trade": 1,
+     "unclear": 1
+    },
+    "trade_direction": {
+     "long": 5
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20241017-012-a",
+    "EV-R-20241003-006-a",
+    "EV-R-20241122-001-a",
+    "EV-R-20250320-007-a",
+    "EV-R-20250515-005-a",
+    "EV-S-20241214-002-f"
+   ],
+   "confidence": "MEDIUM",
+   "confidence_reason": "Named on many dates with decision-time use, but Oliver himself folds it into support breakdowns and breakouts.",
+   "notes": ""
+  },
+  {
+   "setup_id": "SET-SECOND-DAY-PLAY",
+   "name": "Second day play (day 2)",
+   "direction": "either",
+   "family": "multi_day",
+   "parent": null,
+   "aliases": [
+    "second day play",
+    "seond day play (sic)",
+    "day 2",
+    "day 2 play",
+    "second day breakout",
+    "second day breakdown",
+    "day 2 short"
+   ],
+   "label_patterns": [
+    "^(?!.*day ?3)(?!.*\\bturn\\b).*?(second day|seond day|2nd day|\\bday ?2\\b|\\bday2\\b)",
+    "^(?!.*multi ?-?day).*?(break ?out day ?1 high|day ?1 high break|day ?1 low break ?down|day1 low break ?down|break ?down day ?1 low|consolidation above day 1 high)"
+   ],
+   "working_definition": "Trade a stock on the day after a big Day-1 event (news, big volume, daily breakout, or a big drop or turn). Two forms appear: a continuation long through the premarket or Day-1 high (Unity: Day 1 good news, big volume, daily breakout; Day 2 gap up, buy the premarket high breakout) and a short after a Day-1 turn ('often what I earn is their Day 2').",
+   "distinguishing_features": [
+    "Defined by the day count after an event, not by one chart shape",
+    "Continuation long (EV-R-20240914-004-a) vs short after a Day-1 turn (EV-R-20250925-031-a)",
+    "More common outside earnings season (EV-R-20240914-017-a)"
+   ],
+   "typical_timeframes": [
+    "1D",
+    "2m",
+    "2m (multi-day)",
+    "15m"
+   ],
+   "related_setups": [
+    "SET-MULTIDAY-BREAKOUT",
+    "SET-DAILY-OVEREXTENDED-TURN",
+    "SET-BREAKOUT-LONG",
+    "SET-BREAKDOWN-SHORT"
+   ],
+   "evidence_count": 34,
+   "oliver_evidence_count": 33,
+   "trade_count": 19,
+   "chart_count": 22,
+   "distinct_dates": 20,
+   "first_seen": "2024-08-23",
+   "last_seen": "2025-10-15",
+   "trade_status": {
+    "unclear": 5,
+    "taken": 10,
+    "missed": 2,
+    "student_trade": 2
+   },
+   "trade_direction": {
+    "short": 7,
+    "long": 8,
+    "unclear": 4
+   },
+   "later": {
+    "evidence_count": 11,
+    "oliver_evidence_count": 11,
+    "trade_count": 4,
+    "chart_count": 9,
+    "distinct_dates": 6,
+    "first_seen": "2025-12-04",
+    "last_seen": "2026-04-17",
+    "trade_status": {
+     "unclear": 2,
+     "missed": 1,
+     "student_trade": 1
+    },
+    "trade_direction": {
+     "unclear": 1,
+     "short": 3
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20240826-002-a",
+    "EV-R-20240826-009-a",
+    "EV-R-20240914-004-a",
+    "EV-R-20240914-017-a",
+    "EV-R-20241018-007-a",
+    "EV-R-20250925-031-a"
+   ],
+   "confidence": "MEDIUM",
+   "confidence_reason": "Named as a playbook item ('Playbook: Second day play', 2024-08-23) and used on many dates, but in both directions and mostly retrospectively.",
+   "notes": "Labels that are only a day count ('day 2') are matched; MOD-DAY-2 records the count as a modifier as well."
+  },
+  {
+   "setup_id": "SET-RANGE-SCALP",
+   "name": "Range scalp (buy the range low, sell the range high)",
+   "direction": "either",
+   "family": "range",
+   "parent": null,
+   "aliases": [
+    "range scalp",
+    "range play",
+    "range low long",
+    "area scalp",
+    "range bounce"
+   ],
+   "label_patterns": [
+    "range (scalp|play|bounce)|area scalp|range (low|high) (long|short)"
+   ],
+   "working_definition": "Buy the bottom of an established intraday range and sell near the top, or trade the range breakout, when the stock is ranging rather than trending.",
+   "distinguishing_features": [
+    "Range-bound context; no trend thesis",
+    "'You can go long at the bottom of the range up there, or when the range breaks out' (EV-R-20241024-021-a)"
+   ],
+   "typical_timeframes": [
+    "2m",
+    "1D"
+   ],
+   "related_setups": [
+    "SET-SUPPORT-LONG",
+    "SET-RANGE-AT-TOP-BREAKOUT"
+   ],
+   "evidence_count": 6,
+   "oliver_evidence_count": 6,
+   "trade_count": 5,
+   "chart_count": 11,
+   "distinct_dates": 6,
+   "first_seen": "2024-10-23",
+   "last_seen": "2025-07-11",
+   "trade_status": {
+    "missed": 1,
+    "taken": 4
+   },
+   "trade_direction": {
+    "long": 1,
+    "both": 3,
+    "unclear": 1
+   },
+   "later": {
+    "evidence_count": 0,
+    "oliver_evidence_count": 0,
+    "trade_count": 0,
+    "chart_count": 0,
+    "distinct_dates": 0,
+    "first_seen": null,
+    "last_seen": null,
+    "trade_status": {},
+    "trade_direction": {}
+   },
+   "key_evidence_ids": [
+    "EV-R-20241024-021-a",
+    "EV-R-20250213-004-a"
+   ],
+   "confidence": "LOW",
+   "confidence_reason": "Few dates and few explicit statements; usage is informal.",
+   "notes": ""
+  },
+  {
+   "setup_id": "SET-TRAPPED-GAP",
+   "name": "Trapped gap (stops triggered at the open)",
+   "direction": "short",
+   "family": "opening",
+   "parent": null,
+   "aliases": [
+    "gap analysis",
+    "stop loss trigger",
+    "case 1 (TME post, distance between open and stops)",
+    "trapped buyers"
+   ],
+   "label_patterns": [
+    "\\bgap analysis\\b",
+    "\\bstop loss trigger"
+   ],
+   "working_definition": "A strong day on heavy volume draws in new buyers. The next day the stock opens just under the price where those buyers probably have their stops. He shorts at the open or at the break of the premarket low, because the stop orders then reach the market together. ‘Trapped gap’ is the name on Chan's setup card; Oliver files the trade under \"gap analysis\".",
+   "distinguishing_features": [
+    "Asks who has just bought and where they get out; an opening drive asks whether gap, daily trend and premarket agree (EV-R-20260318-009-a, EV-R-20260226-004-a)",
+    "The open lies just under the likely stops, 3 to 13% in the documented cases (my measurement); far below them the holders may wait or buy more (EV-R-20260318-015-a)",
+    "The stops can only fire once the regular session opens; some NYSE stocks open late (EV-R-20260318-019-a)",
+    "At a daily support close below he takes the other side: HUMA, PSTG (EV-R-20251008-024-a, EV-R-20251204-020-a)",
+    "A 'Tier 1 gap' or 'professional gap' names the kind of gap, not this trade (EV-R-20251008-003-a, EV-R-20251204-006-a)"
+   ],
+   "typical_timeframes": [],
+   "related_setups": [
+    "SET-OPENING-DRIVE",
+    "SET-BREAKDOWN-SHORT",
+    "SET-OPENING-RANGE-BREAK",
+    "SET-CAPITULATION-LONG"
+   ],
+   "evidence_count": 0,
+   "oliver_evidence_count": 0,
+   "trade_count": 0,
+   "chart_count": 0,
+   "distinct_dates": 0,
+   "first_seen": null,
+   "last_seen": null,
+   "trade_status": {},
+   "trade_direction": {},
+   "later": {
+    "evidence_count": 0,
+    "oliver_evidence_count": 0,
+    "trade_count": 2,
+    "chart_count": 2,
+    "distinct_dates": 2,
+    "first_seen": "2026-03-17",
+    "last_seen": "2026-03-19",
+    "trade_status": {
+     "taken": 2
+    },
+    "trade_direction": {
+     "short": 2
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20260318-009-a",
+    "EV-R-20260318-015-a",
+    "EV-R-20260318-019-a",
+    "EV-R-20260320-003-a",
+    "EV-R-20260320-007-a",
+    "EV-R-20260320-010-a",
+    "EV-R-20251008-006-a",
+    "EV-R-20240925-018-a"
+   ],
+   "confidence": "LOW",
+   "confidence_reason": "The idea is stated in his own words on seven stocks and six dates, but only two trades in one week show the marked stop price, both told afterwards, without fills, stop or cover.",
+   "notes": "",
+   "added_in": "phase 7 (after the framework freeze)"
+  }
+ ],
+ "modifiers": [
+  {
+   "modifier_id": "MOD-DAILY-OVEREXTENDED",
+   "name": "Over-extended (daily or intraday)",
+   "kind": "context",
+   "label_patterns": [
+    "over\\s?-?extend"
+   ],
+   "meaning": "The daily (or intraday) chart has run far and fast from its base. Context for the daily over-extended turn, capitulation, ANTI, bounce short and bouncy ball; Oliver restricts lower-high shorts to daily over-extended stocks and separates over-extension from capitulation.",
+   "key_evidence_ids": [
+    "EV-R-20240914-007-a",
+    "EV-R-20251008-050-a",
+    "EV-R-20251022-005-a"
+   ],
+   "label_occurrences": 93
+  },
+  {
+   "modifier_id": "MOD-DAILY-CAPITULATION",
+   "name": "Daily capitulation (daily chart vertical run or flush)",
+   "kind": "context",
+   "label_patterns": [
+    "dai?ll?y capi"
+   ],
+   "meaning": "Daily-chart capitulation (vertical daily run or flush); used interchangeably with 'daily over extended' as the name of the daily playbook (CON-002).",
+   "key_evidence_ids": [
+    "EV-R-20241003-004-a",
+    "EV-R-20250408-001-a"
+   ],
+   "label_occurrences": 53
+  },
+  {
+   "modifier_id": "MOD-BACKSIDE",
+   "name": "Back side / front side (phase of the move)",
+   "kind": "context",
+   "label_patterns": [
+    "back ?side|front ?side"
+   ],
+   "meaning": "Phase of the move. 'Back side' = after the trend has turned (Lance: break of the prior daily bar low); 'front side' = still trending, before the turn. The direction follows the prior trend (CON-001).",
+   "key_evidence_ids": [
+    "EV-R-20241220-010-a",
+    "EV-R-20241119-009-a",
+    "EV-R-20241001-014-a"
+   ],
+   "label_occurrences": 34
+  },
+  {
+   "modifier_id": "MOD-GAP",
+   "name": "Gap context (gap up or down, Tier 1 gap, exhaustion gap)",
+   "kind": "context",
+   "label_patterns": [
+    "\\bgap(s|pers?)?\\b|exhaustion gap|tier 1 gap"
+   ],
+   "meaning": "Gap up or gap down at the open, gappers, 'Tier 1 gap' (fresh-news gap that traps long- and short-term holders), exhaustion gap.",
+   "key_evidence_ids": [
+    "EV-R-20251008-003-a",
+    "EV-R-20250107-005-a"
+   ],
+   "label_occurrences": 49
+  },
+  {
+   "modifier_id": "MOD-GAP-CASE",
+   "name": "Gap case 1-4 framework (Oct 2025)",
+   "kind": "context",
+   "label_patterns": [
+    "\\bcase [1-4]\\b"
+   ],
+   "meaning": "Oliver's Oct 2025 gap framework: case 1 opening-drive breakdown of a premarket higher low; case 2 gap up, capitulates further, short the turn; case 3 gap up, no run, short every day-low break; case 4 gap down.",
+   "key_evidence_ids": [
+    "EV-R-20251005-043-a",
+    "EV-R-20251005-047-a",
+    "EV-R-20251005-049-a",
+    "EV-R-20251005-067-a"
+   ],
+   "label_occurrences": 12
+  },
+  {
+   "modifier_id": "MOD-NEWS-CATALYST",
+   "name": "News or earnings catalyst",
+   "kind": "context",
+   "label_patterns": [
+    "news|earning|bankruptcy|offering|short report"
+   ],
+   "meaning": "News, earnings, offering, bankruptcy or short-report catalyst.",
+   "key_evidence_ids": [],
+   "label_occurrences": 24
+  },
+  {
+   "modifier_id": "MOD-LOW-FLOAT",
+   "name": "Low float",
+   "kind": "context",
+   "label_patterns": [
+    "low float"
+   ],
+   "meaning": "Low-float stock; selects the low-float pullback and breakout playbook.",
+   "key_evidence_ids": [],
+   "label_occurrences": 25
+  },
+  {
+   "modifier_id": "MOD-RELATIVE-STRENGTH",
+   "name": "Relative strength or weakness of the stock",
+   "kind": "context",
+   "label_patterns": [
+    "strong (stock|daily|sector)|weak (stock|daily)|strongest|relative str|strength in|should go down but not going down|stock so strong"
+   ],
+   "meaning": "Strength or weakness of the stock or sector relative to the market, including lists of the strongest movers from the open.",
+   "key_evidence_ids": [],
+   "label_occurrences": 18
+  },
+  {
+   "modifier_id": "MOD-MARKET-REGIME",
+   "name": "Market regime and market-wide context",
+   "kind": "context",
+   "label_patterns": [
+    "defense day|easy mode|down ?trend day|stage 1234|\\btransition\\b|\\bspy\\b|\\bqqq\\b|nvda break|late nyse open|crowded"
+   ],
+   "meaning": "Market-wide condition (trend day, defence day, SPY/QQQ moves, crowded trades) that changes which setups work.",
+   "key_evidence_ids": [],
+   "label_occurrences": 21
+  },
+  {
+   "modifier_id": "MOD-TREND-STRUCTURE",
+   "name": "Trend structure (higher lows, lower highs, with or against trend)",
+   "kind": "context",
+   "label_patterns": [
+    "lower high|\\blh\\b|higher low|lower low|trend continuation|with the trend|counter trend|逆勢|break of prior trend|\\btrend\\b"
+   ],
+   "meaning": "Trend structure: higher lows, lower highs, lower lows, with or against the trend ('逆勢' = counter-trend).",
+   "key_evidence_ids": [],
+   "label_occurrences": 57
+  },
+  {
+   "modifier_id": "MOD-SSR",
+   "name": "Short sale restriction (SSR)",
+   "kind": "context",
+   "label_patterns": [
+    "\\bssr\\b"
+   ],
+   "meaning": "Short sale restriction in force.",
+   "key_evidence_ids": [],
+   "label_occurrences": 4
+  },
+  {
+   "modifier_id": "MOD-BIAS",
+   "name": "Directional bias",
+   "kind": "context",
+   "label_patterns": [
+    "\\bbias\\b|play long first"
+   ],
+   "meaning": "Directional bias formed before entry (e.g., 'play long first').",
+   "key_evidence_ids": [],
+   "label_occurrences": 5
+  },
+  {
+   "modifier_id": "MOD-DAILY-ALIGNMENT",
+   "name": "Daily chart setup and multi-timeframe alignment",
+   "kind": "context",
+   "label_patterns": [
+    "daily setup|align with intraday|big picture|daily chart|pre ?-?market chart|15 ?min chart|daily swing"
+   ],
+   "meaning": "Daily-chart setup, or alignment between the daily, 15-minute, premarket and intraday charts.",
+   "key_evidence_ids": [],
+   "label_occurrences": 20
+  },
+  {
+   "modifier_id": "MOD-LEG-COUNT",
+   "name": "Leg or push count (measured moves, third leg)",
+   "kind": "context",
+   "label_patterns": [
+    "\\bleg\\b|\\b3 push|upleg|up leg|power leg"
+   ],
+   "meaning": "Counting legs or pushes (third leg, power leg, measured move).",
+   "key_evidence_ids": [],
+   "label_occurrences": 22
+  },
+  {
+   "modifier_id": "MOD-MOMENTUM",
+   "name": "Momentum, speed and slope of the move",
+   "kind": "context",
+   "label_patterns": [
+    "45度|45 ?degree|momentum|speed|slope|\\bfast (drop|up ?move|pullback)|powerful"
+   ],
+   "meaning": "Speed, slope and momentum of the move (e.g., '45度係咁升' = rising steadily at about 45 degrees).",
+   "key_evidence_ids": [],
+   "label_occurrences": 28
+  },
+  {
+   "modifier_id": "MOD-MEAN-REVERSION",
+   "name": "Mean reversion (move back toward EMA/VWAP)",
+   "kind": "context",
+   "label_patterns": [
+    "mean reversion"
+   ],
+   "meaning": "Move back toward an average (EMA/VWAP) after a stretch.",
+   "key_evidence_ids": [],
+   "label_occurrences": 7
+  },
+  {
+   "modifier_id": "MOD-GRADE-A-PLUS",
+   "name": "Grade A+ (A+, A++, A+++, A!!)",
+   "kind": "quality_grade",
+   "label_patterns": [
+    "(?<!not )\\ba\\s?\\++|\\ba!!"
+   ],
+   "meaning": "Oliver's top grade (A+, A++, A!!) for a setup or opportunity; e.g., A+ capitulation = runs higher on more volume with a bigger move.",
+   "key_evidence_ids": [
+    "EV-R-20250123-017-a",
+    "EV-R-20250517-011-a"
+   ],
+   "label_occurrences": 75
+  },
+  {
+   "modifier_id": "MOD-GRADE-A",
+   "name": "Grade A",
+   "kind": "quality_grade",
+   "label_patterns": [
+    "(?<!not )\\ba (setup|trade|day|grade)\\b|\\btier a\\b"
+   ],
+   "meaning": "Grade A setup, trade or day ('not A setup' = below A; see MOD-OFF-PLAYBOOK).",
+   "key_evidence_ids": [
+    "EV-R-20250222-006-a"
+   ],
+   "label_occurrences": 6
+  },
+  {
+   "modifier_id": "MOD-GRADE-B",
+   "name": "Grade B",
+   "kind": "quality_grade",
+   "label_patterns": [
+    "\\bb-|\\bb,|\\bb (setup|trade|grade)\\b"
+   ],
+   "meaning": "Grade B, including B-.",
+   "key_evidence_ids": [],
+   "label_occurrences": 6
+  },
+  {
+   "modifier_id": "MOD-GRADE-C",
+   "name": "Grade C",
+   "kind": "quality_grade",
+   "label_patterns": [
+    "\\bc\\s?(setup|trade)\\b|\\bc\\+|grade c\\b|management c\\b"
+   ],
+   "meaning": "Grade C setup, trade or management.",
+   "key_evidence_ids": [],
+   "label_occurrences": 19
+  },
+  {
+   "modifier_id": "MOD-EASY",
+   "name": "Easy / easy money",
+   "kind": "quality_grade",
+   "label_patterns": [
+    "(?<!not )\\beas(y|ie|iest)\\b|stupid money|free money|layup"
+   ],
+   "meaning": "'Easy', 'easiest play', 'easy money', 'stupid money', 'layup': Oliver's tag for the clearest opportunity in a review.",
+   "key_evidence_ids": [],
+   "label_occurrences": 77
+  },
+  {
+   "modifier_id": "MOD-CLASSIC",
+   "name": "Classic / textbook example",
+   "kind": "quality_grade",
+   "label_patterns": [
+    "classic|claiss|教科書|textbook|ideal (case|chart)|perfect (example|daily|picture)"
+   ],
+   "meaning": "Classic or textbook example ('教科書' = textbook).",
+   "key_evidence_ids": [],
+   "label_occurrences": 30
+  },
+  {
+   "modifier_id": "MOD-BEST-OPP",
+   "name": "Best opportunity of the day",
+   "kind": "quality_grade",
+   "label_patterns": [
+    "best opp|play of the day|insane opp|most powerful|home run|best trade|powerful opp|big a\\+ opp"
+   ],
+   "meaning": "Best opportunity or play of the day.",
+   "key_evidence_ids": [],
+   "label_occurrences": 25
+  },
+  {
+   "modifier_id": "MOD-EV",
+   "name": "Expected value judgement (high or low EV)",
+   "kind": "quality_grade",
+   "label_patterns": [
+    "\\bev\\b"
+   ],
+   "meaning": "Expected-value judgement (e.g., ANTI entry spots 'highest EV 1>2>3').",
+   "key_evidence_ids": [
+    "EV-R-20250122-034-a"
+   ],
+   "label_occurrences": 6
+  },
+  {
+   "modifier_id": "MOD-TOUGH",
+   "name": "Tough or hard trade (not easy)",
+   "kind": "quality_grade",
+   "label_patterns": [
+    "tough|hard money|not easy"
+   ],
+   "meaning": "Hard or tough trade; not easy.",
+   "key_evidence_ids": [],
+   "label_occurrences": 11
+  },
+  {
+   "modifier_id": "MOD-OFF-PLAYBOOK",
+   "name": "Not a setup / off-playbook / low-quality trade",
+   "kind": "quality_grade",
+   "label_patterns": [
+    "not a setup|not a\\+|on9|nothing special|ok (la )?trade|no winning trade|stupid setup|not perfect"
+   ],
+   "meaning": "Not a setup, below A grade, off-playbook or 'on9' (Cantonese slang: stupid) trade.",
+   "key_evidence_ids": [
+    "EV-R-20250201-007-a",
+    "EV-R-20250117-014-a"
+   ],
+   "label_occurrences": 18
+  },
+  {
+   "modifier_id": "MOD-VOL-X2",
+   "name": "Volume x2 (and price x2) signal",
+   "kind": "volume_condition",
+   "label_patterns": [
+    "x ?2\\b(?!\\s?-?\\s?min)|\\b2 ?x ?vol|\\bx3\\b"
+   ],
+   "meaning": "Volume (and price) roughly doubling bar on bar; Oliver's capitulation signal ('price x2, vol x2').",
+   "key_evidence_ids": [
+    "EV-R-20251022-005-a",
+    "EV-R-20250715-016-a"
+   ],
+   "label_occurrences": 35
+  },
+  {
+   "modifier_id": "MOD-VOLUME-SPIKE",
+   "name": "Volume spike / heavy relative volume",
+   "kind": "volume_condition",
+   "label_patterns": [
+    "vol(ume)? spike|with (high )?(r)?vol|big vol|\\brvol\\b|vol(ume)? capi|vol price spike|volume leaders|unusual hold|ton of volume|volume done|price and vol"
+   ],
+   "meaning": "Volume spike or heavy relative volume.",
+   "key_evidence_ids": [],
+   "label_occurrences": 39
+  },
+  {
+   "modifier_id": "MOD-LOW-VOLUME",
+   "name": "Low volume (contraction, low-volume bounce or pullback)",
+   "kind": "volume_condition",
+   "label_patterns": [
+    "low vol\\b|vol(ume)? contraction|small vol"
+   ],
+   "meaning": "Low or contracting volume (low-volume bounce in ANTI, volume contraction in a VCP).",
+   "key_evidence_ids": [
+    "EV-R-20250122-027-a",
+    "EV-R-20240912-003-a"
+   ],
+   "label_occurrences": 1
+  },
+  {
+   "modifier_id": "MOD-DAY-1",
+   "name": "Day 1",
+   "kind": "day_count",
+   "label_patterns": [
+    "\\bday ?1\\b|\\bday1\\b|day one|first (red |green )?day"
+   ],
+   "meaning": "Day count: Day 1 (event or turn day).",
+   "key_evidence_ids": [],
+   "label_occurrences": 44
+  },
+  {
+   "modifier_id": "MOD-DAY-2",
+   "name": "Day 2",
+   "kind": "day_count",
+   "label_patterns": [
+    "\\bday ?2\\b|\\bday2\\b|second day|seond day"
+   ],
+   "meaning": "Day count: Day 2 after the event or turn.",
+   "key_evidence_ids": [
+    "EV-R-20250925-031-a"
+   ],
+   "label_occurrences": 60
+  },
+  {
+   "modifier_id": "MOD-DAY-3",
+   "name": "Day 3",
+   "kind": "day_count",
+   "label_patterns": [
+    "\\bday ?3\\b|\\bday3\\b"
+   ],
+   "meaning": "Day count: Day 3.",
+   "key_evidence_ids": [],
+   "label_occurrences": 21
+  },
+  {
+   "modifier_id": "MOD-CHASE",
+   "name": "Chase (enter after the move has started)",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "chase|fomo|early short into|immediately joined"
+   ],
+   "meaning": "Entering after the move has begun (chase, FOMO).",
+   "key_evidence_ids": [],
+   "label_occurrences": 32
+  },
+  {
+   "modifier_id": "MOD-SCALP",
+   "name": "Scalp",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "scalp"
+   ],
+   "meaning": "Short-hold scalp.",
+   "key_evidence_ids": [],
+   "label_occurrences": 23
+  },
+  {
+   "modifier_id": "MOD-ADD-SIZE",
+   "name": "Adding and position size",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "\\badd\\b|oversize|huge size|super aggressive|size down|short small|full size"
+   ],
+   "meaning": "Adding to a position; sizing up or down.",
+   "key_evidence_ids": [],
+   "label_occurrences": 22
+  },
+  {
+   "modifier_id": "MOD-FLIP",
+   "name": "Flip / re-entry (反手, re-short, re-buy)",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "flip|反手|re-?short|re-?buy|long short long"
+   ],
+   "meaning": "Flip or re-entry ('反手' = reverse the position; re-short, re-buy).",
+   "key_evidence_ids": [],
+   "label_occurrences": 14
+  },
+  {
+   "modifier_id": "MOD-BAR-BREAK-TRIGGER",
+   "name": "Bar-break trigger (1- or 2-minute prior bar high/low)",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "\\bbar\\b.{0,12}\\bbreak|break.{0,20}\\bbar (high|low)|\\bbar turn|prior bar (break|turn)|follow 2 ?min bar|\\bbar break"
+   ],
+   "meaning": "Entry trigger on the break of the prior 1- or 2-minute bar high or low.",
+   "key_evidence_ids": [
+    "EV-R-20241114-048-a",
+    "EV-R-20250402-018-a"
+   ],
+   "label_occurrences": 69
+  },
+  {
+   "modifier_id": "MOD-STOP-RULE",
+   "name": "Stop and trailing rule (bar low, day low, prior bar, tight stop)",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "\\bstops?\\b|stopped|\\brisk\\b|min bar (low|high)\\b(?!\\s?break)|bar low (hold|close)|2 ?min bar (high|low) (top|hold)"
+   ],
+   "meaning": "Stop placement or trailing rule (bar low, day low, high of the bounce).",
+   "key_evidence_ids": [],
+   "label_occurrences": 47
+  },
+  {
+   "modifier_id": "MOD-TARGET",
+   "name": "Profit target (EMA, VWAP, measured move)",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "target|hold to vwap|-> ?ema|projection|leg 2 =|bb upper|to vwap"
+   ],
+   "meaning": "Profit target (EMA, VWAP, measured move).",
+   "key_evidence_ids": [
+    "EV-R-20250402-014-a"
+   ],
+   "label_occurrences": 29
+  },
+  {
+   "modifier_id": "MOD-EXIT-RULE",
+   "name": "Exit and partial-exit rule",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "half|cut \\d|\\d/4|hold some|take profit|cut profit|breakeven|\\bexit\\b|immediately cut|cut if|reason to sell"
+   ],
+   "meaning": "Exit and partial-exit rule (half, cut, breakeven).",
+   "key_evidence_ids": [],
+   "label_occurrences": 21
+  },
+  {
+   "modifier_id": "MOD-ALERT-PLAN",
+   "name": "Alerts and conditional plans (plan A/B/C, if-then)",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "alert|\\bplan [abc]\\b|if then"
+   ],
+   "meaning": "Alerts and conditional plans (plan A/B/C, if-then).",
+   "key_evidence_ids": [],
+   "label_occurrences": 26
+  },
+  {
+   "modifier_id": "MOD-EVERY-BREAK",
+   "name": "Repeat every break (short every breakdown / buy every breakout)",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "short every|buy every|long every|every possible"
+   ],
+   "meaning": "Repeat entries on every break in the bias direction ('short every possible break', Lance-style).",
+   "key_evidence_ids": [
+    "EV-R-20250108-008-a",
+    "EV-R-20250312-019-a"
+   ],
+   "label_occurrences": 22
+  },
+  {
+   "modifier_id": "MOD-RIGHT-SIDE-OF-V",
+   "name": "Right side of the V (wait for the turn before entering)",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "right side of (the )?v\\b"
+   ],
+   "meaning": "Wait for the right side of the V (the turn) before entering.",
+   "key_evidence_ids": [],
+   "label_occurrences": 8
+  },
+  {
+   "modifier_id": "MOD-ORDER-TECHNIQUE",
+   "name": "Order entry and fill technique",
+   "kind": "execution_tactic",
+   "label_patterns": [
+    "refresh ecn|hunt order|fake ecn|making spreads|slippage|fight for price|split stops|crazy execution"
+   ],
+   "meaning": "Order entry and fill technique (ECN refresh, hunting orders, slippage).",
+   "key_evidence_ids": [],
+   "label_occurrences": 23
+  },
+  {
+   "modifier_id": "MOD-TAPE-BID-ASK",
+   "name": "Tape: bid/ask behaviour (hold bid, hold ask, big bid, huge ask)",
+   "kind": "other",
+   "label_patterns": [
+    "\\bbid\\b|\\bask\\b|\\boffer\\b|seller|absorption|iceberg|imbalance"
+   ],
+   "meaning": "Tape and order flow: hold bid, hold ask, big bid or ask, sellers, absorption, order imbalance.",
+   "key_evidence_ids": [],
+   "label_occurrences": 103
+  },
+  {
+   "modifier_id": "MOD-TAPE-PRINTS",
+   "name": "Tape: prints and Level 2 / time and sales reading",
+   "kind": "other",
+   "label_patterns": [
+    "print|\\btape\\b|time and sales|level 2"
+   ],
+   "meaning": "Prints, time and sales and Level 2 reading (e.g., green or red prints).",
+   "key_evidence_ids": [],
+   "label_occurrences": 22
+  },
+  {
+   "modifier_id": "MOD-LEVEL-PREMARKET",
+   "name": "Premarket high/low/support/resistance",
+   "kind": "level",
+   "label_patterns": [
+    "pre ?-?market|premarket|\\bpm\\b"
+   ],
+   "meaning": "Premarket high, low, support or resistance.",
+   "key_evidence_ids": [],
+   "label_occurrences": 89
+  },
+  {
+   "modifier_id": "MOD-LEVEL-DAY-HIGH-LOW",
+   "name": "Day high / day low",
+   "kind": "level",
+   "label_patterns": [
+    "\\bday ?(high|low)\\b|day high/low|\\bday of the low"
+   ],
+   "meaning": "Intraday day high or day low.",
+   "key_evidence_ids": [],
+   "label_occurrences": 65
+  },
+  {
+   "modifier_id": "MOD-LEVEL-OPENING-RANGE",
+   "name": "Opening range and open price",
+   "kind": "level",
+   "label_patterns": [
+    "open(ing)? range|open(ing)? price|through open|opening high"
+   ],
+   "meaning": "Opening range and open price.",
+   "key_evidence_ids": [],
+   "label_occurrences": 43
+  },
+  {
+   "modifier_id": "MOD-LEVEL-PRIOR-BAR",
+   "name": "Prior bar or prior day high/low",
+   "kind": "level",
+   "label_patterns": [
+    "prior (daily )?(bar|day)|daily (prior )?bar (low|high|break|turn)|previous (low|high|day)|\\bday ?1 (high|low|range|support)|\\bday1 low|last day|recent daily bar|2 day bar low"
+   ],
+   "meaning": "Prior bar or prior-day high/low, including the Day-1 high/low and the prior daily bar low.",
+   "key_evidence_ids": [],
+   "label_occurrences": 84
+  },
+  {
+   "modifier_id": "MOD-LEVEL-DAILY-SR",
+   "name": "Daily support / resistance",
+   "kind": "level",
+   "label_patterns": [
+    "daily (support|resistance|level|area|high)|daily chart resistance|200 ?ma|\\d+ daily support|15 ?min chart level|hierarchy of support"
+   ],
+   "meaning": "Daily support or resistance (including the 200 MA and 15-minute chart levels).",
+   "key_evidence_ids": [],
+   "label_occurrences": 33
+  },
+  {
+   "modifier_id": "MOD-LEVEL-MA-VWAP",
+   "name": "Moving average / VWAP",
+   "kind": "level",
+   "label_patterns": [
+    "vwap|\\bema\\b|\\d+ ?ema\\b|\\bma\\b|bb upper"
+   ],
+   "meaning": "Moving average (EMA/MA) or VWAP.",
+   "key_evidence_ids": [],
+   "label_occurrences": 39
+  },
+  {
+   "modifier_id": "MOD-LEVEL-PRICE",
+   "name": "Specific price or round-number level",
+   "kind": "level",
+   "label_patterns": [
+    "\\$\\d|\\b\\d+\\.\\d+\\b|round number|whole number|\\b(break|breakout|breakdown|above|under|near|support) \\$?\\d+(\\.\\d+)?\\b(?!\\s?min)|\\b\\d+ (break|breakout|breakdown|double top|daily|support)\\b"
+   ],
+   "meaning": "A specific price or round-number level.",
+   "key_evidence_ids": [],
+   "label_occurrences": 85
+  },
+  {
+   "modifier_id": "MOD-LEVEL-AREA",
+   "name": "Area, flat line and equal highs/lows",
+   "kind": "level",
+   "label_patterns": [
+    "\\barea\\b|no man|equilibrium|flat line|same (high|low|price)|lows equal|critical spot|key level|support and resistance|intraday (support|resistance)|resistance change to support|normal resistance|resistance play"
+   ],
+   "meaning": "Area, flat line, equal highs or lows, key level, 'resistance play'.",
+   "key_evidence_ids": [],
+   "label_occurrences": 40
+  },
+  {
+   "modifier_id": "MOD-MISSED",
+   "name": "Missed opportunity",
+   "kind": "other",
+   "label_patterns": [
+    "miss"
+   ],
+   "meaning": "Missed opportunity.",
+   "key_evidence_ids": [],
+   "label_occurrences": 17
+  },
+  {
+   "modifier_id": "MOD-THIRD-PARTY",
+   "name": "Third-party source or borrowed label (Lance, SMB, Steven Dux, course material)",
+   "kind": "other",
+   "label_patterns": [
+    "\\blance\\b|\\bdrc\\b|\\bsmb\\b|big dog|dux|關鍵買賣點|key metric|back through open"
+   ],
+   "meaning": "Label borrowed from a third party (Lance, SMB 'big dog', Steven Dux, DRC, the course 關鍵買賣點); Oliver marks some as outside his playbook.",
+   "key_evidence_ids": [
+    "EV-R-20250214-010-a",
+    "EV-R-20241220-010-a",
+    "EV-R-20250107-007-a"
+   ],
+   "label_occurrences": 30
+  },
+  {
+   "modifier_id": "MOD-STUDENT-LABEL",
+   "name": "Student wording (not Oliver's label)",
+   "kind": "other",
+   "label_patterns": [
+    "\\(student"
+   ],
+   "meaning": "Label recorded from a student's wording, not Oliver's.",
+   "key_evidence_ids": [],
+   "label_occurrences": 8
+  },
+  {
+   "modifier_id": "MOD-PRICE-REJECTION",
+   "name": "Price rejection at a level (or its absence)",
+   "kind": "other",
+   "label_patterns": [
+    "price rejection|rejection at support|no rejection"
+   ],
+   "meaning": "Whether price is rejected at a level. Rejection at support = the support holds (long); no rejection at resistance = breakout likely; no rejection or bounce at support for days = the support fails. 'Price acceptance' = small bars that accept the level.",
+   "key_evidence_ids": [
+    "EV-R-20251009-029-a",
+    "EV-R-20250528-014-a",
+    "EV-R-20251022-026-a",
+    "EV-R-20250212-048-a"
+   ],
+   "label_occurrences": 10
+  },
+  {
+   "modifier_id": "MOD-CONSOLIDATION",
+   "name": "Consolidation, tight range or base",
+   "kind": "context",
+   "label_patterns": [
+    "consolidation|tight (range|base|hold|flag)|small range|\\b\\d ?min range|goose range|hold range"
+   ],
+   "meaning": "Tight range, base or consolidation of small bars that precedes a break.",
+   "key_evidence_ids": [],
+   "label_occurrences": 55
+  },
+  {
+   "modifier_id": "MOD-FAILED",
+   "name": "Failed pattern or trap",
+   "kind": "other",
+   "label_patterns": [
+    "\\bfail"
+   ],
+   "meaning": "Failed pattern or trap; the failure often triggers the opposite trade (failed opening drive, false breakdown).",
+   "key_evidence_ids": [],
+   "label_occurrences": 47
+  },
+  {
+   "modifier_id": "MOD-BOUNCE",
+   "name": "Generic bounce wording (no named setup)",
+   "kind": "other",
+   "label_patterns": [
+    "\\bbounce (long|once|before)|\\blong bounce|failed bounce|^\\W*bounce\\W*$"
+   ],
+   "meaning": "Generic bounce wording without a named setup (bounce long, bounce once, failed bounce, weak bounce). Bounce longs after a flush resemble capitulation longs, but Oliver did not call them that.",
+   "key_evidence_ids": [
+    "EV-R-20241127-010-a",
+    "EV-R-20250128-007-a",
+    "EV-R-20250220-002-a"
+   ],
+   "label_occurrences": 16
+  }
+ ],
+ "unmapped_labels": [
+  {
+   "label": "Lost big",
+   "count": 2,
+   "reason": "Outcome description (TAL front-side short, EV-R-20241001-023-a), not a setup."
+  },
+  {
+   "label": "room to go down",
+   "count": 2,
+   "reason": "Expectation of remaining downside (FUBO, EV-R-20250109-005-a); context wording, not a setup."
+  },
+  {
+   "label": "Anti Opening drive",
+   "count": 2,
+   "reason": "Patreon title only ('UAA Anti Opening drive: Don't Trade what you think', EV-R-20250404-001-a); 'Anti' may mean the ANTI setup or 'against the opening drive'; no content in the training evidence."
+  },
+  {
+   "label": "wolf 1 short",
+   "count": 2,
+   "reason": "Ticker plus a count ('wolf 1 short, look good', EV-R-20250621-009-a); no setup content."
+  },
+  {
+   "label": "second break",
+   "count": 2,
+   "reason": "Second break of the premarket high, then a first pullback that holds (BYND, EV-R-20251020-012-a); overlaps breakout and pullback long on a single date; left unmapped rather than guessed."
+  },
+  {
+   "label": "short call",
+   "count": 2,
+   "reason": "Options position (BIDU short call, EV-S-20250923-013-a), outside the intraday setup taxonomy."
+  },
+  {
+   "label": "selectivity",
+   "count": 2,
+   "reason": "Process term (trade selection, EV-S-20250927-005-a), not a setup."
+  },
+  {
+   "label": "magic formula",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "2nd play",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "10k playbook",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "turn",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "pullback huge",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "big red bar",
+   "count": 1,
+   "reason": "Bar or price-action description used once without a named setup."
+  },
+  {
+   "label": "consider long",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "small bars",
+   "count": 1,
+   "reason": "Bar or price-action description used once without a named setup."
+  },
+  {
+   "label": "reversal",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "price acceptance",
+   "count": 1,
+   "reason": ""
+  },
+  {
+   "label": "T",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "up most from the open",
+   "count": 1,
+   "reason": ""
+  },
+  {
+   "label": "new playbook",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "cup of tea",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "win by process",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "liquidity",
+   "count": 1,
+   "reason": "Stock-selection wording used once."
+  },
+  {
+   "label": "long and eat small",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "weak bounce",
+   "count": 1,
+   "reason": ""
+  },
+  {
+   "label": "range at low",
+   "count": 1,
+   "reason": ""
+  },
+  {
+   "label": "first buy point",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "pullback short",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "long line",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "炒開",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "當炒股",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "flood gate",
+   "count": 1,
+   "reason": "Bar or price-action description used once without a named setup."
+  },
+  {
+   "label": "fake support",
+   "count": 1,
+   "reason": ""
+  },
+  {
+   "label": "bounce back",
+   "count": 1,
+   "reason": ""
+  },
+  {
+   "label": "cap",
+   "count": 1,
+   "reason": "Stock-selection wording used once."
+  },
+  {
+   "label": "bar low",
+   "count": 1,
+   "reason": "Bar or price-action description used once without a named setup."
+  },
+  {
+   "label": "no chart no trade",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "in play",
+   "count": 1,
+   "reason": "Stock-selection wording used once."
+  },
+  {
+   "label": "Strong Why",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "similar to trade 2",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "wrong ticker error",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  },
+  {
+   "label": "short",
+   "count": 1,
+   "reason": "Generic direction, sequence or reversal word used once without setup content."
+  },
+  {
+   "label": "swing question",
+   "count": 1,
+   "reason": "Process, teaching or meta wording used once; not a setup or modifier."
+  }
+ ],
+ "coverage": {
+  "labels_total": 990,
+  "occurrences_total": 2894,
+  "occurrences_mapped_to_setups": 1842,
+  "occurrences_mapped_to_any": 2844,
+  "share_mapped_to_setups": 0.636,
+  "share_mapped_to_any": 0.983,
+  "labels_ge3_unmapped": 0,
+  "unmapped_without_reason": 6
+ }
+}

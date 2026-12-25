@@ -1,0 +1,4 @@
+{"block_id": "RB-20241029-01", "block_type": "daily_review", "trading_dates": ["2024-10-28"], "assignment_basis": "header '28-Oct-2024'", "confidence": "HIGH"}
+{"block_id": "RB-20241030-01", "block_type": "daily_review", "trading_dates": ["2024-10-29"], "assignment_basis": "header '29-Oct-2024 先講Missed Trade'; chart dates 2024-10-29", "confidence": "HIGH"}
+{"block_id": "RB-20241031-01", "block_type": "daily_review", "trading_dates": ["2024-10-30"], "assignment_basis": "header '30-Oct-2024'; chart dates 2024-10-30", "confidence": "HIGH"}
+{"block_id": "RB-20241101-01", "block_type": "daily_review", "trading_dates": ["2024-10-31"], "assignment_basis": "header '31-Oct-2024'; chart dates 2024-10-31", "confidence": "HIGH"}
