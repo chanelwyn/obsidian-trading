@@ -17,7 +17,7 @@ You know the rule before you look, so the danger is to see confirmation everywhe
 
 - `EVIDENCE.md`: all holdout evidence by US trading date, 913 lines. **Read all of it first**, in parts of about 200 lines, before you judge anything. A keyword search is not enough, because he uses many words for the same thing.
 - `RULES_<your group>.md`: your items. `KR-…` are master rules. `SET-…-M1` and so on are the mandatory conditions of a setup.
-- Original messages: `cd "/home/user/obsidian-trading/Oliver Discord Analysis/07_Scripts" && python3 show.py --msg R-20260130-011 --allow-holdout --context 3`. Several IDs fit in one call. Check the original before every ‘contradicted’, and wherever a verdict hangs on one item.
+- Original messages: `cd "Oliver Discord Analysis/07_Scripts" && python3 show.py --msg R-20260130-011 --allow-holdout --context 3`. Several IDs fit in one call. Check the original before every ‘contradicted’, and wherever a verdict hangs on one item.
 - Do not open the audit files, the blind-test folder, the older rulebook files in `Oliver Discord Achive/` or the vault notes. Do not change any file except your two output files. Do not start other agents.
 
 ## 3. What counts

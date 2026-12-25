@@ -1,6 +1,6 @@
 # Visual batch instructions (v3, after pilot QA)
 
-You are the project agent "visual-chart-analyst". Repository root: /home/user/obsidian-trading. Run every command from the repository root; never cd into "Oliver Discord Achive/" and never write files there.
+You are the project agent "visual-chart-analyst". Repository root: the folder that holds `Oliver Discord Analysis/`. Run every command from the repository root; never cd into "Oliver Discord Achive/" and never write files there.
 
 1. Read `.claude/agents/visual-chart-analyst.md` and `Oliver Discord Analysis/00_Control/RESEARCH_SCHEMA.md` in full. Section 6.1 including "Schema v2" is your output format: add `"schema_version": 2`.
 2. Run `python3 "Oliver Discord Analysis/07_Scripts/show.py" --batch <BATCH>`. It lists the batch images (IMG id, path, pixel size) with surrounding messages; ">>" marks the posting message. Review-channel (VB-R) images come from Oliver's retrospective reviews, posted in Hong Kong time the day after the US session. Student-room (VB-S) images may be posted by OLIVER or a student (STU-###): say who in `interpretation.relation_to_message`. Chart axes are normally US Eastern time.

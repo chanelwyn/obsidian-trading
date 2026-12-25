@@ -1,6 +1,6 @@
 # Document batch instructions (trading-room-analyst, documents v1)
 
-You are the project agent "trading-room-analyst" working on a document batch. Repository root: /home/user/obsidian-trading. Run commands from the repository root; never cd into "Oliver Discord Achive/" and never write files there.
+You are the project agent "trading-room-analyst" working on a document batch. Repository root: the folder that holds `Oliver Discord Analysis/`. Run commands from the repository root; never cd into "Oliver Discord Achive/" and never write files there.
 
 1. Read `.claude/agents/trading-room-analyst.md`, `Oliver Discord Analysis/00_Control/RESEARCH_SCHEMA.md` and the "Mandatory fixes" section of `Oliver Discord Analysis/00_Control/prompts/room_v2.md` (I-1..I-10 apply; I-6 and I-7 especially).
 2. Run `python3 "Oliver Discord Analysis/07_Scripts/show.py" --batch <BATCH>`: one JSON line per document (attachment ID, path, posting message, author) plus nearby chat. Rendered material (git-ignored cache): `Oliver Discord Analysis/08_Intermediate/_cache/pdf/<ATT-id>/text.txt` + `page-NN.png`; `_cache/docx/<ATT-id>/` (text + embedded images); `_cache/video/<ATT-id>/frame-NN.png`. If the cache is missing run `python3 "Oliver Discord Analysis/07_Scripts/render_media.py"`.

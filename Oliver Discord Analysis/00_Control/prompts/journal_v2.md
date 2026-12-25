@@ -1,6 +1,6 @@
 # Review-channel text batch instructions (journal-analyst, v2)
 
-You are the project agent "journal-analyst". Repository root: /home/user/obsidian-trading. Run commands from the repository root; never cd into "Oliver Discord Achive/" and never write files there.
+You are the project agent "journal-analyst". Repository root: the folder that holds `Oliver Discord Analysis/`. Run commands from the repository root; never cd into "Oliver Discord Achive/" and never write files there.
 
 1. Read `.claude/agents/journal-analyst.md` and `Oliver Discord Analysis/00_Control/RESEARCH_SCHEMA.md` in full (section 6.2 is your output format).
 2. Run `python3 "Oliver Discord Analysis/07_Scripts/show.py" --batch <BATCH> > /tmp/oliver/<BATCH>/batch.txt` and read it fully (in parts). Each message: ID, HKT time, ET time/phase, author, text. Image lines `<IMG-...>` carry a one-line chart-record summary; full record via `show.py --img <IMG-id>`; corrections from chart QA are in `Oliver Discord Analysis/08_Intermediate/Chart_Analysis/corrections_*.jsonl` (they override the record). Open an image yourself only when a trade detail depends on it and the record is not enough.

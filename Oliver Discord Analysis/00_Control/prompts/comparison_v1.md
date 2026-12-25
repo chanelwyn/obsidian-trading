@@ -19,7 +19,7 @@ Your task message names the documents to check (‘the older documents’). They
 
 ## 2. Tools
 
-`cd "/home/user/obsidian-trading/Oliver Discord Analysis/07_Scripts"`, then:
+`cd "Oliver Discord Analysis/07_Scripts"`, then:
 
 - `python3 query.py --allow-holdout find --text "<regex>" [--ticker X] [--from 2025-01-01 --to 2025-01-31] [--limit 20]` (evidence records), `query.py --allow-holdout trades --ticker X`, `query.py --allow-holdout trade <ids>`, `query.py --allow-holdout chart <IMG ids>`;
 - `python3 show.py --search "<regex>" --author OLIVER --limit 30 --allow-holdout` (original text), `python3 show.py --msg <ids> --context 4 --allow-holdout`.
