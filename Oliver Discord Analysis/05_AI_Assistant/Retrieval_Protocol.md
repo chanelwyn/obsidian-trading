@@ -2,7 +2,7 @@
 title: Assistant retrieval protocol
 type: assistant
 status: draft
-version: 0.3
+version: 1.0
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -24,7 +24,7 @@ All are built by [build_assistant.py](../07_Scripts/build_assistant.py). Do not 
 | [Counterexamples.jsonl](Counterexamples.jsonl) | exception, failure, pass, look-alike, compared pair, later contradiction | Why might this reading be wrong? | `CX-` |
 | [Evidence_Records.jsonl](Evidence_Records.jsonl) | evidence record, question with its answer | What do the words behind a cited ID say, who wrote them and when? | `EV-`, `QA-` |
 
-Search the first four with [kb_search.py](../07_Scripts/kb_search.py): `search`, `cases` and `show`. The evidence file is for lookup only: `show EV-…` prints the record and lists what cites it. It is keyword search (BM25). It finds words, not meaning. If a search finds nothing, try his own terms before you conclude that nothing is documented.
+Search the first four with [kb_search.py](../07_Scripts/kb_search.py): `search`, `cases` and `show`. `show SET-…` prints a one-page card of the setup; add `--json` for all its fields. The evidence file is for lookup: `show EV-…` prints the record and lists what cites it, and `quote "…"` finds the records that hold these exact words, or else the nearest ones and the glossary entry about them. It is keyword search (BM25). It finds words, not meaning. If a search finds nothing, try his own terms before you conclude that nothing is documented.
 
 `CX-` numbers follow the build order. They can move when documents change. When you cite a counterexample, cite its `TRD-`, `EV-` or rule IDs as well.
 
@@ -34,7 +34,7 @@ Context first, looks last.
 
 1. **Fix the context** from the user's material: side in question, daily state, gap, news, place against levels, time of day, base or no base. See [Context_Requirements.md](Context_Requirements.md). Mark what is unknown.
 2. **Rules for the stage.** Precedence (`KR-0003`), gates (`KR-0002`), then the stage that is open (`--stage S2`, `S5`, `S6`).
-3. **Candidate setups.** Read the definition, `mandatory_conditions`, `preferences`, `disqualifiers` and `invalidation` of at most three.
+3. **Candidate setups.** Read the definition, `mandatory_conditions`, `preferences`, `disqualifiers`, `invalidation` and `open_conflicts` of at most three.
 4. **Counterexamples** for those setups and rules. Read them before the winning cases.
 5. **Cases by context:** `cases --setup … --side … --gap … --base …`. Add `--daily` or `--news` only if you know them. A trade that he labelled only with the parent name (‘bouncy ball’) is also found under the child that fits its side: the record keeps the two apart as `setup_ids` (his label) and `setup_ids_by_side` (read from the side).
 6. **Outcomes last,** with `--with-outcome`, and only to say what happened afterwards.
@@ -67,7 +67,7 @@ For each case or rule you use for a reading, name one counterexample. Look for i
 ## Keep before and after apart
 
 - In `Historical_Examples.jsonl` only `known_before` belongs to the decision. `execution`, `management`, `outcome` and `hindsight` do not.
-- `kb_search.py` hides those fields, the status and the charts unless `--with-outcome` is given. Under `--with-outcome`, label them ‘afterwards’.
+- `kb_search.py` hides those fields, the status and the charts unless `--with-outcome` is given. Under `--with-outcome`, label them ‘afterwards’. The status says what he did: `taken` (he traded it), `missed` (he wanted it or called it a miss), `rejected` (he looked at it and passed), `watched`, `hypothetical` (his example), `unclear` (the record does not say).
 - `known_before` is mostly written after the session. `timing_class` says how: `posted_live` (in the premarket or session), `told_later` (describes the decision time, written later), `after_the_fact`, `unknown`. Prefer `posted_live`, and say which class you use.
 - The build moves clauses with plain hindsight wording from `known_before` to `hindsight.notes`. The filter is a word list, so it can miss some.
 - A chart image may run past the decision. Never present it as a view at that moment unless you have checked it.
@@ -78,14 +78,16 @@ For each case or rule you use for a reading, name one counterexample. Look for i
 - Rules and conditions: `KR-0024`, `SET-BOUNCY-BALL-SHORT-M2`. Conflicts: `CON-141`.
 - Facts: the `EV-` IDs in the record. Cases: `TRD-` with the date. Charts: `IMG-`.
 - Copy IDs from a record. Never build one.
+- The date inside an ID is the Hong Kong posting date, often one day after the US session. For the day, use `trading_date`; for the time of the post, `posted_et`.
 - Before you quote, open the `EV-` record. `author` says whether Oliver or a student (`STU-###`) wrote it, and `told_afterwards` whether it was written after the event.
 - A question about a word (‘what is a bouncy ball?’) is answered from the `TERM-` record. Its `limitations` say where the meaning is unclear or only a student's.
+- A rule or a quotation that the user brings: run `quote` with its words, then `search`. The records quote selected posts, so ‘not found’ means that it cannot be confirmed.
 - Use double quotation marks only for words copied from a record. Translations and summaries take ‘single quotes’.
 - Keep three layers apart: observed, documented (with ID), inferred.
 
 ## Conflicting rules
 
-1. Search for the contradiction: `--type contradiction`, or the `CON-` numbers in `related_principle_ids`.
+1. Find the contradiction: `open_conflicts` of the setup, `--type contradiction`, or the `CON-` numbers in `related_principle_ids`. Conflicts that concern every setup (entry before the break, trigger bar, size, stops) are not listed under a setup: search for them by topic.
 2. If its `status` is `EXPLAINED`, `RESOLVED` or `SETTLED`, apply the condition that separates the two sides, and name it. `SETTLED` means that later evidence decided it; the condition is in the note of `later_evidence`.
 3. If it is `OPEN`, give both positions. Do not pick one because it fits the chart. If it `LEANS`, give both and say which side the later months favour.
 4. If the open conflict decides the action, abstain or say what observation would decide.

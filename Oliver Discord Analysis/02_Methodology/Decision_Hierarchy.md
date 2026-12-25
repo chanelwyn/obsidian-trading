@@ -121,7 +121,7 @@ Chart links open the original archive images. Comparative cases (CC-) keep the d
 - **Negative evidence:** "Adapt the Market is Fucking important ... recent days the market so strong ... bouncy ball not work ... long is easier than short" (EV-R-20250208-024-a); dull periods (KR-0701).
 - **Disqualifiers:** a strong regime removes one direction, not the day (KR-0703).
 - **Competing signals:** his own bias against the market's behaviour; stubbornness is a named error (KR-0816). A regime change he expects but cannot see yet.
-- **Uncertainty:** the regime read is behavioural judgement with no fixed indicator (KR-0101). The four-stage market model of 2025-10-23 is known only through an extraction summary of a screenshot (KR-1117, KR-1121).
+- **Uncertainty:** the regime read is behavioural judgement with no fixed indicator (KR-0101). The four-stage market model of 2025-10-23 names playbooks for a strong stage 2 and for the over-extended phase only (KR-1117, KR-1121; read in the original screenshot, IMG-5d1f064ec92f).
 - **Next observations:** the candidate lists (S2); the last sessions' reviews (S8).
 - **When waiting is the decision:** in dull periods he cuts day-trading exposure for days or weeks (KR-0701, KR-0821); late in 2025 he moves part of his activity to overnight holds as another playbook (KR-1123, CON-082).
 - **Historical examples:** 2025-02-07 (bouncy-ball shorts failing in a strong market, EV-R-20250208-024-a); 2025-11-24: "different environment , different playbook provide better EV" (EV-R-20251125-010-a).
@@ -367,7 +367,7 @@ Setup-level and stage-level contradictions already recorded elsewhere are cited 
 - **The index as a trigger** (CON-021).
 - **S0 against A+ setups after losses** (CON-062 in [Psychology.md](Psychology.md)); losses above the stated cap (CON-042).
 - **Calendar conditions.** No documented decisions for holidays, half days or macro-release days (KR-0704).
-- **The four-stage market model** of 2025-10-23 is known only through an extraction summary of a screenshot (KR-1117, KR-1121); its stage playbooks could restructure S1. Escalation ESC-TB-R-2025-10-b-03 concerns the dating of that post.
+- **The four-stage market model** of 2025-10-23 was read in the original screenshot after the freeze (IMG-5d1f064ec92f; KR-1117, KR-1121). It names playbooks for two phases only, and the later months do not mention it, so it does not restructure S1. Escalation ESC-TB-R-2025-10-b-03 concerns the dating of that post.
 - **Overnight holds** (2025-11) add a branch to S7 that is too thin to model (KR-1123, CON-082).
 - **Validation.** The hierarchy has not been tested on unseen sessions; that is the holdout step in `06_Validation/Holdout_Evaluation.md`.
 

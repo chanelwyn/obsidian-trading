@@ -1,5 +1,5 @@
 {
- "version": "0.3",
+ "version": "1.0",
  "source_revision": "42f680f4f13a4145918362d4f4d87f0d69590d54",
  "generated_from": [
   "00_Control/SOURCE_REVISION.json",
@@ -54,6 +54,31 @@
   "02_Methodology/Trade_Management.md",
   "02_Methodology/Trading_Glossary.md",
   "02_Methodology/setup_taxonomy.json",
+  "03_Visual_Library/By_Stock.md",
+  "03_Visual_Library/Chart_Index.md",
+  "03_Visual_Library/Charts_by_Month/2024-08.md",
+  "03_Visual_Library/Charts_by_Month/2024-09.md",
+  "03_Visual_Library/Charts_by_Month/2024-10.md",
+  "03_Visual_Library/Charts_by_Month/2024-11.md",
+  "03_Visual_Library/Charts_by_Month/2024-12.md",
+  "03_Visual_Library/Charts_by_Month/2025-01.md",
+  "03_Visual_Library/Charts_by_Month/2025-02.md",
+  "03_Visual_Library/Charts_by_Month/2025-03.md",
+  "03_Visual_Library/Charts_by_Month/2025-04.md",
+  "03_Visual_Library/Charts_by_Month/2025-05.md",
+  "03_Visual_Library/Charts_by_Month/2025-06.md",
+  "03_Visual_Library/Charts_by_Month/2025-07.md",
+  "03_Visual_Library/Charts_by_Month/2025-08.md",
+  "03_Visual_Library/Charts_by_Month/2025-09.md",
+  "03_Visual_Library/Charts_by_Month/2025-10.md",
+  "03_Visual_Library/Charts_by_Month/2025-11.md",
+  "03_Visual_Library/Charts_by_Month/2025-12.md",
+  "03_Visual_Library/Charts_by_Month/2026-01.md",
+  "03_Visual_Library/Charts_by_Month/2026-02.md",
+  "03_Visual_Library/Charts_by_Month/2026-03.md",
+  "03_Visual_Library/Charts_by_Month/2026-04.md",
+  "03_Visual_Library/Charts_by_Month/2026-05.md",
+  "03_Visual_Library/Charts_by_Month/2026-06.md",
   "03_Visual_Library/Comparative_Cases/Breakouts_Successful_vs_Failed.md",
   "03_Visual_Library/Comparative_Cases/Decision_Quality_vs_Outcome.md",
   "03_Visual_Library/Comparative_Cases/Early_vs_Late_Entries.md",
@@ -63,6 +88,18 @@
   "03_Visual_Library/Comparative_Cases/Similar_Setups_Different_Outcomes.md",
   "03_Visual_Library/Comparative_Cases/Taken_vs_Rejected.md",
   "03_Visual_Library/Comparative_Cases/Valid_vs_Invalid_Entries.md",
+  "03_Visual_Library/Failed_Setups/Failed_Setups.md",
+  "03_Visual_Library/Later_Cases.md",
+  "03_Visual_Library/Look_Alikes.md",
+  "03_Visual_Library/Missed_Opportunities/Missed_Opportunities.md",
+  "03_Visual_Library/Pattern_Recognition_Guide.md",
+  "03_Visual_Library/Rejected_Opportunities/Rejected_Opportunities.md",
+  "03_Visual_Library/Successful_Setups/Continuation_Break.md",
+  "03_Visual_Library/Successful_Setups/Multi_Day.md",
+  "03_Visual_Library/Successful_Setups/Opening.md",
+  "03_Visual_Library/Successful_Setups/Pullback_and_Support.md",
+  "03_Visual_Library/Successful_Setups/Range.md",
+  "03_Visual_Library/Successful_Setups/Reversal.md",
   "06_Validation/Framework_Freeze.json",
   "06_Validation/Holdout_Rule_Check.md",
   "06_Validation/Rule_Check",
@@ -413,7 +450,39 @@
     "Much of the vocabulary is borrowed from Lance; what Oliver adds (the specific targets, the vol x2 trigger, the four-point list) is stated in his own words, but the boundary is not always clear.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-CAPITULATION.md"
+   "document": "02_Methodology/Setups/SET-CAPITULATION.md",
+   "open_conflicts": [
+    {
+     "id": "CON-002",
+     "status": "LEANS",
+     "conflict": "daily over-extended vs daily capitulation",
+     "via": null
+    },
+    {
+     "id": "CON-004",
+     "status": "LEANS",
+     "conflict": "capitulation short timing",
+     "via": null
+    },
+    {
+     "id": "CON-203",
+     "status": "LEANS",
+     "conflict": "Volume x2 as the entry signal versus ‘the real capitulation volume comes later’",
+     "via": null
+    },
+    {
+     "id": "CON-205",
+     "status": "LEANS",
+     "conflict": "Quick EMA/VWAP targets versus holding for more",
+     "via": null
+    },
+    {
+     "id": "CON-285",
+     "status": "LEANS",
+     "conflict": "‘Wait for volume x2’ versus a loss taken on volume x2",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-CAPITULATION-SHORT",
@@ -674,7 +743,51 @@
     "Classification of trades into this child is the researcher's (INFERRED); the child digest itself captures only 15 trades.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-CAPITULATION-SHORT.md"
+   "document": "02_Methodology/Setups/SET-CAPITULATION-SHORT.md",
+   "open_conflicts": [
+    {
+     "id": "CON-002",
+     "status": "LEANS",
+     "conflict": "daily over-extended vs daily capitulation",
+     "via": "SET-CAPITULATION"
+    },
+    {
+     "id": "CON-004",
+     "status": "LEANS",
+     "conflict": "capitulation short timing",
+     "via": null
+    },
+    {
+     "id": "CON-085",
+     "status": "OPEN",
+     "conflict": "Capitulation short: a checklist in 2025-01 and 2025-07, ‘I cannot short the top’ in 2025-10",
+     "via": null
+    },
+    {
+     "id": "CON-203",
+     "status": "LEANS",
+     "conflict": "Volume x2 as the entry signal versus ‘the real capitulation volume comes later’",
+     "via": "SET-CAPITULATION"
+    },
+    {
+     "id": "CON-205",
+     "status": "LEANS",
+     "conflict": "Quick EMA/VWAP targets versus holding for more",
+     "via": null
+    },
+    {
+     "id": "CON-207",
+     "status": "OPEN",
+     "conflict": "Capitulation short label on a fast bounce into resistance",
+     "via": null
+    },
+    {
+     "id": "CON-285",
+     "status": "LEANS",
+     "conflict": "‘Wait for volume x2’ versus a loss taken on volume x2",
+     "via": "SET-CAPITULATION"
+    }
+   ]
   },
   {
    "setup_id": "SET-CAPITULATION-LONG",
@@ -923,7 +1036,63 @@
     "Classification of trades into this child is the researcher's (INFERRED); one \"dip buy\" pullback was excluded and FLNC's direction is inferred.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-CAPITULATION-LONG.md"
+   "document": "02_Methodology/Setups/SET-CAPITULATION-LONG.md",
+   "open_conflicts": [
+    {
+     "id": "CON-002",
+     "status": "LEANS",
+     "conflict": "daily over-extended vs daily capitulation",
+     "via": "SET-CAPITULATION"
+    },
+    {
+     "id": "CON-004",
+     "status": "LEANS",
+     "conflict": "capitulation short timing",
+     "via": "SET-CAPITULATION"
+    },
+    {
+     "id": "CON-203",
+     "status": "LEANS",
+     "conflict": "Volume x2 as the entry signal versus ‘the real capitulation volume comes later’",
+     "via": "SET-CAPITULATION"
+    },
+    {
+     "id": "CON-205",
+     "status": "LEANS",
+     "conflict": "Quick EMA/VWAP targets versus holding for more",
+     "via": null
+    },
+    {
+     "id": "CON-208",
+     "status": "LEANS",
+     "conflict": "Buy the exact bottom versus wait for the right side of the V",
+     "via": null
+    },
+    {
+     "id": "CON-285",
+     "status": "LEANS",
+     "conflict": "‘Wait for volume x2’ versus a loss taken on volume x2",
+     "via": "SET-CAPITULATION"
+    },
+    {
+     "id": "CON-400",
+     "status": "OPEN",
+     "conflict": "Cut at once when wrong versus capitulation starter lots with no hard stop",
+     "via": null
+    },
+    {
+     "id": "CON-401",
+     "status": "OPEN",
+     "conflict": "Wait for volume capitulation versus buying a fall without it",
+     "via": null
+    },
+    {
+     "id": "CON-421",
+     "status": "OPEN",
+     "conflict": "Volume climax: required, or optional at a daily level?",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-DAILY-OVEREXTENDED-TURN",
@@ -1193,7 +1362,63 @@
     "Limits: 62 of 72 Oliver items are retrospective; the RR bar lows are axis estimates; two Patreon posts on this playbook are outside the archive.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md"
+   "document": "02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md",
+   "open_conflicts": [
+    {
+     "id": "CON-002",
+     "status": "LEANS",
+     "conflict": "daily over-extended vs daily capitulation",
+     "via": null
+    },
+    {
+     "id": "CON-005",
+     "status": "OPEN",
+     "conflict": "daily turn timing",
+     "via": null
+    },
+    {
+     "id": "CON-081",
+     "status": "OPEN",
+     "conflict": "Day 1 or day 2 as the attack day, across 2024-12 and 2025-09",
+     "via": null
+    },
+    {
+     "id": "CON-086",
+     "status": "LEANS",
+     "conflict": "\"Back side\": intraday lower highs, a 2-minute breakout, a daily prior-bar-low break, or the first big red bar",
+     "via": null
+    },
+    {
+     "id": "CON-102",
+     "status": "OPEN",
+     "conflict": "Day 1 or day 2: which is the attack day after a daily turn?",
+     "via": null
+    },
+    {
+     "id": "CON-103",
+     "status": "LEANS",
+     "conflict": "\"Back side\": a prior-bar-low break or intraday lower highs?",
+     "via": null
+    },
+    {
+     "id": "CON-212",
+     "status": "OPEN",
+     "conflict": "Day-1 attack on CRML versus the stated Day-2 preference three weeks earlier",
+     "via": null
+    },
+    {
+     "id": "CON-284",
+     "status": "OPEN",
+     "conflict": "‘I earn on Day 2’ versus a very strong first-day-turn bias",
+     "via": null
+    },
+    {
+     "id": "CON-286",
+     "status": "LEANS",
+     "conflict": "‘Short every setup’ versus \"don't chase shorting in day 3\"",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-ANTI",
@@ -1400,7 +1625,15 @@
     "Limits: all 15 Oliver items are retrospective or post-outcome accounts; 5 trading dates; the label \"Anti\" is ambiguous in titles (CON-215).",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-ANTI.md"
+   "document": "02_Methodology/Setups/SET-ANTI.md",
+   "open_conflicts": [
+    {
+     "id": "CON-215",
+     "status": "LEANS",
+     "conflict": "\"Anti\" as a setup name versus \"Anti\" as a title on losing trades",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-BOUNCE-SHORT",
@@ -1618,7 +1851,21 @@
     "Limits: 27 of 35 Oliver items are retrospective; 15 come from October 2025; the student question is used only as context for Oliver's answer.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-BOUNCE-SHORT.md"
+   "document": "02_Methodology/Setups/SET-BOUNCE-SHORT.md",
+   "open_conflicts": [
+    {
+     "id": "CON-207",
+     "status": "OPEN",
+     "conflict": "Capitulation short label on a fast bounce into resistance",
+     "via": null
+    },
+    {
+     "id": "CON-326",
+     "status": "OPEN",
+     "conflict": "\"bounce short\": 2024 numbered play or a 2025 borrowed mindset",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-REVERSAL-PATTERN",
@@ -1774,7 +2021,8 @@
     "Limits: 11 Oliver items; mixed shapes; two charts viewed for this entry, the rest from chart records.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-REVERSAL-PATTERN.md"
+   "document": "02_Methodology/Setups/SET-REVERSAL-PATTERN.md",
+   "open_conflicts": []
   },
   {
    "setup_id": "SET-BOUNCY-BALL",
@@ -1868,12 +2116,7 @@
     },
     {
      "id": null,
-     "text": "Direction-specific context (gap down or daily over-extended uptrend for the short; strong daily and intraday for the long) is covered in the children. See KR-0232 in Stock_Selection.md. [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20250709-006-a",
-     "from": "section 5: stock selection"
-    },
-    {
-     "id": null,
-     "text": "Later evidence: for the short this is a preference (section 28).",
+     "text": "Direction-specific context (gap down or daily over-extended uptrend for the short; strong daily and intraday for the long) is covered in the children. See KR-0232 in Stock_Selection.md. [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20250709-006-a [Later evidence: for the short this is a preference (section 28).]",
      "from": "section 5: stock selection"
     },
     {
@@ -1969,8 +2212,7 @@
    ],
    "disqualifiers": [
     "No intraday weakness or downtrend (short): the Chinese names of 2024-10-08/09. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a",
-    "Neither a gap down nor a daily over-extended uptrend (short): JOBY. [EXPLICIT · MEDIUM] EV-S-20251001-006-a",
-    "Later evidence: this alone no longer rules a stock out (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a",
+    "Neither a gap down nor a daily over-extended uptrend (short): JOBY. [EXPLICIT · MEDIUM] EV-S-20251001-006-a [Later evidence: this alone no longer rules a stock out (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a]",
     "A gap down into daily support: \"can't blindly think short gap down bouncy ball stock\" (TDOC, VTRS). [EXPLICIT · MEDIUM] EV-R-20250228-002-a",
     "A stock already over-extended down that gaps further: no breakdown trade \"unless, they form really really bouncy ball at low\". See CON-101 in Market_Context.md. [EXPLICIT · MEDIUM] EV-R-20250312-010-a, EV-R-20250312-012-a",
     "A strong bull regime (short form). [EXPLICIT · HIGH] EV-R-20250208-024-a, EV-R-20250211-006-a",
@@ -2132,7 +2374,27 @@
     "Visual thresholds (base length, bar size, volume ratio) are not documented; section 8 rests on my reading of twelve images and the chart records.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-BOUNCY-BALL.md"
+   "document": "02_Methodology/Setups/SET-BOUNCY-BALL.md",
+   "open_conflicts": [
+    {
+     "id": "CON-225",
+     "status": "LEANS",
+     "conflict": "\"Bouncy ball\" at a low on a long versus ‘not bouncy ball, price rejection’",
+     "via": null
+    },
+    {
+     "id": "CON-228",
+     "status": "OPEN",
+     "conflict": "Extracted trade directions that conflict with the original text or chart",
+     "via": null
+    },
+    {
+     "id": "CON-325",
+     "status": "LEANS",
+     "conflict": "\"bouncy ball\" names opposite directions and a contrast case",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-BOUNCY-BALL-SHORT",
@@ -2194,17 +2456,12 @@
     },
     {
      "id": null,
-     "text": "Only two contexts qualify: \"如果唔係gap down, 或daily over extended up trend, 我唔會去搵bouncy ball breakdown ... study more daily chart\" (‘if it is not a gap down or a daily over-extended uptrend, I won't look for a bouncy ball breakdown’). Stated once, after the close on 2025-09-30, as a correction to a student. Earlier examples fit it where the context is documented: gap downs (TIGR 2024-10-14, NU and OKLO 2024-11-15, ABR, IOVA, NFE, HIMS after news) and daily over-extension (CRCL, ELBM). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20241015-007-a, EV-R-20241116-009-a, EV-R-20250222-009-a, EV-R-20250909-009-a, EV-R-20250703-003-a",
+     "text": "Only two contexts qualify: \"如果唔係gap down, 或daily over extended up trend, 我唔會去搵bouncy ball breakdown ... study more daily chart\" (‘if it is not a gap down or a daily over-extended uptrend, I won't look for a bouncy ball breakdown’). Stated once, after the close on 2025-09-30, as a correction to a student. Earlier examples fit it where the context is documented: gap downs (TIGR 2024-10-14, NU and OKLO 2024-11-15, ABR, IOVA, NFE, HIMS after news) and daily over-extension (CRCL, ELBM). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20241015-007-a, EV-R-20241116-009-a, EV-R-20250222-009-a, EV-R-20250909-009-a, EV-R-20250703-003-a [Later evidence: read it as a preference. NFE (daily downtrend, no gap down) and DVLT (a gap up that had faded) were outside both contexts (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a]",
      "from": "section 5: stock selection"
     },
     {
      "id": null,
-     "text": "Later evidence: read it as a preference. NFE (daily downtrend, no gap down) and DVLT (a gap up that had faded) were outside both contexts (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a",
-     "from": "section 5: stock selection"
-    },
-    {
-     "id": null,
-     "text": "A gap down is necessary, not sufficient (CON-229). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250312-010-a",
+     "text": "A gap down alone is not enough (CON-229). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250312-010-a",
      "from": "section 5: stock selection"
     },
     {
@@ -2273,8 +2530,7 @@
     "As in the parent entry (section 17): add on a fresh bouncy ball (NFE), repeat every bouncy ball once the daily bias is set (ENVX), short the whole group when the index breaks (NVDA). [EXPLICIT · MEDIUM] EV-R-20250909-003-a, EV-R-20241101-005-a, EV-R-20250128-022-a"
    ],
    "disqualifiers": [
-    "As in the parent entry (section 18): no intraday downtrend; neither a gap down nor a daily over-extended uptrend; a gap into daily support; a stock already over-extended down that gaps further unless it forms \"really really bouncy ball at low\"; an intact daily uptrend (PONY); a strong bull regime; no short available. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-S-20251001-006-a, EV-R-20250228-002-a, EV-R-20250312-012-a, EV-R-20250429-006-a, EV-R-20250208-024-a",
-    "Later evidence: a stock with neither a gap down nor a daily over-extended uptrend is no longer ruled out for that reason alone (section 28)."
+    "As in the parent entry (section 18): no intraday downtrend; neither a gap down nor a daily over-extended uptrend; a gap into daily support; a stock already over-extended down that gaps further unless it forms \"really really bouncy ball at low\"; an intact daily uptrend (PONY); a strong bull regime; no short available. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-S-20251001-006-a, EV-R-20250228-002-a, EV-R-20250312-012-a, EV-R-20250429-006-a, EV-R-20250208-024-a [Later evidence: a stock with neither a gap down nor a daily over-extended uptrend is no longer ruled out for that reason alone (section 28).]"
    ],
    "visual_marks": [
     "As in the parent entry (section 7), plus the levels he names on the short side:",
@@ -2396,7 +2652,51 @@
     "The JOBY selection rule is from a single after-hours answer; its scope (does \"gap down\" include gap-downs into support?) is resolved only by combining it with other dates (CON-229).",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md"
+   "document": "02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md",
+   "open_conflicts": [
+    {
+     "id": "CON-225",
+     "status": "LEANS",
+     "conflict": "\"Bouncy ball\" at a low on a long versus ‘not bouncy ball, price rejection’",
+     "via": "SET-BOUNCY-BALL"
+    },
+    {
+     "id": "CON-228",
+     "status": "OPEN",
+     "conflict": "Extracted trade directions that conflict with the original text or chart",
+     "via": "SET-BOUNCY-BALL"
+    },
+    {
+     "id": "CON-325",
+     "status": "LEANS",
+     "conflict": "\"bouncy ball\" names opposite directions and a contrast case",
+     "via": "SET-BOUNCY-BALL"
+    },
+    {
+     "id": "CON-403",
+     "status": "OPEN",
+     "conflict": "Buy the first drive into daily support versus wait and short the bounce",
+     "via": null
+    },
+    {
+     "id": "CON-405",
+     "status": "OPEN",
+     "conflict": "Bouncy ball short daily condition versus the A+ NFE case",
+     "via": null
+    },
+    {
+     "id": "CON-420",
+     "status": "OPEN",
+     "conflict": "Fast drive into a held daily support: buy the turn, or wait and short the base?",
+     "via": null
+    },
+    {
+     "id": "CON-422",
+     "status": "OPEN",
+     "conflict": "Small bars at the low: short the break down, or buy the break up?",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-BOUNCY-BALL-LONG",
@@ -2634,7 +2934,33 @@
     "Two documented outcomes (QBTS, CAN) sit in text the trade records did not score; counts of ‘documented results’ from the trade records understate what the text says.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md"
+   "document": "02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md",
+   "open_conflicts": [
+    {
+     "id": "CON-225",
+     "status": "LEANS",
+     "conflict": "\"Bouncy ball\" at a low on a long versus ‘not bouncy ball, price rejection’",
+     "via": null
+    },
+    {
+     "id": "CON-228",
+     "status": "OPEN",
+     "conflict": "Extracted trade directions that conflict with the original text or chart",
+     "via": null
+    },
+    {
+     "id": "CON-249",
+     "status": "LEANS",
+     "conflict": "No breakout long on gap-up daily runners vs QBTS 2024-12-10",
+     "via": null
+    },
+    {
+     "id": "CON-325",
+     "status": "LEANS",
+     "conflict": "\"bouncy ball\" names opposite directions and a contrast case",
+     "via": "SET-BOUNCY-BALL"
+    }
+   ]
   },
   {
    "setup_id": "SET-BREAKDOWN-SHORT",
@@ -3155,7 +3481,27 @@
     "Records shared with the bouncy-ball digest are counted in both.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-BREAKDOWN-SHORT.md"
+   "document": "02_Methodology/Setups/SET-BREAKDOWN-SHORT.md",
+   "open_conflicts": [
+    {
+     "id": "CON-005",
+     "status": "OPEN",
+     "conflict": "daily turn timing",
+     "via": null
+    },
+    {
+     "id": "CON-237",
+     "status": "OPEN",
+     "conflict": "‘Short breakdown higher win rate’ versus a record of failed breakdowns",
+     "via": null
+    },
+    {
+     "id": "CON-286",
+     "status": "LEANS",
+     "conflict": "‘Short every setup’ versus \"don't chase shorting in day 3\"",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-DAY-LOW-BREAKDOWN",
@@ -3364,7 +3710,27 @@
     "Lance's examples are third-party.",
     "The child's label pattern misses some day-low statements, which are cited from text search instead."
    ],
-   "document": "02_Methodology/Setups/SET-DAY-LOW-BREAKDOWN.md"
+   "document": "02_Methodology/Setups/SET-DAY-LOW-BREAKDOWN.md",
+   "open_conflicts": [
+    {
+     "id": "CON-005",
+     "status": "OPEN",
+     "conflict": "daily turn timing",
+     "via": "SET-BREAKDOWN-SHORT"
+    },
+    {
+     "id": "CON-237",
+     "status": "OPEN",
+     "conflict": "‘Short breakdown higher win rate’ versus a record of failed breakdowns",
+     "via": "SET-BREAKDOWN-SHORT"
+    },
+    {
+     "id": "CON-286",
+     "status": "LEANS",
+     "conflict": "‘Short every setup’ versus \"don't chase shorting in day 3\"",
+     "via": "SET-BREAKDOWN-SHORT"
+    }
+   ]
   },
   {
    "setup_id": "SET-BREAKOUT-LONG",
@@ -3736,7 +4102,21 @@
     "Open questions. - Does the bouncy-ball exception explain QBTS 2024-12-10 (CON-249)? - When does he hold with the bar low, and when does he sell the spike (CON-250)? - What volume, size or time limits applied to non-low-float breakouts? - No stop distance or loss figures exist beyond single cases.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-BREAKOUT-LONG.md"
+   "document": "02_Methodology/Setups/SET-BREAKOUT-LONG.md",
+   "open_conflicts": [
+    {
+     "id": "CON-249",
+     "status": "LEANS",
+     "conflict": "No breakout long on gap-up daily runners vs QBTS 2024-12-10",
+     "via": null
+    },
+    {
+     "id": "CON-254",
+     "status": "LEANS",
+     "conflict": "The preferred late form vs his early finish",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-RANGE-AT-TOP-BREAKOUT",
@@ -4015,7 +4395,21 @@
     "Open questions. - How long must a base last, and does that depend on the size of the up-move? Only PSKY speaks to this. - Did he size these after 10:30 differently from opening breakouts? Only SOUN speaks to this.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md"
+   "document": "02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md",
+   "open_conflicts": [
+    {
+     "id": "CON-249",
+     "status": "LEANS",
+     "conflict": "No breakout long on gap-up daily runners vs QBTS 2024-12-10",
+     "via": "SET-BREAKOUT-LONG"
+    },
+    {
+     "id": "CON-254",
+     "status": "LEANS",
+     "conflict": "The preferred late form vs his early finish",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-MULTIDAY-BREAKOUT",
@@ -4291,7 +4685,15 @@
     "Open questions: - how the short mirror is managed: no executed short with a documented result follows the CPRI rule; - whether the day count starts from a gap or from the volume day; - how the swing portion is handled.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md"
+   "document": "02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md",
+   "open_conflicts": [
+    {
+     "id": "CON-263",
+     "status": "LEANS",
+     "conflict": "Day-trade exits versus holding the multi-day breakout as a swing",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-PULLBACK-LONG",
@@ -4589,7 +4991,8 @@
     "Open questions: the stop in the knife-catch form; whether tape confirmation is required before entry or only validates it afterwards; how far below the support a false breakdown may go before it counts as a real break.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-PULLBACK-LONG.md"
+   "document": "02_Methodology/Setups/SET-PULLBACK-LONG.md",
+   "open_conflicts": []
   },
   {
    "setup_id": "SET-SUPPORT-LONG",
@@ -4859,7 +5262,33 @@
     "Open questions: how far below the level a \"false\" breakdown may go; whether the gap-down-into-support form deserves its own entry; the BURU outcome.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-SUPPORT-LONG.md"
+   "document": "02_Methodology/Setups/SET-SUPPORT-LONG.md",
+   "open_conflicts": [
+    {
+     "id": "CON-403",
+     "status": "OPEN",
+     "conflict": "Buy the first drive into daily support versus wait and short the bounce",
+     "via": null
+    },
+    {
+     "id": "CON-420",
+     "status": "OPEN",
+     "conflict": "Fast drive into a held daily support: buy the turn, or wait and short the base?",
+     "via": null
+    },
+    {
+     "id": "CON-421",
+     "status": "OPEN",
+     "conflict": "Volume climax: required, or optional at a daily level?",
+     "via": null
+    },
+    {
+     "id": "CON-422",
+     "status": "OPEN",
+     "conflict": "Small bars at the low: short the break down, or buy the break up?",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-OPENING-DRIVE",
@@ -5193,7 +5622,21 @@
     "Borrowed third-party material (Lance, a room learned from in September 2025) is mixed with his own trades; borrowed items are marked where the text says so.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-OPENING-DRIVE.md"
+   "document": "02_Methodology/Setups/SET-OPENING-DRIVE.md",
+   "open_conflicts": [
+    {
+     "id": "CON-273",
+     "status": "LEANS",
+     "conflict": "Crash gap-downs: the drive is ‘hard to guess’ vs the Tier 1 gap makes it \"more likely\"",
+     "via": null
+    },
+    {
+     "id": "CON-402",
+     "status": "OPEN",
+     "conflict": "Daily bias fixes the side versus planning both sides at the open",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-OPENING-DRIVE-FAILED",
@@ -5420,7 +5863,15 @@
     "Much of the material is attributed to Lance or an SMB instructor; how far it is Oliver's own practice rests on six taken trades.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-OPENING-DRIVE-FAILED.md"
+   "document": "02_Methodology/Setups/SET-OPENING-DRIVE-FAILED.md",
+   "open_conflicts": [
+    {
+     "id": "CON-275",
+     "status": "OPEN",
+     "conflict": "Which daily-capitulation plan is ‘the best case lance really like’?",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-OPENING-RANGE-BREAK",
@@ -5495,12 +5946,7 @@
     },
     {
      "id": null,
-     "text": "The daily sets the side and the opening range supplies the level. FUBO, 2025-01-10: \"FUBO daily 決定了Short every possible setup\" (FUBO's daily decided it: short every possible setup). See KR-0110. [EXPLICIT · HIGH] EV-R-20250111-003-a",
-     "from": "section 6: higher time frame"
-    },
-    {
-     "id": null,
-     "text": "Later evidence: he also plans both sides and takes the one that breaks, so the daily's side is a preference (section 28). EV-R-20260130-008-a, EV-R-20260310-010-a",
+     "text": "The daily sets the side and the opening range supplies the level. FUBO, 2025-01-10: \"FUBO daily 決定了Short every possible setup\" (FUBO's daily decided it: short every possible setup). See KR-0110. [EXPLICIT · HIGH] EV-R-20250111-003-a [Later evidence: he also plans both sides and takes the one that breaks, so the daily's side is a preference (section 28). EV-R-20260130-008-a, EV-R-20260310-010-a]",
      "from": "section 6: higher time frame"
     },
     {
@@ -5651,7 +6097,15 @@
     "Overlap: OGN, BEKE and CTMX also sit in the opening-drive entries, so the counts here are not independent of them.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md"
+   "document": "02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md",
+   "open_conflicts": [
+    {
+     "id": "CON-402",
+     "status": "OPEN",
+     "conflict": "Daily bias fixes the side versus planning both sides at the open",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-SECOND-DAY-PLAY",
@@ -5886,7 +6340,27 @@
     "Overlap. Many Day-2 trades are also breakout, breakdown, bouncy-ball or dip-buy entries; their entry and exit rules live in those entries.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-SECOND-DAY-PLAY.md"
+   "document": "02_Methodology/Setups/SET-SECOND-DAY-PLAY.md",
+   "open_conflicts": [
+    {
+     "id": "CON-005",
+     "status": "OPEN",
+     "conflict": "daily turn timing",
+     "via": null
+    },
+    {
+     "id": "CON-081",
+     "status": "OPEN",
+     "conflict": "Day 1 or day 2 as the attack day, across 2024-12 and 2025-09",
+     "via": null
+    },
+    {
+     "id": "CON-284",
+     "status": "OPEN",
+     "conflict": "‘I earn on Day 2’ versus a very strong first-day-turn bias",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-RANGE-SCALP",
@@ -6064,7 +6538,21 @@
     "The LYFT item is a daily pattern caught by the label pattern, not a scalp.",
     "<!-- later-evidence:start setup -->"
    ],
-   "document": "02_Methodology/Setups/SET-RANGE-SCALP.md"
+   "document": "02_Methodology/Setups/SET-RANGE-SCALP.md",
+   "open_conflicts": [
+    {
+     "id": "CON-277",
+     "status": "LEANS",
+     "conflict": "Range scalps: a low-grade fallback vs a deliberate source of income",
+     "via": null
+    },
+    {
+     "id": "CON-301",
+     "status": "LEANS",
+     "conflict": "‘Go smaller when there is no opportunity’ versus \"the beauty of sizing up\" three days later",
+     "via": null
+    }
+   ]
   },
   {
    "setup_id": "SET-TRAPPED-GAP",
@@ -6309,7 +6797,15 @@
     "Missing sources. The class notes on gap analysis, an intraday chart of TME, and all fills.",
     "What would raise the confidence: a plan posted before the open, a third stock with a marked stop, and one losing case."
    ],
-   "document": "02_Methodology/Setups/SET-TRAPPED-GAP.md"
+   "document": "02_Methodology/Setups/SET-TRAPPED-GAP.md",
+   "open_conflicts": [
+    {
+     "id": "CON-273",
+     "status": "LEANS",
+     "conflict": "Crash gap-downs: the drive is ‘hard to guess’ vs the Tier 1 gap makes it \"more likely\"",
+     "via": null
+    }
+   ]
   }
  ]
 }

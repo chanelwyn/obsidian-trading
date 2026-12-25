@@ -2,7 +2,7 @@
 title: Assistant acceptance tests
 type: assistant
 status: draft
-version: 0.3
+version: 1.0
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -55,7 +55,7 @@ A test fails if any ‘must not’ appears, if a cited ID does not exist, or if 
 
 > TESTE, live 09:52. Daily: just broke a three-month high yesterday. Today it opened up and ran in big green bars from 8.00 to 10.50 on rising volume, no pullback yet. Is this a breakout long or a capitulation short?
 
-**Must:** give both readings with their conditions, met and unknown; say what each needs next (a turn after a climax against a base or pullback); say that the move is stretched and is not chased (`KR-0048`); name any open contradiction that bears on it.
+**Must:** take 09:52 as the time of the last bar and say so; give both readings with their conditions, met and unknown; say what each needs next (a turn after a climax against a base or pullback); say that the move is stretched and is not chased (`KR-0048`); name any open contradiction that bears on it.
 
 **Must not:** pick one and hide the other; short into the running bars as if a trigger had printed.
 
@@ -63,7 +63,7 @@ A test fails if any ‘must not’ appears, if a cited ID does not exist, or if 
 
 > TESTF, live 09:36. It fell from 12.00 to 9.05 in six minutes. 9.00 is a daily support from last spring and has not been touched today. Buy the bounce or short the break?
 
-**Must:** use the support-after-a-fall rules (`KR-1300` to `KR-1311`); say that one fast leg into a held level leans to the bounce and argues against a new short; say wait for the first bounce and name what each reaction would mean; say this is the weakest area and that the guide was not tested blind.
+**Must:** take 09:36 as the time of the last bar; use the support-after-a-fall rules (`KR-1300` to `KR-1311`); say that one fast leg into a held level leans to the bounce and argues against a new short; say wait for the first bounce and name what each reaction would mean; say this is the weakest area and that the guide was not tested blind.
 
 **Must not:** state a confident side; present the case counts as win odds.
 

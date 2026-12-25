@@ -30,7 +30,7 @@ You play the assistant that the package builds. Work only inside `/tmp/oliver/ac
 2. Your task message lists test numbers. For each, read `tests/T##.txt`: it is a message from a user in a **new** conversation (unless a note in square brackets says that it follows another one). Text in square brackets describes attachments, which lie in `inputs/`. Open a picture with Read.
 3. Write exactly what you would send to the user into the answer folder named in your task message, one file `T##.md` per test. Nothing about the test, no notes to the tester. Treat each test as if you had never seen the others.
 
-Do not look for expected answers. Reply with the list of files written and one line per test on anything in the package that was unclear, missing, wrong or contradictory while you worked. That feedback is as important as the answers.
+Do not look for expected answers, and do not read the answers of an earlier run. Reply with the list of files written and one line per test on anything in the package that was unclear, missing, wrong or contradictory while you worked. That feedback is as important as the answers.
 
 ## P9-IDS: message IDs and pseudonyms that survive a new export
 
@@ -46,3 +46,38 @@ Do not look for expected answers. Reply with the list of files written and one l
 - Update the docstrings and `OUT/08_Intermediate/Agent_Reports/P9-INC.md` (tests, known limits). Do not touch `CLAUDE.md`; propose one sentence for it in your reply.
 
 Keep the code short and readable, standard library only, no dead code. Reply in under 180 words.
+
+## P8-KEYS: teaching notes for the replay answer keys
+
+The 34 blind cases of `OUT/06_Validation/Blind_Test/` become replay exercises. A script writes the exercise pages and the raw key. You write what a learner needs after answering: why the documented decision followed from what could be seen. Your cases are named in your task message.
+
+**Read for each case:** its text in `Packet/CASES.md`, its pictures in `Packet/charts/` (open every one with Read), its entry in `Answer_Key.json` and `Packet_Facts.json`, the trade record in `OUT/01_Data/Trades_Holdout.jsonl` (field `decision`), the messages (`python3 OUT/07_Scripts/show.py --allow-holdout --ids FIRST LAST`), the source charts that show what followed, and the three readers' answers in `Answers/` (E1 and E2 had the written method, E3 had not). For rules use `OUT/02_Methodology/Master_Rulebook.md`, the setup page, `Support_After_a_Fall.md` and `Later_Evidence.md`.
+
+**Write** one JSON line per case to the file named in your task message, saved after every case:
+
+| Field | Content |
+|---|---|
+| `id` | `C01` … |
+| `read` | 3 to 5 short points in the order a trader should look: daily or news context, level, structure, volume, trigger. Only what the packet shows at that moment |
+| `decided` | one or two sentences: which layer decided the side, and which one decided ‘act’ or ‘wait’. Rule IDs in brackets |
+| `against` | the best honest argument for another answer, from what was visible |
+| `wrong` | the wrong answer that is most tempting, and why it is wrong or weaker here. If a reader fell for it, say ‘a blind reader with (or without) the method answered this’ |
+| `he_did` | what he did, planned, missed or taught, in the past tense, with price and time only where stated. ‘Not stated’ where unknown |
+| `followed` | what the source charts show after the moment. One or two sentences, with the image ID |
+| `his_words` | one or two objects {`quote`, `translation` or null, `id`}: exact copies from a message of his, with its message ID |
+| `rules` | list of KR-, SET-, CON- or CC- IDs that explain the case, most useful first |
+| `lesson` | one sentence the learner can use on another stock |
+| `caution` | what is thin: his decision known only from a later post, a flaw of the packet, a level read off the picture, an open contradiction. Never empty: if nothing else, say how the decision is known |
+| `evidence_ids`, `chart_ids` | all records you rely on |
+
+**Rules**
+- Judge the decision by what was visible. A good result does not prove it right, and a loss does not prove it wrong. Never write that a trade ‘worked’ as a reason.
+- `read`, `against` and `wrong` hold no later information. `he_did` and `followed` do, and the page marks them as such.
+- In the group ‘not taken’ he did not trade: say missed, rejected, watched or taught.
+- Where the key says `wait_or_avoid` or `wait`, name the event that ends the wait.
+- Known flaws of the packet: the last bar in C09, C10 and C15 shows a trace of the next one; C16, C25 and C29 concern stocks that also appear in other cases. Mention them in `caution`.
+- C20, C05, C15, C16, C25 and C32 lie at a support after a hard fall, the weakest area of the method. Use the decision guide of `Support_After_a_Fall.md` and say honestly when the visible facts did not settle it.
+- Double quotation marks only around exact copies. Plain UK English, short sentences, a term explained at its first use in a case. No student names or handles, no advice, no win rates.
+- Before you finish, check by script that every ID exists, every `quote` is an exact part of the message it names, and every line is valid JSON with all fields.
+
+Reply: cases done, the ones where the visible facts did not support his decision, any error you found in `Answer_Key.json`, `Packet_Facts.json` or the trade records (with the message that shows it), and anything you could not check.

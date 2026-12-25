@@ -2,7 +2,7 @@
 title: Assistant integration guide
 type: assistant
 status: draft
-version: 0.3
+version: 1.0
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -20,22 +20,26 @@ The files quote a private Discord archive. Students appear only as `STU-###`. Ke
 
 ## What to load, and how big it is
 
-Measured on 24 December 2026. Tokens are a rough estimate (four characters per token, one per Chinese character). Your model will count differently. Sizes change when the data are rebuilt.
+The build measures these sizes. Tokens are a rough estimate (four characters per token, one per Chinese character). Your model will count differently.
 
+<!-- sizes:start -->
 | Order | Load | Size | Rough tokens | What it adds |
 |---|---|---|---|---|
-| 1 | The block in [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) (file size shown) | 11 KB | 2,800 | the role, the short method, the refusals. Works alone, cites little |
-| 2 | [Context_Requirements.md](Context_Requirements.md), [Chart_Analysis_Protocol.md](Chart_Analysis_Protocol.md), [Uncertainty_Protocol.md](Uncertainty_Protocol.md), [Response_Template.md](Response_Template.md), [Decision_Framework.md](Decision_Framework.md) | 43 KB | 10,700 | how to read, ask, answer and abstain |
-| 3 | [Support_After_a_Fall.md](../02_Methodology/Support_After_a_Fall.md), [Holdout_Evaluation.md](../06_Validation/Holdout_Evaluation.md) | 39 KB | 9,600 | the weakest area and the known limits |
-| 4 | [Retrieval_Protocol.md](Retrieval_Protocol.md) | 12 KB | 3,000 | how to search |
-| 5 | [Master_Rulebook.md](../02_Methodology/Master_Rulebook.md) | 125 KB | 31,000 | the master rules with evidence |
-| 6 | Pages in [Setups/](../02_Methodology/Setups/) for the setups you study | 23 pages | 4,400 to 17,000 each; 195,000 all | one setup in full |
-| 7 | [Setup_Definitions.json](Setup_Definitions.json) | 497 KB | 124,000 | all setups, structured |
-| 8 | [Counterexamples.jsonl](Counterexamples.jsonl) | 563 KB | 141,000 | why a reading may be wrong |
-| 9 | [Historical_Examples.jsonl](Historical_Examples.jsonl) | 1.7 MB | 420,000 | past cases |
-| 10 | [Knowledge_Base.jsonl](Knowledge_Base.jsonl) | 1.8 MB | 460,000 | all rules, conditions and contradictions |
+| 1 | The block in [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) (file size shown) | 15 KB | 3,700 | the role, the short method, the refusals. Works alone, cites little |
+| 2 | [Context_Requirements.md](Context_Requirements.md), [Chart_Analysis_Protocol.md](Chart_Analysis_Protocol.md), [Uncertainty_Protocol.md](Uncertainty_Protocol.md), [Response_Template.md](Response_Template.md), [Decision_Framework.md](Decision_Framework.md) | 45 KB | 11,000 | how to read, ask, answer and abstain |
+| 3 | [Support_After_a_Fall.md](../02_Methodology/Support_After_a_Fall.md), [Holdout_Evaluation.md](../06_Validation/Holdout_Evaluation.md) | 39 KB | 9,700 | the weakest area and the known limits |
+| 4 | [Retrieval_Protocol.md](Retrieval_Protocol.md) | 15 KB | 3,700 | how to search |
+| 5 | [Master_Rulebook.md](../02_Methodology/Master_Rulebook.md) | 150 KB | 37,000 | the master rules with evidence |
+| 6 | Pages in [Setups/](../02_Methodology/Setups/) for the setups you study | 23 pages, 880 KB | 4,800 to 18,000 each; 220,000 all | one setup in full |
+| 7 | [Setup_Definitions.json](Setup_Definitions.json) | 530 KB | 130,000 | all setups, structured |
+| 8 | [Counterexamples.jsonl](Counterexamples.jsonl) | 590 KB | 150,000 | why a reading may be wrong |
+| 9 | [Historical_Examples.jsonl](Historical_Examples.jsonl) | 1.7 MB | 430,000 | past cases |
+| 10 | [Knowledge_Base.jsonl](Knowledge_Base.jsonl) and [Evidence_Records.jsonl](Evidence_Records.jsonl) | 4.7 MB | 1,200,000 | all rules, conditions and contradictions, and the words behind each cited ID |
 
-All ten together are about 1.2 million tokens. Do not paste them into one prompt. Load orders 1 to 4 as text, and let search or file retrieval serve the rest.
+All ten together are about 2.2 million tokens.
+<!-- sizes:end -->
+
+Do not paste all ten into one prompt. Load orders 1 to 4 as text, and let search or file retrieval serve the rest.
 
 When space is short:
 
@@ -88,20 +92,20 @@ For the Anthropic API, the OpenAI API or any model with tool (function) calling.
 ```json
 {
   "name": "kb_search",
-  "description": "Search the documented trading method. 'search' finds rules, setups, cases and counterexamples by keyword (English or Chinese). 'cases' finds past trades by context and returns only what was known before the decision. 'show' returns one record by ID, also an evidence record (EV-) or a glossary term (TERM-). Cite only IDs that this tool returns. An empty result means nothing was found, not that the opposite is true.",
+  "description": "Search the documented trading method. 'search' finds rules, setups, cases and counterexamples by keyword (English or Chinese). 'cases' finds past trades by context and returns only what was known before the decision. 'show' returns one record by ID, also an evidence record (EV-) or a glossary term (TERM-); a setup comes as a one-page card. 'quote' looks up exact words that somebody says Oliver wrote. Cite only IDs that this tool returns. An empty result means nothing was found, not that the opposite is true.",
   "input_schema": {
     "type": "object",
     "properties": {
-      "command": {"type": "string", "enum": ["search", "cases", "show"]},
-      "query": {"type": "string", "description": "Words for search or cases; the ID for show."},
+      "command": {"type": "string", "enum": ["search", "cases", "show", "quote"]},
+      "query": {"type": "string", "description": "Words for search or cases; the ID for show; the claimed words for quote."},
       "type": {"type": "string", "enum": ["principle", "setup_condition", "contradiction", "term", "setup", "example", "counterexample", "rule_exception", "failed_trade", "pass", "look_alike", "compared_pair", "later_contradiction"]},
       "setup": {"type": "string", "description": "A SET- ID. A parent setup includes its children."},
       "side": {"type": "string", "enum": ["long", "short"]},
       "stage": {"type": "string", "enum": ["S0", "S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8", "ALL", "UNKNOWN"]},
-      "status": {"type": "string", "description": "Trade status (taken, missed, rejected, unclear) or contradiction status (OPEN, LEANS, SETTLED, EXPLAINED, RESOLVED)."},
+      "status": {"type": "string", "description": "Trade status (taken; missed; rejected = he looked and passed; watched; hypothetical; unclear) or contradiction status (OPEN, LEANS, SETTLED, EXPLAINED, RESOLVED)."},
       "period": {"type": "string", "enum": ["before_freeze", "after_freeze"]},
       "confidence": {"type": "string", "enum": ["HIGH", "MEDIUM", "LOW"]},
-      "time": {"type": "string", "description": "cases only: premarket, open, morning, midday, afternoon or HH:MM-HH:MM, US Eastern."},
+      "time": {"type": "string", "description": "cases only: premarket, open, morning, midday, afternoon, HH, HH:MM or HH:MM-HH:MM, US Eastern."},
       "news": {"type": "string", "enum": ["yes", "no"]},
       "daily": {"type": "string", "description": "cases only: words about the daily chart, e.g. downtrend, over-extended, support."},
       "gap": {"type": "string", "enum": ["down", "up", "any", "none"]},
@@ -168,7 +172,7 @@ python3 privacy_scan.py --strict
 
 4. The build stops with a message if a section or field is missing or an ID does not exist. Fix the source record, not the output.
 5. `later_evidence` comes from the rule check of December 2025 to June 2026. It does not update itself. New contrary evidence needs a new check or a `CON-` record.
-6. Update the sizes above, the prompt's dates and version, upload the new files, and remove the old ones from the project.
+6. Raise `VERSION` in `build_assistant.py`, the version of every page in this folder and the date in the prompt page. The build writes the sizes above and `--check` compares the versions. Then upload the new files and remove the old ones from the project.
 
 ## How to accept a set-up
 

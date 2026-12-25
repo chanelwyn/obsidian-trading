@@ -4,6 +4,7 @@
   python build_assistant.py           # write Knowledge_Base.jsonl, Setup_Definitions.json, Historical_Examples.jsonl,
                                       #       Counterexamples.jsonl, Evidence_Records.jsonl
   python build_assistant.py --check   # exit code 1 if a fresh build differs from the files on disk
+The build also writes the size table in Integration_Guide.md. All pages of the folder must carry the same version.
 
 Inputs: KR and CON blocks, setup pages and the glossary in 02_Methodology and 03_Visual_Library,
 setup_taxonomy.json, 01_Data (both periods), the rule check of 06_Validation, the compared cases, and the
@@ -27,7 +28,7 @@ from extract_principles import EV_RX, IMG_RX, STATUS_RX, blocks, fields, sources
 from integrate_later_evidence import CON_WORD, LATER_LINE, changes, details
 
 AI = ASSISTANT
-VERSION = "0.3"
+VERSION = "1.0"
 TRD_RX = re.compile(r"\bTRD-\d{8}-[A-Z0-9.]+-\d{2}\b")
 MSG_RX = re.compile(r"\b[RS]-\d{8}-\d{3}\b")
 KR_RX = re.compile(r"\bKR-\d{4}\b")
@@ -205,7 +206,14 @@ def flat(x):
 
 
 def texts(body):
-    return [flat(x) for x in items_of(body)]
+    """The items of a section as text. A ‘Later evidence’ line joins the item above it, so neither is read alone."""
+    out = []
+    for t in (flat(x) for x in items_of(body)):
+        if out and t.startswith("Later evidence:"):
+            out[-1] = f"{out[-1]} [{t}]"
+        else:
+            out.append(t)
+    return out
 
 
 def bullets(text):
@@ -453,8 +461,17 @@ def record(**kw):
     return base
 
 
+def bears_on():
+    """Contradiction -> setups it bears on, where its block does not name them."""
+    out = dict(read_json(INTERMEDIATE / "Synthesis" / "P7-CON" / "bears_on.json")["setups"])
+    for page in sorted((METHOD / "Setups").glob("SET-*.md")):
+        for cid in uniq(CON_RX.findall(page.read_text(encoding="utf-8"))):
+            out[cid] = uniq([*out.get(cid, []), page.stem])
+    return out
+
+
 def doc_records(data, frozen, rows, terms, revision, checked_on):
-    stage, others = stages(), indirect(rows)
+    stage, others, bears = stages(), indirect(rows), bears_on()
     updates = {u["con_id"]: u for u in read_jsonl(INTERMEDIATE / "Synthesis" / "P7-CON" / "con_updates.jsonl")}
     out, seen = [], {}
 
@@ -525,7 +542,7 @@ def doc_records(data, frozen, rows, terms, revision, checked_on):
                 out.append(record(
                     **common, record_type="contradiction", category="contradiction",
                     principle=f"{clean(' '.join(positions or [body]))} {state}.", reasoning=why,
-                    related_setups=sets, supporting_evidence_ids=ids,
+                    related_setups=uniq(sets + bears.get(bid, [])), supporting_evidence_ids=ids,
                     counterexample_ids=uniq(TRD_RX.findall(body)), date_range=evidence_dates(data, ids),
                     evidence_classification=["CONTRADICTED"], confidence=conf[1] if conf else "UNKNOWN",
                     confidence_reason="Level stated in the status line." if conf else "No level stated for this conflict.",
@@ -686,10 +703,11 @@ def evidence(data):
     """One line per evidence record and per question with its answer, for looking up a cited ID."""
     out = []
     for i, e in data.ev.items():
-        first = data.msgs[e["message_ids"][0]]
+        # the time of the message the record is about: its first message can be the question before it
+        own = next(data.msgs[m] for m in e["message_ids"] if data.msgs[m]["posted_hkt"][:16] == e["posted_hkt"][:16])
         out.append({
             "id": i, "kind": "evidence", "author": e["author"], "trading_date": e.get("trading_date"),
-            "posted_et": first["posted_et"], "temporal_class": e.get("temporal_class"),
+            "posted_et": own["posted_et"], "temporal_class": e.get("temporal_class"),
             "told_afterwards": bool(e.get("retrospective_account")), "tickers": e.get("tickers") or [],
             "quote": e.get("quote"), "translation": e.get("translation"), "summary": e.get("summary"),
             "setup_labels_raw": e.get("setup_labels_raw") or [], "classification": e.get("classification"),
@@ -858,6 +876,11 @@ def build():
     conds = condition_records(data, setups, pages, terms, revision, checked_on, rows)
     kb = sorted([k for k in docs if k["record_type"] == "principle"], key=lambda k: k["id"]) + conds \
         + sorted([k for k in docs if k["record_type"] == "contradiction"], key=lambda k: k["id"]) + term_records(data, revision)
+    for s in setups:
+        s["open_conflicts"] = [
+            {"id": k["id"], "status": k["status"], "conflict": k["title"], "via": None if s["setup_id"] in k["related_setups"] else s["parent"]}
+            for k in kb if k["record_type"] == "contradiction" and k["status"] in ("OPEN", "LEANS")
+            and {s["setup_id"], s["parent"]} & set(k["related_setups"])]
     ids = [k["id"] for k in kb]
     if len(ids) != len(set(ids)):
         die("duplicate IDs in the knowledge base: " + ", ".join(i for i, n in Counter(ids).items() if n > 1))
@@ -894,6 +917,65 @@ def build():
     return files, stats
 
 
+LOAD = [
+    ("The block in [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) (file size shown)", ["SYSTEM_PROMPT.md"],
+     "the role, the short method, the refusals. Works alone, cites little"),
+    ("[Context_Requirements.md](Context_Requirements.md), [Chart_Analysis_Protocol.md](Chart_Analysis_Protocol.md), "
+     "[Uncertainty_Protocol.md](Uncertainty_Protocol.md), [Response_Template.md](Response_Template.md), "
+     "[Decision_Framework.md](Decision_Framework.md)",
+     ["Context_Requirements.md", "Chart_Analysis_Protocol.md", "Uncertainty_Protocol.md", "Response_Template.md", "Decision_Framework.md"],
+     "how to read, ask, answer and abstain"),
+    ("[Support_After_a_Fall.md](../02_Methodology/Support_After_a_Fall.md), [Holdout_Evaluation.md](../06_Validation/Holdout_Evaluation.md)",
+     ["../02_Methodology/Support_After_a_Fall.md", "../06_Validation/Holdout_Evaluation.md"], "the weakest area and the known limits"),
+    ("[Retrieval_Protocol.md](Retrieval_Protocol.md)", ["Retrieval_Protocol.md"], "how to search"),
+    ("[Master_Rulebook.md](../02_Methodology/Master_Rulebook.md)", ["../02_Methodology/Master_Rulebook.md"], "the master rules with evidence"),
+    ("Pages in [Setups/](../02_Methodology/Setups/) for the setups you study", ["../02_Methodology/Setups/*.md"], "one setup in full"),
+    ("[Setup_Definitions.json](Setup_Definitions.json)", ["Setup_Definitions.json"], "all setups, structured"),
+    ("[Counterexamples.jsonl](Counterexamples.jsonl)", ["Counterexamples.jsonl"], "why a reading may be wrong"),
+    ("[Historical_Examples.jsonl](Historical_Examples.jsonl)", ["Historical_Examples.jsonl"], "past cases"),
+    ("[Knowledge_Base.jsonl](Knowledge_Base.jsonl) and [Evidence_Records.jsonl](Evidence_Records.jsonl)",
+     ["Knowledge_Base.jsonl", "Evidence_Records.jsonl"], "all rules, conditions and contradictions, and the words behind each cited ID"),
+]
+
+
+def rounded(n):
+    """Two significant figures: the table should not change with every small edit."""
+    step = 10 ** max(len(str(int(n))) - 2, 0)
+    return int(round(n / step) * step)
+
+
+def size_table():
+    rows, total = ["| Order | Load | Size | Rough tokens | What it adds |", "|---|---|---|---|---|"], 0
+    for n, (label, names, adds) in enumerate(LOAD, 1):
+        paths = [p for name in names for p in (sorted((AI / name).parent.glob("*.md")) if "*" in name else [AI / name])]
+        tokens, size = [], 0
+        for p in paths:
+            text = p.read_text(encoding="utf-8")
+            cjk = sum(map(len, CJK_RUN.findall(text)))
+            tokens.append(cjk + (len(text) - cjk) / 4)
+            size += p.stat().st_size
+        total += sum(tokens)
+        size = f"{rounded(size / 1000):,} KB" if size < 1e6 else f"{size / 1e6:.1f} MB"
+        count = f"{rounded(sum(tokens)):,}"
+        if len(paths) > 9:
+            size, count = f"{len(paths)} pages, {size}", f"{rounded(min(tokens)):,} to {rounded(max(tokens)):,} each; {count} all"
+        rows.append(f"| {n} | {label} | {size} | {count} | {adds} |")
+    return "\n".join(rows) + f"\n\nAll ten together are about {total / 1e6:.1f} million tokens."
+
+
+def guide():
+    """Integration_Guide.md with the size table as it should be."""
+    path = AI / "Integration_Guide.md"
+    text = path.read_text(encoding="utf-8")
+    new = re.sub(r"(?s)(<!-- sizes:start -->\n).*?(<!-- sizes:end -->)", lambda m: f"{m[1]}{size_table()}\n{m[2]}", text)
+    return path, text, new
+
+
+def other_versions():
+    found = {p.name: (re.search(r"(?m)^version: (\S+)", p.read_text(encoding="utf-8")) or [None, "none"])[1] for p in AI.glob("*.md")}
+    return {n: v for n, v in found.items() if v != VERSION}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
@@ -906,12 +988,20 @@ def main():
             print(k, v)
     if a.check:
         differ = [n for n, t in files.items() if not (AI / n).exists() or (AI / n).read_bytes() != t.encode("utf-8")]
+        path, now, fresh = guide()
+        differ += [f"{path.name} (size table)"] * (now != fresh) + [f"{n} (version {v})" for n, v in other_versions().items()]
         print("matches a fresh build" if not differ else "DIFFERS from a fresh build: " + ", ".join(differ))
         return 1 if differ else 0
     AI.mkdir(parents=True, exist_ok=True)
     for n, t in files.items():
         (AI / n).write_text(t, encoding="utf-8", newline="\n")
         print("wrote", n, len(t.encode("utf-8")), "bytes")
+    path, now, fresh = guide()
+    if now != fresh:
+        path.write_text(fresh, encoding="utf-8", newline="\n")
+        print("wrote the size table in", path.name)
+    if other_versions():
+        print(f"pages that are not version {VERSION}:", other_versions())
     return 0
 
 

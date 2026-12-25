@@ -604,7 +604,7 @@ Six more were found while the later evidence was compared with the frozen rules.
 ### CON-401 · Wait for volume capitulation versus buying a fall without it
 - **Position A:** When price is very over-extended and capitulating, "i must wait for vol capi to signal me to entry" (RERE, 11 March).
 - **Position B:** He bought JOBY for a bounce although there was no capitulation (29 January), and IBM as over-extended enough, with no tape support and 400 shares (23 April).
-- **Possible explanation:** Possibly a smaller bounce scalp has a lower bar than a full capitulation trade. He does not state this.
+- **Possible explanation:** Possibly a smaller bounce scalp has a lower bar than a full capitulation trade. He does not state this. Continued as CON-421 in Support_After_a_Fall.md.
 - **Evidence:** EV-R-20260312-004-a, EV-S-20260130-007-a, EV-R-20260424-005-a, EV-R-20260424-012-a
 - **Status:** OPEN (impact on decisions: high)
 
@@ -618,7 +618,7 @@ Six more were found while the later evidence was compared with the frozen rules.
 ### CON-403 · Buy the first drive into daily support versus wait and short the bounce
 - **Position A:** He bought into the fall at daily support: PSTG with a resting bid (3 December) and DVLT at 0.8701 (23 December).
 - **Position B:** On NFE (18 March) the drive into daily support was too over-extended; his read was to wait for a bouncy ball and short, not buy the touch.
-- **Possible explanation:** The conditions that separate these are not stated. This is the gap the blind test exposed; see Support_After_a_Fall.md.
+- **Possible explanation:** The conditions that separate these are not stated. This is the gap the blind test exposed. Continued as CON-420, with more cases, in Support_After_a_Fall.md.
 - **Evidence:** EV-R-20251204-022-a, EV-R-20251224-004-a, EV-R-20260319-006-a, EV-S-20260319-070-b
 - **Status:** OPEN (impact on decisions: high)
 

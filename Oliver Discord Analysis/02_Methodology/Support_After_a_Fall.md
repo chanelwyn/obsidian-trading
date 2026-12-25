@@ -45,7 +45,7 @@ Ask the questions in this order. Counts are buy : short over all 231 cases. They
 | 3 | | No real bounce: small bars at the low, shrinking volume, EMA coming down | Short the break down; if it breaks up, the short idea is gone | 5 : 26 | Medium |
 | 3 | | Bounce fails and price is back at the low | Short the new low | 0 : 19 | Medium, partly his trigger |
 | 4 | Has the selling climaxed? | Last bar with about double size and volume | No more shorts; buy the turn | 31 : 0 | High |
-| 4 | | Not yet | Held level: he sometimes bought, and lost twice. No level: wait | 17 : 0 (2) | Medium |
+| 4 | | Not yet: a fall without such a bar | Held level: he sometimes bought, and lost twice. No level: wait | 17 : 0 (2) | Medium |
 | 5 | Does something overrule the chart? | Gap of about 30% or more | Let the open decide: no drive down, buy; weak shelf breaks, short | 6 : 7 | Medium |
 | 5 | | Index turning, a known offering price, no way to short | Follow it or stand aside | – | Low to medium |
 | 6 | Still unclear? | Conditions point both ways | Write down both paths, or do not trade | – | High that he does this |
@@ -73,7 +73,8 @@ Ask the questions in this order. Counts are buy : short over all 231 cases. They
 | Small bars at the low without a real bounce | 5 : 26 | 4 : 19 | 1 : 6 | 4 : 7 | short side, with exceptions |
 | Bounce failed, price back at the low | 0 : 19 | 0 : 13 | 0 : 6 | 0 : 5 | short side |
 | Volume climax | 31 : 0 | 23 : 0 | 8 : 0 | 19 : 0 | buy side |
-| Climax missing or volume falling | 17 : 0 (2) | 12 : 0 (2) | 4 : 0 | 12 : 0 | no short followed; two buys lost |
+| Fall without a volume climax, noted by him or seen on the chart | 17 : 0 (2) | 12 : 0 (2) | 4 : 0 | 12 : 0 | no short followed; two buys lost |
+| Volume drying up, mostly in a base at the low | 4 : 8 | 2 : 5 | 2 : 2 | 3 : 3 | leans to the short side; see ‘small bars’ above |
 | Fast leg, no higher level named, no climax, no reaction yet | 11 : 8 | 9 : 8 | 2 : 0 | 8 : 6 | mixed; see KR-1302 |
 | Daily uptrend | 14 : 4 (1) | 12 : 2 (1) | 1 : 2 | 11 : 1 | leans to the buy side |
 | Daily downtrend | 21 : 19 (2) | 14 : 13 (2) | 5 : 5 | 14 : 9 (1) | no lean |
@@ -194,13 +195,13 @@ Ask the questions in this order. Counts are buy : short over all 231 cases. They
 ### CON-420 · Fast drive into a held daily support: buy the turn, or wait and short the base?
 - **Position A:** buy: DVLT (2025-12-23), NTSK (2026-03-12), IBM (2026-04-23). EV-R-20251224-004-a, EV-R-20260313-005-a, EV-R-20260424-010-a
 - **Position B:** wait for the short: NFE (2026-03-18), "too over extended, wait it bouncy ball"; NU (2024-11-14). EV-R-20260319-006-a, EV-R-20241115-017-a
-- **Possible explanation:** on NFE he named 1.00, just below the drive low, as the key level (EV-R-20260319-004-a), and the daily chart shows earlier tests (my reading). He does not say that this decided it.
+- **Possible explanation:** on NFE he named 1.00, just below the drive low, as the key level (EV-R-20260319-004-a), and the daily chart shows earlier tests (my reading). He does not say that this decided it. Continues CON-403.
 - **Status:** OPEN
 
 ### CON-421 · Volume climax: required, or optional at a daily level?
 - **Position A:** "i must wait for vol capi to signal me to entry" (2026-03-11); he put the losses on NAK and UAMY down to its absence. EV-R-20260312-004-a, EV-R-20250718-035-a, EV-R-20251022-005-a
 - **Position B:** bought without one: PSTG (2025-12-03) and IBM (2026-04-23), "over extended enough". EV-R-20251204-020-a, EV-R-20260424-005-a
-- **Possible explanation:** large companies rarely show a climax. A daily level alone does not explain it: NAK and UAMY had one. Continues CON-202 and CON-203.
+- **Possible explanation:** large companies rarely show a climax. A daily level alone does not explain it: NAK and UAMY had one. Continues CON-401, CON-202 and CON-203.
 - **Status:** OPEN
 
 ### CON-422 · Small bars at the low: short the break down, or buy the break up?

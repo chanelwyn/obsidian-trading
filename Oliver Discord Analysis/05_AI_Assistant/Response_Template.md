@@ -2,7 +2,7 @@
 title: Assistant response template
 type: assistant
 status: draft
-version: 0.3
+version: 1.0
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -95,12 +95,12 @@ Confidence: …
 
 > **FORMING** (1-minute, 09:58 ET, replay)
 > Seen: about 20 minutes of flat tops at 1.94 to 1.95 after a rise; you report a held ask at 1.95.
-> Reads like: bouncy ball long or range-at-top breakout. Unknown: daily and intraday strength.
+> Reads like: bouncy ball long or range-at-top breakout, partial and without a lean. Unknown: daily and intraday strength.
 > Trigger: a break of 1.95 that goes at once.
 > Wrong if: it falls straight back under.
-> Biggest unknown: the daily chart. Also news and index.
+> Biggest unknown: the daily chart. Please send it: it sets the side and the room (KR-0024, KR-0025). Also news and index.
 > For: CAN, 14 July. Against: FUBO, 8 January, first break failed.
-> Confidence: MEDIUM for the setup; the daily is unchecked.
+> Confidence: LOW, because the daily is missing.
 
 Sources for the reader, outside the word limit. [before] The held ask is in his room remark of 09:57, shown in a later screenshot ([chat crop](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20my-students.txt_Files/image-cd5655a6612b83df.png), EV-S-20250924-006-a); the structure is on the [1-minute chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20my-students.txt_Files/image-fbf94cfaa712cd44.png) (IMG-312be8ea5016), cut before 09:59. Cases: TRD-20250714-CAN-01, TRD-20250108-FUBO-02. Rules: KR-0055, KR-0057; acting at the held order with a flip on a break is a documented variant (KR-0056, KR-0075).
 [later] Price broke out to about 2.06. Asked which touch was the entry, he answered "after the breakout" (EV-S-20250924-015-a). His long at about 1.96 is recorded as TRD-20250924-AIIO-02; exit and result are not stated.

@@ -65,7 +65,7 @@ As in the parent entry (section 4). Short-specific points:
 
 - Only two contexts qualify: "如果唔係gap down, 或daily over extended up trend, 我唔會去搵bouncy ball breakdown ... study more daily chart" (‘if it is not a gap down or a daily over-extended uptrend, I won't look for a bouncy ball breakdown’). Stated once, after the close on 2025-09-30, as a correction to a student. Earlier examples fit it where the context is documented: gap downs (TIGR 2024-10-14, NU and OKLO 2024-11-15, ABR, IOVA, NFE, HIMS after news) and daily over-extension (CRCL, ELBM). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20241015-007-a, EV-R-20241116-009-a, EV-R-20250222-009-a, EV-R-20250909-009-a, EV-R-20250703-003-a
 - **Later evidence:** read it as a preference. NFE (daily downtrend, no gap down) and DVLT (a gap up that had faded) were outside both contexts (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a
-- A gap down is necessary, not sufficient (CON-229). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250312-010-a
+- A gap down alone is not enough (CON-229). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250312-010-a
 - Scanner list A of his Trade Ideas layout ("Bouncy Ball", down at least 8% from the prior close) fits this side (parent section 5); that the list serves the short form is my inference. [INFERRED · LOW] EV-S-20241231-001-d
 - The short must be available: TIGR (broker would not allow it), CRCL (Schwab would not), YYAI (unsure), ALTS (SSR, no fills). [EXPLICIT · MEDIUM] EV-R-20241015-004-a, EV-R-20250703-008-a, EV-R-20251010-054-a, EV-R-20250903-009-a
 
@@ -275,7 +275,7 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 
 - **Position A (2025-09-30):** a gap down is one of the two contexts in which he looks for a bouncy-ball breakdown. EV-S-20251001-006-a
 - **Position B (2025-02-27 and 2025-03-11):** TDOC and VTRS gapped into daily support and bounced, "can't blindly think short gap down bouncy ball stock"; names already over-extended down that gap further "can't go lower with bouncy ball breakdown", so he treats them as the daily over-extended setup "unless, they form really really bouncy ball at low". EV-R-20250228-002-a, EV-R-20250312-010-a, EV-R-20250312-012-a
-- **Possible explanation:** the gap is necessary but not sufficient; where it opens against daily support and how far the stock had already fallen decide whether the short is valid (KR-0113 and KR-0114, and CON-101, in [Market_Context.md](../Market_Context.md)). A setup-condition difference, not a reversal.
+- **Possible explanation:** the gap qualifies the stock but is not enough; where it opens against daily support and how far the stock had already fallen decide whether the short is valid (KR-0113 and KR-0114, and CON-101, in [Market_Context.md](../Market_Context.md)). A setup-condition difference, not a reversal.
 - **Status:** EXPLAINED.
 
 ### CON-230 · Wait for the base versus chase the break

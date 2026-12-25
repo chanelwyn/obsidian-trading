@@ -208,7 +208,7 @@ The rules below were frozen on evidence up to 30 November 2025 and then compared
 - **Type:** discretionary judgement
 - **Strength:** discretionary
 - **Classification:** EXPLICIT · **Confidence:** HIGH — stated on separate dates from 2024-10-28 to 2025-11-24; the shift in the direction of his taken trades (KR-0016) is the behavioural support.
-- **Applies when:** always, as a slow read across sessions; **Does not apply / limits:** no fixed indicator defines a regime. The four-stage market model of 2025-10-23 is known only from an extraction summary of a screenshot.
+- **Applies when:** always, as a slow read across sessions; **Does not apply / limits:** no fixed indicator defines a regime. The four-stage market model of 2025-10-23 names playbooks for two phases only (open question 16).
 - **Evidence:** EV-R-20241029-021-a, EV-R-20250208-024-a, EV-R-20250208-031-a, EV-R-20251125-010-a
 - **Counterexamples / exceptions:** EV-R-20241024-025-a ("I won't change my method so much": he changes the side and the menu, not the method); EV-R-20251016-033-a (his overall bias made him FOMO on 2025-10-15).
 - **Support timing:** decision-time accounts 0, after the fact 4, posted live 0, on 3 dates · **Period:** 2024-10-28 to 2025-11-24

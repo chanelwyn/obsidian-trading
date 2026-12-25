@@ -339,9 +339,9 @@ Each principle carries a **Change class** line where it describes a change: *new
 ### KR-1117 · The review question shifts to ‘which setup is easiest now’, and the stage model and news database are begun
 - **Statement:** On 2025-03-04: ‘rather than reviewing which trades made money, I think it is more effective to watch which setup currently makes money most easily’. On 2025-10-23 a watchlist post says the market cycles through stages 1-2-3-4, each with its own playbook (strong stage 2: breakout or pullback long; over-extended: front-side short that he 仲係做唔到 (‘still cannot do’, translated) or back-side), and on 2025-10-29 he is building "slowly" a database of news that moves a stock for the whole day.
 - **Type:** practice
-- **Classification:** EXPLICIT · **Confidence:** LOW — three single statements; the stage-model post is known only through an extraction summary of a screenshot (no direct quote).
+- **Classification:** EXPLICIT · **Confidence:** LOW — three single statements. The stage-model post was read in the original screenshot after the freeze (IMG-5d1f064ec92f); it confirms the summary.
 - **Change class:** new practice, thin evidence. The stage model, if confirmed by further evidence, may bear on the decision hierarchy; flagged to the coordinator.
-- **Applies when:** weekly planning; **Does not apply / limits:** the content of the stage playbooks is only summarised.
+- **Applies when:** weekly planning; **Does not apply / limits:** the post names playbooks for a strong stage 2 and for the over-extended phase only; stages 1, 3 and 4 are not described.
 - **Evidence:** EV-R-20250305-006-a, EV-R-20251024-004-a, EV-R-20251031-009-a
 - **Counterexamples / exceptions:** none found.
 - **Support timing:** decision-time accounts 0, after the fact 3, posted live 0, on 3 dates · **Period:** 2025-03-04 to 2025-10-30
@@ -446,8 +446,8 @@ The state of the method at the end of the training period, read from the princip
 ### KR-1121 · Over-extended stocks in October 2025: three spots, the back-side bounce short, and four market stages
 - **Statement:** On 2025-10-20 Oliver lists three spots on over-extended stocks: (1) short the top capitulation, which he says he missed and cannot do; (2) after a very fast two to three day drop with no bounce, capitulation turns from upside to downside, so play the opening-drive long first; (3) play the bounce short, because "they are in backside now, as lance said, short the bounce top everytime when they are in backside". On 2025-10-23 a watchlist post says the market cycles through stages 1 to 4 with a playbook for each (strong stage 2: breakout or pullback long; over-extended: front-side short he ‘still cannot do’, or back side). On 2025-10-07 the first big red bar after daily and intraday over-extension signals the back side.
 - **Type:** discretionary judgement
-- **Classification:** EXPLICIT · **Confidence:** MEDIUM — three dates in 2025-10, all retrospective; the stage post is known only through an extraction summary.
-- **Applies when:** daily over-extended stocks; **Does not apply / limits:** he does not trade the front-side short (stated twice); the stage playbooks are summarised, not quoted.
+- **Classification:** EXPLICIT · **Confidence:** MEDIUM — three dates in 2025-10, all retrospective; the stage post was read in the original screenshot (IMG-5d1f064ec92f).
+- **Applies when:** daily over-extended stocks; **Does not apply / limits:** he does not trade the front-side short (stated twice); of the four stages only a strong stage 2 and the over-extended phase get a playbook, the back side with the 20 EMA as reward.
 - **Evidence:** EV-R-20251021-016-a, EV-R-20251024-004-a, EV-R-20251008-046-a, EV-R-20251008-053-a
 - **Counterexamples / exceptions:** none found; compare EV-R-20250725-005-a (a short-side capitulation checklist in 2025-07).
 - **Support timing:** decision-time accounts 0, after the fact 4, posted live 0, on 3 dates · **Period:** 2025-10-07 to 2025-10-23
@@ -577,7 +577,7 @@ Checks run on all 2,574 evidence records, 655 trades and 227 sessions in the tra
 
 - **2025-08:** why only 15 trades (2 taken) and 87 Oliver items are recorded: UNKNOWN; no item in the cited records explains it.
 - **Swing and overnight holding (KR-1123, CON-082):** whether it persisted after 2025-11-25 and whether it changes the decision hierarchy could not be answered from the training period; the section ‘Later evidence’ does.
-- **Stage model (KR-1117, KR-1121):** the playbooks for stages 1 to 4 are known only through a summary of a screenshot (EV-R-20251024-004-a); the original post text is not quoted in the evidence.
+- **Stage model (KR-1117, KR-1121):** read in the original screenshot after the freeze (IMG-5d1f064ec92f, EV-R-20251024-004-a). It names playbooks for a strong stage 2 and for the over-extended phase. What to do in stages 1, 3 and 4 is not described.
 - **Capitulation short side (CON-085):** whether the 2025-07-24 checklist is for shorts is unresolved; why ‘the capi I used to play has changed’ in 2024-11 is not detailed.
 - **Day 1 versus day 2 (CON-081)** and **bar-low timeframe (CON-084)** have no stated resolving rule.
 - **Missing sources:** Patreon videos (for example "Market Review 18-Nov-2025", EV-R-20251119-003-a), his watchlist Discord (cited on 2024-12-23), and the QBTS reasoning "stated in watchlist discord" are not in the archive.

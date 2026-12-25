@@ -2,7 +2,7 @@
 title: Assistant decision framework
 type: assistant
 status: draft
-version: 0.1
+version: 1.0
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout

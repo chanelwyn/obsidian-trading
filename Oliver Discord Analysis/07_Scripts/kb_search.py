@@ -4,6 +4,8 @@
   python kb_search.py "bouncy ball day low" [filters]     # same as: kb_search.py search "..."
   python kb_search.py cases --side short --gap down --base yes [words]
   python kb_search.py show KR-0024 | SET-ANTI | SET-ANTI-M1 | TRD-... | CON-141 | CX-0001 | TERM-CAPI | EV-... | QA-...
+                                                          # a setup is shown as a one-page card; --json gives all of it
+  python kb_search.py quote "words he is said to have written"      # exact words in the recorded quotations
 
 Trade records are shown with what was known before the decision only. --with-outcome adds execution,
 outcome, hindsight and charts. Counterexamples always say how the case differed, so they reveal results.
@@ -16,6 +18,7 @@ import json
 import math
 import re
 import sys
+import unicodedata
 from collections import Counter
 from pathlib import Path
 
@@ -34,6 +37,9 @@ BASE_YES = r"\bbase\b|consolidat|bouncy ball|\bshelf\b|flat (top|bottom|range|li
 BASE_NO = r"(no|without)( a| any)?( clear)? (base|consolidation|bouncy ball)"
 GAP = {"down": r"gap(s|ped|ping)?[ -]?(it )?down|裂口低開", "up": r"gap(s|ped|ping)?[ -]?up|裂口高開",
        "any": r"\bgap|缺口|裂口", "none": r"no gap|without (a )?gap"}
+STATUS = {"taken": "he traded it", "missed": "he wanted it or called it a miss, no trade", "rejected": "he looked at it and passed",
+          "watched": "on his list, no trade recorded", "hypothetical": "his example, no trade",
+          "unclear": "the record does not say whether he traded it", "student_trade": "a student's trade"}
 TIMES = {"premarket": (0, 569), "open": (570, 599), "morning": (600, 719), "midday": (720, 839), "afternoon": (840, 1439)}
 
 
@@ -100,6 +106,39 @@ def evidence(folder, rid):
     return None
 
 
+def plain(text):
+    """Lower case, one space between words, no punctuation at the ends: for comparing quotations."""
+    return re.sub(r"\s+", " ", unicodedata.normalize("NFKC", str(text or "")).lower()).strip(" .,;:!?'\"‘’“”")
+
+
+def quotation(folder, words, limit):
+    """Records whose quotation holds the words, else the nearest ones and the glossary entries about them.
+    Each part around '...' must be there, in order."""
+    with open(folder / "Evidence_Records.jsonl", encoding="utf-8") as fh:
+        records = [r for r in map(json.loads, fh) if r.get("quote")]
+    parts = [plain(p) for p in re.split(r"\.{3}|…", words) if plain(p)]
+    rx = re.compile(".*?".join(map(re.escape, parts)))
+    found = [r for r in records if rx.search(plain(r["quote"]))]
+    if found:
+        print(f"{len(found)} record(s) hold these words:")
+    else:
+        print("No recorded quotation holds these words. The records quote selected posts, not every post, so say that you "
+              "cannot confirm the quotation. Do not repair it. Nearest records:")
+        want = set(tokens(words))
+        near = sorted(records, key=lambda r: (-len(want & set(tokens(r["quote"]))) / (1 + len(want)), r["id"]))
+        found = [r for r in near[:3] if want & set(tokens(r["quote"]))]
+    for r in found[:limit]:
+        print(f"{r['id']} [{r['author']} · posted {r['posted_et'][:16].replace('T', ' ')} ET · {r['period']}] \"{short(r['quote'], 400)}\"")
+        print(f"  about: {short(r['summary'], 260)}")
+    if not found or not rx.search(plain(found[0]["quote"])):
+        terms = [d for d in load(folder)[0] if d["type"] == "term" and d["rec"]["limitations"]]
+        notes = [Counter(tokens(" ".join(d["rec"]["limitations"]))) for d in terms]
+        best = sorted(((sum(1 for w in want if n[w]), -i) for i, n in enumerate(notes)), reverse=True)[:1]
+        if best and best[0][0] >= 4:
+            d = terms[-best[0][1]]
+            print(f"Glossary, may say whose use this is: {d['id']} {d['rec']['title']}\n  {short('; '.join(d['rec']['limitations']), 420)}")
+
+
 def bm25(docs, query):
     weights = Counter()
     for t in tokens(query, query=True):
@@ -151,10 +190,12 @@ def context(e, a):
         if a.time in TIMES:
             lo, hi = TIMES[a.time]
         else:
-            x = re.fullmatch(r"(\d{1,2}):(\d\d)-(\d{1,2}):(\d\d)", a.time)
-            if not x:
-                sys.exit("--time: use premarket, open, morning, midday, afternoon or HH:MM-HH:MM (US Eastern)")
-            lo, hi = int(x[1]) * 60 + int(x[2]), int(x[3]) * 60 + int(x[4])
+            x = [int(v) if v else None for v in re.fullmatch(r"(\d{1,2})(?::(\d\d))?(?:-(\d{1,2}):(\d\d))?|.*", a.time).groups()]
+            if x[0] is None or (x[2] is not None and x[1] is None):
+                sys.exit("--time: use premarket, open, morning, midday, afternoon, HH (that hour), HH:MM (15 minutes either "
+                         "side) or HH:MM-HH:MM, all US Eastern")
+            at = x[0] * 60 + (x[1] or 0)
+            lo, hi = (at, x[2] * 60 + x[3]) if x[2] is not None else (at, at + 59) if x[1] is None else (at - 15, at + 15)
         results.append(None if not m else lo <= int(m[1]) * 60 + int(m[2]) <= hi)
     for value, yes, no in ((a.news, NEWS_YES, NEWS_NO), (a.base, BASE_YES, BASE_NO)):
         if value:
@@ -188,6 +229,25 @@ def short(s, n=300):
     return s if len(s) <= n else s[:n - 1] + "…"
 
 
+def card(r):
+    """One setup on one page: what an answer needs. Everything else is in the --json form."""
+    lines = [f"{r['setup_id']} [setup · {r['direction']} · confidence {r['confidence']} · parent {r['parent'] or '-'}] {r['name']}",
+             f"  {short(r['definition'], 420)}", f"  why it should work: {short(r['thesis'], 420)}", "conditions:"]
+    lines += [f"  {c['id']} (later evidence: {c['later_verdict']}): {short(c['text'], 260)}" for c in r["mandatory_conditions"]] or ["  none"]
+    if r["preferences"]:
+        lines += ["preferences, they never fail the setup:"] + [f"  {short(c['id'] + ': ' if c.get('id') else '', 40)}{short(c['text'], 260)}" for c in r["preferences"][:6]]
+    for head, key, n in (("trigger", "entry_triggers", 4), ("cancelled by", "invalidation", 4), ("stop", "stop", 3),
+                         ("profit taking", "profit_taking", 3), ("ruled out by", "disqualifiers", 8)):
+        lines += [f"{head}:"] + ([f"  - {short(x, 240)}" for x in r[key][:n]] or ["  - not documented"])
+    lines += ["looks like it, but is not:"] + [f"  - {short(x['separating_feature'] if x['separating_feature'].startswith(x['case']) else x['case'] + ': ' + x['separating_feature'], 260)}"
+                                             for x in r["look_alikes"][:4]]
+    if r["open_conflicts"]:
+        lines += ["open conflicts:"] + [f"  - {c['id']} ({c['status']}): {short(c['conflict'], 160)}" for c in r["open_conflicts"]]
+    lines += ["cases: " + "; ".join(f"{k} {', '.join(v[:4])}" for k, v in r["examples"].items() if v),
+              f"counts: {short(r['counts'])}", f"page: {r['document']}. All fields: --json"]
+    return "\n".join(lines)
+
+
 def render(d, with_outcome):
     r = public(d, with_outcome)
     if d["type"] == "example":
@@ -199,7 +259,7 @@ def render(d, with_outcome):
             if v:
                 lines.append(f"  before · {k}: {short(v)}")
         if with_outcome:
-            lines += [f"  after · status: {r['status']} | outcome: {short(r['outcome'])}", f"  after · hindsight: {short(r['hindsight'])}",
+            lines += [f"  after · status: {r['status']} ({STATUS.get(r['status'], 'see the record')}) | outcome: {short(r['outcome'])}", f"  after · hindsight: {short(r['hindsight'])}",
                       f"  charts: {', '.join(r['chart_ids']) or '-'}"]
         lines.append(f"  evidence: {', '.join(r['evidence_ids'][:8]) or '-'}")
     elif d["type"] == "counterexample":
@@ -209,22 +269,25 @@ def render(d, with_outcome):
     elif d["type"] == "setup":
         lines = [f"{d['id']} [setup · {r['direction']} · {r['confidence']}] {r['name']}", f"  {short(r['definition'])}"]
         lines += [f"  {c['id']} ({c['later_verdict']}): {short(c['text'], 200)}" for c in r["mandatory_conditions"]]
+        if r["open_conflicts"]:
+            lines.append("  open conflicts: " + "; ".join(f"{c['id']} {short(c['conflict'], 90)}" for c in r["open_conflicts"]))
         lines.append(f"  {r['document']}")
     else:
         grade = r["status"] or r["confidence"]
         lines = [f"{d['id']} [{d['type']} · {grade} · stage {r['decision_stage']} · {r['holdout_status']}] {r['title']}",
                  f"  {short(r['principle'], 420)}",
                  f"  later: {r['later_evidence']['verdict']}. {short(r['later_evidence']['note'], 220)}",
+                 *([f"  limits: {short('; '.join(r['limitations']), 260)}"] if r["limitations"] and d["type"] != "contradiction" else []),
                  f"  evidence: {', '.join(r['supporting_evidence_ids'][:8]) or 'none cited'} | counter: {', '.join(r['counterexample_ids'][:5]) or '-'}"]
     return "\n".join(lines)
 
 
 def main():
     argv = sys.argv[1:]
-    if argv and argv[0] not in ("search", "cases", "show", "-h", "--help"):
+    if argv and argv[0] not in ("search", "cases", "show", "quote", "-h", "--help"):
         argv = ["search", *argv]
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=("search", "cases", "show"))
+    ap.add_argument("command", choices=("search", "cases", "show", "quote"))
     ap.add_argument("words", nargs="*")
     ap.add_argument("--type", help="principle, setup_condition, contradiction, term, setup, example, counterexample or a counterexample kind")
     ap.add_argument("--setup")
@@ -245,6 +308,11 @@ def main():
     a = ap.parse_intermixed_args(argv)
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
+    if a.command == "quote":
+        if not a.words:
+            sys.exit("quote: give the words, in quotation marks")
+        quotation(a.dir, " ".join(a.words), max(a.limit, 1))
+        return 0
     docs, parent = load(a.dir)
     query, silent = " ".join(a.words), 0
 
@@ -259,7 +327,9 @@ def main():
             if cite:
                 print(f"Cited by: {', '.join(cite[:40])}")
             return 0 if found or cite else 1
-        if a.json or a.words[0].upper().startswith(("SET-", "KR-", "CON-", "CX-", "TERM-")):
+        if hits[0]["type"] == "setup" and not a.json:
+            print(card(hits[0]["rec"]))
+        elif a.json or a.words[0].upper().startswith(("SET-", "KR-", "CON-", "CX-", "TERM-")):
             for d in hits:
                 print(json.dumps(public(d, a.with_outcome), ensure_ascii=False, indent=1))
         else:
