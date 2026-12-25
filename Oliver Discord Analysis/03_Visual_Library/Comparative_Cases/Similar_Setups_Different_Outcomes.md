@@ -1,5 +1,5 @@
 ---
-title: Similar setups with different outcomes
+title: "Similar setups with different outcomes"
 type: visual_library
 status: draft
 version: 0.1
@@ -61,7 +61,7 @@ Pairs in which the same setup, or the same chart picture, ended differently. Eac
 
 ### CC-003 · ENVX versus TDOC and VTRS: gap-down names read as ‘short every bouncy ball’
 - **Setups:** [SET-BOUNCY-BALL-SHORT](../../02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md), [SET-BREAKDOWN-SHORT](../../02_Methodology/Setups/SET-BREAKDOWN-SHORT.md), [SET-SUPPORT-LONG](../../02_Methodology/Setups/SET-SUPPORT-LONG.md)
-- **Case A — ENVX, trading date 2024-10-31 (short, taken, win stated):** TRD-20241031-ENVX-01 · Evidence: EV-R-20241101-003-a, EV-R-20241101-005-a, EV-R-20241101-007-a · Charts: [ENVX daily · IMG-4ddeba1fc785](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-5cf78339ce1b3de7.png), [ENVX 2-minute · IMG-d75ac0d09e2d](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-03737018a7e077a1.png)
+- **Case A — ENVX, trading date 2024-10-31 (short, taken, win stated):** TRD-20241031-ENVX-01 · Evidence: EV-R-20241101-003-a, EV-R-20241101-005-a, EV-R-20241101-007-a · Charts: [ENVX daily · IMG-4ddeba1fc785](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-5cf78339ce1b3de7.png), [ENVX 2-minute · IMG-d75ac0d09e2d](../../../Oliver%20Discord%20Analysis/03_Visual_Library/charts/IMG-d75ac0d09e2d.png)
   - *Decision-time:* The daily gapped through the 10.05 line with the September lows (a lower line near 8.2) well below: "because when i consider the daily, i think it can go down to 8.2-8.5 area ... so for every bouncy ball , I just try short it".
   - *Afterwards:* A staircase of lower highs and support breaks into about 8.2-8.3 by 12:30, each break marked on his chart; "luckily it very weak and work".
 - **Case B — TDOC and VTRS, trading date 2025-02-27 (pattern; no execution documented):** TRD-20250227-TDOC-01, TRD-20250227-VTRS-01 (status unclear) · Evidence: EV-R-20250228-002-a · Charts: [TDOC daily and 2-minute · IMG-7b3f3136016f](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-4d898e0e8bae1d47.png), [VTRS daily and 2-minute · IMG-4d963b5c0452](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-b847c7f5926a2497.png)

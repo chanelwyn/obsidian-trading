@@ -31,7 +31,8 @@ KEYS = MASTERY / "Answer_Keys"
 
 SETS = [
     (1, "Before_the_Open", "before the open", ["C04", "C08", "C12", "C14", "C17", "C25", "C26", "C30"],
-     "You are still before the first bar of the day. ‘Act’ means: act at the open, if your trigger prints. "
+     "You are still before the first bar of the day. ‘Act’ means that you enter on the opening print. "
+     "If you want to see anything first, even only the open itself, the answer is ‘wait’ and you name the event. "
      "The skill is a plan with a side, a level and a named trigger."),
     (2, "First_Minutes", "first minutes", ["C01", "C05", "C09", "C11", "C16", "C23", "C27", "C32", "C34"],
      "The market has just opened. You have one to nineteen minutes of regular trading on the screen. "
@@ -325,7 +326,9 @@ def drill_pairs(pairs):
 def key_pairs(pairs, ref, compared):
     t = front("Drill key: look-alikes")
     t += ("Answers to the [look-alike drill](../Replay_Exercises/Drill_Look_Alikes.md). "
-          "One mark per pair if your sentence names the difference below. Side and action are for your own check.\n")
+          "One mark per pair if your sentence names the difference below. Side and action are for your own check.\n\n"
+          "Some charts stop before the open and the key says ‘act at the open’. "
+          "There, ‘act’ and ‘wait for the open’ both count, if you named the same trigger.\n")
     for p in pairs:
         t += f"\n## {p['pair']}: {cap(tidy(p['theme']))}\n\n"
         for s in "ab":
@@ -370,6 +373,11 @@ def overview(packet, cards, pairs):
           "- **Sets** are your test. Do each one once, with the [scoring sheet](../Self_Assessment.md#scoring-sheet-for-one-replay). "
           "They hold 34 decisions from December 2025 to April 2026, the same cases that three blind readers solved.\n"
           "- **Drills** are training. Repeat them as often as you like. Their charts are from before December 2025.\n\n"
+          "## What the three actions mean\n\n"
+          "The blind readers got the same three words.\n\n"
+          "- **Act:** you enter right now, on the last bar shown.\n"
+          "- **Wait:** you are interested, but something is missing. Name it.\n"
+          "- **Pass:** you do not want this trade, even if the missing thing comes.\n\n"
           "## How to read the charts\n\n"
           "- Times are New York time. The regular session opens at 09:30.\n"
           "- A chart ends at the moment shown. Its last bar is complete.\n"

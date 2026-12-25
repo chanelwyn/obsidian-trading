@@ -10,7 +10,7 @@ tags: [oliver-research, visual-library]
 ---
 # Later cases
 
-**Open this page only after the four [replay sets](../04_Manual_Mastery/Replay_Exercises/README.md).** Six of the charts below belong to replay cases and give their answers away.
+**Open this page only after the four [replay sets](../04_Manual_Mastery/Replay_Exercises/README.md).** 9 of the charts below belong to 6 replay cases and give their answers away.
 
 These charts are from December 2025 to April 2026, after the method was written down and frozen. They show where the later months confirm it, extend it or contradict it. The rules that came out of them are in [Later evidence](../02_Methodology/Later_Evidence.md).
 
@@ -217,7 +217,7 @@ The setup: [SET-TRAPPED-GAP](../02_Methodology/Setups/SET-TRAPPED-GAP.md). Chart
 - **Daily chart:** NFE ([IMG-67a183fa48b7](#nfe-18-march-2026--img-67a183fa48b7)) was in a daily downtrend with no gap down.
 - **Not visible in the picture:** borrow ([IMG-91e0d380bd7d](#laes-16-march-2026--img-91e0d380bd7d)), tape bids, fills.
 - **Fooled by:** One deep bar into the low is not the base yet ([IMG-ee8c8561e393](#orbs-10-march-2026--img-ee8c8561e393)).
-- **Start with:** [IMG-67a183fa48b7](#nfe-18-march-2026--img-67a183fa48b7) (drying volume into the average), [IMG-1e166b12cc45](Successful_Setups/Continuation_Break.md#lumn-21-october-2024--img-1e166b12cc45) (lower highs, then the base low; note the caution on the bottom strip).
+- **Start with:** [IMG-67a183fa48b7](#nfe-18-march-2026--img-67a183fa48b7) (drying volume into the average), [IMG-1e166b12cc45](Successful_Setups/Continuation_Break.md#lumn-21-october-2024--img-1e166b12cc45) (lower highs, then the base low).
 
 ### To the notes on Bouncy ball long
 

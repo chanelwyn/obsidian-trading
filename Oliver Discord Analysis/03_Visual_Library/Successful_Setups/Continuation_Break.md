@@ -54,7 +54,7 @@ The setup: [SET-BOUNCY-BALL-SHORT](../../02_Methodology/Setups/SET-BOUNCY-BALL-S
 - **Visible then:** Premarket spike to 8.2 gives way, an opening flush to 7.12, two lower highs near 7.76 and 7.58, then repeated lows on 7.22.
 - **Afterwards:** Nothing: the chart stops at the break.
 - **Notice:** The trigger is the base's own low, above the day low. Lower highs come first.
-- **Caution:** The bars here are not tiny. An order-entry strip with what looks like an account number is at the bottom edge.
+- **Caution:** The bars here are not tiny.
 - **Record:** TRD-20241021-LUMN-01: he traded it; result: win, stated by him. EV-R-20241022-005-a, EV-R-20241022-008-a
 
 ### OPEN, 21 July 2025 · IMG-fbb509d4c591
@@ -111,13 +111,13 @@ The setup: [SET-BREAKDOWN-SHORT](../../02_Methodology/Setups/SET-BREAKDOWN-SHORT
 
 ### ENVX, 31 October 2024 · IMG-d75ac0d09e2d
 
-![ENVX, 31 October 2024, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-03737018a7e077a1.png)
+![ENVX, 31 October 2024, 2m chart](../charts/IMG-d75ac0d09e2d.png)
 
 - **Decision point:** Each red circle: the first at the ~9.14 premarket low soon after 09:30, then four lower levels.
 - **Visible then:** Gap down. A drawn premarket low. Later, flat small-bar shelves under VWAP and the 10 EMA, each a little lower than the last.
 - **Afterwards:** A staircase down to about 8.2 by 12:30, five marked breaks in all.
 - **Notice:** In a weak stock every new shelf under VWAP is a fresh level. The same picture repeats.
-- **Caution:** All lines were drawn after. The bottom edge has a clipped order-entry strip that may carry an account number.
+- **Caution:** All lines were drawn after.
 - **Record:** TRD-20241031-ENVX-01: he traded it; result: win, stated by him. EV-R-20241101-003-a
 
 ### UPS, 30 January 2025 · IMG-c6eda1960a33

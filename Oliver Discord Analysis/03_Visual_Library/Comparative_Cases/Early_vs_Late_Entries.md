@@ -1,5 +1,5 @@
 ---
-title: Early versus late entries
+title: "Early versus late entries"
 type: visual_library
 status: draft
 version: 0.1

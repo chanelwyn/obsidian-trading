@@ -1,5 +1,5 @@
 ---
-title: High versus low conviction
+title: "High versus low conviction"
 type: visual_library
 status: draft
 version: 0.1

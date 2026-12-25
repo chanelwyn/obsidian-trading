@@ -12,7 +12,7 @@ Writes
   Later_Cases.md                                         the same for charts from December 2025 on: some of them are
                                                          the answers to the blind replays, so they stand apart
 
-The pages show the source images by relative link. Nothing is copied, except a crop of two charts whose bottom strip
+The pages show the source images by relative link. Nothing is copied, except a crop of three charts whose bottom strip
 shows an account number (03_Visual_Library/charts/, needs Pillow the first time).
 
 Usage: python3 build_chart_library.py [--check]     --check writes nothing; exit code 1 if a page is out of date.
@@ -29,13 +29,13 @@ from urllib.parse import quote
 
 from check_links import slug
 from check_quotes import honest_marks
-from common import ASSISTANT, DATA, INTERMEDIATE, METHOD, OUTPUT_DIR, REPO_ROOT, VISUAL
+from common import ASSISTANT, DATA, INTERMEDIATE, METHOD, OUTPUT_DIR, REPO_ROOT, VALIDATION, VISUAL
 from build_replays import cap, compared_links, day, jsonl, stop, tidy
 
 LIB = INTERMEDIATE / "Visual_Library"
 LATER_FROM = "20251201"
 CHARTS = {"daily_chart": "daily", "intraday_chart": "intraday", "multi_timeframe": "several time frames", "weekly_or_longer": "weekly or longer"}
-CROPPED = {"IMG-6573ac7bf267": 0.945, "IMG-1e166b12cc45": 0.945}  # part of the height that is kept
+CROPPED = {"IMG-6573ac7bf267": 0.945, "IMG-1e166b12cc45": 0.945, "IMG-d75ac0d09e2d": 0.945}  # part of the height that is kept
 NO_LINK = {"IMG-f56f8f46bf9b"}  # chat screenshot with member names
 FAMILIES = [("reversal", "Reversal", "Reversals"), ("continuation_break", "Continuation_Break", "Continuation breaks"),
             ("continuation_pullback", "Pullback_and_Support", "Pullbacks and supports"), ("opening", "Opening", "Opening setups"),
@@ -215,10 +215,27 @@ class Library:
             any(t[4:12] >= LATER_FROM for t in re.findall(r"TRD-\d{8}", sentence)) or \
             any(e[5:13] > LATER_FROM for e in re.findall(r"EV-[RS]-\d{8}", sentence))
 
+    def without_later(self, s):
+        """The sentence without its later charts, or None if it speaks about one of them."""
+        for i in re.findall(r"IMG-[0-9a-f]{12}", s):
+            if not self.charts[i]["later"]:
+                continue
+            ticker = (self.charts[i]["ticker"] or {}).get("value") or "?"
+            for rx in (rf"(?:, )?{i} \([^()]*\)(?=[,.])", rf" \({i}\)", rf"(?<=\(){i}[;,] ", rf"[;,]? (?:and )?{i}(?=[;,)])"):
+                new, n = re.subn(rx, "", s, count=1)
+                if n:
+                    s = re.sub(r"^, ", "", new)
+                    break
+            else:
+                return None
+            if re.search(rf"\b{re.escape(ticker)}\b", s):
+                return None
+        return None if self.is_later(s) or not re.search(r"\w{3}", s) else s
+
     def split(self, text):
         """The sentences of a note, apart: from before December 2025, and from later charts."""
         parts = SENTENCE.split(text)
-        early = [s for s in parts if not self.is_later(s)]
+        early = [e for e in (self.without_later(s) if self.is_later(s) else s for s in parts) if e]
         return " ".join(early), " ".join(s for s in parts if self.is_later(s))
 
     def guide(self):
@@ -268,8 +285,11 @@ class Library:
 
     def later_cases(self, notes):
         page = VISUAL / "Later_Cases.md"
+        key = json.loads((VALIDATION / "Blind_Test" / "Answer_Key.json").read_text(encoding="utf-8"))["cases"]
+        blind = {c["decision"] for c in key.values()}
         warn = ("**Open this page only after the four [replay sets](../04_Manual_Mastery/Replay_Exercises/README.md).** "
-                "Six of the charts below belong to replay cases and give their answers away.\n\n"
+                f"{sum(p['trade_id'] in blind for p in self.picks)} of the charts below belong to "
+                f"{len({p['trade_id'] for p in self.picks} & blind)} replay cases and give their answers away.\n\n"
                 "These charts are from December 2025 to April 2026, after the method was written down and frozen. "
                 "They show where the later months confirm it, extend it or contradict it. "
                 "The rules that came out of them are in [Later evidence](../02_Methodology/Later_Evidence.md).")
@@ -410,7 +430,7 @@ class Library:
               "- Dates come from the chart where they are visible, else from the session. "
               f"{sum((r['chart_date'] or {}).get('value') is None for r in charts)} charts show no date.\n"
               "- Descriptions were written while looking at the picture and are readings. Prices read from an axis are approximate.\n"
-              "- Two charts are shown as crops, because the strip under the picture holds an account number.\n")
+              "- Three charts are shown as crops, because the strip under the picture holds or may hold an account number.\n")
         return page, t
 
     def build(self):

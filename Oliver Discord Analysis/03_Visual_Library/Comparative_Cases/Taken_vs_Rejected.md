@@ -1,5 +1,5 @@
 ---
-title: Taken versus rejected opportunities
+title: "Taken versus rejected opportunities"
 type: visual_library
 status: draft
 version: 0.1

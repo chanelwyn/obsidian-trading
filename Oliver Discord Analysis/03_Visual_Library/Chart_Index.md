@@ -142,4 +142,4 @@ The month is that of the trading session a chart belongs to. A chart can show ol
 - The archive holds what he chose to post, mostly after the close. Dull days are missing.
 - Dates come from the chart where they are visible, else from the session. 24 charts show no date.
 - Descriptions were written while looking at the picture and are readings. Prices read from an axis are approximate.
-- Two charts are shown as crops, because the strip under the picture holds an account number.
+- Three charts are shown as crops, because the strip under the picture holds or may hold an account number.

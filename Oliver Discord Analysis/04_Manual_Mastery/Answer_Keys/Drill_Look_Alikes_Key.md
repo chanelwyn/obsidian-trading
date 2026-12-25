@@ -12,6 +12,8 @@ tags: [oliver-research, mastery]
 
 Answers to the [look-alike drill](../Replay_Exercises/Drill_Look_Alikes.md). One mark per pair if your sentence names the difference below. Side and action are for your own check.
 
+Some charts stop before the open and the key says ‘act at the open’. There, ‘act’ and ‘wait for the open’ both count, if you named the same trigger.
+
 ## P01: Two fast falls after the open
 
 - **P01a:** long, wait. Setup: none yet.

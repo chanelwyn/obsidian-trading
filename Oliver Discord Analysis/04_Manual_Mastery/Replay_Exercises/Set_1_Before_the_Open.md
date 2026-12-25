@@ -10,7 +10,7 @@ tags: [oliver-research, mastery]
 ---
 # Set 1: before the open
 
-You are still before the first bar of the day. ‘Act’ means: act at the open, if your trigger prints. The skill is a plan with a side, a level and a named trigger.
+You are still before the first bar of the day. ‘Act’ means that you enter on the opening print. If you want to see anything first, even only the open itself, the answer is ‘wait’ and you name the event. The skill is a plan with a side, a level and a named trigger.
 
 - **Cases:** 8, from 09:18 to 09:30 New York time.
 - **Before you start:** copy the [scoring sheet](../Self_Assessment.md#scoring-sheet-for-one-replay) once per case.

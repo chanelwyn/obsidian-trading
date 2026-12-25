@@ -1,5 +1,5 @@
 ---
-title: Successful versus failed reversals
+title: "Successful versus failed reversals"
 type: visual_library
 status: draft
 version: 0.1

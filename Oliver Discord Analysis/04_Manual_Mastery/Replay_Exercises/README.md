@@ -26,6 +26,14 @@ Practise the decision, not the forecast. Every chart stops at the moment of the 
 - **Sets** are your test. Do each one once, with the [scoring sheet](../Self_Assessment.md#scoring-sheet-for-one-replay). They hold 34 decisions from December 2025 to April 2026, the same cases that three blind readers solved.
 - **Drills** are training. Repeat them as often as you like. Their charts are from before December 2025.
 
+## What the three actions mean
+
+The blind readers got the same three words.
+
+- **Act:** you enter right now, on the last bar shown.
+- **Wait:** you are interested, but something is missing. Name it.
+- **Pass:** you do not want this trade, even if the missing thing comes.
+
 ## How to read the charts
 
 - Times are New York time. The regular session opens at 09:30.

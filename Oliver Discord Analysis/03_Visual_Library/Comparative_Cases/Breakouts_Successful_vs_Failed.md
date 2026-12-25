@@ -1,5 +1,5 @@
 ---
-title: Successful versus failed breakouts
+title: "Successful versus failed breakouts"
 type: visual_library
 status: draft
 version: 0.1

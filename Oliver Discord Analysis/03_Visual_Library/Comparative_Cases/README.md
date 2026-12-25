@@ -1,5 +1,5 @@
 ---
-title: Comparative cases: method, index and recurring variables
+title: "Comparative cases: method, index and recurring variables"
 type: visual_library
 status: draft
 version: 0.1

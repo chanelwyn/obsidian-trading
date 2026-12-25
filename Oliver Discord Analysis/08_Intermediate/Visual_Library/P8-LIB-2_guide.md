@@ -79,7 +79,7 @@
 - **At the trigger:** the floor of the base breaks and volume jumps with the break.
 - **Not visible in the picture:** borrow (IMG-91e0d380bd7d), tape bids, fills.
 - **Fooled by:** a flush into daily support that turns straight up with no base (IMG-7b3f3136016f). One deep bar into the low is not the base yet (IMG-ee8c8561e393). See CC-021 for a refused and a taken OPEN short.
-- **Start with:** IMG-67a183fa48b7 (drying volume into the average), IMG-1e166b12cc45 (lower highs, then the base low; note the caution on the bottom strip).
+- **Start with:** IMG-67a183fa48b7 (drying volume into the average), IMG-1e166b12cc45 (lower highs, then the base low).
 - **How sure:** seven charts. No failed short with a price chart was found, so the look of a failure is UNKNOWN. Later status lines show NIO back above its broken level.
 
 ## SET-OPENING-DRIVE · Opening drive
