@@ -2,7 +2,7 @@
 title: Assistant retrieval protocol
 type: assistant
 status: draft
-version: 0.1
+version: 0.3
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -12,18 +12,19 @@ tags: [oliver-research, assistant]
 
 What to ask for, in which order, and how to cite it. The rules for the answer itself are in [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md). This page covers only the search.
 
-## The four data files
+## The data files
 
-All four are built by [build_assistant.py](../07_Scripts/build_assistant.py). Do not edit them by hand.
+All are built by [build_assistant.py](../07_Scripts/build_assistant.py). Do not edit them by hand.
 
 | File | One line or entry per | Answers the question | ID |
 |---|---|---|---|
-| [Knowledge_Base.jsonl](Knowledge_Base.jsonl) | rule, setup condition, contradiction (`record_type`) | What is documented, and what did later evidence do to it? | `KR-`, `SET-…-M#`, `CON-` |
+| [Knowledge_Base.jsonl](Knowledge_Base.jsonl) | rule, setup condition, contradiction, term (`record_type`) | What is documented, and what did later evidence do to it? What does he mean by a word? | `KR-`, `SET-…-M#`, `CON-`, `TERM-` |
 | [Setup_Definitions.json](Setup_Definitions.json) | setup | What makes this setup, and what breaks it? | `SET-` |
 | [Historical_Examples.jsonl](Historical_Examples.jsonl) | trade record, both periods | When has a case like this been recorded? | `TRD-` |
 | [Counterexamples.jsonl](Counterexamples.jsonl) | exception, failure, pass, look-alike, compared pair, later contradiction | Why might this reading be wrong? | `CX-` |
+| [Evidence_Records.jsonl](Evidence_Records.jsonl) | evidence record, question with its answer | What do the words behind a cited ID say, who wrote them and when? | `EV-`, `QA-` |
 
-Search them with [kb_search.py](../07_Scripts/kb_search.py): `search`, `cases` and `show`. It is keyword search (BM25). It finds words, not meaning. If a search finds nothing, try his own terms before you conclude that nothing is documented.
+Search the first four with [kb_search.py](../07_Scripts/kb_search.py): `search`, `cases` and `show`. The evidence file is for lookup only: `show EV-…` prints the record and lists what cites it. It is keyword search (BM25). It finds words, not meaning. If a search finds nothing, try his own terms before you conclude that nothing is documented.
 
 `CX-` numbers follow the build order. They can move when documents change. When you cite a counterexample, cite its `TRD-`, `EV-` or rule IDs as well.
 
@@ -35,7 +36,7 @@ Context first, looks last.
 2. **Rules for the stage.** Precedence (`KR-0003`), gates (`KR-0002`), then the stage that is open (`--stage S2`, `S5`, `S6`).
 3. **Candidate setups.** Read the definition, `mandatory_conditions`, `preferences`, `disqualifiers` and `invalidation` of at most three.
 4. **Counterexamples** for those setups and rules. Read them before the winning cases.
-5. **Cases by context:** `cases --setup … --side … --gap … --base …`. Add `--daily` or `--news` only if you know them.
+5. **Cases by context:** `cases --setup … --side … --gap … --base …`. Add `--daily` or `--news` only if you know them. A trade that he labelled only with the parent name (‘bouncy ball’) is also found under the child that fits its side: the record keeps the two apart as `setup_ids` (his label) and `setup_ids_by_side` (read from the side).
 6. **Outcomes last,** with `--with-outcome`, and only to say what happened afterwards.
 
 At a support after a hard fall, use [Support_After_a_Fall.md](../02_Methodology/Support_After_a_Fall.md) (`KR-1300` to `KR-1311`) before anything else. This is the weakest part of the method.
@@ -77,6 +78,8 @@ For each case or rule you use for a reading, name one counterexample. Look for i
 - Rules and conditions: `KR-0024`, `SET-BOUNCY-BALL-SHORT-M2`. Conflicts: `CON-141`.
 - Facts: the `EV-` IDs in the record. Cases: `TRD-` with the date. Charts: `IMG-`.
 - Copy IDs from a record. Never build one.
+- Before you quote, open the `EV-` record. `author` says whether Oliver or a student (`STU-###`) wrote it, and `told_afterwards` whether it was written after the event.
+- A question about a word (‘what is a bouncy ball?’) is answered from the `TERM-` record. Its `limitations` say where the meaning is unclear or only a student's.
 - Use double quotation marks only for words copied from a record. Translations and summaries take ‘single quotes’.
 - Keep three layers apart: observed, documented (with ID), inferred.
 
@@ -94,24 +97,28 @@ A rule is thin when `confidence` is `LOW` or `UNKNOWN`, when `date_range` is one
 
 ## Later evidence
 
-The framework was frozen on evidence to 24 November 2025. Each record has `later_evidence`:
+The framework was frozen on posts up to 30 November 2025; the last trading day they review is 24 November 2025. Each record has `later_evidence`:
 
 | `verdict` | Meaning | How to use it |
 |---|---|---|
 | `supported` | seen again from December 2025, nothing against its core | use, say ‘seen again later’ |
 | `extended` | core holds, something is added or a counter case exists | use with the note |
 | `contradicted` | cannot stand as worded | a preference, never a requirement |
+| `contradicted_in_part` | one part of the rule cannot stand, the note names it | the named part as a preference, the rest as before |
 | `not_seen` | nothing bears on it | use, say ‘not seen later’ |
-| `not_checked` | the rule check did not cover it | use, say ‘not tested later’ |
+| `via_master` | a detail rule: not checked itself, but the master rule it belongs to was. The note gives that verdict | use with the note; the evidence is listed under the master rule |
+| `not_checked` | neither checked itself nor through a master rule; or a contradiction that was explained before the freeze; or a glossary entry | use, say ‘not tested later’ |
 | `added_later` | written after the freeze | say ‘later rule, not tested out of sample’ |
 
 The check was not blind and can hold errors. For contradictions, read the field `status` first: it holds the state of June 2026 (`OPEN`, `LEANS`, `SETTLED`, `EXPLAINED`, `RESOLVED`). `limitations` keeps the state at the freeze.
 
-Three conditions are contradicted: `SET-BOUNCY-BALL-M5`, `SET-BOUNCY-BALL-SHORT-M1` and `SET-OPENING-RANGE-BREAK-M2`. In `Setup_Definitions.json` they sit under `preferences`.
+Three conditions are contradicted: `SET-BOUNCY-BALL-M5`, `SET-BOUNCY-BALL-SHORT-M1` and `SET-OPENING-RANGE-BREAK-M2`. In `Setup_Definitions.json` they sit under `preferences`. `KR-0232`, `KR-0709` and `KR-1113` repeat the first two in one part.
+
+A condition that says ‘as in the parent entry’ names the parent's conditions by ID. Read those too.
 
 ## What the data cannot do
 
-- **No win rates.** Results are documented for only a part of the trade records, and Oliver chose what to post.
+- **No win rates.** Results are documented for only a part of the trade records, and Oliver chose what to post. A figure he states about his own trading (for example `KR-0826`) may be quoted with its date. It is not the rate of the method.
 - **Most posts are written after the session.**
 - **Blind test:** 34 cases; the side was right in 27 to 28 of 34 with the method and 23 without ([Holdout_Evaluation.md](../06_Validation/Holdout_Evaluation.md)). This is agreement with his posts, not profit.
 - **Weakest area:** a stock at support after a hard fall.

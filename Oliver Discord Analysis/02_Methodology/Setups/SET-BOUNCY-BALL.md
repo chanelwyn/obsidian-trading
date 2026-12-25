@@ -18,6 +18,8 @@ tags: [oliver-research, setup]
 
 "Bouncy ball" is Oliver's own name for a stock that, after a directional move, stalls against a level in a run of small bars and cannot bounce (or pull back) far, then breaks that level in the direction of the original move. The thesis is continuation: a counter-move that cannot get going shows the other side has no strength, so when the level gives way the move resumes quickly. The original and most frequent form is short (a weak bounce or flat base just above the day low or a support, then the breakdown); from September 2024 he also names a long mirror (a tight hold near the high, then the breakout) and applies the idea to the premarket and the daily chart. He calls it a simple trade he takes "every day", but he ties it to context (gap down or daily over-extension for the short, a strong daily and intraday for the long) and to the market regime. This entry holds the shared logic; [SET-BOUNCY-BALL-SHORT](SET-BOUNCY-BALL-SHORT.md) and [SET-BOUNCY-BALL-LONG](SET-BOUNCY-BALL-LONG.md) cover what differs by direction.
 
+- **Later evidence:** for the short, a gap down or an over-extended daily is a preference, not a requirement (section 28).
+
 | Fact | Value |
 |---|---|
 | Direction | either; short far more often (40 short, 23 long, 1 both, 7 unclear trade records; several "long" records are doubtful, see CON-228) |
@@ -74,6 +76,7 @@ Counts come from the label digest `setup_BOUNCY-BALL.tsv` (every record whose ra
 
 - The stock must be easy and in play. On 2024-10-09 he wrote that he had broken his rule "1 Find Easy and In play stock to trade" for two days; WRD "form bouncy ball, but not very inplay, just grade C scalp". See KR-0627 in [Risk_Management.md](../Risk_Management.md) and KR-0800 in [Psychology.md](../Psychology.md). [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20250429-018-a
 - Direction-specific context (gap down or daily over-extended uptrend for the short; strong daily and intraday for the long) is covered in the children. See KR-0232 in [Stock_Selection.md](../Stock_Selection.md). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20250709-006-a
+- **Later evidence:** for the short this is a preference (section 28).
 - Scanners: the Trade Ideas layout he shared on 2024-12-30 holds two "Bouncy Ball" top lists. List A: down at least 8% from the prior close (`MaxFCP=-8`). List B: up at least 4% from the close and 3% from the open (`MinFCP=4`, `MinFOP=3`). Both: relative volume at least 1.5, float at least 10M, price 0.5 to 300, five-day average volume at least 500k; today's volume at least 100k (A) or 300k (B). The parameters were read from the file; Oliver did not explain them. See KR-0225 in [Stock_Selection.md](../Stock_Selection.md). [OBSERVED · HIGH] EV-S-20241231-001-a, EV-S-20241231-001-d, EV-S-20241231-001-e
 - Relative volume: names with a very large average volume rarely reach RVOL 3 ("DNN avol 100m ... 好難rvol 3"); he set no RVOL floor in that answer. [EXPLICIT · MEDIUM] EV-S-20250925-024-a
 - Practical filters: shortability and fills (TIGR "TD not allow to short"; CRCL "Charles Schwab not allow to short sell"; YYAI "i dont know TD can short or not"; ALTS "impossible to fill due to SSR mode"), and spread ("this stock spread and slippage so large.. I can't hold it"; "so tricky and fast and spready"). [EXPLICIT · MEDIUM] EV-R-20241015-004-a, EV-R-20250703-008-a, EV-R-20251010-054-a, EV-R-20250903-009-a, EV-R-20240906-002-b, EV-R-20250218-012-a
@@ -182,6 +185,7 @@ Only conditions Oliver states as necessary are listed here; preferences are in s
 
 - No intraday weakness or downtrend (short): the Chinese names of 2024-10-08/09. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a
 - Neither a gap down nor a daily over-extended uptrend (short): JOBY. [EXPLICIT · MEDIUM] EV-S-20251001-006-a
+- **Later evidence:** this alone no longer rules a stock out (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a
 - A gap down into daily support: "can't blindly think short gap down bouncy ball stock" (TDOC, VTRS). [EXPLICIT · MEDIUM] EV-R-20250228-002-a
 - A stock already over-extended down that gaps further: no breakdown trade "unless, they form really really bouncy ball at low". See CON-101 in [Market_Context.md](../Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250312-010-a, EV-R-20250312-012-a
 - A strong bull regime (short form). [EXPLICIT · HIGH] EV-R-20250208-024-a, EV-R-20250211-006-a

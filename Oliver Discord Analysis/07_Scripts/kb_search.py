@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Keyword search (BM25) over the four data files of 05_AI_Assistant. Standard library only, no database.
+"""Keyword search (BM25) over the data files of 05_AI_Assistant. Standard library only, no database.
 
   python kb_search.py "bouncy ball day low" [filters]     # same as: kb_search.py search "..."
   python kb_search.py cases --side short --gap down --base yes [words]
-  python kb_search.py show KR-0024 | SET-ANTI | SET-ANTI-M1 | TRD-... | CON-141 | CX-0001 | EV-...
+  python kb_search.py show KR-0024 | SET-ANTI | SET-ANTI-M1 | TRD-... | CON-141 | CX-0001 | TERM-CAPI | EV-... | QA-...
 
 Trade records are shown with what was known before the decision only. --with-outcome adds execution,
 outcome, hindsight and charts. Counterexamples always say how the case differed, so they reveal results.
@@ -26,7 +26,7 @@ STOP = set("a an and are as at be but by for from he his i if in into is it its 
 SYNONYMS = {"突破": "breakout", "跌穿": "breakdown", "穿底": "breakdown", "反彈": "bounce", "追": "chase",
             "止蝕": "stop loss", "食糊": "take profit", "缺口": "gap", "裂口": "gap", "消息": "news", "新聞": "news",
             "業績": "earnings news", "支持": "support", "阻力": "resistance", "開市": "open", "日線": "daily",
-            "成交量": "volume", "橫行": "consolidation base range", "抄底": "capitulation long bounce", "等": "wait",
+            "成交量": "volume", "橫行": "consolidation base range", "抄底": "buy bounce support long", "等": "wait",
             "唔好": "avoid", "做空": "short", "沽空": "short", "高位": "top high", "低位": "low"}
 NEWS_YES = r"news|offering|earnings|\bfda\b|filing|announce|catalyst|消息|業績|公布|新聞"
 NEWS_NO = r"no news|without news|no catalyst|[無冇] ?news|[無冇]消息"
@@ -79,7 +79,7 @@ def load(folder):
         add(s, s["setup_id"], "setup", text, [s["setup_id"]], sides([s["setup_id"]]), "S5", confidence=s["confidence"])
     for e in jl("Historical_Examples.jsonl"):
         side = {"long", "short"} if e["side"] == "both" else {e["side"]}
-        add(e, e["trade_id"], "example", e["text_for_search"], e["setup_ids"], side, status=e["status"],
+        add(e, e["trade_id"], "example", e["text_for_search"], e["setup_ids"] + e["setup_ids_by_side"], side, status=e["status"],
             period=e["period"], confidence=e["confidence"])
     for c in jl("Counterexamples.jsonl"):
         ids = [i for i in c["limits"] if i.startswith("SET-")]
@@ -87,6 +87,17 @@ def load(folder):
         add(c, c["id"], "counterexample", c["text_for_search"], ids, sides(ids), sub=c["kind"],
             period=("after_freeze" if max(dates) >= "20251201" else "before_freeze") if dates else None)
     return docs, parent
+
+
+def evidence(folder, rid):
+    """The evidence record or question with this ID, from Evidence_Records.jsonl."""
+    path = folder / "Evidence_Records.jsonl"
+    if path.exists():
+        with open(path, encoding="utf-8") as fh:
+            for line in fh:
+                if f'"id": "{rid}"' in line[:80]:
+                    return json.loads(line)
+    return None
 
 
 def bm25(docs, query):
@@ -181,7 +192,8 @@ def render(d, with_outcome):
     r = public(d, with_outcome)
     if d["type"] == "example":
         head = f"{d['id']} [example · {r['side']} · {r['time_et'] or 'time unknown'} ET · {r['timing_class']} · {r['period']} · {r['confidence']}]"
-        lines = [head, f"  setups: {', '.join(r['setup_ids']) or '-'} | labels: {', '.join(r['setup_labels_raw']) or '-'}"]
+        guess = f" (by side: {', '.join(r['setup_ids_by_side'])})" if r["setup_ids_by_side"] else ""
+        lines = [head, f"  setups: {', '.join(r['setup_ids']) or '-'}{guess} | labels: {', '.join(r['setup_labels_raw']) or '-'}"]
         for k, v in r["known_before"].items():
             v = {a: b for a, b in v.items() if b} if isinstance(v, dict) else v
             if v:
@@ -214,7 +226,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=("search", "cases", "show"))
     ap.add_argument("words", nargs="*")
-    ap.add_argument("--type", help="principle, setup_condition, contradiction, setup, example, counterexample or a counterexample kind")
+    ap.add_argument("--type", help="principle, setup_condition, contradiction, term, setup, example, counterexample or a counterexample kind")
     ap.add_argument("--setup")
     ap.add_argument("--side", choices=("long", "short"))
     ap.add_argument("--stage", help="S0 to S8, ALL or UNKNOWN")
@@ -229,7 +241,7 @@ def main():
     ap.add_argument("--limit", type=int, default=6)
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--with-outcome", action="store_true")
-    ap.add_argument("--dir", type=Path, default=DEFAULT_DIR, help="folder with the four data files")
+    ap.add_argument("--dir", type=Path, default=DEFAULT_DIR, help="folder with the data files")
     a = ap.parse_intermixed_args(argv)
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
@@ -242,9 +254,12 @@ def main():
         hits = [d for d in docs if d["id"].lower() == a.words[0].lower()]
         if not hits:
             cite = [d["id"] for d in docs if a.words[0] in json.dumps(d["rec"], ensure_ascii=False)]
-            print(f"No record with ID {a.words[0]}." + (f" Cited by: {', '.join(cite[:40])}" if cite else ""))
-            return 0 if cite else 1
-        if a.json or a.words[0].upper().startswith(("SET-", "KR-", "CON-", "CX-")):
+            found = evidence(a.dir, a.words[0]) if a.words[0].startswith(("EV-", "QA-")) else None
+            print(json.dumps(found, ensure_ascii=False, indent=1) if found else f"No record with ID {a.words[0]}.")
+            if cite:
+                print(f"Cited by: {', '.join(cite[:40])}")
+            return 0 if found or cite else 1
+        if a.json or a.words[0].upper().startswith(("SET-", "KR-", "CON-", "CX-", "TERM-")):
             for d in hits:
                 print(json.dumps(public(d, a.with_outcome), ensure_ascii=False, indent=1))
         else:

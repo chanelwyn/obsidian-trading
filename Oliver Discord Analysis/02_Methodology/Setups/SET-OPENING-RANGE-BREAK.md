@@ -70,6 +70,7 @@ The opening-range break trades the break of the range a stock builds in its firs
 ## 6. Higher-timeframe context
 
 - The daily sets the side and the opening range supplies the level. FUBO, 2025-01-10: "FUBO daily 決定了Short every possible setup" (FUBO's daily decided it: short every possible setup). See KR-0110. [EXPLICIT · HIGH] EV-R-20250111-003-a
+- **Later evidence:** he also plans both sides and takes the one that breaks, so the daily's side is a preference (section 28). EV-R-20260130-008-a, EV-R-20260310-010-a
 - Short: daily capitulation or turn (TIGR, CTMX, FUBO backside); daily breakdown (NFE, OGN, BURU). [EXPLICIT · MEDIUM] EV-S-20241214-002-f, EV-R-20250515-005-a, EV-R-20250909-009-a
 - Long: strong daily with news (SMR); daily over-extended turn, where "buy every breakout" (TSLA). [EXPLICIT · MEDIUM] EV-R-20241017-012-a, EV-R-20250312-019-a
 

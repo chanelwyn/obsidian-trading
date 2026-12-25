@@ -241,13 +241,14 @@ Nearly all posts were written after the session. ‘My reading’ marks what I r
 
 ## What this changes in the frozen rules
 
-The frozen documents stay as they are; the table says how to read them from now on. The first three rows fail as mandatory conditions; the full check is in [Holdout rule check](../06_Validation/Holdout_Rule_Check.md).
+The frozen documents stay as they are; the table says how to read them from now on. The first three rows fail as mandatory conditions, and the fourth lists the rules that repeat one of them; the full check is in [Holdout rule check](../06_Validation/Holdout_Rule_Check.md).
 
 | Frozen rule | Effect | What the later evidence says | Reason |
 |---|---|---|---|
 | SET-OPENING-RANGE-BREAK-M2: a daily bias the break agrees with | **Contradicted**; read it as a preference | He plans both sides and takes the one that breaks: "long above the range or short below the range" (GUTS), "we should plan for both side" (OLMA). On TPET he taught a long break after a one-day collapse | EV-R-20260130-008-a, EV-R-20260310-010-a, EV-R-20260306-004-a. Still for it: EV-S-20260131-033-a. CON-402 |
 | SET-BOUNCY-BALL-M5: short form only after a gap down or a daily over-extended uptrend | **Contradicted**; read it as a preference | NFE, "A+ Trade", had neither; on DVLT a gap up had faded | EV-R-20260319-001-a, EV-R-20260319-004-a, EV-R-20260110-004-a. Fits: INFY, EV-R-20260213-002-a. CON-405 |
 | SET-BOUNCY-BALL-SHORT-M1: the same condition | **Contradicted**; as above | He stated it once (2025-09-30). A daily downtrend with a weak base at a support is enough | Same evidence |
+| KR-0024, KR-0232, KR-0709, KR-1113: the part that limits the bouncy-ball short to a gap down or a daily over-extended uptrend | **Contradicted in that part**; read it as a preference | NFE (March 2026, his "A+ Trade") had neither, and on DVLT (January 2026) a gap up had faded. The rest of the rule stands | EV-R-20260319-001-a, EV-R-20260319-004-a, EV-R-20260110-004-a |
 | KR-0024: the daily chart sets the side | Narrows | A very strong open drive against the bias is followed, not fought | EV-S-20260607-003-a, EV-R-20260310-020-a |
 | KR-0002, KR-0021, KR-0087: gates, right stock, cause of a miss | Adds | Being able to watch the name is close to a gate | KR-1332 |
 | KR-0411: leaving a trade for a better one | Open conflict | He also regrets leaving a good name | CON-430 |

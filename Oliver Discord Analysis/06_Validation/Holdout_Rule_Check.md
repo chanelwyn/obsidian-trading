@@ -8,7 +8,7 @@ tags: [oliver-research, validation, holdout]
 ---
 # Holdout Rule Check
 
-The rules were frozen on evidence up to 24 November 2025. This page compares each of them with what Oliver posted from 1 December 2025 to June 2026. The result of the whole evaluation is in [Holdout_Evaluation.md](Holdout_Evaluation.md).
+The rules were frozen on posts up to 30 November 2025; the last trading day they review is 24 November 2025. This page compares each of them with what Oliver posted from 1 December 2025 to June 2026. The result of the whole evaluation is in [Holdout_Evaluation.md](Holdout_Evaluation.md).
 
 - **Not blind.** The checkers knew the rule before they looked. They were told to ask whether an item would look different if the rule were false.
 - **Supported:** he says or does what the rule claims, and nothing goes against its core. **Extended:** the core holds and something new is added. **Contradicted:** the core cannot stand as worded. **Not seen:** nothing bears on it, which is no refutation.

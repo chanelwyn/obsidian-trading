@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """Build the data files of the assistant package in 05_AI_Assistant/ from tracked records.
 
-  python build_assistant.py           # write Knowledge_Base.jsonl, Setup_Definitions.json,
-                                      #       Historical_Examples.jsonl, Counterexamples.jsonl
+  python build_assistant.py           # write Knowledge_Base.jsonl, Setup_Definitions.json, Historical_Examples.jsonl,
+                                      #       Counterexamples.jsonl, Evidence_Records.jsonl
   python build_assistant.py --check   # exit code 1 if a fresh build differs from the files on disk
 
-Inputs: KR and CON blocks and setup pages in 02_Methodology and 03_Visual_Library, setup_taxonomy.json,
-01_Data (both periods), the rule check of 06_Validation, the compared cases and the P7 contradiction review.
+Inputs: KR and CON blocks, setup pages and the glossary in 02_Methodology and 03_Visual_Library,
+setup_taxonomy.json, 01_Data (both periods), the rule check of 06_Validation, the compared cases, and the
+reviews of the contradictions and of the changes over time (Synthesis/P7-CON, P7-EVO).
 Nothing is written by hand and nothing is added: a missing section or ID stops the build.
 The later rule check refers to the setup conditions as they stood at the framework freeze, so the frozen
 pages are read from git (commit in Framework_Freeze.json) to keep the condition numbers. Standard library only.
@@ -23,10 +24,10 @@ from collections import Counter
 import rule_check
 from common import ASSISTANT, CONTROL, DATA, INTERMEDIATE, METHOD, OUTPUT_DIR, OUTPUT_DIRNAME, VALIDATION, git, read_json, read_jsonl
 from extract_principles import EV_RX, IMG_RX, STATUS_RX, blocks, fields, sources
-from integrate_later_evidence import CON_WORD, LATER_LINE
+from integrate_later_evidence import CON_WORD, LATER_LINE, changes, details
 
 AI = ASSISTANT
-VERSION = "0.2"
+VERSION = "0.3"
 TRD_RX = re.compile(r"\bTRD-\d{8}-[A-Z0-9.]+-\d{2}\b")
 MSG_RX = re.compile(r"\b[RS]-\d{8}-\d{3}\b")
 KR_RX = re.compile(r"\bKR-\d{4}\b")
@@ -42,6 +43,9 @@ HINDSIGHT_RX = re.compile(
     r"\bthen (?:dropped|ran|fell|rallied|collapsed|squeezed)\b|馬後炮", re.I)
 # review verdict of a contradiction -> its status today
 NOW = {"STILL_OPEN": "OPEN", "NO_NEW_EVIDENCE": "OPEN"}
+# word in the history of changes (P7-EVO) -> verdict
+HISTORY = {"held": "supported", "held, thin": "supported", "held in part": "extended", "moved": "extended",
+           "moved, thin": "extended", "not seen": "not_seen"}
 # default decision stage by document, used only where neither Master_Rulebook heading nor its Detail links give one
 DOC_STAGE = {"Psychology": "S0", "Market_Context": "S1", "Stock_Selection": "S2", "Entry_Logic": "S6",
              "Risk_Management": "S6", "Exit_Logic": "S7", "Trade_Management": "S7", "Decision_Hierarchy": "ALL",
@@ -89,7 +93,11 @@ class Data:
                     store[r[key]] = r
                     self.period[r[key]] = per
         self.msgs = {m["message_id"]: m for m in read_jsonl(DATA / "Messages.jsonl")}
-        self.qa = {q["qa_id"] for s in both for q in read_jsonl(DATA / f"QA_Pairs{s}.jsonl")}
+        self.qa = {}
+        for suffix in both:
+            for q in read_jsonl(DATA / f"QA_Pairs{suffix}.jsonl"):
+                self.qa[q["qa_id"]] = q
+                self.period[q["qa_id"]] = "after_freeze" if suffix else "before_freeze"
 
 
 class Frozen:
@@ -222,16 +230,66 @@ def rule_rows():
     return rows
 
 
-def later(item, rows, is_new):
+def part_contradicted(row):
+    return row["effect"].startswith("**Contradicted in")
+
+
+def row_text(row):
+    about = row["name"].partition(": ")[2] + ". " if part_contradicted(row) else ""
+    return clean(f"{row['effect']}: {about}{row['text']}").rstrip(".") + "."
+
+
+def indirect(rows):
+    """Later evidence on rules that the rule check did not take one by one. Sources, most specific first: the change
+    table of Later_Evidence.md, the reviewed history of changes, the verdict on the master rule a detail rule belongs to."""
+    masters, changed, history, out = {}, {}, {}, {}
+    for kr, kids in details().items():
+        for k in kids:
+            masters.setdefault(k, []).append(kr)
+    for c in changes():
+        for k in c["rules"]:
+            changed.setdefault(k, []).append(c)
+    text = (INTERMEDIATE / "Synthesis" / "P7-EVO" / "section.md").read_text(encoding="utf-8")
+    for m in re.finditer(r"(?m)^\| (KR-\d{4})[^|]*\| ([^|]+) \| ([^|]+) \| ([^|]+) \|$", text):
+        if m[2] not in HISTORY:
+            die(f"history of changes: verdict '{m[2]}' of {m[1]} is not known")
+        history[m[1]] = m
+    for k in {*masters, *changed, *history} - set(rows):
+        verdict, notes, ids = "via_master", [], []
+        for c in changed.get(k, []):
+            verdict = "contradicted_in_part" if part_contradicted(c) else verdict
+            notes.append(row_text(c))
+            ids += EV_RX.findall(c["reason"])
+        if k in history:
+            word, what, cited = history[k].groups()[1:]
+            verdict = HISTORY[word] if verdict == "via_master" else verdict
+            notes.append(f"Compared with the later months: {word}. {clean(what)}")
+            ids += EV_RX.findall(cited)
+        for kr in masters.get(k, []):
+            new = rows[kr].get("new")
+            notes.append(f"Its master rule {kr} is {rows[kr]['verdict']}{': ' + clean(new) if new else '.'}")
+        out[k] = {"verdict": verdict, "note": " ".join(notes), "evidence_ids": uniq(ids)}
+    return out
+
+
+def later(item, rows, is_new, others=None):
     if item in rows:
         r = rows[item]
         note = r.get("finding", "") + (f" New: {r['new']}" if r.get("new") else "")
-        return {"verdict": r["verdict"], "note": clean(note),
-                "evidence_ids": uniq((r.get("support") or []) + (r.get("against") or []))}
+        parts = [c for c in changes() if item in c["rules"] and part_contradicted(c)]
+        return {"verdict": r["verdict"], "note": clean(" ".join([note, *map(row_text, parts)])),
+                "evidence_ids": uniq((r.get("support") or []) + (r.get("against") or [])
+                                     + [i for c in parts for i in EV_RX.findall(c["reason"])])}
     if is_new:
         return {"verdict": "added_later", "note": "Written after the framework freeze; not tested out of sample.",
                 "evidence_ids": []}
-    return {"verdict": "not_checked", "note": "The rule check did not cover this record.", "evidence_ids": []}
+    if item in (others or {}):
+        return others[item]
+    if item.startswith("CON-"):
+        note = "Explained or resolved before the freeze. Only the contradictions still open then were reviewed again."
+    else:
+        note = "Neither checked itself nor covered by a master rule that was."
+    return {"verdict": "not_checked", "note": note, "evidence_ids": []}
 
 
 def conditions(sid, current, frozen_text, rows):
@@ -261,6 +319,14 @@ def conditions(sid, current, frozen_text, rows):
     return out
 
 
+def with_parent(text, parent):
+    """Name the conditions that ‘as in the parent entry’ stands for."""
+    if not re.match(r"As in the parent entry", text) or not parent:
+        return text
+    n = len(bullets((METHOD / "Setups" / f"{parent}.md").read_text(encoding="utf-8")))
+    return f"{text} Parent conditions: {', '.join(f'{parent}-M{i}' for i in range(1, n + 1))}."
+
+
 def build_setups(data, tax, match, frozen, rows):
     out, pages = [], {}
     for s in tax:
@@ -270,7 +336,7 @@ def build_setups(data, tax, match, frozen, rows):
         sec, fm = sections(text, rel(path)), front(text)
         mandatory, preferences = [], []
         for cid, ctext, lv, listed in conditions(sid, text, frozen.page(rel(path)), rows):
-            entry = {"id": cid, "text": ctext, "later_verdict": lv["verdict"], "note": lv["note"]}
+            entry = {"id": cid, "text": with_parent(ctext, s["parent"]), "later_verdict": lv["verdict"], "note": lv["note"]}
             if lv["verdict"] == "contradicted":
                 preferences.append({**entry, "from": "section 9 at the freeze; demoted by later evidence"})
             elif not listed:
@@ -388,7 +454,7 @@ def record(**kw):
 
 
 def doc_records(data, frozen, rows, terms, revision, checked_on):
-    stage = stages()
+    stage, others = stages(), indirect(rows)
     updates = {u["con_id"]: u for u in read_jsonl(INTERMEDIATE / "Synthesis" / "P7-CON" / "con_updates.jsonl")}
     out, seen = [], {}
 
@@ -431,7 +497,7 @@ def doc_records(data, frozen, rows, terms, revision, checked_on):
                 ids = uniq(EV_RX.findall(evidence))
                 period = re.search(r"\*\*Period:\*\*\s*(\d{4}-\d\d-\d\d) to (\d{4}-\d\d-\d\d)", f.get("support timing", ""))
                 statement, kind = clean(f["statement"]), f.get("type", "").lower()
-                lv = later(bid, rows, new)
+                lv = later(bid, rows, new, others)
                 out.append(record(
                     **common, record_type="principle", category=path.stem.lower(), principle=statement,
                     reasoning=clean(f.get("observed") or f.get("change class")) or None,
@@ -496,6 +562,46 @@ def condition_records(data, setups, pages, terms, revision, checked_on, rows):
     return out
 
 
+def term_id(title):
+    """TERM-… from the first form of a glossary heading."""
+    first = re.split(r" [/(]|, ", title)[0].strip("‘’'\" ")
+    return "TERM-" + re.sub(r"[^0-9A-Z㐀-䶿一-鿿]+", "-", first.upper()).strip("-")
+
+
+def term_records(data, revision):
+    """Glossary entries: what a word means in his posts, and where only students use it."""
+    path = METHOD / "Trading_Glossary.md"
+    text = path.read_text(encoding="utf-8")
+    common = dict(record_type="term", category="glossary", source_document=rel(path), source_revision=revision, decision_stage="ALL")
+    out = []
+    for m in re.finditer(r"(?ms)^#### ([^\n]+)\n(.*?)(?=^#{1,4} |^<!-- |\Z)", text):
+        points = [(k.strip().lower(), clean(v)) for k, v in re.findall(r"(?m)^- \*\*([^*]+?):\*\* (.*)$", m[2])]
+        get = lambda start: next((v for k, v in points if k.startswith(start)), "")
+        usage, basis = get("in oliver"), re.search(r"(EXPLICIT|OBSERVED|INFERRED|CONTEXT_DEPENDENT|UNVERIFIED)[^·]*·\s*(HIGH|MEDIUM|LOW)", get("language") or "")
+        if not usage:
+            die(f"glossary entry '{m[1]}' has no line on Oliver's usage")
+        out.append(record(
+            **common, id=term_id(m[1]), title=clean(m[1]), principle=usage, reasoning=get("gloss") or None,
+            applicable_context=uniq([get("first and last use")]), limitations=uniq([get("ambiguity")]),
+            examples=uniq([v for k, v in points if k == "example"]),
+            related_setups=uniq(SET_RX.findall(get("related"))), supporting_evidence_ids=uniq(EV_RX.findall(m[2])),
+            related_principle_ids=uniq(KR_RX.findall(m[2]) + CON_RX.findall(m[2])),
+            date_range=evidence_dates(data, EV_RX.findall(m[2])), evidence_classification=[basis[1]] if basis else [],
+            confidence=basis[2] if basis else "UNKNOWN", confidence_reason="Basis line of the glossary entry.",
+            retrieval_keywords=[x.strip() for x in re.split(r"[/(),]", m[1]) if x.strip()],
+            later_evidence={"verdict": "not_checked", "note": "Meaning taken from posts up to 30 November 2025. New or "
+                            "shifted terms have their own records.", "evidence_ids": []}))
+    new = text.partition("### New or shifted terms")[2].partition("\n### ")[0]
+    for term, meaning, seen in re.findall(r"(?m)^\| ([^|]+) \| ([^|]+) \| (\d{4}-\d\d-\d\d) \|$", new):
+        out.append(record(
+            **common, id=term_id(clean(term).replace('"', "")) + "-LATER", title=clean(term), principle=clean(meaning),
+            applicable_context=[f"First seen {seen}"], related_principle_ids=uniq(KR_RX.findall(meaning)),
+            date_range={"first": seen, "last": None}, confidence_reason="No level stated.", holdout_status="added_after_holdout",
+            retrieval_keywords=re.findall(r'"([^"]+)"', term),
+            later_evidence={"verdict": "added_later", "note": "New or shifted use, from the later months.", "evidence_ids": []}))
+    return out
+
+
 # ------------------------------------------------------------------ historical examples
 
 def split_hindsight(value, moved, where):
@@ -531,7 +637,14 @@ def entry_time(t):
     return m[0] if m else None
 
 
-def examples(data, match, names):
+def by_side(sids, side, tax):
+    """Children of a two-sided parent label that fit the side: read from the recorded side, not from his label."""
+    either = {s["setup_id"] for s in tax if s["direction"] == "either"}
+    return [s["setup_id"] for s in tax if s["parent"] in either and s["parent"] in sids and s["direction"] == side
+            and s["setup_id"] not in sids]
+
+
+def examples(data, match, names, tax):
     out = []
     for tid, t in sorted(data.trades.items(), key=lambda x: (x[1].get("trading_date") or "", x[0])):
         moved = []
@@ -552,6 +665,7 @@ def examples(data, match, names):
         notes = " ".join(uniq([t.get("hindsight_notes"), *moved]))
         out.append({
             "trade_id": tid, "trading_date": t.get("trading_date"), "ticker": t.get("ticker"), "setup_ids": sids,
+            "setup_ids_by_side": by_side(sids, t.get("direction"), tax),
             "setup_labels_raw": t.get("setup_labels_raw") or [], "side": t.get("direction"), "status": t.get("status"),
             "time_et": entry_time(t), "known_before": known, "execution": t.get("execution"),
             "management": t.get("management"), "outcome": t.get("outcome"),
@@ -564,6 +678,31 @@ def examples(data, match, names):
             "result_documented": (t.get("outcome") or {}).get("result") in ("win", "loss", "mixed", "scratch"),
             "is_student_trade": student, "text_for_search": clean(" | ".join(str(x) for x in search))})
     return out
+
+
+# ------------------------------------------------------------------ evidence records
+
+def evidence(data):
+    """One line per evidence record and per question with its answer, for looking up a cited ID."""
+    out = []
+    for i, e in data.ev.items():
+        first = data.msgs[e["message_ids"][0]]
+        out.append({
+            "id": i, "kind": "evidence", "author": e["author"], "trading_date": e.get("trading_date"),
+            "posted_et": first["posted_et"], "temporal_class": e.get("temporal_class"),
+            "told_afterwards": bool(e.get("retrospective_account")), "tickers": e.get("tickers") or [],
+            "quote": e.get("quote"), "translation": e.get("translation"), "summary": e.get("summary"),
+            "setup_labels_raw": e.get("setup_labels_raw") or [], "classification": e.get("classification"),
+            "confidence": e.get("confidence"), "counter_evidence_ids": e.get("counter_evidence_ids") or [],
+            "chart_ids": e.get("chart_ids") or [], "message_ids": e["message_ids"], "period": data.period[i]})
+    for i, q in data.qa.items():
+        first = data.msgs[q["question_message_ids"][0]]
+        out.append({
+            "id": i, "kind": "question", "author": "OLIVER", "trading_date": None, "posted_et": first["posted_et"],
+            "question": q["question_summary"], "summary": q["answer_summary"], "quote": q.get("answer_quote"),
+            "translation": q.get("translation"), "evidence_ids": q.get("evidence_ids") or [],
+            "message_ids": q["question_message_ids"] + q["answer_message_ids"], "period": data.period[i]})
+    return sorted(out, key=lambda r: (r["posted_et"], r["id"]))
 
 
 # ------------------------------------------------------------------ counterexamples
@@ -718,11 +857,11 @@ def build():
     docs = doc_records(data, frozen, rows, terms, revision, checked_on)
     conds = condition_records(data, setups, pages, terms, revision, checked_on, rows)
     kb = sorted([k for k in docs if k["record_type"] == "principle"], key=lambda k: k["id"]) + conds \
-        + sorted([k for k in docs if k["record_type"] == "contradiction"], key=lambda k: k["id"])
+        + sorted([k for k in docs if k["record_type"] == "contradiction"], key=lambda k: k["id"]) + term_records(data, revision)
     ids = [k["id"] for k in kb]
     if len(ids) != len(set(ids)):
-        die("duplicate IDs in the knowledge base")
-    ex = examples(data, match, names)
+        die("duplicate IDs in the knowledge base: " + ", ".join(i for i, n in Counter(ids).items() if n > 1))
+    ex = examples(data, match, names, tax)
     cx = counterexamples(data, kb, setups, pages, match, rows)
     family = {s["setup_id"]: s["parent"] for s in tax}
     links = {}
@@ -736,19 +875,21 @@ def build():
         "06_Validation/Framework_Freeze.json", "08_Intermediate/Synthesis/P5-CONTRAST/comparative_cases.jsonl",
         "08_Intermediate/Synthesis/P7-CON", "00_Control/SOURCE_REVISION.json",
         *(f"01_Data/{n}{s}.jsonl" for n in ("Trades", "Evidence", "Chart_Records") for s in ("", "_Holdout")),
-        "01_Data/Messages.jsonl"})
+        "01_Data/QA_Pairs.jsonl", "01_Data/QA_Pairs_Holdout.jsonl", "01_Data/Messages.jsonl",
+        "08_Intermediate/Synthesis/P7-EVO/section.md"})
     definitions = {"version": VERSION, "source_revision": revision, "generated_from": used, "setups": setups}
     assert set(family) == {s["setup_id"] for s in setups}
     validate(data, kb, setups, ex, cx)
     lines = lambda rs: "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rs)
     files = {"Knowledge_Base.jsonl": lines(kb),
              "Setup_Definitions.json": json.dumps(definitions, ensure_ascii=False, indent=1) + "\n",
-             "Historical_Examples.jsonl": lines(ex), "Counterexamples.jsonl": lines(cx)}
+             "Historical_Examples.jsonl": lines(ex), "Counterexamples.jsonl": lines(cx),
+             "Evidence_Records.jsonl": lines(evidence(data))}
     moved = sum("[from known_before" in (e["hindsight"]["notes"] or "") for e in ex)
     stats = {"knowledge": dict(Counter(k["record_type"] for k in kb)), "setups": len(setups), "examples": len(ex),
              "counterexamples": dict(Counter(c["kind"] for c in cx)),
              "verdicts": dict(Counter(k["later_evidence"]["verdict"] for k in kb)),
-             "records_without_evidence_ids": [k["id"] for k in kb if not k["supporting_evidence_ids"]],
+             "records_without_evidence_ids": [k["id"] for k in kb if not k["supporting_evidence_ids"] and k["record_type"] != "term"],
              "trades_with_hindsight_moved_out_of_known_before": moved}
     return files, stats
 

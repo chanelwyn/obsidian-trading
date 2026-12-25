@@ -27,7 +27,7 @@ All cases are in [cases.jsonl](../08_Intermediate/Synthesis/P7-SUP/cases.jsonl).
   - Speed. One fast leg into a higher level that still held: 34 : 4.
 - **A volume climax ends the short side:** 31 : 0.
 - **The daily trend alone hardly separates:** 21 : 19 (2) in downtrends.
-- **The first minutes after a fast leg into a held level do not separate cleanly.** NFE (2026-03-18) looked like IBM, NTSK and DVLT at that moment. He waited, no real bounce came, and the base became a short. The honest answer there is ‘wait for the first bounce’.
+- **The first minutes after a fast leg into a held level do not separate cleanly.** NFE (2026-03-18) looked like IBM, NTSK and DVLT at that moment. His lesson from it was to wait: no real bounce came, and the base became the short he teaches (no fill is stated). The honest answer there is ‘wait for the first bounce’.
 - **The seven documented losing shorts:** four filled deep in a fast leg (three were chases in his own words), two against a firm open or premarket after a gap of more than a third, one on day 3 of a slide at a longer-term level.
 
 ## The decision guide
@@ -37,7 +37,7 @@ Ask the questions in this order. Counts are buy : short over all 231 cases. They
 | Step | Question | Answer | What it pointed to | Buy : short | How sure |
 |---|---|---|---|---|---|
 | 1 | Where is price against the higher levels (daily, prior day, offering price)? | Level lost by gap or break, next one clearly lower, no leg run yet | Short the opening break; the next level is the target | 0 : 18 (2) | High for the side |
-| 1 | | At a level that still holds | No short into it by itself; go to step 2 | 42 : 17 (4) | Low on its own |
+| 1 | | At a level that still holds (not broken so far; at the first touch nobody knows whether it will hold) | No short into it by itself; go to step 2 | 42 : 17 (4) | Low on its own |
 | 1 | | Only a premarket or day low is known | No lean; steps 3 and 4 decide | 22 : 53 (1) | Low |
 | 2 | How did price arrive? | One fast leg into a held level | Buy side; no new short; now watch step 3 | 34 : 4 | High for the lean, medium for the moment |
 | 2 | | Slow slide, or at the level before any leg | No bounce assumed; wait for step 3 | 8 : 13 (4) | Low |
@@ -204,7 +204,7 @@ Ask the questions in this order. Counts are buy : short over all 231 cases. They
 - **Status:** OPEN
 
 ### CON-422 · Small bars at the low: short the break down, or buy the break up?
-- **Position A:** short: NFE (2026-03-18), ASTS (2025-01-29), BURU (2025-10-21). EV-R-20260319-008-a, EV-R-20250130-043-a, EV-R-20251022-026-a
+- **Position A:** short: NFE (2026-03-18, taught as a case), ASTS (2025-01-29), BURU (2025-10-21). EV-R-20260319-008-a, EV-R-20250130-043-a, EV-R-20251022-026-a
 - **Position B:** buy: SERV (2025-02-14), NFE (2025-05-15), UNCY (2025-06-10). EV-R-20250218-018-a, EV-R-20250516-021-a, EV-R-20250611-007-a
 - **Possible explanation:** the three buys followed falls of about 40% or more within a day. But ATYR (2025-09-15), down 81%, broke its flat support (EV-R-20250916-006-a).
 - **Status:** OPEN
@@ -213,7 +213,7 @@ Ask the questions in this order. Counts are buy : short over all 231 cases. They
 
 | Pair | Same at first sight | What differed | Recognisable beforehand? | Evidence and charts |
 |---|---|---|---|---|
-| IBM 2026-04-23, bought / NFE 2026-03-18, waited, then short | One fast leg into a marked daily support | IBM soon broke a prior 1-minute bar high. NFE printed small bars at the low on shrinking volume for about half an hour, until the EMA reached them | At arrival no; during the base yes | EV-R-20260424-010-a, EV-R-20260319-008-a; IMG-adb7d5e6bd90, IMG-fce3881e8ebc |
+| IBM 2026-04-23, bought / NFE 2026-03-18, wait, then short the base (taught as a case; no fill stated) | One fast leg into a marked daily support | IBM soon broke a prior 1-minute bar high. NFE printed small bars at the low on shrinking volume for about half an hour, until the EMA reached them | At arrival no; during the base yes | EV-R-20260424-010-a, EV-R-20260319-008-a; IMG-adb7d5e6bd90, IMG-fce3881e8ebc |
 | NU 2024-11-14, long missed / NU 2024-11-18, short missed | The same daily 14.00 | First a fast flush in an uptrend, and the break failed. Two sessions later a flat shelf just above 14 before the open, then the break | Yes, by speed and later-day return; he noted it afterwards | EV-R-20241115-046-a, EV-R-20241119-024-a; IMG-1132bec931b3, IMG-47df616305aa |
 | GPUS 2025-10-08, bought / GPUS 2025-10-09, short | The same daily 0.55 | Day 1: hard first bounce and repeated holds. Day 2: slid before the open and broke through at speed | Partly | EV-R-20251009-029-a, EV-R-20251010-002-a; IMG-2645f850466d, IMG-d403378c0fef |
 | OGN 2025-05-01, short won / ARVN 2025-05-01, short lost | Two large gaps down, shorted at the open | OGN was below all support with a tight weak premarket. ARVN was still above 6.01 with rising premarket lows | Yes | EV-R-20250502-009-a, EV-R-20250502-012-a, EV-R-20250502-005-a, EV-R-20250502-016-a; IMG-6e229ce3d803, IMG-fb4653b0c62f |
@@ -236,7 +236,7 @@ This test is not blind: I had read all cases before. The test group was fixed be
 | IBM 2026-04-23 | 09:35, still falling | No short into the leg; wait for 221-223.5 | Waited, bought the break of the 1-minute bar high | Yes |
 | GUTS 2026-01-29 | 09:32, after the first bar | Gap of about 63%: follow the side of the premarket range that breaks: short | Short | Yes, but only because the break had happened |
 | NTSK 2026-03-12 | 09:32, after the first bar | Fast flush into a daily level: buy side | Bought in the flush | Yes |
-| NFE 2026-03-18 | 09:44, end of the drive | No short now, wait; lean to the bounce | Waited, then shorted the base | Action yes, lean wrong |
+| NFE 2026-03-18 | 09:44, end of the drive | No short now, wait; lean to the bounce | Wait, then short the base (taught as a case; no fill stated) | Action yes, lean wrong |
 
 **Where it still fails:** the lean on NFE; fast legs through a held level that he shorted at once (GPUS 2025-10-09, PONY 2025-06-03); bases that break up (CON-422).
 

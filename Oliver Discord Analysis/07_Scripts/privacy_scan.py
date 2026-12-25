@@ -19,21 +19,18 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import CHANNELS, OLIVER_HANDLE, OUTPUT_DIR, REPO_ROOT  # noqa: E402
+import parse_messages as pm  # noqa: E402
+from common import CHANNELS, CONTROL, DATA, OUTPUT_DIR, REPO_ROOT, read_json, read_jsonl  # noqa: E402
 
-HEADER_RE = re.compile(r"^### \[[^\]]+\] (.+?)\s*$")
 TEXT_SUFFIXES = {".md", ".json", ".jsonl", ".csv", ".txt", ".py", ".yaml", ".yml"}
 
 
 def handles() -> dict[str, str]:
-    """Raw handle -> pseudonym, in the order parse_messages.py assigns them (memory only)."""
-    out: dict[str, str] = {}
-    for code in ("S", "R"):
-        for line in CHANNELS[code].read_text(encoding="utf-8").splitlines():
-            m = HEADER_RE.match(line)
-            if m and m.group(1) != OLIVER_HANDLE and m.group(1) not in out:
-                out[m.group(1)] = f"STU-{len(out) + 1:03d}"
-    return out
+    """Raw handle -> pseudonym as used in Messages.jsonl (memory only)."""
+    manifest = {f["path"]: f for f in read_json(CONTROL / "SOURCE_MANIFEST.json")["files"]}
+    records = [r for code in ("S", "R") for r in pm.parse_channel(code, CHANNELS[code], manifest)]
+    known = pm.learn_pseudonyms(*pm.match_messages(read_jsonl(DATA / "Messages.jsonl"), records))
+    return {r["author"]: known.get(r["author"], "STU-new") for r in records if r["author_role"] == "student"}
 
 
 def candidate_files() -> list[Path]:
@@ -57,11 +54,13 @@ def main() -> int:
     common = {x.strip() for x in a.common.split(",") if x.strip()}
     pats = []
     for h, pseudo in handles().items():
-        alt = "|".join(re.escape(x) for x in sorted(variants(h), key=len, reverse=True))
-        if not alt:
+        forms = variants(h)
+        if not forms:
             continue
+        alt = "|".join(re.escape(x) for x in sorted(forms, key=len, reverse=True))
         weak = len(h) <= 4 or pseudo in common
-        pats.append((pseudo, weak, re.compile(rf"(?<![A-Za-z0-9_]){'(?:' + alt + ')'}(?![A-Za-z0-9_])", re.I)))
+        pats.append((pseudo, weak, re.compile(rf"(?<![A-Za-z0-9_])(?:{alt})(?![A-Za-z0-9_])", re.I),
+                     [x.casefold() for x in forms]))
     # the repository's own owner/name slug is an address, not a mention of a room member
     remote = subprocess.run(["git", "remote", "get-url", "origin"], cwd=REPO_ROOT, capture_output=True,
                             text=True).stdout.strip()
@@ -69,10 +68,13 @@ def main() -> int:
     definite, possible = [], []
     files = candidate_files()
     for f in files:
-        for n, line in enumerate(f.read_text(encoding="utf-8", errors="replace").splitlines(), 1):
+        text = f.read_text(encoding="utf-8", errors="replace")
+        folded = text.casefold()
+        here = [p[:3] for p in pats if any(x in folded for x in p[3])]  # quick look before the line search
+        for n, line in enumerate(text.splitlines() if here else [], 1):
             if slug.count("/") == 1:
                 line = line.replace(slug, "")
-            for pseudo, weak, rx in pats:
+            for pseudo, weak, rx in here:
                 k = len(rx.findall(line))
                 if k:
                     (possible if weak else definite).append((pseudo, f.relative_to(REPO_ROOT).as_posix(), n, k))

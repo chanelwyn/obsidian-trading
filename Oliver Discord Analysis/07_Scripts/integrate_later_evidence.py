@@ -150,6 +150,9 @@ def rule_line(kr):
     line = f"- **Later evidence:** {VERDICT[r['verdict']]}" + (f", {DATES[r['strength']]}" if DATES[r["strength"]] else "") + "."
     line += f" {sentence(r.get('new') or (r['finding'] if r['verdict'] != 'supported' else ''))}" if r["verdict"] != "supported" else ""
     line += f" {cite_rule(r)}" if cite_rule(r) else ""
+    for c in changes():
+        if kr in c["rules"] and c["effect"].startswith("**Contradicted in"):
+            line += f" **Contradicted in one part**, {c['name'].partition(': ')[2]}. {sentence(c['text'])} {c['reason']}"
     if new:
         line += " · **Later rules:** " + ", ".join(f"{k} ([{later_rules()[k][1]}]({later_rules()[k][1]}))" for k in new)
     return line
@@ -245,15 +248,29 @@ def demote(text, number):
     return text[: m.start(1)] + "".join(parts) + text[m.end(1):]
 
 
+def repeat_notes(text, notes):
+    """A later line below each place that states a contradicted condition again (fragments/setup_notes.json)."""
+    for n in notes:
+        found = [m for m in re.finditer(r"(?m)^[^\n]+$", text) if m[0].startswith(n["after"])]
+        if len(found) != 1:
+            sys.exit(f"integrate_later_evidence: {len(found)} lines start with '{n['after']}'")
+        end = found[0].end()
+        rest = re.sub(r"\A\n+- \*\*Later evidence:\*\*[^\n]*", "", text[end:])
+        gap = "\n" if n["after"].startswith("- ") else "\n\n"
+        text = text[:end] + f"{gap}- **Later evidence:** {n['note']}" + rest
+    return text
+
+
 def setups():
     out, items = {}, rule_check.items()
+    notes = read_json(PARTS / "setup_notes.json")
     for sid in dict.fromkeys(v["setup"] for v in items.values() if v.get("setup")):
         path = METHOD / "Setups" / f"{sid}.md"
         text = front(path.read_text(encoding="utf-8"))
         for i in (i for i in items if items[i].get("setup") == sid and verdicts()[i]["verdict"] == "contradicted"):
             text = demote(text, int(i.rsplit("-M", 1)[1]))
         text = put(text, "setup", setup_section(sid), r"(?m)^## (?:Contradictions|Related)|\Z")
-        out[path] = with_contradiction_lines(text)
+        out[path] = repeat_notes(with_contradiction_lines(text), notes.get(sid, []))
     return out
 
 
@@ -272,8 +289,11 @@ def topic_section(text):
     for c in changes():
         here = [k for k in c["rules"] if k in own]
         if here:
-            rows.append((", ".join(here), f"**{c['effect'].replace('**', '')}.** {sentence(c['text'])}", c["reason"]))
-            covered |= {k for k in c["rules"] if k.startswith("KR-00")}
+            part = c["effect"].startswith("**Contradicted in")
+            which = f" This is about {c['name'].partition(': ')[2]}." if part else ""
+            rows.append((", ".join(here), f"**{c['effect'].replace('**', '')}.**{which} {sentence(c['text'])}", c["reason"]))
+            if not part:
+                covered |= {k for k in c["rules"] if k.startswith("KR-00")}
     for kr, r in verdicts().items():
         here = [k for k in details().get(kr, []) if k in own]
         if kr.startswith("KR-") and here and kr not in covered and r.get("new") and r["verdict"] == "extended":

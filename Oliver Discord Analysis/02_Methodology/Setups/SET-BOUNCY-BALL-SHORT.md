@@ -18,6 +18,8 @@ tags: [oliver-research, setup]
 
 The short form is the original use of the name: after a drop (an opening flush, a gap down, or the turn of a daily over-extended runner) the stock bounces weakly or sits in a flat base of small bars just above a support, and Oliver shorts the break of that support. The thesis is that a bounce which cannot get going leaves the sellers in control, so the break should run. He limits it to gap-down stocks and daily over-extended uptrends, wants an intraday downtrend first, and stands aside in strong bull markets, on gap-downs into daily support and on names already stretched far down. The shared logic, examples and contradictions are in the [parent entry](SET-BOUNCY-BALL.md); this entry covers what is specific to the short side and the boundary with [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md).
 
+- **Later evidence:** the limit to gap-down stocks and daily over-extended uptrends is a preference, not a requirement (section 28).
+
 | Fact | Value |
 |---|---|
 | Direction | short |
@@ -62,6 +64,7 @@ As in the parent entry (section 4). Short-specific points:
 ## 5. Stock selection requirements
 
 - Only two contexts qualify: "如果唔係gap down, 或daily over extended up trend, 我唔會去搵bouncy ball breakdown ... study more daily chart" (‘if it is not a gap down or a daily over-extended uptrend, I won't look for a bouncy ball breakdown’). Stated once, after the close on 2025-09-30, as a correction to a student. Earlier examples fit it where the context is documented: gap downs (TIGR 2024-10-14, NU and OKLO 2024-11-15, ABR, IOVA, NFE, HIMS after news) and daily over-extension (CRCL, ELBM). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20241015-007-a, EV-R-20241116-009-a, EV-R-20250222-009-a, EV-R-20250909-009-a, EV-R-20250703-003-a
+- **Later evidence:** read it as a preference. NFE (daily downtrend, no gap down) and DVLT (a gap up that had faded) were outside both contexts (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a
 - A gap down is necessary, not sufficient (CON-229). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250312-010-a
 - Scanner list A of his Trade Ideas layout ("Bouncy Ball", down at least 8% from the prior close) fits this side (parent section 5); that the list serves the short form is my inference. [INFERRED · LOW] EV-S-20241231-001-d
 - The short must be available: TIGR (broker would not allow it), CRCL (Schwab would not), YYAI (unsure), ALTS (SSR, no fills). [EXPLICIT · MEDIUM] EV-R-20241015-004-a, EV-R-20250703-008-a, EV-R-20251010-054-a, EV-R-20250903-009-a
@@ -145,6 +148,8 @@ As in the parent entry (section 17): add on a fresh bouncy ball (NFE), repeat ev
 ## 18. Disqualifying conditions
 
 As in the parent entry (section 18): no intraday downtrend; neither a gap down nor a daily over-extended uptrend; a gap into daily support; a stock already over-extended down that gaps further unless it forms "really really bouncy ball at low"; an intact daily uptrend (PONY); a strong bull regime; no short available. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-S-20251001-006-a, EV-R-20250228-002-a, EV-R-20250312-012-a, EV-R-20250429-006-a, EV-R-20250208-024-a
+
+- **Later evidence:** a stock with neither a gap down nor a daily over-extended uptrend is no longer ruled out for that reason alone (section 28).
 
 ## 19. Common execution mistakes
 

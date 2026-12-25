@@ -848,6 +848,7 @@ The rules above were frozen on evidence up to 30 November 2025. They were compar
 
 | Rules here | What the later months add | Source |
 |---|---|---|
+| KR-0232 | **Contradicted in that part; read it as a preference.** This is about the part that limits the bouncy-ball short to a gap down or a daily over-extended uptrend. NFE (March 2026, his "A+ Trade") had neither, and on DVLT (January 2026) a gap up had faded. The rest of the rule stands. | EV-R-20260319-001-a, EV-R-20260319-004-a, EV-R-20260110-004-a |
 | KR-0217 | **Adds.** Trigger and stop: buy the first move up, stop at the day low. A bankruptcy stays a short. | EV-R-20251212-014-a, EV-R-20251217-002-a; KR-1308 |
 | KR-0216 | **Adds.** First ask whether a price is named. KR-0404 now has five dates instead of two. | KR-1322, KR-1323 |
 | KR-0201 | **Through KR-0005.** His 4 February watchlist sheet grades names with numbers (1, 2, 3, 7), not letters. An A+ grade can rest on news knowledge (IRBT bankruptcy), implying holding rather than quick covering. | EV-R-20260109-012-a, EV-R-20251217-002-a, EV-R-20251218-017-a, EV-R-20251223-004-a |

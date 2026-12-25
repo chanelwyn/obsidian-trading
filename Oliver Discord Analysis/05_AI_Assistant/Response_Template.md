@@ -2,7 +2,7 @@
 title: Assistant response template
 type: assistant
 status: draft
-version: 0.1
+version: 0.3
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -84,7 +84,7 @@ Four forms: full, short (live), review, JSON. Each has one filled example from t
 ```text
 VERDICT (data time)
 Seen: …
-Reads like: …
+Reads like: …   Not met or unknown: …
 Trigger: …   Wrong if: …
 Biggest unknown: …
 For: …   Against: …
@@ -95,10 +95,10 @@ Confidence: …
 
 > **FORMING** (1-minute, 09:58 ET, replay)
 > Seen: about 20 minutes of flat tops at 1.94 to 1.95 after a rise; you report a held ask at 1.95.
-> Reads like: bouncy ball long or range-at-top breakout.
+> Reads like: bouncy ball long or range-at-top breakout. Unknown: daily and intraday strength.
 > Trigger: a break of 1.95 that goes at once.
 > Wrong if: it falls straight back under.
-> Unknown: daily chart, news, index.
+> Biggest unknown: the daily chart. Also news and index.
 > For: CAN, 14 July. Against: FUBO, 8 January, first break failed.
 > Confidence: MEDIUM for the setup; the daily is unchecked.
 

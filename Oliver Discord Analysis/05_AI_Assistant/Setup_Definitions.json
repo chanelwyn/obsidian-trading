@@ -1,5 +1,5 @@
 {
- "version": "0.2",
+ "version": "0.3",
  "source_revision": "42f680f4f13a4145918362d4f4d87f0d69590d54",
  "generated_from": [
   "00_Control/SOURCE_REVISION.json",
@@ -8,6 +8,8 @@
   "01_Data/Evidence.jsonl",
   "01_Data/Evidence_Holdout.jsonl",
   "01_Data/Messages.jsonl",
+  "01_Data/QA_Pairs.jsonl",
+  "01_Data/QA_Pairs_Holdout.jsonl",
   "01_Data/Trades.jsonl",
   "01_Data/Trades_Holdout.jsonl",
   "02_Methodology/Decision_Hierarchy.md",
@@ -65,7 +67,8 @@
   "06_Validation/Holdout_Rule_Check.md",
   "06_Validation/Rule_Check",
   "08_Intermediate/Synthesis/P5-CONTRAST/comparative_cases.jsonl",
-  "08_Intermediate/Synthesis/P7-CON"
+  "08_Intermediate/Synthesis/P7-CON",
+  "08_Intermediate/Synthesis/P7-EVO/section.md"
  ],
  "setups": [
   {
@@ -432,7 +435,7 @@
    "mandatory_conditions": [
     {
      "id": "SET-CAPITULATION-SHORT-M1",
-     "text": "As in the parent entry, plus the following.",
+     "text": "As in the parent entry, plus the following. Parent conditions: SET-CAPITULATION-M1, SET-CAPITULATION-M2, SET-CAPITULATION-M3, SET-CAPITULATION-M4, SET-CAPITULATION-M5.",
      "later_verdict": "supported",
      "note": "Only the turn-wait part is visible: on WVE's \"daily capitulation backside short\" (11 December) he waits until the daily bar breaks the prior low. No intraday capitulation short appears in the holdout."
     },
@@ -695,7 +698,7 @@
    "mandatory_conditions": [
     {
      "id": "SET-CAPITULATION-LONG-M1",
-     "text": "As in the parent entry (real price capitulation; volume x2 for full size; known news that does not drive the trend; a turn signal), with these long-side specifics.",
+     "text": "As in the parent entry (real price capitulation; volume x2 for full size; known news that does not drive the trend; a turn signal), with these long-side specifics. Parent conditions: SET-CAPITULATION-M1, SET-CAPITULATION-M2, SET-CAPITULATION-M3, SET-CAPITULATION-M4, SET-CAPITULATION-M5.",
      "later_verdict": "extended",
      "note": "Price and volume capitulation then a turn or reclaim appear on RERE, ORBS and DVLT. IBRX was bought on news-driven selling; he wrote that news makes capitulation hard. New: The news condition does not hold as a gate (IBRX), and a no-bounce fall can be scalped without a capitulation (JOBY)."
     },
@@ -1870,6 +1873,11 @@
     },
     {
      "id": null,
+     "text": "Later evidence: for the short this is a preference (section 28).",
+     "from": "section 5: stock selection"
+    },
+    {
+     "id": null,
      "text": "Scanners: the Trade Ideas layout he shared on 2024-12-30 holds two \"Bouncy Ball\" top lists. List A: down at least 8% from the prior close (`MaxFCP=-8`). List B: up at least 4% from the close and 3% from the open (`MinFCP=4`, `MinFOP=3`). Both: relative volume at least 1.5, float at least 10M, price 0.5 to 300, five-day average volume at least 500k; today's volume at least 100k (A) or 300k (B). The parameters were read from the file; Oliver did not explain them. See KR-0225 in Stock_Selection.md. [OBSERVED · HIGH] EV-S-20241231-001-a, EV-S-20241231-001-d, EV-S-20241231-001-e",
      "from": "section 5: stock selection"
     },
@@ -1962,6 +1970,7 @@
    "disqualifiers": [
     "No intraday weakness or downtrend (short): the Chinese names of 2024-10-08/09. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a",
     "Neither a gap down nor a daily over-extended uptrend (short): JOBY. [EXPLICIT · MEDIUM] EV-S-20251001-006-a",
+    "Later evidence: this alone no longer rules a stock out (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a",
     "A gap down into daily support: \"can't blindly think short gap down bouncy ball stock\" (TDOC, VTRS). [EXPLICIT · MEDIUM] EV-R-20250228-002-a",
     "A stock already over-extended down that gaps further: no breakdown trade \"unless, they form really really bouncy ball at low\". See CON-101 in Market_Context.md. [EXPLICIT · MEDIUM] EV-R-20250312-010-a, EV-R-20250312-012-a",
     "A strong bull regime (short form). [EXPLICIT · HIGH] EV-R-20250208-024-a, EV-R-20250211-006-a",
@@ -2190,6 +2199,11 @@
     },
     {
      "id": null,
+     "text": "Later evidence: read it as a preference. NFE (daily downtrend, no gap down) and DVLT (a gap up that had faded) were outside both contexts (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a",
+     "from": "section 5: stock selection"
+    },
+    {
+     "id": null,
      "text": "A gap down is necessary, not sufficient (CON-229). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250312-010-a",
      "from": "section 5: stock selection"
     },
@@ -2259,7 +2273,8 @@
     "As in the parent entry (section 17): add on a fresh bouncy ball (NFE), repeat every bouncy ball once the daily bias is set (ENVX), short the whole group when the index breaks (NVDA). [EXPLICIT · MEDIUM] EV-R-20250909-003-a, EV-R-20241101-005-a, EV-R-20250128-022-a"
    ],
    "disqualifiers": [
-    "As in the parent entry (section 18): no intraday downtrend; neither a gap down nor a daily over-extended uptrend; a gap into daily support; a stock already over-extended down that gaps further unless it forms \"really really bouncy ball at low\"; an intact daily uptrend (PONY); a strong bull regime; no short available. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-S-20251001-006-a, EV-R-20250228-002-a, EV-R-20250312-012-a, EV-R-20250429-006-a, EV-R-20250208-024-a"
+    "As in the parent entry (section 18): no intraday downtrend; neither a gap down nor a daily over-extended uptrend; a gap into daily support; a stock already over-extended down that gaps further unless it forms \"really really bouncy ball at low\"; an intact daily uptrend (PONY); a strong bull regime; no short available. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-S-20251001-006-a, EV-R-20250228-002-a, EV-R-20250312-012-a, EV-R-20250429-006-a, EV-R-20250208-024-a",
+    "Later evidence: a stock with neither a gap down nor a daily over-extended uptrend is no longer ruled out for that reason alone (section 28)."
    ],
    "visual_marks": [
     "As in the parent entry (section 7), plus the levels he names on the short side:",
@@ -2537,9 +2552,10 @@
     {
      "case": "Gap-up continuation on a daily runner",
      "looked_like": "Gap-up continuation on a daily runner",
-     "separating_feature": "Gap-up continuation on a daily runner. Looks like a strong stock near its high, but \"they gap up, but i don't trade them breakout long\" (December RGTI, QBTS, QUBT; October China names). [EXPLICIT · MEDIUM] EV-R-20250312-012-a",
+     "separating_feature": "Gap-up continuation on a daily runner. Looks like a strong stock near its high, but \"they gap up, but i don't trade them breakout long\" (December RGTI, QBTS, QUBT; October China names). Not absolute: on 2024-12-10 he bought QBTS out of a long base after a gap up (CON-249). [EXPLICIT · MEDIUM] EV-R-20250312-012-a, EV-R-20241212-002-a",
      "evidence_ids": [
-      "EV-R-20250312-012-a"
+      "EV-R-20250312-012-a",
+      "EV-R-20241212-002-a"
      ]
     },
     {
@@ -3587,11 +3603,12 @@
      ]
     },
     {
-     "case": "Gap-up daily runners",
-     "looked_like": "Gap-up daily runners",
-     "separating_feature": "Gap-up daily runners. They look like strong stocks breaking highs, but he does not take the breakout long (CON-249). [EXPLICIT · MEDIUM] EV-R-20250312-012-a",
+     "case": "Gap-up daily runners that have already capitulated upwards",
+     "looked_like": "Gap-up daily runners that have already capitulated upwards",
+     "separating_feature": "Gap-up daily runners that have already capitulated upwards. They look like strong stocks breaking highs. On 2025-03-11 he said he does not take their breakout long. He did take one after a long base (QBTS, 2024-12-10; CON-249). [EXPLICIT · MEDIUM] EV-R-20250312-012-a, EV-R-20241212-002-a",
      "evidence_ids": [
-      "EV-R-20250312-012-a"
+      "EV-R-20250312-012-a",
+      "EV-R-20241212-002-a"
      ]
     },
     {
@@ -5479,6 +5496,11 @@
     {
      "id": null,
      "text": "The daily sets the side and the opening range supplies the level. FUBO, 2025-01-10: \"FUBO daily 決定了Short every possible setup\" (FUBO's daily decided it: short every possible setup). See KR-0110. [EXPLICIT · HIGH] EV-R-20250111-003-a",
+     "from": "section 6: higher time frame"
+    },
+    {
+     "id": null,
+     "text": "Later evidence: he also plans both sides and takes the one that breaks, so the daily's side is a preference (section 28). EV-R-20260130-008-a, EV-R-20260310-010-a",
      "from": "section 6: higher time frame"
     },
     {

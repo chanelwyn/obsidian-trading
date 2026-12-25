@@ -2,7 +2,7 @@
 title: Assistant context requirements
 type: assistant
 status: draft
-version: 0.1
+version: 0.3
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -20,6 +20,8 @@ What the assistant must have, or ask for, before it reads a chart through the me
 - Answer what you can in the same reply. Mark it partial.
 - A missing item is `unknown`. Do not guess it from the ticker or from memory.
 - Take the user's statements as facts about the market, not as checked facts. Say which ones you rely on.
+- If the user says ‘live’ or ‘today’ and gives one time, take it as the time of the last bar, and say so.
+- If the daily chart is missing, lean to no side, however clear the intraday picture looks.
 
 ## Minimum set
 

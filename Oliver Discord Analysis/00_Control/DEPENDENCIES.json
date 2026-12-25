@@ -304,7 +304,9 @@
     "02_Methodology/",
     "03_Visual_Library/",
     "01_Data/",
-    "06_Validation/"
+    "06_Validation/",
+    "08_Intermediate/Synthesis/P7-CON/",
+    "08_Intermediate/Synthesis/P7-EVO/section.md"
    ],
    "check": "build_assistant.py --check"
   },

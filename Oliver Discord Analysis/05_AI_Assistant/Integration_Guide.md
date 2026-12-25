@@ -2,7 +2,7 @@
 title: Assistant integration guide
 type: assistant
 status: draft
-version: 0.1
+version: 0.3
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -51,7 +51,7 @@ Never load winning cases without the counterexamples.
 For Claude projects, ChatGPT projects or custom GPTs, or the like.
 
 1. Make a new project. Paste the prompt block into its instructions field. If it does not fit, upload `SYSTEM_PROMPT.md` and write in the field: ‘Follow the block in SYSTEM_PROMPT.md.’ Then test that it does.
-2. Upload orders 2 to 4, then the Master Rulebook, then the four data files as far as the product allows.
+2. Upload orders 2 to 4, then the Master Rulebook, then the data files as far as the product allows.
 3. If the product refuses `.json` or `.jsonl`, upload copies ending in `.txt`.
 4. Large data files are usually searched in pieces. Ask for records by ID or by his terms. A missed record is not proof that none exists.
 5. To upload less, export a slice on your computer:
@@ -88,13 +88,13 @@ For the Anthropic API, the OpenAI API or any model with tool (function) calling.
 ```json
 {
   "name": "kb_search",
-  "description": "Search the documented trading method. 'search' finds rules, setups, cases and counterexamples by keyword (English or Chinese). 'cases' finds past trades by context and returns only what was known before the decision. 'show' returns one record by ID. Cite only IDs that this tool returns. An empty result means nothing was found, not that the opposite is true.",
+  "description": "Search the documented trading method. 'search' finds rules, setups, cases and counterexamples by keyword (English or Chinese). 'cases' finds past trades by context and returns only what was known before the decision. 'show' returns one record by ID, also an evidence record (EV-) or a glossary term (TERM-). Cite only IDs that this tool returns. An empty result means nothing was found, not that the opposite is true.",
   "input_schema": {
     "type": "object",
     "properties": {
       "command": {"type": "string", "enum": ["search", "cases", "show"]},
       "query": {"type": "string", "description": "Words for search or cases; the ID for show."},
-      "type": {"type": "string", "enum": ["principle", "setup_condition", "contradiction", "setup", "example", "counterexample", "rule_exception", "failed_trade", "pass", "look_alike", "compared_pair", "later_contradiction"]},
+      "type": {"type": "string", "enum": ["principle", "setup_condition", "contradiction", "term", "setup", "example", "counterexample", "rule_exception", "failed_trade", "pass", "look_alike", "compared_pair", "later_contradiction"]},
       "setup": {"type": "string", "description": "A SET- ID. A parent setup includes its children."},
       "side": {"type": "string", "enum": ["long", "short"]},
       "stage": {"type": "string", "enum": ["S0", "S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8", "ALL", "UNKNOWN"]},

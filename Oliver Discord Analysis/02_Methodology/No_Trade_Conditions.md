@@ -380,6 +380,7 @@ The rules above were frozen on evidence up to 30 November 2025. They were compar
 
 | Rules here | What the later months add | Source |
 |---|---|---|
+| KR-0709 | **Contradicted in that part; read it as a preference.** This is about the part that limits the bouncy-ball short to a gap down or a daily over-extended uptrend. NFE (March 2026, his "A+ Trade") had neither, and on DVLT (January 2026) a gap up had faded. The rest of the rule stands. | EV-R-20260319-001-a, EV-R-20260319-004-a, EV-R-20260110-004-a |
 | KR-0718 | **Through KR-0020.** A development order: master one easy money setup and add size to it before adding other playbooks. A new style such as swing would have to be traded smaller. | EV-S-20260607-007-a, EV-S-20260607-012-a, EV-S-20260319-066-a, EV-S-20260320-047-a |
 | KR-0709 | **Through KR-0024.** A very strong open drive, or a premarket uptrend that breaks its high, can override the bigger-picture bias for the day. | EV-S-20260131-033-a, EV-R-20260305-013-a, EV-S-20260607-003-a, EV-R-20260310-005-a |
 | KR-0710 | **Through KR-0028.** News type matters: offerings are judged by price, size and at-the-market terms; capitulation on news is 'hard mode'. For swing longs he now checks gap-up news first. | EV-R-20251209-004-a, EV-S-20251209-007-a, EV-R-20251224-010-a, EV-R-20260317-005-a |

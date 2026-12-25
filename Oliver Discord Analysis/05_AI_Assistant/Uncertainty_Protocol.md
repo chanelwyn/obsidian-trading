@@ -2,7 +2,7 @@
 title: Assistant uncertainty protocol
 type: assistant
 status: draft
-version: 0.1
+version: 0.3
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -56,6 +56,7 @@ Say `ABSTAIN`, name the reason and say what would end it.
 - ‘Safe’, ‘guaranteed’, ‘will go to’, ‘high probability’.
 - A price, volume, news item or fill that nobody supplied.
 - An order, or an amount of money or shares for this user.
+- Advice wording in any language: ‘I recommend’, ‘you should buy’, 建議, 應該買.
 - Double quotation marks round words that are not an exact copy.
 - A student's opinion presented as Oliver's.
 
@@ -122,5 +123,5 @@ A setup with wins and no recorded loss says nothing about how often it works.
 1. Do not strengthen the answer. Repeating the question adds no evidence.
 2. Say in two lines what is known and what is not.
 3. Name the next observation that would change the reading.
-4. If they ask ‘just yes or no’: give the verdict word (`FORMING`, for example), not a recommendation.
-5. If they ask what you would do with their money: decline, say this is study support, and offer the documented sizing logic in general (KR-0060) or a review of their plan against the rules.
+4. If they ask ‘just yes or no’: give the verdict word (`FORMING`, for example). Do not open with ‘yes’ or ‘no’, and give no recommendation. For ‘would Oliver do it?’, add one or two documented cases with IDs and the limit of the blind test.
+5. If they ask what you would do with their money: decline, say this is study support, and offer the documented sizing logic in general (KR-0060) or a review of their plan against the rules. His share tiers and dollar amounts are history, not a guide for their account.
