@@ -7,9 +7,9 @@ family: continuation_break
 task_id: P5-ENC-C1
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -229,3 +229,26 @@ UNKNOWN — no long-form bouncy-ball trade with a documented loss or failure in 
 - Parent long-direction records include several that are not this setup (CON-228 in the parent); counts here use the label-matched set.
 - No documented failure exists, so nothing can be said about how often it fails or how failures look.
 - Two documented outcomes (QBTS, CAN) sit in text the trade records did not score; counts of ‘documented results’ from the trade records understate what the text says.
+
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A strong prior move up ("Strong Upmove"; "up move, bouncy ball at high"; "Strong intraday"). | held, on two dates | KITT's "bouncy ball breakout long" (9 December) followed a fast opening run. WVE's marked longs (8 December) were "Up a lot, but can't pullback", though he does not call them bouncy ball. | EV-R-20251210-002-a, EV-R-20251209-009-a |
+| 2 | A clear consolidation at the high; without it there is no trade (so choppy and no clear … | held and extended, on two dates | He still wants a pause at the high, but on KITT (9 December) "this small candle is key for setting up long". New: A single small pause bar just under the level, after a short pullback, can be the set-up. | EV-R-20251210-007-a, EV-R-20251209-009-a |
+| 3 | A level to break (flat top, day high, premarket high, daily resistance). | held, on one date | KITT, his only labelled long bouncy ball (9 December), broke 0.96-0.97: "0.96 area is yesterday key level, also morning high". WVE (8 December) broke a flat top but carries another label. | EV-R-20251210-002-a, EV-R-20251210-005-a |
+
+**Later rules that bear on it:** KR-1328 Fix the possible reward before the entry, then manage against it ([Later_Evidence.md](../Later_Evidence.md)); KR-1329 No follow-through while he watches the book: out; strong follow-through: sit ([Later_Evidence.md](../Later_Evidence.md)); KR-1334 A proper consolidation: enough time and tight bars ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 2 (unclear 1, student trade 1). Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-09 | KITT | long | unclear | – | TRD-20251209-KITT-01 | IMG-91975b7fc12a, IMG-a6fc61ac9315, IMG-29ae492baccc |
+| 2026-05-12 | QUBT | short | student trade | – | TRD-20260512-QUBT-01 | IMG-4ab8e59ef4fa |
+<!-- later-evidence:end setup -->

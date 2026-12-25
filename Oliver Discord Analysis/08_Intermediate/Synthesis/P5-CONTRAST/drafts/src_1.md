@@ -29,7 +29,7 @@ Pairs in which the same setup, or the same chart picture, ended differently. Eac
 - **What invalidated the thesis:** For ARVN, buyers defended the 6.01 daily level before the open, and the planned trigger ($6) never broke at his entry.
 - **Recognisable beforehand:** YES — the daily charts, the premarket structure and the $6 level were all visible before the open; only the outcome came later.
 - **Classification:** EXPLICIT · **Confidence:** HIGH — Oliver drew the contrast himself point by point (one review, 2025-05-02), and the same criteria (gap through daily support, weak premarket near the low, short the premarket-support break) are his "ideal case" on a separate date (EV-R-20240922-001-b, APLS 2024-09-20).
-- **Support timing:** retrospective 7, post-outcome 1 (one review posted after the session); contemporaneous 0.
+- **Support timing:** retrospective 7, post-outcome 1 (one review posted after the session); decision-time accounts 0.
 
 ### CC-002 · HIMS versus ZONE: shorting an opening drive up into premarket resistance after a gap down
 - **Setups:** {{SET-OPENING-DRIVE-FAILED}}, {{SET-BOUNCE-SHORT}}
@@ -63,7 +63,7 @@ Pairs in which the same setup, or the same chart picture, ended differently. Eac
 - **What invalidated the thesis:** For TDOC and VTRS the gap-down short premise failed at daily support: the opening flush was bought and never revisited.
 - **Recognisable beforehand:** YES — both daily pictures existed before the open; the recovery is post-outcome information.
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — each side is Oliver's explanation, but the pairing is researcher-made; TDOC and VTRS were not traded, so this contrasts patterns rather than trades, and the ENVX result carries his own "luckily".
-- **Support timing:** retrospective 3, post-outcome 1; contemporaneous 0.
+- **Support timing:** retrospective 3, post-outcome 1; decision-time accounts 0.
 
 ### CC-004 · QBTS versus RR Day 3: bounce shorts after a daily turn
 - **Setups:** {{SET-BOUNCE-SHORT}}, {{SET-DAILY-OVEREXTENDED-TURN}}, {{SET-ANTI}} (RR's membership in ANTI is disputed: CON-006, CON-215)

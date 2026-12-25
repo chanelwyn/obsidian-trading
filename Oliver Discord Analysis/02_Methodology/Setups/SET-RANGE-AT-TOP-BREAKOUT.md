@@ -7,9 +7,9 @@ family: continuation_break
 task_id: P5-ENC-D
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: HIGH
 tags: [oliver-research, setup]
@@ -389,6 +389,29 @@ The ‘known before’ column comes from retrospective reviews.
   - How long must a base last, and does that depend on the size of the up-move? Only PSKY speaks to this.
   - Did he size these after 10:30 differently from opening breakouts? Only SOUN speaks to this.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A strong up-move before the base. | held, on three or more dates | Base breakouts follow large moves: SERV after a big day 1, WVE "Up a lot", KITT after the opening run. | EV-R-20251205-020-a, EV-R-20251209-009-a, EV-R-20251210-007-a |
+| 2 | A shallow base at or near the high. can't pullback at all; form very tigh range just near … | held, on three or more dates | He wants shallow or no pullback (SERV, WVE; KITT and IRBT acceptable "只要今轉pullback 唔係深", as long as it is not deep). A breakout without any flag or pullback is low EV. | EV-R-20251205-020-a, EV-R-20251209-009-a, EV-R-20251205-038-a |
+| 3 | An identifiable top to the base (flat top, last bar high, day high) that serves as the trigger. | held, on three or more dates | Triggers are identifiable tops: SERV opening-range high, KITT 0.97 morning high, UAVS equal day-2 and day-3 highs. | EV-R-20251205-019-a, EV-R-20251210-005-a, EV-R-20260109-008-a |
+| 4 | Depth is graded, not fixed (CON-255). Length is a matter of judgement (section 7). | held and extended, on two dates | Depth and length remain graded: consolidation is judged on time and tightness (8 February), and a pullback that is not deep is acceptable. New: Length has a yardstick: better once it has lasted long enough for price to come back to the 10/20 EMA; tighter is better. | EV-S-20260208-008-a, EV-R-20251205-038-a |
+
+**Later rules that bear on it:** KR-1334 A proper consolidation: enough time and tight bars ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 1 (taken 1). Results of the trades taken: unknown 1. Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2026-01-14 | ASST | long | taken | unknown | TRD-20260114-ASST-03 | IMG-b3f57bf56b09 |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-254 · The preferred late form vs his early finish
@@ -397,6 +420,7 @@ The ‘known before’ column comes from retrospective reviews.
 - **Position B:** He normally finishes around 10:30 ET and sizes down after it. KR-0621 records SOUN at 10:40: "normally I size down a lot". On NIO: "i just 10:30 want to end". EV-R-20250219-015-a, EV-R-20250605-005-a
 - **Possible explanation:** The 10:30 ‘last scan’ partly bridges the two, since it found NIO. Setups that resolve after he stops stay under-traded, and he accepts that.
 - **Status:** OPEN
+- **Later evidence:** leans to one side (Later setups are traded and worth staying for). Entries and missed A+ setups after 10:30 are reviewed with regret, not excluded. Several afternoon marks do not show whether he traded them. EV-R-20260214-006-a, EV-R-20251223-004-a, EV-R-20260418-016-a
 
 ### CON-255 · How shallow the base must be
 

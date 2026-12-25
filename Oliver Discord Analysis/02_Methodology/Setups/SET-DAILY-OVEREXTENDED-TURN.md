@@ -7,9 +7,9 @@ family: reversal
 task_id: P5-ENC-B
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: HIGH
 tags: [oliver-research, setup]
@@ -235,6 +235,30 @@ Trades with no documented result (counted, not listed): 43 of 53, mostly reviews
 - Examples: MEDIUM-LOW. 7 of Oliver's trades have a documented result (6 wins, 1 loss), several with no amount; 43 of 53 linked trades have none. Wins and losses say nothing about frequency.
 - Limits: 62 of 72 Oliver items are retrospective; the RR bar lows are axis estimates; two Patreon posts on this playbook are outside the archive.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | (1) The daily chart is over-extended (a vertical run; "daily over extended" or "daily capi"). | held and extended, on three or more dates | The labelled cases start from a vertical daily run: WVE (11 December), DVLT "daily over extended" (6 January), TPET up over 100% in two days (4 March). New: His daily capitulation scanner screens for a five-day change of at least +10% or -10%, with float and price floors. | EV-R-20251212-002-a, EV-R-20260107-003-a, EV-R-20260305-007-a |
+| 2 | (2) The turn is confirmed: for the short side, the first break of the prior daily bar low … | held and extended, on three or more dates | He repeats the test: "wait daily bar really break prior daily bar low = backside" (11 December), DVLT "still not a backside" (6 January), TPET prior bar low as key level (4 March). New: He also says backside for an intraday turn before a long (GPUS, DCH). On TPET the first marked short, a premarket support break, sat just above the prior daily low. | EV-R-20251212-004-a, EV-R-20260107-003-a, EV-R-20260305-010-a, EV-R-20260305-016-a |
+| 3 | (3) An intraday entry in the new direction: failed opening drive, lower high and support … | held, on three or more dates | Entries wait for an intraday trigger in the new direction: breakdown short with prior bar high stop (WVE), every bounce or breakdown (TPET), higher low (GPUS), level break (DCH). | EV-R-20251212-004-a, EV-R-20260305-013-a, EV-R-20260106-005-a |
+| 4 | Long mirror: over-extended down on the daily, then a gap down and an opening drive up, or an … | held and extended, on two dates | DCH (13 February): "very over extended", so he waited for the turn and bought the 6.65 break about 10:42. NTSK opening capitulation at a daily level, without a stated daily over-extension. New: The long can come later than the open: an intraday backside turn and level break after a gap down into daily support (DCH). | EV-R-20260214-005-a, EV-R-20260214-006-a, EV-R-20260214-012-a |
+
+**Later rules that bear on it:** KR-1338 Back side: confirmed only when the prior daily bar low breaks ([Later_Evidence.md](../Later_Evidence.md)); KR-1302 No new short into a fast leg ([Support_After_a_Fall.md](../Support_After_a_Fall.md)).
+
+**Later trades with a label of this setup:** 2 (unclear 1, taken 1). Results of the trades taken: unknown 1. Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-11 | WVE | short | unclear | – | TRD-20251211-WVE-01 | IMG-c4b0114232ab |
+| 2026-01-06 | DVLT | unclear | taken | unknown | TRD-20260106-DVLT-01 | IMG-750f3ce141f6, IMG-d90823a88d62, IMG-af733a6321bf |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-212 · Day-1 attack on CRML versus the stated Day-2 preference three weeks earlier
@@ -242,6 +266,7 @@ Trades with no documented result (counted, not listed): 43 of 53, mostly reviews
 - **Position B (2025-10-15):** before the open on CRML's first red day, "Very Strong bias short ... first day turn, 90% going down ... im ready to crush opening drive"; the trade became his worst, through a chase. EV-R-20251016-003-a, EV-R-20251016-014-a
 - **Possible explanation:** CRML's first red day also broke the prior bar's low during the session (chart IMG-7d6daca91cbc), so by the January rule it was the attack day; the day closed -19.92%, so the day choice was not what failed, the chasing was (KR-0629). Whether he now waits for Day 2 when Day 1 breaks the prior low is not documented.
 - **Status:** OPEN.
+- **Later evidence:** still open. He plans a first-red-day short on TPET with daily history and a gap down behind it, and also day-2 plays. No new comparison of the two. EV-R-20260305-013-a, EV-S-20260205-003-c
 
 ### CON-213 · ‘The first break of the prior bar low is the day so bearish’ versus first-break days that did not fall
 - **Position A:** SERV, first day below the prior bar low: "this iis the day so bearish"; QSI: expected a break of 3.8 and "big pullback day". EV-R-20250108-005-a, EV-R-20250107-030-a

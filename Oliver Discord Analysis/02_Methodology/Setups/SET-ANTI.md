@@ -7,9 +7,9 @@ family: reversal
 task_id: P5-ENC-B
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -194,6 +194,31 @@ Trades with no documented result (counted, not listed): 5 of 8 — RGTI spots 2-
 - Examples: LOW. 3 of 8 linked trades have a documented result, one of them (RR) is a disputed member and one (PDD) is a pre-name long mirror.
 - Limits: all 15 Oliver items are retrospective or post-outcome accounts; 5 trading dates; the label "Anti" is ambiguous in titles (CON-215).
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | (1) "stock need capitulation, make over extended so that the stock have room to turn". | held, on one date | The one Anti label, DVLT (6 January), names "daily over extended" but no capitulation; he adds it was "still not a backside" and that the tape trapped him without a good chart setup. | EV-R-20260107-001-a, EV-R-20260107-003-a |
+| 2 | (2) "made a big pullback to stop the momentum" (in August: the big red bar that breaks the … | not seen | No Anti-labelled trade names or shows a momentum-stopping pullback. | – |
+| 3 | (3) "bounce back to near high and form lower high". | not seen | No Anti-labelled trade names a bounce to near the high forming a lower high. GPUS and IRBT higher-low longs are not labelled Anti. | – |
+| 4 | (4) "low vol bounce". | not seen | No Anti-labelled trade mentions a low-volume bounce. | – |
+| 5 | No documented trade shows all four checked before entry; the conditions come from teaching … | held, on one date | The only Anti session (DVLT, 6 January) shows no four-condition check; he wrote "don't watch the tape before I find the setup in the chart". No other holdout trade documents the checklist. | EV-R-20260107-001-a, EV-R-20260107-013-a |
+
+**Later rules that bear on it:** none.
+
+**Later trades with a label of this setup:** 2 (unclear 1, taken 1). Results of the trades taken: unknown 1. Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2026-01-05 | GPUS | long | unclear | – | TRD-20260105-GPUS-01 | IMG-d3491d9f6344, IMG-61935c61281d |
+| 2026-01-06 | DVLT | unclear | taken | unknown | TRD-20260106-DVLT-01 | IMG-750f3ce141f6, IMG-d90823a88d62, IMG-af733a6321bf |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-215 · "Anti" as a setup name versus "Anti" as a title on losing trades
@@ -201,6 +226,7 @@ Trades with no documented result (counted, not listed): 5 of 8 — RGTI spots 2-
 - **Position B:** two losing trades carry "Anti" in their titles: "3-April-2025 UAA Anti Opening drive: Don't Trade what you think", posted with "i upload my review of how to lose so much on patreon" (message R-20250404-002), and "25-Sept-2025 Anti Trade RR", a Day-3 short that lost. Both read like lesson titles about a trade not to repeat. EV-R-20250404-001-a, EV-R-20250925-023-a
 - **Possible explanation:** "Anti" may be used in titles for a counter-move or ‘anti-example’ trade, separate from the course setup; or the RR title may mean an attempted ANTI short in the wrong context. The UAA review content is on Patreon, outside the archive, so the title cannot be tested.
 - **Status:** OPEN.
+- **Later evidence:** leans to one side (B: title on a losing review (weak)). The 6 January review titled Anti records a trapped, losing session and a tape mistake. It does not say what Anti means there. EV-R-20260107-001-a, EV-R-20260107-007-a, EV-R-20260107-011-a
 
 ### CON-216 · ‘Spot 1 is ideal’ versus his own entries at spots 2-3 and on the breakdown
 - **Position A:** spot 1 (the lower high) has the highest expected value. EV-R-20250122-034-a, EV-R-20250122-036-a
@@ -216,7 +242,7 @@ Trades with no documented result (counted, not listed): 5 of 8 — RGTI spots 2-
 - What does "Anti" mean in the UAA and RR titles (CON-215)? The UAA review is on Patreon only.
 - No stop, target or size rule specific to ANTI; whether the low-volume bounce (point 4) is checked in practice is not documented.
 - PSKY entry and exit bars remain under ESC-VB-R-2025-08-a-01 and ESC-TB-R-2025-08-a-01 (chart-dependent; for the advanced chart reviewer).
-- Holdout material may add ANTI trades; nothing after 2025-11-30 was read.
+- The later months are covered in section 28.
 
 ## Related documents
 - [Setup_Taxonomy.md](../Setup_Taxonomy.md) · [SET-BOUNCE-SHORT](SET-BOUNCE-SHORT.md) · [SET-DAILY-OVEREXTENDED-TURN](SET-DAILY-OVEREXTENDED-TURN.md) · [SET-CAPITULATION](SET-CAPITULATION.md) · [SET-CAPITULATION-SHORT](SET-CAPITULATION-SHORT.md) · [SET-REVERSAL-PATTERN](SET-REVERSAL-PATTERN.md)

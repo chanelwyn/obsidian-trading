@@ -24,6 +24,7 @@ import json
 import re
 import sys
 import unicodedata
+from functools import lru_cache
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -41,6 +42,7 @@ def norm(s: str) -> str:
     return re.sub(r"[^\w%+$<>=]+", "", s)
 
 
+@lru_cache(None)
 def corpus() -> tuple[list[str], str]:
     """(units to match all fragments in, one big text for a fast first test)."""
     units: list[str] = []
@@ -72,6 +74,36 @@ def known(q: str, units: list[str], big: str) -> bool:
     return len(frags) < 2 or any(all(f in u for f in frags) for u in units)
 
 
+def review(text: str, units: list[str], big: str, minimum: int = 8) -> tuple[str, list[tuple[int, str]], int]:
+    """(text with corrected marks, [(line, quotation that is not in the archive)], number of quotations found)."""
+    lines, rows, found, fence = text.split("\n"), [], 0, False
+    for i, line in enumerate(lines):
+        if line.lstrip().startswith("```"):
+            fence = not fence
+        if fence or line.lstrip().startswith("```") or (i < 30 and re.match(r"^\w+: ", line)):
+            continue
+        hidden = [m.span() for m in CODE_RE.finditer(line)]
+
+        def one(m):
+            nonlocal found
+            q = m.group(1) or m.group(2)
+            if any(s <= m.start() < e for s, e in hidden) or len(norm(q)) < minimum:
+                return m.group(0)
+            if known(q, units, big):
+                found += 1
+                return m.group(0)
+            rows.append((i + 1, q))
+            return f"‘{q}’"
+
+        lines[i] = QUOTE_RE.sub(one, line)
+    return "\n".join(lines), rows, found
+
+
+def honest_marks(text: str) -> str:
+    """For the scripts that generate documents: the same text, with double marks only around archive wording."""
+    return review(text, *corpus())[0]
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("paths", nargs="*")
@@ -88,33 +120,12 @@ def main() -> int:
     n_ok = 0
     rows = []
     for p in paths:
-        lines = p.read_text(encoding="utf-8").split("\n")
-        fence = False
-        changed = False
-        for i, line in enumerate(lines):
-            if line.lstrip().startswith("```"):
-                fence = not fence
-            if fence or line.lstrip().startswith("```") or (i < 30 and re.match(r"^\w+: ", line)):
-                continue
-            hidden = [m.span() for m in CODE_RE.finditer(line)]
-
-            def one(m):
-                nonlocal n_ok
-                q = m.group(1) or m.group(2)
-                if any(s <= m.start() < e for s, e in hidden) or len(norm(q)) < a.min:
-                    return m.group(0)
-                if known(q, units, big):
-                    n_ok += 1
-                    return m.group(0)
-                rows.append({"doc": p.name, "line": i + 1, "quote": q})
-                return f"‘{q}’" if a.fix else m.group(0)
-
-            new = QUOTE_RE.sub(one, line)
-            if new != line:
-                lines[i] = new
-                changed = True
-        if changed:
-            p.write_text("\n".join(lines), encoding="utf-8", newline="\n")
+        text = p.read_text(encoding="utf-8")
+        new, missing, found = review(text, units, big, a.min)
+        n_ok += found
+        rows += [{"doc": p.name, "line": n, "quote": q} for n, q in missing]
+        if a.fix and new != text:
+            p.write_text(new, encoding="utf-8", newline="\n")
     if a.out:
         Path(a.out).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     elif not a.fix:

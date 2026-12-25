@@ -2,11 +2,11 @@
 title: Discretionary Reasoning
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-DH
 generated_by: methodology-researcher
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology, decision-framework]
 ---
@@ -16,7 +16,7 @@ tags: [oliver-research, methodology, decision-framework]
 
 This document explains how Oliver's judgement works inside the stages described in [Decision_Hierarchy.md](Decision_Hierarchy.md): which factors dominate when signals conflict, how observations turn into actions, how he grades setups and sets conviction, where his judgement resists mechanical rules, and what the reconstruction cannot show. It builds on the eleven Phase 5 methodology documents and the 28 comparative case pairs, and adds principles KR-1000 to KR-1006 only for findings about precedence and interaction.
 
-Training material only (US Eastern trading dates 2024-08-19 to 2025-11-24). The holdout was not opened, and the existing rulebook and monthly summaries were not read. Stage labels S0 to S8 refer to the revised hierarchy. This is research into a documented method, not trading advice.
+Training material only (US Eastern trading dates 2024-08-19 to 2025-11-24). The existing rulebook and monthly summaries were not read. What came later is added in the parts marked ‘Later evidence’. Stage labels S0 to S8 refer to the revised hierarchy. This is research into a documented method, not trading advice.
 
 ## Summary
 
@@ -184,7 +184,7 @@ The few links he treats as binary are listed in KR-0909 of [Decision_Hierarchy.m
 - **Language.** Cantonese and mixed-language messages are glossed by extraction agents. The glosses quoted here were checked against the original text.
 - **The order is assembled.** Oliver never wrote the full chain or a ranking of signals (KR-0900, KR-1000).
 - **Late changes are thin.** Overnight holds as a playbook (KR-1123) and the four-stage market model (KR-1117, KR-1121) rest on a few posts from October and November 2025.
-- **Not yet validated.** The framework has not been tested on unseen sessions (the holdout step).
+- **Tested on 34 unseen cases** with a modest gain that can be chance; see [Holdout_Evaluation.md](../06_Validation/Holdout_Evaluation.md).
 - **Student statements are not evidence of the method.** Oliver's own answers in the student room are used; students' views are not.
 
 ## Principles
@@ -270,6 +270,19 @@ Contradictions about the order of stages are in [Decision_Hierarchy.md](Decision
 - **The grade scale below C,** and whether the A+/B/C++/D/F template in student documents is his, remain unresolved (ESC-DB-S-01-01).
 - **Passes.** Seven rejected-trade records are too few to test the gate list (KR-1001) against passes.
 - **Outcome validation.** Whether decisions that follow the precedence order did better cannot be measured with 504 of 655 results missing.
+
+<!-- later-evidence:start topic -->
+## Later evidence (December 2025 to June 2026)
+
+The rules above were frozen on evidence up to 30 November 2025. They were compared with the later months through the 60 master rules ([Holdout_Rule_Check.md](../06_Validation/Holdout_Rule_Check.md)); a rule that is not listed here gained nothing new. New rules: [Later_Evidence.md](Later_Evidence.md), [Support_After_a_Fall.md](Support_After_a_Fall.md).
+
+| Rules here | What the later months add | Source |
+|---|---|---|
+| KR-1001 | **Through KR-0002.** Being able to watch a name acts as a further near-gate: he does not enter what he cannot watch unless the odds are high, and then smaller (late January). | EV-R-20260424-012-a, EV-R-20260110-008-a, EV-R-20251218-017-a, EV-R-20260317-021-a |
+| KR-1003, KR-1006 | **Through KR-0004.** EV now explicitly drives management: re-rate it bar by bar, trim or add, tighten when little reward remains against a far stop, and place the stop wider when potential reward is large. | EV-S-20251220-009-a, EV-R-20260113-043-a, EV-S-20260319-062-a, EV-R-20260321-008-a |
+| KR-1004 | **Through KR-0005.** His 4 February watchlist sheet grades names with numbers (1, 2, 3, 7), not letters. An A+ grade can rest on news knowledge (IRBT bankruptcy), implying holding rather than quick covering. | EV-R-20260109-012-a, EV-R-20251217-002-a, EV-R-20251218-017-a, EV-R-20251223-004-a |
+| KR-1004 | **Through KR-0085.** Reviews lapsed around April 2026: he says he was too lazy about journalling and trading. In June he says he is inclined to drop the weekend review. | EV-R-20260109-002-a, EV-R-20251216-003-a, EV-R-20260410-010-a, EV-R-20260421-012-a |
+<!-- later-evidence:end topic -->
 
 ## Related documents
 

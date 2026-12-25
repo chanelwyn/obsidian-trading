@@ -1,8 +1,7 @@
 {
- "version": "0.1",
+ "version": "0.2",
  "task_id": "P5-TAX",
  "source_revision": "42f680f4f13a4145918362d4f4d87f0d69590d54",
- "generated_at": "2026-12-24T08:49:17+00:00",
  "generated_by": "07_Scripts/build_taxonomy.py from 08_Intermediate/Synthesis/P5-TAX (methodology-researcher)",
  "label_matching": "Python re.search with re.IGNORECASE on each raw label; chart records matched on the JSON dump of interpretation.setup_candidates; a label can match several setups and modifiers",
  "setups": [
@@ -66,6 +65,25 @@
     "short": 47,
     "long": 50,
     "both": 1
+   },
+   "later": {
+    "evidence_count": 23,
+    "oliver_evidence_count": 23,
+    "trade_count": 17,
+    "chart_count": 35,
+    "distinct_dates": 15,
+    "first_seen": "2025-12-15",
+    "last_seen": "2026-04-23",
+    "trade_status": {
+     "missed": 1,
+     "unclear": 7,
+     "taken": 8,
+     "hypothetical": 1
+    },
+    "trade_direction": {
+     "unclear": 1,
+     "long": 16
+    }
    },
    "key_evidence_ids": [
     "EV-R-20240827-006-a",
@@ -138,6 +156,17 @@
    "trade_direction": {
     "unknown": 1,
     "short": 14
+   },
+   "later": {
+    "evidence_count": 0,
+    "oliver_evidence_count": 0,
+    "trade_count": 0,
+    "chart_count": 0,
+    "distinct_dates": 0,
+    "first_seen": null,
+    "last_seen": null,
+    "trade_status": {},
+    "trade_direction": {}
    },
    "key_evidence_ids": [
     "EV-R-20250123-017-a",
@@ -214,6 +243,22 @@
     "long": 36,
     "short": 1,
     "unclear": 2
+   },
+   "later": {
+    "evidence_count": 2,
+    "oliver_evidence_count": 2,
+    "trade_count": 2,
+    "chart_count": 10,
+    "distinct_dates": 2,
+    "first_seen": "2026-03-20",
+    "last_seen": "2026-04-20",
+    "trade_status": {
+     "unclear": 1,
+     "hypothetical": 1
+    },
+    "trade_direction": {
+     "long": 2
+    }
    },
    "key_evidence_ids": [
     "EV-R-20250131-026-a",
@@ -297,6 +342,23 @@
     "short": 27,
     "long": 11
    },
+   "later": {
+    "evidence_count": 5,
+    "oliver_evidence_count": 5,
+    "trade_count": 2,
+    "chart_count": 5,
+    "distinct_dates": 3,
+    "first_seen": "2025-12-11",
+    "last_seen": "2026-05-29",
+    "trade_status": {
+     "unclear": 1,
+     "taken": 1
+    },
+    "trade_direction": {
+     "short": 1,
+     "unclear": 1
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20240914-007-a",
     "EV-R-20241003-004-a",
@@ -369,6 +431,23 @@
    "trade_direction": {
     "long": 1,
     "short": 7
+   },
+   "later": {
+    "evidence_count": 3,
+    "oliver_evidence_count": 3,
+    "trade_count": 2,
+    "chart_count": 3,
+    "distinct_dates": 2,
+    "first_seen": "2026-01-05",
+    "last_seen": "2026-01-06",
+    "trade_status": {
+     "unclear": 1,
+     "taken": 1
+    },
+    "trade_direction": {
+     "long": 1,
+     "unclear": 1
+    }
    },
    "key_evidence_ids": [
     "EV-R-20250122-025-a",
@@ -444,6 +523,21 @@
    "trade_direction": {
     "short": 21
    },
+   "later": {
+    "evidence_count": 3,
+    "oliver_evidence_count": 3,
+    "trade_count": 3,
+    "chart_count": 2,
+    "distinct_dates": 3,
+    "first_seen": "2025-12-04",
+    "last_seen": "2026-03-04",
+    "trade_status": {
+     "unclear": 3
+    },
+    "trade_direction": {
+     "short": 3
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20250917-021-a",
     "EV-R-20251008-050-a",
@@ -506,6 +600,17 @@
    "trade_direction": {
     "short": 5,
     "long": 3
+   },
+   "later": {
+    "evidence_count": 0,
+    "oliver_evidence_count": 0,
+    "trade_count": 0,
+    "chart_count": 0,
+    "distinct_dates": 0,
+    "first_seen": null,
+    "last_seen": null,
+    "trade_status": {},
+    "trade_direction": {}
    },
    "key_evidence_ids": [
     "EV-R-20240820-004-a",
@@ -578,6 +683,27 @@
     "both": 1,
     "unclear": 9
    },
+   "later": {
+    "evidence_count": 35,
+    "oliver_evidence_count": 32,
+    "trade_count": 19,
+    "chart_count": 31,
+    "distinct_dates": 18,
+    "first_seen": "2025-12-09",
+    "last_seen": "2026-06-07",
+    "trade_status": {
+     "unclear": 9,
+     "missed": 3,
+     "watched": 1,
+     "rejected": 1,
+     "student_trade": 4,
+     "hypothetical": 1
+    },
+    "trade_direction": {
+     "long": 1,
+     "short": 18
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20241015-007-a",
     "EV-R-20240912-004-a",
@@ -647,6 +773,23 @@
     "short": 12,
     "long": 1
    },
+   "later": {
+    "evidence_count": 7,
+    "oliver_evidence_count": 6,
+    "trade_count": 3,
+    "chart_count": 13,
+    "distinct_dates": 3,
+    "first_seen": "2026-03-18",
+    "last_seen": "2026-05-20",
+    "trade_status": {
+     "unclear": 1,
+     "student_trade": 1,
+     "hypothetical": 1
+    },
+    "trade_direction": {
+     "short": 3
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20241015-007-a",
     "EV-R-20250131-034-a",
@@ -711,6 +854,23 @@
    "trade_direction": {
     "long": 11,
     "unclear": 1
+   },
+   "later": {
+    "evidence_count": 4,
+    "oliver_evidence_count": 3,
+    "trade_count": 2,
+    "chart_count": 5,
+    "distinct_dates": 3,
+    "first_seen": "2025-12-09",
+    "last_seen": "2026-06-07",
+    "trade_status": {
+     "unclear": 1,
+     "student_trade": 1
+    },
+    "trade_direction": {
+     "long": 1,
+     "short": 1
+    }
    },
    "key_evidence_ids": [
     "EV-R-20240912-004-a",
@@ -786,6 +946,25 @@
     "unclear": 2,
     "long": 2
    },
+   "later": {
+    "evidence_count": 18,
+    "oliver_evidence_count": 18,
+    "trade_count": 16,
+    "chart_count": 35,
+    "distinct_dates": 17,
+    "first_seen": "2025-12-11",
+    "last_seen": "2026-04-22",
+    "trade_status": {
+     "unclear": 11,
+     "taken": 2,
+     "missed": 1,
+     "watched": 1,
+     "rejected": 1
+    },
+    "trade_direction": {
+     "short": 16
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20250108-008-a",
     "EV-R-20250111-007-a",
@@ -844,6 +1023,21 @@
    },
    "trade_direction": {
     "short": 13
+   },
+   "later": {
+    "evidence_count": 2,
+    "oliver_evidence_count": 2,
+    "trade_count": 2,
+    "chart_count": 3,
+    "distinct_dates": 2,
+    "first_seen": "2026-02-06",
+    "last_seen": "2026-04-22",
+    "trade_status": {
+     "unclear": 2
+    },
+    "trade_direction": {
+     "short": 2
+    }
    },
    "key_evidence_ids": [
     "EV-R-20240821-002-a",
@@ -919,6 +1113,26 @@
     "long": 142,
     "unclear": 1
    },
+   "later": {
+    "evidence_count": 35,
+    "oliver_evidence_count": 34,
+    "trade_count": 27,
+    "chart_count": 45,
+    "distinct_dates": 26,
+    "first_seen": "2025-12-02",
+    "last_seen": "2026-06-07",
+    "trade_status": {
+     "taken": 11,
+     "unclear": 7,
+     "missed": 4,
+     "hypothetical": 2,
+     "student_trade": 3
+    },
+    "trade_direction": {
+     "long": 25,
+     "short": 2
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20250517-011-a",
     "EV-R-20250520-015-a",
@@ -993,6 +1207,21 @@
     "long": 41,
     "unclear": 1
    },
+   "later": {
+    "evidence_count": 1,
+    "oliver_evidence_count": 1,
+    "trade_count": 1,
+    "chart_count": 4,
+    "distinct_dates": 1,
+    "first_seen": "2026-01-14",
+    "last_seen": "2026-01-14",
+    "trade_status": {
+     "taken": 1
+    },
+    "trade_direction": {
+     "long": 1
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20240912-003-a",
     "EV-R-20241017-014-a",
@@ -1064,6 +1293,23 @@
     "short": 4,
     "unclear": 1
    },
+   "later": {
+    "evidence_count": 5,
+    "oliver_evidence_count": 5,
+    "trade_count": 3,
+    "chart_count": 10,
+    "distinct_dates": 3,
+    "first_seen": "2025-12-03",
+    "last_seen": "2026-02-05",
+    "trade_status": {
+     "missed": 1,
+     "unclear": 2
+    },
+    "trade_direction": {
+     "long": 1,
+     "short": 2
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20241030-007-a",
     "EV-R-20241111-025-a",
@@ -1134,6 +1380,25 @@
     "both": 1,
     "long": 26
    },
+   "later": {
+    "evidence_count": 13,
+    "oliver_evidence_count": 13,
+    "trade_count": 7,
+    "chart_count": 16,
+    "distinct_dates": 9,
+    "first_seen": "2025-12-03",
+    "last_seen": "2026-04-22",
+    "trade_status": {
+     "hypothetical": 1,
+     "missed": 1,
+     "unclear": 3,
+     "taken": 2
+    },
+    "trade_direction": {
+     "long": 6,
+     "short": 1
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20250117-005-a",
     "EV-R-20250117-014-a",
@@ -1202,6 +1467,21 @@
    },
    "trade_direction": {
     "long": 18
+   },
+   "later": {
+    "evidence_count": 2,
+    "oliver_evidence_count": 2,
+    "trade_count": 2,
+    "chart_count": 6,
+    "distinct_dates": 2,
+    "first_seen": "2025-12-16",
+    "last_seen": "2026-03-10",
+    "trade_status": {
+     "taken": 2
+    },
+    "trade_direction": {
+     "long": 2
+    }
    },
    "key_evidence_ids": [
     "EV-R-20250109-014-a",
@@ -1272,6 +1552,24 @@
     "unclear": 3,
     "long": 15
    },
+   "later": {
+    "evidence_count": 16,
+    "oliver_evidence_count": 16,
+    "trade_count": 10,
+    "chart_count": 15,
+    "distinct_dates": 9,
+    "first_seen": "2025-12-11",
+    "last_seen": "2026-04-17",
+    "trade_status": {
+     "unclear": 5,
+     "taken": 4,
+     "missed": 1
+    },
+    "trade_direction": {
+     "long": 6,
+     "short": 4
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20251008-003-a",
     "EV-R-20250107-014-a",
@@ -1341,6 +1639,17 @@
     "unclear": 1,
     "long": 9
    },
+   "later": {
+    "evidence_count": 0,
+    "oliver_evidence_count": 0,
+    "trade_count": 0,
+    "chart_count": 0,
+    "distinct_dates": 0,
+    "first_seen": null,
+    "last_seen": null,
+    "trade_status": {},
+    "trade_direction": {}
+   },
    "key_evidence_ids": [
     "EV-R-20240914-010-a",
     "EV-R-20241003-004-a",
@@ -1403,6 +1712,23 @@
     "short": 9,
     "long": 5,
     "unclear": 1
+   },
+   "later": {
+    "evidence_count": 9,
+    "oliver_evidence_count": 9,
+    "trade_count": 5,
+    "chart_count": 10,
+    "distinct_dates": 6,
+    "first_seen": "2025-12-04",
+    "last_seen": "2026-04-09",
+    "trade_status": {
+     "taken": 3,
+     "student_trade": 1,
+     "unclear": 1
+    },
+    "trade_direction": {
+     "long": 5
+    }
    },
    "key_evidence_ids": [
     "EV-R-20241017-012-a",
@@ -1471,6 +1797,24 @@
     "long": 8,
     "unclear": 4
    },
+   "later": {
+    "evidence_count": 11,
+    "oliver_evidence_count": 11,
+    "trade_count": 4,
+    "chart_count": 9,
+    "distinct_dates": 6,
+    "first_seen": "2025-12-04",
+    "last_seen": "2026-04-17",
+    "trade_status": {
+     "unclear": 2,
+     "missed": 1,
+     "student_trade": 1
+    },
+    "trade_direction": {
+     "unclear": 1,
+     "short": 3
+    }
+   },
    "key_evidence_ids": [
     "EV-R-20240826-002-a",
     "EV-R-20240826-009-a",
@@ -1528,6 +1872,17 @@
     "both": 3,
     "unclear": 1
    },
+   "later": {
+    "evidence_count": 0,
+    "oliver_evidence_count": 0,
+    "trade_count": 0,
+    "chart_count": 0,
+    "distinct_dates": 0,
+    "first_seen": null,
+    "last_seen": null,
+    "trade_status": {},
+    "trade_direction": {}
+   },
    "key_evidence_ids": [
     "EV-R-20241024-021-a",
     "EV-R-20250213-004-a"
@@ -1535,6 +1890,76 @@
    "confidence": "LOW",
    "confidence_reason": "Few dates and few explicit statements; usage is informal.",
    "notes": ""
+  },
+  {
+   "setup_id": "SET-TRAPPED-GAP",
+   "name": "Trapped gap (stops triggered at the open)",
+   "direction": "short",
+   "family": "opening",
+   "parent": null,
+   "aliases": [
+    "gap analysis",
+    "stop loss trigger",
+    "case 1 (TME post, distance between open and stops)",
+    "trapped buyers"
+   ],
+   "label_patterns": [
+    "\\bgap analysis\\b",
+    "\\bstop loss trigger"
+   ],
+   "working_definition": "A strong day on heavy volume draws in new buyers. The next day the stock opens just under the price where those buyers probably have their stops. He shorts at the open or at the break of the premarket low, because the stop orders then reach the market together. ‘Trapped gap’ is the name on Chan's setup card; Oliver files the trade under \"gap analysis\".",
+   "distinguishing_features": [
+    "Asks who has just bought and where they get out; an opening drive asks whether gap, daily trend and premarket agree (EV-R-20260318-009-a, EV-R-20260226-004-a)",
+    "The open lies just under the likely stops, 3 to 13% in the documented cases (my measurement); far below them the holders may wait or buy more (EV-R-20260318-015-a)",
+    "The stops can only fire once the regular session opens; some NYSE stocks open late (EV-R-20260318-019-a)",
+    "At a daily support close below he takes the other side: HUMA, PSTG (EV-R-20251008-024-a, EV-R-20251204-020-a)",
+    "A 'Tier 1 gap' or 'professional gap' names the kind of gap, not this trade (EV-R-20251008-003-a, EV-R-20251204-006-a)"
+   ],
+   "typical_timeframes": [],
+   "related_setups": [
+    "SET-OPENING-DRIVE",
+    "SET-BREAKDOWN-SHORT",
+    "SET-OPENING-RANGE-BREAK",
+    "SET-CAPITULATION-LONG"
+   ],
+   "evidence_count": 0,
+   "oliver_evidence_count": 0,
+   "trade_count": 0,
+   "chart_count": 0,
+   "distinct_dates": 0,
+   "first_seen": null,
+   "last_seen": null,
+   "trade_status": {},
+   "trade_direction": {},
+   "later": {
+    "evidence_count": 0,
+    "oliver_evidence_count": 0,
+    "trade_count": 2,
+    "chart_count": 2,
+    "distinct_dates": 2,
+    "first_seen": "2026-03-17",
+    "last_seen": "2026-03-19",
+    "trade_status": {
+     "taken": 2
+    },
+    "trade_direction": {
+     "short": 2
+    }
+   },
+   "key_evidence_ids": [
+    "EV-R-20260318-009-a",
+    "EV-R-20260318-015-a",
+    "EV-R-20260318-019-a",
+    "EV-R-20260320-003-a",
+    "EV-R-20260320-007-a",
+    "EV-R-20260320-010-a",
+    "EV-R-20251008-006-a",
+    "EV-R-20240925-018-a"
+   ],
+   "confidence": "LOW",
+   "confidence_reason": "The idea is stated in his own words on seven stocks and six dates, but only two trades in one week show the marked stop price, both told afterwards, without fills, stop or cover.",
+   "notes": "",
+   "added_in": "phase 7 (after the framework freeze)"
   }
  ],
  "modifiers": [

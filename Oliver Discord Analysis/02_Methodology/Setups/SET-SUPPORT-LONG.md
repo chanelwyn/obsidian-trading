@@ -7,9 +7,9 @@ family: continuation_pullback
 task_id: P5-ENC-E
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -256,6 +256,29 @@ Results are documented for 3 of 18 trades, all wins. The 15 trades with unknown 
 - **Examples: LOW.** 3 of 18 trades have a documented result, all wins, and there is no complete documented loss.
 - **Timing of the evidence.** All 25 Oliver items were written after the session. The one PRE_DECISION item (FUBO) is a retrospective account of the plan.
 - **Open questions:** how far below the level a "false" breakdown may go; whether the gap-down-into-support form deserves its own entry; the BURU outcome.
+
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A defined level known in advance. Every documented case names it: $5, 14, 12, 9.2, 0.95, 0.55, … | held, on three or more dates | Levels are named beforehand or as the reason: SPCE 3.71, DVLT daily support, DCH, IBM 221-223.5, SIDU offering price, ABTC 2. | EV-R-20251210-011-a, EV-R-20251224-007-a, EV-R-20260214-012-a |
+| 2 | The level holds, or is reclaimed and held. if really stand above $5 (2025-01-08); if you … | held and extended, on three or more dates | Reclaim or hold triggers ORBS and IRBT longs and the ABTC and UAVS plans. But SPCE's "first dip into this daily support" and DVLT at 0.8701 did not wait. New: A first dip into daily support, or a fast flush into it, may be bought before the level has shown it holds. | EV-R-20260311-009-a, EV-R-20251208-012-a, EV-R-20251203-016-a, EV-R-20251210-011-a, EV-R-20251224-004-a |
+| 3 | After a failed breakdown, a strong rejection rather than a weak bounce near the low. He states … | held, on three or more dates | Strong reclaim is bought (ORBS "super fast", IRBT false breakdown then range-high break, MIST); SIDU sitting on the low with "no price rejection" was shorted. | EV-R-20260422-005-a, EV-R-20260311-009-a, EV-R-20251217-027-a |
+
+**Later rules that bear on it:** KR-1300 Place first: level held, or air below ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1301 A fast leg into a held level favours the bounce ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1303 The first bounce shows who holds the level ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1304 He prefers a turn sign, yet often buys into the fall ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1306 Room: short towards the next level, not at it ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1309 Back at the level on a later day without a bounce: weaker ([Support_After_a_Fall.md](../Support_After_a_Fall.md)).
+
+**Later trades with a label of this setup:** 2 (taken 2). Results of the trades taken: unknown 1, win 1. Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-16 | IRBT | long | taken | unknown | TRD-20251216-IRBT-04 | IMG-bf0f14866908, IMG-79ff7062f96b, IMG-a33637ffc812 |
+| 2026-03-10 | ORBS | long | taken | win | TRD-20260310-ORBS-02 | IMG-25a7d9a5c994, IMG-f01cb98e36ac |
+<!-- later-evidence:end setup -->
 
 ## Contradictions
 - No new contradiction found for this setup. Searched: Oliver evidence on support, false or failed breakdown, reclaim, price rejection and "hold above", together with loss, stop, mistake and "bouncy ball" terms. I also compared the GPUS readings of 2025-10-08 and 2025-10-09.

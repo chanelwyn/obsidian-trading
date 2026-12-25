@@ -2,11 +2,11 @@
 title: Exceptions and Contradictions
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-EXC
 generated_by: methodology-researcher
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology]
 ---
@@ -256,7 +256,6 @@ Other status findings:
 - **CON-006 against CON-215.** The two blocks read the title "25-Sept-2025 Anti Trade RR" differently. The original was posted during the session (R-20250925-023, 11:52 ET) and followed by "yes, RR daily over extended, i wait RR for so long time to play turn". That fits the setup-name reading, which supports CON-006's premise. CON-215 stays OPEN only for the UAA title, whose content is on Patreon, outside the archive.
 - **Mixed statuses inside D1 and D4 are consistent once split.** CON-060 and CON-044 explain the rule and the behaviour; CON-040, CON-083, CON-160 and CON-250 keep the open decision question.
 
-
 ## 3. Contradictions found in this review
 
 Searched for tensions in three places: the counterexamples and limits of all 236 principles that had no CON block, the escalation material, and Oliver's statements on premarket, size and fatigue. The three below were not logged before. Other tensions turned out to be restatements of existing blocks and are not repeated here: sub-$1 names (CON-124), win rate (CON-237), and the "no good trade" wording (resolved as ESC-TB-R-2025-10-b-03).
@@ -285,6 +284,7 @@ Searched for tensions in three places: the counterexamples and limits of all 236
   - (b) His base size was rising in June 2025, so a scalp that is small against his A+ size is large against earlier months.
   - (c) The 2025-06-13 advice is written for a losing streak (KR-0820 in [Psychology.md](Psychology.md)), and 2025-06-16 was not a losing day.
 - **Status:** OPEN. Related: CON-062 in [Psychology.md](Psychology.md), CON-043 and KR-0620 in [Risk_Management.md](Risk_Management.md), CON-277 in [SET-RANGE-SCALP](Setups/SET-RANGE-SCALP.md).
+- **Later evidence:** leans to one side (A: defend when there is little opportunity). With a dull gap list he tells the room to defend and not give back money from the easy period. He does not say whether this means fewer shares or less risk. EV-R-20260326-001-a
 
 ### CON-302 · Tired or unwilling: stop trading, or "be professional"
 
@@ -302,6 +302,7 @@ Searched for tensions in three places: the counterexamples and limits of all 236
   - Evolution also plays a part, since the Lance remark dates from May 2025.
   - Nothing tells him what to do when he is tired on a day with good opportunities, which is exactly the 2025-05-21 case.
 - **Status:** OPEN. Related: KR-0716 in [No_Trade_Conditions.md](No_Trade_Conditions.md); CON-060 in [Psychology.md](Psychology.md) and CON-040 in [Risk_Management.md](Risk_Management.md) (session length).
+- **Later evidence:** no new evidence. Later posts mention stopping early and a tiring session, but none says whether tiredness should end trading.
 
 ## 4. Principles
 
@@ -348,7 +349,6 @@ Searched for tensions in three places: the counterexamples and limits of all 236
   - C setups traded super small still added up to a profit on 2025-03-20, which he put down to luck (EV-R-20250321-031-a).
   - Searched Oliver's text for "[A-D] setup", "A++", "grade" and "評級"; no use contradicts the definition.
 - **Support timing:** decision-time accounts 0, after the fact 9, posted live 0, on 9 dates · **Period:** 2024-11-18 to 2025-06-02
-
 
 ## 5. Exceptions catalogue
 
@@ -482,7 +482,6 @@ These break a principle without a stated condition, and Oliver labels each one a
 | KR-0625, KR-0802 | Down 400 at 10:30, traded on and lost 1,000 | EV-R-20250614-004-a | self-criticism |
 | KR-0618, KR-0615 | ACHR re-shorted into strength | EV-R-20250301-012-a | a loss he reviews as a lesson |
 
-
 ## 6. Escalation verdicts
 
 The 12 interpretive escalations that were still OPEN for the methodology researcher, answered from the original messages (training period only). The same table is written for the coordinator to `08_Intermediate/Synthesis/P5-EXC/escalations.md`. RESOLVED: 9. UNRESOLVED: 3.
@@ -504,7 +503,7 @@ The 12 interpretive escalations that were still OPEN for the methodology researc
 
 ## 7. Open questions and evidence gaps
 
-Ranked by decision impact. These feed Phase 6 validation. Each row says what holdout evidence would settle the question; the holdout itself stays sealed until the framework freeze.
+Ranked by decision impact. These feed Phase 6 validation. Each row says what later evidence would settle the question. The table keeps the state at the freeze; the answers are in the section ‘Later evidence’.
 
 | Rank | Question | Register entries | What would settle it | Impact |
 |---|---|---|---|---|
@@ -529,6 +528,114 @@ Evidence gaps:
 - **Outcomes are mostly missing.** No OPEN timing question can be tested on results from the training archive. Most trades carrying the labels concerned have no documented result (for example, 83 of 107 breakdown trades, CON-237).
 - **The register's explanation types are researcher judgement.** Oliver supplies the reconciling condition in only 12 entries.
 - **The 9 methodology escalations already UNRESOLVED in `01_Data/Escalations.jsonl` are not re-opened here.**
+
+<!-- later-evidence:start register -->
+## Later evidence (December 2025 to June 2026)
+
+The 53 contradictions that were open at the freeze were compared with all later evidence. 7 are settled, 22 lean to one side, 13 are still open and 11 had no new evidence. ‘Settled’ needs a condition that he states himself or keeps to on several dates; one trade settles nothing. The status line of each block keeps the state at the freeze, and a line ‘Later evidence’ below it gives the new one.
+
+| ID | Tension | By June 2026 | Which side, or what decides |
+|---|---|---|---|
+| CON-082 | [Swing trading: "I don't know how" (2025-08) versus overnight holds as a playbook (2025-11)](Strategy_Evolution.md) | settled | Day trade first; swing when day trading stops paying |
+| CON-120 | [Capitulation with news: avoid, or trade?](Stock_Selection.md) | settled | Tradable but hard; no news is the easy case |
+| CON-127 | [Offering gap-downs: bounce or continuation?](Stock_Selection.md) | settled | Price versus offering price decides |
+| CON-160 | [Hold winners on the bar stop versus sell the first spike (cross-setup)](Exit_Logic.md) | settled | Remaining reward decides: far, hold bar stop; near, take |
+| CON-181 | [No chase versus regret over one-way moves that never bounce](No_Trade_Conditions.md) | settled | A: do not chase the extended leg; wait for a bounce |
+| CON-204 | ["No news" as a must versus a winning capitulation long on a news gap](Setups/SET-CAPITULATION.md) | settled | No news is preferred, not a must |
+| CON-250 | ["Hold it" with the bar low vs selling into the first spike](Setups/SET-BREAKOUT-LONG.md) | settled | Remaining reward decides: far, hold bar stop; near, take |
+| CON-002 | [daily over-extended vs daily capitulation](Setup_Taxonomy.md) | leans to one side | Different: capitulation adds a climax to over-extension |
+| CON-004 | [capitulation short timing](Setup_Taxonomy.md) | leans to one side | Wait for the back side on daily capitulation shorts |
+| CON-021 | [‘Context is not the trigger’ versus index-timed entries](Decision_Hierarchy.md) | leans to one side | A: index picks focus, the stock's own break triggers |
+| CON-040 | [How long to trade: stop around 10:30, or keep trading?](Risk_Management.md) | leans to one side | B: keep trading while setups last |
+| CON-083 | [Trading window: end at 10:30, or trade to 1:30](Strategy_Evolution.md) | leans to one side | B: no fixed end while setups remain |
+| CON-086 | ["Back side": intraday lower highs, a 2-minute breakout, a daily prior-bar-low break, or the first big red bar](Strategy_Evolution.md) | leans to one side | Daily sense: prior daily bar low break |
+| CON-103 | ["Back side": a prior-bar-low break or intraday lower highs?](Market_Context.md) | leans to one side | A: daily back side needs a prior daily bar low break |
+| CON-203 | [Volume x2 as the entry signal versus ‘the real capitulation volume comes later’](Setups/SET-CAPITULATION.md) | leans to one side | Volume x2 arms the trade; a turn confirms |
+| CON-205 | [Quick EMA/VWAP targets versus holding for more](Setups/SET-CAPITULATION.md) | leans to one side | Scale out at EMA and VWAP, keep a runner |
+| CON-208 | [Buy the exact bottom versus wait for the right side of the V](Setups/SET-CAPITULATION-LONG.md) | leans to one side | B: turn first; earlier only with small starter size |
+| CON-215 | ["Anti" as a setup name versus "Anti" as a title on losing trades](Setups/SET-ANTI.md) | leans to one side | B: title on a losing review (weak) |
+| CON-225 | ["Bouncy ball" at a low on a long versus ‘not bouncy ball, price rejection’](Setups/SET-BOUNCY-BALL.md) | leans to one side | B: a weak stall at the low means short |
+| CON-249 | [No breakout long on gap-up daily runners vs QBTS 2024-12-10](Setups/SET-BREAKOUT-LONG.md) | leans to one side | B: gap-up breakout long after a pause day |
+| CON-254 | [The preferred late form vs his early finish](Setups/SET-RANGE-AT-TOP-BREAKOUT.md) | leans to one side | Later setups are traded and worth staying for |
+| CON-263 | [Day-trade exits versus holding the multi-day breakout as a swing](Setups/SET-MULTIDAY-BREAKOUT.md) | leans to one side | Entry chart sets the exit chart |
+| CON-273 | [Crash gap-downs: the drive is ‘hard to guess’ vs the Tier 1 gap makes it "more likely"](Setups/SET-OPENING-DRIVE.md) | leans to one side | A: do not guess; act on the first move |
+| CON-277 | [Range scalps: a low-grade fallback vs a deliberate source of income](Setups/SET-RANGE-SCALP.md) | leans to one side | B: deliberate income, though low EV |
+| CON-285 | [‘Wait for volume x2’ versus a loss taken on volume x2](../03_Visual_Library/Comparative_Cases/README.md) | leans to one side | x2 is needed but not enough |
+| CON-286 | [‘Short every setup’ versus "don't chase shorting in day 3"](../03_Visual_Library/Comparative_Cases/README.md) | leans to one side | Short each fresh setup; never chase an extended leg |
+| CON-301 | [‘Go smaller when there is no opportunity’ versus "the beauty of sizing up" three days later](Exceptions_and_Contradictions.md) | leans to one side | A: defend when there is little opportunity |
+| CON-323 | [琴日 ("yesterday") relative to which day?](Trading_Glossary.md) | leans to one side | A: usually the session being reviewed |
+| CON-325 | ["bouncy ball" names opposite directions and a contrast case](Trading_Glossary.md) | leans to one side | Label means consolidation shape; direction follows the break |
+| CON-005 | [daily turn timing](Setup_Taxonomy.md) | still open | – |
+| CON-041 | [Trailing stop timeframe: 1-minute or 2-minute bar?](Risk_Management.md) | still open | – |
+| CON-081 | [Day 1 or day 2 as the attack day, across 2024-12 and 2025-09](Strategy_Evolution.md) | still open | – |
+| CON-084 | [Bar-low stop: 1-minute or 2-minute](Strategy_Evolution.md) | still open | – |
+| CON-085 | [Capitulation short: a checklist in 2025-01 and 2025-07, ‘I cannot short the top’ in 2025-10](Strategy_Evolution.md) | still open | – |
+| CON-102 | [Day 1 or day 2: which is the attack day after a daily turn?](Market_Context.md) | still open | – |
+| CON-126 | [Strongest in the group versus the laggard](Stock_Selection.md) | still open | – |
+| CON-141 | [Wait for the break versus enter before it](Entry_Logic.md) | still open | – |
+| CON-142 | [A 1-minute or a 2-minute trigger bar](Entry_Logic.md) | still open | – |
+| CON-161 | ["You don't need to watch tape for exit" versus tape exits at levels](Exit_Logic.md) | still open | – |
+| CON-212 | [Day-1 attack on CRML versus the stated Day-2 preference three weeks earlier](Setups/SET-DAILY-OVEREXTENDED-TURN.md) | still open | – |
+| CON-237 | [‘Short breakdown higher win rate’ versus a record of failed breakdowns](Setups/SET-BREAKDOWN-SHORT.md) | still open | – |
+| CON-284 | [‘I earn on Day 2’ versus a very strong first-day-turn bias](../03_Visual_Library/Comparative_Cases/README.md) | still open | – |
+| CON-042 | [Stated daily loss caps versus documented losses above them](Risk_Management.md) | no new evidence | – |
+| CON-043 | [Reduce size after losses, or keep A+ size regardless of recent losses?](Risk_Management.md) | no new evidence | – |
+| CON-062 | [Sizing down after losses: endorsed vs criticised](Psychology.md) | no new evidence | – |
+| CON-122 | [Holding up while peers fall: short or long?](Stock_Selection.md) | no new evidence | – |
+| CON-207 | [Capitulation short label on a fast bounce into resistance](Setups/SET-CAPITULATION-SHORT.md) | no new evidence | – |
+| CON-228 | [Extracted trade directions that conflict with the original text or chart](Setups/SET-BOUNCY-BALL.md) | no new evidence | – |
+| CON-275 | [Which daily-capitulation plan is ‘the best case lance really like’?](Setups/SET-OPENING-DRIVE-FAILED.md) | no new evidence | – |
+| CON-302 | [Tired or unwilling: stop trading, or "be professional"](Exceptions_and_Contradictions.md) | no new evidence | – |
+| CON-322 | [食 has three or four senses](Trading_Glossary.md) | no new evidence | – |
+| CON-324 | ["A", "A+" and "tier" are used for different things](Trading_Glossary.md) | no new evidence | – |
+| CON-326 | ["bounce short": 2024 numbered play or a 2025 borrowed mindset](Trading_Glossary.md) | no new evidence | – |
+
+### New contradictions
+
+Six more were found while the later evidence was compared with the frozen rules. CON-420 to CON-422 are in [Support_After_a_Fall.md](Support_After_a_Fall.md), CON-430 and CON-431 in [Later_Evidence.md](Later_Evidence.md).
+
+### CON-400 · Cut at once when wrong versus capitulation starter lots with no hard stop
+- **Position A:** If price does not go his way straight after entry, he cuts on the spot (31 January, said of entries made while watching the book).
+- **Position B:** On IBRX (24 March) two 400-share lots had no stop order, the second bought lower; he says he allowed 1 to 2 dollars.
+- **Possible explanation:** He gives timing difficulty and small starter size as the reason. No rule says which entries may be held against him. The frozen stop rules do not provide for this.
+- **Evidence:** EV-S-20260131-028-a, EV-R-20260325-031-a, EV-R-20260325-019-a, EV-R-20260325-025-a
+- **Status:** OPEN (impact on decisions: high)
+
+### CON-401 · Wait for volume capitulation versus buying a fall without it
+- **Position A:** When price is very over-extended and capitulating, "i must wait for vol capi to signal me to entry" (RERE, 11 March).
+- **Position B:** He bought JOBY for a bounce although there was no capitulation (29 January), and IBM as over-extended enough, with no tape support and 400 shares (23 April).
+- **Possible explanation:** Possibly a smaller bounce scalp has a lower bar than a full capitulation trade. He does not state this.
+- **Evidence:** EV-R-20260312-004-a, EV-S-20260130-007-a, EV-R-20260424-005-a, EV-R-20260424-012-a
+- **Status:** OPEN (impact on decisions: high)
+
+### CON-402 · Daily bias fixes the side versus planning both sides at the open
+- **Position A:** With a failing daily history and a gap down, TPET was to be shorted only (4 March).
+- **Position B:** He planned long above or short below the range (GUTS), planned both sides and bought OLMA after a huge daily gap down, and in June said a very strong open drive should be followed.
+- **Possible explanation:** Possibly one side only when daily history, gap and day count all agree. The June answer lets the open override a higher-timeframe bias.
+- **Evidence:** EV-R-20260305-013-a, EV-R-20260130-008-a, EV-R-20260310-010-a, EV-R-20260310-023-a, EV-S-20260607-003-a
+- **Status:** OPEN (impact on decisions: high)
+
+### CON-403 · Buy the first drive into daily support versus wait and short the bounce
+- **Position A:** He bought into the fall at daily support: PSTG with a resting bid (3 December) and DVLT at 0.8701 (23 December).
+- **Position B:** On NFE (18 March) the drive into daily support was too over-extended; his read was to wait for a bouncy ball and short, not buy the touch.
+- **Possible explanation:** The conditions that separate these are not stated. This is the gap the blind test exposed; see Support_After_a_Fall.md.
+- **Evidence:** EV-R-20251204-022-a, EV-R-20251224-004-a, EV-R-20260319-006-a, EV-S-20260319-070-b
+- **Status:** OPEN (impact on decisions: high)
+
+### CON-404 · A tight stop as grounds for size versus tight stops that shook him out
+- **Position A:** On TPET the whole-dollar level allowed an exit at 0.9950 or 0.9900, so he could be relatively aggressive (5 March).
+- **Position B:** He faults a 1-minute bar stop on TTD and a 2-minute bar stop on HUMA; with huge potential reward the risk should sit at the day low.
+- **Possible explanation:** Likely different cases: a level break with a near invalidation, against a capitulation or trend with large reward. INFERRED; he gives no single rule.
+- **Evidence:** EV-R-20260306-010-a, EV-R-20260227-009-a, EV-R-20260321-008-a
+- **Status:** EXPLAINED (impact on decisions: medium)
+
+### CON-405 · Bouncy ball short daily condition versus the A+ NFE case
+- **Position A:** The frozen bouncy ball rules ask for a gap down or an over-extended up move (with a listed intraday run-up exception).
+- **Position B:** NFE, graded A+ (18 March), was in a daily downtrend with neither; DVLT (9 January) faded a gap up.
+- **Possible explanation:** The daily condition cannot be mandatory. What replaces it, perhaps a drive into support then a consolidation, is not stated.
+- **Evidence:** EV-R-20260319-001-a, EV-R-20260319-004-a, EV-R-20260110-004-a
+- **Status:** OPEN (impact on decisions: medium)
+<!-- later-evidence:end register -->
 
 ## Related documents
 

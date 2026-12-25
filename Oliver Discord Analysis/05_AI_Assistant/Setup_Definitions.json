@@ -1,5 +1,5 @@
 {
- "version": "0.1",
+ "version": "0.2",
  "source_revision": "42f680f4f13a4145918362d4f4d87f0d69590d54",
  "generated_from": [
   "00_Control/SOURCE_REVISION.json",
@@ -15,6 +15,7 @@
   "02_Methodology/Entry_Logic.md",
   "02_Methodology/Exceptions_and_Contradictions.md",
   "02_Methodology/Exit_Logic.md",
+  "02_Methodology/Later_Evidence.md",
   "02_Methodology/Market_Context.md",
   "02_Methodology/Master_Rulebook.md",
   "02_Methodology/No_Trade_Conditions.md",
@@ -44,6 +45,7 @@
   "02_Methodology/Setups/SET-REVERSAL-PATTERN.md",
   "02_Methodology/Setups/SET-SECOND-DAY-PLAY.md",
   "02_Methodology/Setups/SET-SUPPORT-LONG.md",
+  "02_Methodology/Setups/SET-TRAPPED-GAP.md",
   "02_Methodology/Stock_Selection.md",
   "02_Methodology/Strategy_Evolution.md",
   "02_Methodology/Support_After_a_Fall.md",
@@ -405,7 +407,8 @@
     "Examples and outcomes: LOW for any rate. 36 of 136 family trades have a documented result, almost all self-reported, mostly without amounts; losses are documented too, but selection in what he chose to review is unknown.",
     "Share of retrospective evidence: 163 of 214 Oliver items in the parent digest are retrospective (review posts), 36 during execution, 9 pre-decision (temporal classes; nearly all were posted after the session, so in-session evidence is a small minority).",
     "Extraction uncertainty: several directions are inferred (FLNC, BBAI, APLD); some \"short\" trades are bounce shorts after a downside flush; scanner thresholds rest on an XML read of one shared layout (2024-12-30).",
-    "Much of the vocabulary is borrowed from Lance; what Oliver adds (the specific targets, the vol x2 trigger, the four-point list) is stated in his own words, but the boundary is not always clear."
+    "Much of the vocabulary is borrowed from Lance; what Oliver adds (the specific targets, the vol x2 trigger, the four-point list) is stated in his own words, but the boundary is not always clear.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-CAPITULATION.md"
   },
@@ -665,7 +668,8 @@
     "Entries: MEDIUM. Two trigger families documented (tape top; 1-minute bar-low break) on separate dates, but the trigger actually used is recorded for few trades.",
     "Exits: MEDIUM. EMA/VWAP targets and quick covers are consistent; holding remains a stated weakness.",
     "Examples: LOW to MEDIUM. 11 of 39 classified trades have a documented result (8 win, 3 loss, plus one unlabelled front-side loss); KULR and IREN are scalps; selection of what he reviewed is unknown.",
-    "Classification of trades into this child is the researcher's (INFERRED); the child digest itself captures only 15 trades."
+    "Classification of trades into this child is the researcher's (INFERRED); the child digest itself captures only 15 trades.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-CAPITULATION-SHORT.md"
   },
@@ -913,7 +917,8 @@
     "Entries: MEDIUM. Several trigger variants coexist (exact low on tape, failed 2-minute break, level break, prior-bar-high break); which one he used is stated for perhaps a dozen trades.",
     "Exits: HIGH for the target lines; MEDIUM for holding rules.",
     "Examples: MEDIUM. 19 of 60 classified trades have a documented result (14 win, 4 loss, 1 mixed); amounts are mostly unstated and self-reported; the share of wins says nothing reliable about the edge.",
-    "Classification of trades into this child is the researcher's (INFERRED); one \"dip buy\" pullback was excluded and FLNC's direction is inferred."
+    "Classification of trades into this child is the researcher's (INFERRED); one \"dip buy\" pullback was excluded and FLNC's direction is inferred.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-CAPITULATION-LONG.md"
   },
@@ -1182,7 +1187,8 @@
     "Entries: MEDIUM. Plans are explicit, but executed entries with prices exist for only a few trades (RZLV, KULR); the Day 1 versus Day 2 question is settled only by terminology and chart estimates (CON-005, CON-212).",
     "Exits: LOW. Targets vary from quick scalps to holds; his own reviews often say he exited too early.",
     "Examples: MEDIUM-LOW. 7 of Oliver's trades have a documented result (6 wins, 1 loss), several with no amount; 43 of 53 linked trades have none. Wins and losses say nothing about frequency.",
-    "Limits: 62 of 72 Oliver items are retrospective; the RR bar lows are axis estimates; two Patreon posts on this playbook are outside the archive."
+    "Limits: 62 of 72 Oliver items are retrospective; the RR bar lows are axis estimates; two Patreon posts on this playbook are outside the archive.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md"
   },
@@ -1388,7 +1394,8 @@
     "Entries: MEDIUM. Spot ranking is explicit but from one post; only PSKY shows a planned entry carried out.",
     "Exits and stops: LOW. No ANTI-specific stop or target rule; PSKY exits are partly reconstructed from a chart under escalation.",
     "Examples: LOW. 3 of 8 linked trades have a documented result, one of them (RR) is a disputed member and one (PDD) is a pre-name long mirror.",
-    "Limits: all 15 Oliver items are retrospective or post-outcome accounts; 5 trading dates; the label \"Anti\" is ambiguous in titles (CON-215)."
+    "Limits: all 15 Oliver items are retrospective or post-outcome accounts; 5 trading dates; the label \"Anti\" is ambiguous in titles (CON-215).",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-ANTI.md"
   },
@@ -1605,7 +1612,8 @@
     "Entries and stops: MEDIUM. Several explicit entries and stops on separate dates.",
     "Exits: LOW-MEDIUM. Targets are supports or daily levels; management is criticised in his own reviews.",
     "Examples: LOW-MEDIUM. 5 of Oliver's taken trades have a result, four of them inferred from exit wording; 15 of 21 linked trades have none.",
-    "Limits: 27 of 35 Oliver items are retrospective; 15 come from October 2025; the student question is used only as context for Oliver's answer."
+    "Limits: 27 of 35 Oliver items are retrospective; 15 come from October 2025; the student question is used only as context for Oliver's answer.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-BOUNCE-SHORT.md"
   },
@@ -1760,7 +1768,8 @@
     "Entries: LOW. Triggers are inferred from chart records except the ASTS 33 short and the CPNG 23 long.",
     "Exits: MEDIUM for targets (support, VWAP, 20 EMA), stated on three dates.",
     "Examples: LOW. One Oliver win (small) and one failed idea; four of Oliver's six taken trades have no documented result.",
-    "Limits: 11 Oliver items; mixed shapes; two charts viewed for this entry, the rest from chart records."
+    "Limits: 11 Oliver items; mixed shapes; two charts viewed for this entry, the rest from chart records.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-REVERSAL-PATTERN.md"
   },
@@ -1809,7 +1818,7 @@
    "preferences": [
     {
      "id": "SET-BOUNCY-BALL-M5",
-     "text": "For the short form, a gap down or a daily over-extended uptrend (stated once, 2025-09-30; see the short entry). [EXPLICIT · MEDIUM] EV-S-20251001-006-a",
+     "text": "No longer a condition, a preference since the later evidence (section 28). For the short form, a gap down or a daily over-extended uptrend (stated once, 2025-09-30; see the short entry). [EXPLICIT · MEDIUM] EV-S-20251001-006-a",
      "later_verdict": "contradicted",
      "note": "His \"A+ Trade\" NFE (18 March) was in a daily downtrend and its daily chart opens above the prior close; DVLT (9 January) faded a gap-up. INFY gapped down, but the condition is not required. New: Short bouncy balls are praised in daily downtrends (NFE) and after a gap-up fade (DVLT).",
      "from": "section 9 at the freeze; demoted by later evidence"
@@ -2111,7 +2120,8 @@
     "61 of 71 trades have no documented result. The 8 documented results are all wins posted as teaching examples: selection bias is strong, and no frequency or win-rate claim can be made.",
     "Labels are loose by his own account (\"i don't care the name\"). The label digest includes records where \"bouncy\" is a passing word (for example DJT \"also the bouncy\"), and it misses related records without the word (MBOT 2025-02-10, AIIO review of 2025-09-28).",
     "Several extracted trade directions conflict with the text or chart (CON-228), so the 23 \"long\" trade records overstate the long form.",
-    "Visual thresholds (base length, bar size, volume ratio) are not documented; section 8 rests on my reading of twelve images and the chart records."
+    "Visual thresholds (base length, bar size, volume ratio) are not documented; section 8 rests on my reading of twelve images and the chart records.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-BOUNCY-BALL.md"
   },
@@ -2153,7 +2163,7 @@
    "preferences": [
     {
      "id": "SET-BOUNCY-BALL-SHORT-M1",
-     "text": "Gap down or daily over-extended uptrend. Stated once (2025-09-30); HE 2024-09-24 was taken from an intraday run-up rather than a gap down (section 24). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20240925-006-a",
+     "text": "No longer a condition, a preference since the later evidence (section 28). Gap down or daily over-extended uptrend. Stated once (2025-09-30); HE 2024-09-24 was taken from an intraday run-up rather than a gap down (section 24). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20240925-006-a",
      "later_verdict": "contradicted",
      "note": "NFE, graded A+, was a daily downtrend with no gap down (chart) and no over-extended uptrend; DVLT (9 January) faded a gap-up. INFY (gap down) and UPWK (intraday run-up, the listed exception) fit. New: A daily downtrend with intraday weakness into support is enough (NFE).",
      "from": "section 9 at the freeze; demoted by later evidence"
@@ -2368,7 +2378,8 @@
     "area: Examples; confidence: MEDIUM; reason: Six documented wins, all chosen by him; failures aggregate or inferred",
     "11 of the 15 label-matched Oliver records are retrospective; the 40 short trade records under the parent label have 33 without a result.",
     "The child's label filter misses most short bouncy balls; read the parent for the full set.",
-    "The JOBY selection rule is from a single after-hours answer; its scope (does \"gap down\" include gap-downs into support?) is resolved only by combining it with other dates (CON-229)."
+    "The JOBY selection rule is from a single after-hours answer; its scope (does \"gap down\" include gap-downs into support?) is resolved only by combining it with other dates (CON-229).",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md"
   },
@@ -2604,7 +2615,8 @@
     "14 of 17 label-matched records are retrospective; the long form is mostly discussed as a missed trade.",
     "Parent long-direction records include several that are not this setup (CON-228 in the parent); counts here use the label-matched set.",
     "No documented failure exists, so nothing can be said about how often it fails or how failures look.",
-    "Two documented outcomes (QBTS, CAN) sit in text the trade records did not score; counts of ‘documented results’ from the trade records understate what the text says."
+    "Two documented outcomes (QBTS, CAN) sit in text the trade records did not score; counts of ‘documented results’ from the trade records understate what the text says.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md"
   },
@@ -3124,7 +3136,8 @@
     "Many records are hindsight lists of \"easy money\", which overweight successes.",
     "Lance's charts are teaching material, not Oliver's trades.",
     "Several trade reconstructions rest on unclear chart marks (ESC-VB-R-2024-09-b-01, ESC-TB-R-2025-08-a-01).",
-    "Records shared with the bouncy-ball digest are counted in both."
+    "Records shared with the bouncy-ball digest are counted in both.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-BREAKDOWN-SHORT.md"
   },
@@ -3703,7 +3716,8 @@
     "Missing outcomes. 117 of 149 trades have no documented result, and wins are reported far more often than losses. Win counts here say nothing about expectancy.",
     "Label noise. The label patterns catch every \"breakout\" word, including breakout triggers inside reversal setups (section 22) and third-party examples (Lance, SMB). Those were separated by reading, not by rule.",
     "Extraction uncertainties. \"min bar low\" has no stated timeframe (ESC-TB-R-2025-05-b-01). The NIO/XPEV 8k breakout of 2024-12-09 is ambiguous (ESC-TB-R-2024-12-a-01). Whether SOUN 2025-02-18 was taken is unclear (ESC-TB-R-2025-02-a-02). The SMR circle mapping is unconfirmed (ESC-VB-R-2024-10-b-01).",
-    "Open questions. - Does the bouncy-ball exception explain QBTS 2024-12-10 (CON-249)? - When does he hold with the bar low, and when does he sell the spike (CON-250)? - What volume, size or time limits applied to non-low-float breakouts? - No stop distance or loss figures exist beyond single cases."
+    "Open questions. - Does the bouncy-ball exception explain QBTS 2024-12-10 (CON-249)? - When does he hold with the bar low, and when does he sell the spike (CON-250)? - What volume, size or time limits applied to non-low-float breakouts? - No stop distance or loss figures exist beyond single cases.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-BREAKOUT-LONG.md"
   },
@@ -3981,7 +3995,8 @@
     "Shared label. The bouncy-ball long covers the same price action, so the counts split one practice across two setups.",
     "Undefined third-party terms. \"DRC\" is not defined in the training material. Lance's \"long consolidation\" principle reaches Oliver second-hand.",
     "Open escalations. Which leg is RLAY's \"strong upmove\" (ESC-TB-R-2024-09-a-02). The SMR circle mapping (ESC-VB-R-2024-10-b-01).",
-    "Open questions. - How long must a base last, and does that depend on the size of the up-move? Only PSKY speaks to this. - Did he size these after 10:30 differently from opening breakouts? Only SOUN speaks to this."
+    "Open questions. - How long must a base last, and does that depend on the size of the up-move? Only PSKY speaks to this. - Did he size these after 10:30 differently from opening breakouts? Only SOUN speaks to this.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md"
   },
@@ -4256,7 +4271,8 @@
     "Entries: MEDIUM. Several trigger forms, mostly one example each. Exits: MEDIUM. Stops: LOW-MEDIUM.",
     "Examples: LOW. 5 of 24 trades have a documented result. Of Oliver's own day-3 or multi-day breakout trades, only RXRX has a documented result, and there are six documented misses.",
     "Timing of the evidence. 31 of 39 items are retrospective. The PRE_DECISION items are watchlist screenshots, an alert, and one in-session forecast (CAN, 2025-09-25).",
-    "Open questions: - how the short mirror is managed: no executed short with a documented result follows the CPRI rule; - whether the day count starts from a gap or from the volume day; - how the swing portion is handled."
+    "Open questions: - how the short mirror is managed: no executed short with a documented result follows the CPRI rule; - whether the day count starts from a gap or from the volume day; - how the swing portion is handled.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md"
   },
@@ -4553,7 +4569,8 @@
     "Examples: LOW. 21 of 27 trades have no documented result, and two of the six with results do not meet the setup's conditions.",
     "Timing of the evidence. 34 of 35 items are review-channel posts written after the session. The ten DURING_EXECUTION items are retrospective accounts of execution; material from the session itself is limited to intraday screenshots (for example the LYFT status line at 10:48) and one live-room post.",
     "Extraction uncertainty. The digest's label match pulls in breakout-type \"first pullback breakout\" trades and capitulation-type dip buys. These are separated in sections 11 and 22.",
-    "Open questions: the stop in the knife-catch form; whether tape confirmation is required before entry or only validates it afterwards; how far below the support a false breakdown may go before it counts as a real break."
+    "Open questions: the stop in the knife-catch form; whether tape confirmation is required before entry or only validates it afterwards; how far below the support a false breakdown may go before it counts as a real break.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-PULLBACK-LONG.md"
   },
@@ -4794,6 +4811,7 @@
      "TRD-20260310-ORBS-02"
     ],
     "failure": [
+     "TRD-20250108-FUBO-02",
      "TRD-20250108-FUBO-03"
     ],
     "missed": [
@@ -4821,7 +4839,8 @@
     "Entries: MEDIUM. Stops: LOW. No stop price is recorded for any support long.",
     "Examples: LOW. 3 of 18 trades have a documented result, all wins, and there is no complete documented loss.",
     "Timing of the evidence. All 25 Oliver items were written after the session. The one PRE_DECISION item (FUBO) is a retrospective account of the plan.",
-    "Open questions: how far below the level a \"false\" breakdown may go; whether the gap-down-into-support form deserves its own entry; the BURU outcome."
+    "Open questions: how far below the level a \"false\" breakdown may go; whether the gap-down-into-support form deserves its own entry; the BURU outcome.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-SUPPORT-LONG.md"
   },
@@ -5154,7 +5173,8 @@
     "Only 3 of 73 evidence items were posted during the session; the rest are reviews written after the close, including items the extraction tagged `PRE_DECISION` or `DURING_EXECUTION`.",
     "30 of 42 trades have no documented result, and wins rarely carry amounts; the counts say nothing about how often the setup works.",
     "Several examples (IREN, ZONE) sit between this setup and the failed-drive fade, so the label boundary is fuzzy.",
-    "Borrowed third-party material (Lance, a room learned from in September 2025) is mixed with his own trades; borrowed items are marked where the text says so."
+    "Borrowed third-party material (Lance, a room learned from in September 2025) is mixed with his own trades; borrowed items are marked where the text says so.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-OPENING-DRIVE.md"
   },
@@ -5380,7 +5400,8 @@
     "area: Examples; confidence: LOW; basis: Three of Oliver's own trades with results (all wins), no documented loss under this label",
     "All 18 evidence items are retrospective review posts; none was posted during the session.",
     "12 of 16 trades have no documented result. Several are plans (CTMX), studied third-party trades (FUTU, OPEN) or trades he only watched (KDP, SMCI).",
-    "Much of the material is attributed to Lance or an SMB instructor; how far it is Oliver's own practice rests on six taken trades."
+    "Much of the material is attributed to Lance or an SMB instructor; how far it is Oliver's own practice rests on six taken trades.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-OPENING-DRIVE-FAILED.md"
   },
@@ -5410,7 +5431,7 @@
    "preferences": [
     {
      "id": "SET-OPENING-RANGE-BREAK-M2",
-     "text": "A daily bias that the break agrees with. When the range contradicted the daily (FUBO 2025-01-08), he did not short. One documented trade does not follow the daily trend: BURU 2025-10-15, long after the daily \"drop a lot\" (section 24). [EXPLICIT · MEDIUM] EV-R-20250111-003-a, EV-R-20250109-011-a, EV-R-20251016-043-a",
+     "text": "No longer a condition, a preference since the later evidence (section 28). A daily bias that the break agrees with. When the range contradicted the daily (FUBO 2025-01-08), he did not short. One documented trade does not follow the daily trend: BURU 2025-10-15, long after the daily \"drop a lot\" (section 24). [EXPLICIT · MEDIUM] EV-R-20250111-003-a, EV-R-20250109-011-a, EV-R-20251016-043-a",
      "later_verdict": "contradicted",
      "note": "GUTS (29 January): \"long above the range or short below the range ... thats it\". OLMA (9 March): \"we should plan for both side\", then bought despite \"OLMA daily gap down huge\". TPET (5 March): long break planned after a one-day collapse. New: Both sides can be planned and the side that breaks is traded. After a collapse, a stable premarket and an opening-range break is a long because shorts must cover.",
      "from": "section 9 at the freeze; demoted by later evidence"
@@ -5605,7 +5626,8 @@
     "area: Examples; confidence: MEDIUM; basis: Four wins with results, no documented loss",
     "No evidence item was posted during the session. Items tagged `DURING_EXECUTION` are review accounts written after the close.",
     "11 of 15 trades have no documented result. The deck item (TIGR) is a slide label without execution details.",
-    "Overlap: OGN, BEKE and CTMX also sit in the opening-drive entries, so the counts here are not independent of them."
+    "Overlap: OGN, BEKE and CTMX also sit in the opening-drive entries, so the counts here are not independent of them.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md"
   },
@@ -5839,7 +5861,8 @@
     "Entries: MEDIUM. Stops: UNKNOWN. Exits: MEDIUM.",
     "Examples: LOW. 4 of 17 of Oliver's trades have a documented result, all wins, one of them at LOW confidence (Unity). No documented loss.",
     "Timing of the evidence. All of Oliver's items are retrospective, apart from the scanner layout. The PRE_DECISION items are plans told in reviews.",
-    "Overlap. Many Day-2 trades are also breakout, breakdown, bouncy-ball or dip-buy entries; their entry and exit rules live in those entries."
+    "Overlap. Many Day-2 trades are also breakout, breakdown, bouncy-ball or dip-buy entries; their entry and exit rules live in those entries.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-SECOND-DAY-PLAY.md"
   },
@@ -6016,9 +6039,255 @@
     "area: Examples; confidence: LOW; basis: Three wins, two with amounts; no losses documented",
     "Six evidence items on six dates; none posted during the session.",
     "Oliver himself rates the setup low, so it is a minor part of the method, mostly a fallback.",
-    "The LYFT item is a daily pattern caught by the label pattern, not a scalp."
+    "The LYFT item is a daily pattern caught by the label pattern, not a scalp.",
+    "<!-- later-evidence:start setup -->"
    ],
    "document": "02_Methodology/Setups/SET-RANGE-SCALP.md"
+  },
+  {
+   "setup_id": "SET-TRAPPED-GAP",
+   "name": "Trapped gap (stops triggered at the open)",
+   "aliases": [
+    "gap analysis",
+    "stop loss trigger",
+    "case 1 (TME post, distance between open and stops)",
+    "trapped buyers"
+   ],
+   "direction": "short",
+   "family": "opening",
+   "parent": null,
+   "definition": "A strong day on heavy volume draws in new buyers. The next day the stock opens just under the price where those buyers probably have their stops. He shorts at the open or at the break of the premarket low, because the stop orders then reach the market together. ‘Trapped gap’ is the name on Chan's setup card; Oliver files the trade under \"gap analysis\".",
+   "thesis": "His chain of thought on TME, step by step [EXPLICIT · MEDIUM]: 1. A long downtrend, then one strong day: \"break the lower high\", \"and show big green bar, and vol spike\". EV-R-20260318-004-a 2. Who bought? \"i can assume some swing trader enter this day\". EV-R-20260318-009-a 3. Where do they get out? \"if they long this breakout, stop loss will set near term support low\". EV-R-20260318-009-a 4. Where does the stock open? \"just open at stop loss price low -> then they will cut loss at open just simple like that\". EV-R-20260318-015-a 5. When can the stops fire? \"the stop loss only will be triggered at open hour -> mean 9:30\". EV-R-20260318-019-a 6. What follows? He trusts that the stock \"will just run lower by this triggered stop loss order\". EV-R-20260318-019-a Nobody saw these orders. The stops are his assumption about other traders: \"i can assume\". [EXPLICIT · HIGH] EV-R-20260318-009-a The same idea in earlier cases. HIMS: \"note that range all buyer and vol : they are negative because of this news and gap down\". BMEA: \"imagine you are the one who bought yesterday\". PSTG: ‘once they dump, it often drives down at the open’. [EXPLICIT · MEDIUM] EV-R-20250624-008-a, EV-R-20251008-006-a, EV-R-20251204-015-a The root is a belief from 2024: people cut losses harder than they buy. He gives no figures. [EXPLICIT · MEDIUM] EV-R-20240925-018-a",
+   "mandatory_conditions": [
+    {
+     "id": "SET-TRAPPED-GAP-M1",
+     "text": "A strong day on heavy volume just before the gap. Without it there are no new buyers to trap. [EXPLICIT · LOW] EV-R-20260318-009-a, EV-R-20260320-003-a",
+     "later_verdict": "added_later",
+     "note": "Written after the framework freeze; not tested out of sample."
+    },
+    {
+     "id": "SET-TRAPPED-GAP-M2",
+     "text": "An open under their likely stops, and not far under them. [EXPLICIT · LOW] EV-R-20260318-015-a, EV-R-20260320-007-a How far is too far? These are my figures from the charts, taken after the fact; the levels for TME, BMEA and HUMA are approximate. [INFERRED · LOW] | Case | Gap against the prior close | Likely stop or lost level | Open under it by | What he did | |---|---|---|---|---| | TME 2026-03-17 | −15% | \"ST\" at about 13.2 | 3% | shorted | | DVLT 2026-03-19 | −15% | \"ST\" at 0.86 | 8% | shorted | | MSTR 2025-12-01 | −5% | 174.71, prior low | 4% | marked shorts | | HIMS 2025-06-23 | −25% | 50.99, floor of the range | 6% | marked shorts | | BMEA 2025-10-07 | −26% | 2.15, low of the strong day | 8% | marked a short | | HUMA 2025-10-07 | −21% | about 2.18, prior low | 10% | bought at the support below | | PSTG 2025-12-03 | −17% | 90.54, prior low | 13% | bought at the support below | | TME, had it opened at 10 | −34% | \"ST\" at about 13.2 | 24% | his ‘case 2’: holders may wait |",
+     "later_verdict": "added_later",
+     "note": "Written after the framework freeze; not tested out of sample."
+    },
+    {
+     "id": "SET-TRAPPED-GAP-M3",
+     "text": "The size of the gap does not separate the cases. The distance between the open and the stops does: 3 to 13% against about 24%. Where the line lies in between is UNKNOWN. [INFERRED · LOW]",
+     "later_verdict": "added_later",
+     "note": "Written after the framework freeze; not tested out of sample."
+    }
+   ],
+   "preferences": [
+    {
+     "id": null,
+     "text": "UNKNOWN — not documented (searched: the TME and DVLT posts, room posts of 17 to 20 March 2026). He names neither index nor sector.",
+     "from": "section 4: market environment"
+    },
+    {
+     "id": null,
+     "text": "The market was weak that month (\"when the market down\", 19 March), but he does not link this to the two trades. [CONTEXT_DEPENDENT · LOW] EV-S-20260320-020-a",
+     "from": "section 4: market environment"
+    },
+    {
+     "id": null,
+     "text": "One strong day with unusual volume just before the gap: \"vol spike\" (TME), \"the vol signal so many new buyer\" (DVLT). On the charts both days have the highest volume since about mid-January. [EXPLICIT · MEDIUM] EV-R-20260318-004-a, EV-R-20260320-003-a · Charts: IMG-9c1b0199ef96, IMG-c449bed42654",
+     "from": "section 5: stock selection"
+    },
+    {
+     "id": null,
+     "text": "A day that tempts a swing buyer: a broken lower high after a long fall (TME), or a move out of a range of \"almost 3 month\" that looks \"very attractive\" (DVLT). [EXPLICIT · MEDIUM] EV-R-20260318-004-a, EV-R-20260320-003-a",
+     "from": "section 5: stock selection"
+    },
+    {
+     "id": null,
+     "text": "News: not named in the core cases. In the older ones fresh news made the gap (\"trapped by the fresh news gap\"). [EXPLICIT · MEDIUM] EV-R-20251008-003-a, EV-R-20250624-004-a",
+     "from": "section 5: stock selection"
+    },
+    {
+     "id": null,
+     "text": "UNKNOWN — price, float, minimum volume and shares to borrow (searched as in section 4). The two stocks opened at 12.81 and 0.79. [OBSERVED · HIGH] IMG-0afc9e02e6c1, IMG-fc118e2ca69d",
+     "from": "section 5: stock selection"
+    },
+    {
+     "id": null,
+     "text": "The daily chart carries the idea. Both core stocks were weak before the strong day: \"so long term down trend\" (TME), \"down trend, range for almost 3 month\" (DVLT). [EXPLICIT · MEDIUM] EV-R-20260318-004-a, EV-R-20260320-003-a",
+     "from": "section 6: higher time frame"
+    },
+    {
+     "id": null,
+     "text": "A weak daily chart is no condition: HIMS, BMEA and PSTG came from a rise or from a range near the highs. [OBSERVED · MEDIUM] IMG-1bfd005bf74e, IMG-f367e8bdfa7f, IMG-ced6e5ae4e80",
+     "from": "section 6: higher time frame"
+    },
+    {
+     "id": null,
+     "text": "Room below the open is not mentioned for TME and DVLT. On HUMA he did name the next daily support, \"1.5-1.6\". [EXPLICIT · MEDIUM] EV-R-20251008-019-a",
+     "from": "section 6: higher time frame"
+    }
+   ],
+   "optional_confirmation": [
+    "A weak premarket: lower highs, lower lows and a flat support (DVLT). For TME he only points to his class notes on \"gap analysis and pre market price action\". [EXPLICIT · LOW] EV-R-20260320-010-a, EV-R-20260318-025-a",
+    "Fresh bad news. It catches long-term holders too. [EXPLICIT · MEDIUM] EV-R-20251008-003-a",
+    "A failed bounce is not needed first: TME was a short at the first trade. [EXPLICIT · MEDIUM] EV-R-20260318-019-a",
+    "UNKNOWN — order book and tape. A student asked during the session whether he had used Level 2 on DVLT; his reply does not say. [EXPLICIT · MEDIUM] EV-S-20260319-077-a, EV-S-20260319-079-a"
+   ],
+   "entry_triggers": [
+    "TME: the first trading once the NYSE opens the stock, \"no matter 9:30:30 or 9:31:00\". He names no price level. [EXPLICIT · MEDIUM] EV-R-20260318-019-a",
+    "DVLT: the break of the flat premarket support, \"0.78 flat support line for breakout short\". [EXPLICIT · MEDIUM] EV-R-20260320-010-a",
+    "Neither trigger is new. The first belongs to the opening drive, the second to the breakdown short. New is the reason to trust it. [INFERRED · MEDIUM] EV-R-20260318-019-a, EV-R-20260320-010-a",
+    "At the open, about 9:30 to 9:31. Some NYSE stocks open later, and the stops wait with them: \"but NYSE have late open\". HIMS was once still closed six minutes after 9:30. [EXPLICIT · MEDIUM] EV-R-20260318-019-a, EV-R-20250226-017-a",
+    "UNKNOWN — how late the trade can still be entered. On HIMS he also liked two later drops, at about 10:05 and 12:27. [EXPLICIT · MEDIUM] EV-R-20250624-021-a, EV-R-20250624-023-a"
+   ],
+   "invalidation": [
+    "Before the entry: an open far under the stops. Holders may then \"wait a moment, to see if tme can bounce some, or even think buying more\". [EXPLICIT · MEDIUM] EV-R-20260318-015-a",
+    "After the entry: UNKNOWN — not documented (searched: the TME and DVLT posts and charts, room posts of 17 to 20 March 2026).",
+    "My reading: a return above the marked stop price would break the idea. In the six cases where the high of the day can be read, it stayed below the lost level. That is known only afterwards. [INFERRED · LOW] IMG-0afc9e02e6c1, IMG-fc118e2ca69d, IMG-1bfd005bf74e, IMG-c4e4e061cc93, IMG-ced6e5ae4e80, IMG-fe42a6acbc56"
+   ],
+   "stop": [
+    "UNKNOWN — not documented (searched: the TME and DVLT posts and charts, room posts of 17 to 20 March 2026, trade records TRD-20260317-TME-01 and TRD-20260319-DVLT-01).",
+    "Careful with the charts: \"ST\" marks the stop of the trapped buyers, not his own. [EXPLICIT · HIGH] EV-R-20260318-009-a, EV-R-20260320-007-a",
+    "In general his stop sits at the trigger (KR-0057 in Master_Rulebook.md). Whether he used that here is unknown."
+   ],
+   "profit_taking": [
+    "He describes the end of the move, not his exit: selling goes on \"until all stop loss order being taking out\". [EXPLICIT · LOW] EV-R-20260318-023-a",
+    "UNKNOWN — target and cover price (searched as in section 14).",
+    "A possible end is the next daily support. HUMA fell to 1.61 (support \"1.5-1.6\"), PSTG to 68.34 (line at 69.12), and at these places he bought. For TME and DVLT he says nothing of the kind. [INFERRED · LOW] EV-R-20251008-019-a, EV-R-20251204-020-a",
+    "UNKNOWN — holding, adding and reducing the short (searched as in section 14).",
+    "On DVLT he traded \"long and short\" and was flat by 10:07. When he changed sides is not stated. The account total covers both sides, so the share of the short is unknown. [EXPLICIT · MEDIUM] EV-S-20260319-079-a, EV-S-20260319-078-a"
+   ],
+   "disqualifiers": [
+    "An open far under the stops (his ‘case 2’). After a gap of about 30% or more he usually lets the open decide (KR-1308 in Support_After_a_Fall.md). [EXPLICIT · MEDIUM] EV-R-20260318-015-a",
+    "No room: a gap that lands on his own target leaves nothing to short (DFLI). [EXPLICIT · MEDIUM] EV-R-20251007-020-a",
+    "Day 3 of a slide. On RR he shorted another gap down, lost, and wrote \"don't chase shorting in day 3 over extended down move\". [EXPLICIT · HIGH] EV-R-20250926-019-a",
+    "The last two come from other gap trades; he does not repeat them for TME or DVLT."
+   ],
+   "visual_marks": [
+    "Before the open DVLT showed \"lower high, lower low, then 0.78 flat support line\". For TME he posted no intraday chart. [EXPLICIT · MEDIUM] EV-R-20260320-010-a",
+    "At the open the selling starts with the first trade. The first 2-minute bar of DVLT fell from 0.795 to about 0.715 on 5.5M shares. [OBSERVED · HIGH] IMG-78fe86788ce1",
+    "After that the two differ. TME fell all day and closed at 11.43, near its low of 11.33. DVLT made its low of 0.69 within four minutes and closed at 0.797, a little above its open. The pressure can last a day or a few minutes. [OBSERVED · HIGH] IMG-0afc9e02e6c1, IMG-78fe86788ce1, IMG-fc118e2ca69d",
+    "Viewed for this entry: TME (IMG-9c1b0199ef96, IMG-4fac6144cbcb, IMG-0afc9e02e6c1) and DVLT (IMG-c449bed42654, IMG-054af257477e, IMG-df27c344465e, IMG-78fe86788ce1).",
+    "TME, daily. A fall from about 26 to 13.4 within six months, then a green bar on 16 March (low 14.51, high 15.46). A red line marked \"ST\" runs at about 13.2, under the lows of 5 to 12 March. On 17 March the open at 12.81 is circled. The high is 13.00, so the price never came back to the line. [OBSERVED · HIGH] IMG-4fac6144cbcb, IMG-0afc9e02e6c1",
+    "DVLT, daily. Weeks of sideways trade, then a gap up on 18 March (low 0.86, high 0.99). The line marked \"ST\" runs at 0.86, under that very bar. On 19 March the open at 0.79 is circled. The high is 0.82, again under the line. [OBSERVED · HIGH] IMG-c449bed42654, IMG-054af257477e, IMG-fc118e2ca69d",
+    "DVLT, 2-minute, before the open. From 0.91 at about 07:00 the price makes lower highs; six are marked. From about 07:20 it trades under 0.86, apart from one spike. A flat line runs under two lows at 0.78, with a circle where it would break. [OBSERVED · HIGH] IMG-df27c344465e",
+    "So he draws the likely stop in two different places: under the last base (TME) and under the breakout bar (DVLT). He gives no rule for the choice. [INFERRED · MEDIUM] IMG-4fac6144cbcb, IMG-c449bed42654"
+   ],
+   "look_alikes": [
+    {
+     "case": "",
+     "looked_like": "",
+     "separating_feature": "",
+     "evidence_ids": [
+      "EV-R-20260226-002-a",
+      "EV-R-20260226-004-a"
+     ]
+    },
+    {
+     "case": "",
+     "looked_like": "",
+     "separating_feature": "",
+     "evidence_ids": [
+      "EV-R-20251008-006-a",
+      "EV-R-20251008-015-a"
+     ]
+    },
+    {
+     "case": "",
+     "looked_like": "",
+     "separating_feature": "",
+     "evidence_ids": [
+      "EV-R-20251202-003-a"
+     ]
+    },
+    {
+     "case": "",
+     "looked_like": "",
+     "separating_feature": "",
+     "evidence_ids": [
+      "EV-R-20260320-010-a"
+     ]
+    },
+    {
+     "case": "",
+     "looked_like": "",
+     "separating_feature": "",
+     "evidence_ids": [
+      "EV-R-20260318-015-a",
+      "EV-R-20260310-005-a",
+      "EV-R-20260310-020-a",
+      "EV-R-20251111-011-a"
+     ]
+    },
+    {
+     "case": "",
+     "looked_like": "",
+     "separating_feature": "",
+     "evidence_ids": [
+      "EV-R-20260130-008-a",
+      "EV-R-20260130-012-a"
+     ]
+    },
+    {
+     "case": "",
+     "looked_like": "",
+     "separating_feature": "",
+     "evidence_ids": [
+      "EV-R-20251008-024-a",
+      "EV-R-20251204-020-a"
+     ]
+    },
+    {
+     "case": "",
+     "looked_like": "",
+     "separating_feature": "",
+     "evidence_ids": [
+      "EV-R-20260321-011-a"
+     ]
+    },
+    {
+     "case": "",
+     "looked_like": "",
+     "separating_feature": "",
+     "evidence_ids": [
+      "EV-R-20251217-002-a"
+     ]
+    }
+   ],
+   "examples": {
+    "success": [
+     "TRD-20260317-TME-01",
+     "TRD-20260319-DVLT-01"
+    ],
+    "failure": [],
+    "missed": [
+     "TRD-20251203-PSTG-01",
+     "TRD-20250214-SERV-01"
+    ]
+   },
+   "counts": {
+    "before_freeze": {
+     "evidence": 0,
+     "trades": 0,
+     "charts": 0
+    },
+    "after_freeze": {
+     "evidence": 0,
+     "trades": 2,
+     "charts": 2
+    }
+   },
+   "confidence": "LOW",
+   "limitations": [
+    "area: Thesis (trapped buyers); confidence: MEDIUM; basis: His own words on seven stocks and six dates, nearly all after the session",
+    "area: Conditions; confidence: LOW; basis: Two cases in one week; the distance is my own measurement",
+    "area: Entries; confidence: LOW; basis: One example for each trigger",
+    "area: Stops and exits; confidence: UNKNOWN; basis: Nothing documented",
+    "area: Examples; confidence: LOW; basis: Two wins without fills; losses may be missing",
+    "Hindsight. The TME posts were written shortly before midnight New York time, the DVLT posts shortly after. No plan from before an open exists.",
+    "Assumed orders. That stops lay at the marked prices is his guess. The fall itself does not prove it.",
+    "Missing sources. The class notes on gap analysis, an intraday chart of TME, and all fills.",
+    "What would raise the confidence: a plan posted before the open, a third stock with a marked stop, and one losing case."
+   ],
+   "document": "02_Methodology/Setups/SET-TRAPPED-GAP.md"
   }
  ]
 }

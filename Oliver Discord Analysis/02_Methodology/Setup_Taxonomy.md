@@ -2,11 +2,11 @@
 title: Setup Taxonomy
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-TAX
 generated_by: methodology-researcher (content); 07_Scripts/build_taxonomy.py (rendering)
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology, setups, taxonomy]
 ---
@@ -14,18 +14,18 @@ tags: [oliver-research, methodology, setups, taxonomy]
 
 ## Purpose and scope
 
-This document names the trading setups that recur in Oliver's training-period material (US Eastern trading dates up to 2025-11-30) and maps his raw labels onto them. It is the reference list for the [Setup Encyclopedia](Setup_Encyclopedia.md) and every other methodology document. The machine-readable version is [setup_taxonomy.json](setup_taxonomy.json).
+This document names the trading setups that recur in Oliver's training-period material (US Eastern trading dates up to 2025-11-30) and maps his raw labels onto them. One setup, the trapped gap, was added after the framework freeze. It is the reference list for the [Setup Encyclopedia](Setup_Encyclopedia.md) and every other methodology document. The machine-readable version is [setup_taxonomy.json](setup_taxonomy.json).
 
 - A **setup** is a repeatable pattern with a thesis and an entry. A **modifier** qualifies a setup: context (daily over-extension, gaps, news), quality grade (A+), volume, day count, level or execution tactic.
 - Raw labels were recorded verbatim during extraction. Each canonical entry lists the regular expressions that map labels to it; one label can belong to several setups and modifiers (for example "bouncy ball breakdown short").
-- Counts are computed by script from `01_Data` (training data only). Evidence counts include student statements; `oliver_evidence_count` in the JSON gives Oliver's share. Counts measure how often a name was used, not how good or reliable the setup is.
+- Counts are computed by script from `01_Data`. They cover the training period; the column ‘Later trades’ and the lines ‘Later evidence’ give December 2025 to June 2026. Evidence counts include student statements; `oliver_evidence_count` in the JSON gives Oliver's share. Counts measure how often a name was used, not how good or reliable the setup is.
 
 ## Summary
 
-- 22 setups in 6 families and 61 modifiers.
+- 23 setups in 6 families and 61 modifiers.
 - 990 distinct raw labels (2,895 occurrences): 63.7% of occurrences map to a setup and 98.3% to a setup or modifier; 0 labels used three or more times are unmapped.
 - Most used: Capitulation (219), Breakout long (205), Bouncy ball (137), Breakdown short (134), Daily over-extended turn (76), Opening drive (73).
-- Confidence: HIGH 11, MEDIUM 9, LOW 2.
+- Confidence: HIGH 11, MEDIUM 9, LOW 3.
 
 ## Family tree
 
@@ -55,35 +55,37 @@ This document names the trading setups that recur in Oliver's training-period ma
   - `SET-OPENING-DRIVE` Opening drive (either)
   - `SET-OPENING-DRIVE-FAILED` Failed opening drive (fade the drive once it fails) (either)
   - `SET-OPENING-RANGE-BREAK` Opening range breakout / breakdown (either)
+  - `SET-TRAPPED-GAP` Trapped gap (stops triggered at the open) (short)
 - **range**
   - `SET-RANGE-SCALP` Range scalp (buy the range low, sell the range high) (either)
 
 ## Setups at a glance
 
-| ID | Name | Direction | Main aliases | Evidence | Trades | Charts | Dates | Period | Confidence |
-|---|---|---|---|---|---|---|---|---|---|
-| `SET-CAPITULATION` | Capitulation (intraday exhaustion reversal) | either | "capitulation", "capi", "capitulation trade", "capitulate" | 219 | 121 | 204 | 100 | 2019-10-01 to 2025-11-12 | HIGH |
-| `SET-CAPITULATION-SHORT` | Capitulation short (upside capitulation, short the top or turn) | short | "capi short", "capitulation short", "capitulation upside", "top capi short" | 28 | 15 | 39 | 21 | 2024-05-13 to 2025-10-20 | HIGH |
-| `SET-CAPITULATION-LONG` | Capitulation long (downside capitulation, buy the bottom or turn) | long | "capitulation long", "capi long", "capi bounce", "capitulation bounce" | 52 | 40 | 86 | 40 | 2024-11-06 to 2025-10-23 | HIGH |
-| `SET-DAILY-OVEREXTENDED-TURN` | Daily over-extended turn (daily capitulation playbook) | either | "daily over extended", "daily over extended turn", "daily capitulation", "daily capi" | 76 | 53 | 87 | 49 | 2019-11-06 to 2025-11-13 | HIGH |
-| `SET-ANTI` | ANTI (first lower high / higher low after a capitulation, 關鍵買賣點) | either | "Anti", "Anti setup", "Anti trade", "Anti concept" | 15 | 8 | 9 | 5 | 2024-08-26 to 2025-10-07 | MEDIUM |
-| `SET-BOUNCE-SHORT` | Bounce short (lower-high short) | short | "bounce short", "lower high short", "short the bounce", "bounce back to EMA short" | 37 | 21 | 33 | 20 | 2024-08-28 to 2025-10-23 | MEDIUM |
-| `SET-REVERSAL-PATTERN` | Classic reversal chart pattern (double/triple top or bottom, head and shoulders, 123 low) | either | "double top", ‘雙頂 (double top)’, ‘雙底 (double bottom)’, ‘3底 (triple bottom)’ | 12 | 8 | 13 | 8 | 2024-08-19 to 2025-10-21 | LOW |
-| `SET-BOUNCY-BALL` | Bouncy ball | either | "bouncy ball", "bounce ball", "bouncyball", "bouncey ball" | 137 | 72 | 103 | 86 | 2024-09-05 to 2025-11-13 | HIGH |
-| `SET-BOUNCY-BALL-SHORT` | Bouncy ball short (weak bounce at support, then breakdown) | short | "bouncy ball short", "bouncy ball breakdown", "bouncy ball at day low", "bouncy ball breakdown short" | 18 | 13 | 27 | 17 | 2024-09-24 to 2025-09-30 | HIGH |
-| `SET-BOUNCY-BALL-LONG` | Bouncy ball long (tight hold near the high, then breakout) | long | "bouncy ball long", ‘bouncy ball 但是long 版本 (bouncy ball, but the long version)’, "bouncy ball but upside", "bouncy ball at high" | 17 | 12 | 19 | 12 | 2024-09-11 to 2025-09-24 | MEDIUM |
-| `SET-BREAKDOWN-SHORT` | Breakdown short (short the break of a support level) | short | "breakdown short", "breakdown", "short every breakdown", "short every possible break" | 134 | 108 | 189 | 88 | 2024-08-20 to 2025-10-23 | HIGH |
-| `SET-DAY-LOW-BREAKDOWN` | Day low breakdown | short | "day low breakdown", "breakdown day low", ‘short every break of day low’, "short day low breakdown" | 21 | 13 | 20 | 17 | 2024-08-20 to 2025-10-03 | HIGH |
-| `SET-BREAKOUT-LONG` | Breakout long (buy the break of resistance) | long | "breakout long", "breakout", "long breakout", "premarket high breakout" | 205 | 143 | 229 | 99 | 2024-08-20 to 2025-11-13 | HIGH |
-| `SET-RANGE-AT-TOP-BREAKOUT` | Range-at-top breakout (consolidation near the high, flat top, VCP) | long | "small range at top", "range at top", ‘consolidation at high breakout’, "flat top breakout" | 51 | 42 | 62 | 36 | 2024-09-11 to 2025-10-06 | HIGH |
-| `SET-MULTIDAY-BREAKOUT` | Multi-day (daily) breakout or breakdown, day-3 play | either | "multi day breakout", "multiday breakout", "daily breakout", "daily break" | 39 | 24 | 44 | 23 | 2024-09-13 to 2025-10-06 | MEDIUM |
-| `SET-PULLBACK-LONG` | Pullback long / dip buy (in an uptrending stock) | long | "pullback trade", "first pullback", "low float pullback trade", "dip buy" | 35 | 27 | 56 | 22 | 2024-09-06 to 2025-10-17 | HIGH |
-| `SET-SUPPORT-LONG` | Support long / false-breakdown long | long | "support play", "support long", "false breakdown", ‘failed breakdown’ | 26 | 18 | 29 | 23 | 2024-10-28 to 2025-10-22 | MEDIUM |
-| `SET-OPENING-DRIVE` | Opening drive | either | "opening drive", "opening drive up", "opening drive down", "opening drive long" | 73 | 42 | 88 | 53 | 2024-08-29 to 2025-11-10 | MEDIUM |
-| `SET-OPENING-DRIVE-FAILED` | Failed opening drive (fade the drive once it fails) | either | "opening drive failed", "opening drive fail", "opening drive failed long", "opening drive failed short" | 18 | 16 | 24 | 15 | 2024-09-30 to 2025-09-11 | MEDIUM |
-| `SET-OPENING-RANGE-BREAK` | Opening range breakout / breakdown | either | "opening range breakout", "opening range breakdown", ‘opening range low breakdown’, ‘tight opening range breakout’ | 22 | 15 | 27 | 20 | 2024-08-22 to 2025-10-15 | MEDIUM |
-| `SET-SECOND-DAY-PLAY` | Second day play (day 2) | either | "second day play", ‘seond day play (sic)’, "day 2", "day 2 play" | 34 | 19 | 22 | 20 | 2024-08-23 to 2025-10-15 | MEDIUM |
-| `SET-RANGE-SCALP` | Range scalp (buy the range low, sell the range high) | either | "range scalp", "range play", "range low long", "area scalp" | 6 | 5 | 11 | 6 | 2024-10-23 to 2025-07-11 | LOW |
+| ID | Name | Direction | Main aliases | Evidence | Trades | Charts | Dates | Period | Later trades | Confidence |
+|---|---|---|---|---|---|---|---|---|---|---|
+| `SET-CAPITULATION` | Capitulation (intraday exhaustion reversal) | either | "capitulation", "capi", "capitulation trade", "capitulate" | 219 | 121 | 204 | 100 | 2019-10-01 to 2025-11-12 | 17 | HIGH |
+| `SET-CAPITULATION-SHORT` | Capitulation short (upside capitulation, short the top or turn) | short | "capi short", "capitulation short", "capitulation upside", "top capi short" | 28 | 15 | 39 | 21 | 2024-05-13 to 2025-10-20 | 0 | HIGH |
+| `SET-CAPITULATION-LONG` | Capitulation long (downside capitulation, buy the bottom or turn) | long | "capitulation long", "capi long", "capi bounce", "capitulation bounce" | 52 | 40 | 86 | 40 | 2024-11-06 to 2025-10-23 | 2 | HIGH |
+| `SET-DAILY-OVEREXTENDED-TURN` | Daily over-extended turn (daily capitulation playbook) | either | "daily over extended", "daily over extended turn", "daily capitulation", "daily capi" | 76 | 53 | 87 | 49 | 2019-11-06 to 2025-11-13 | 2 | HIGH |
+| `SET-ANTI` | ANTI (first lower high / higher low after a capitulation, 關鍵買賣點) | either | "Anti", "Anti setup", "Anti trade", "Anti concept" | 15 | 8 | 9 | 5 | 2024-08-26 to 2025-10-07 | 2 | MEDIUM |
+| `SET-BOUNCE-SHORT` | Bounce short (lower-high short) | short | "bounce short", "lower high short", "short the bounce", "bounce back to EMA short" | 37 | 21 | 33 | 20 | 2024-08-28 to 2025-10-23 | 3 | MEDIUM |
+| `SET-REVERSAL-PATTERN` | Classic reversal chart pattern (double/triple top or bottom, head and shoulders, 123 low) | either | "double top", ‘雙頂 (double top)’, ‘雙底 (double bottom)’, ‘3底 (triple bottom)’ | 12 | 8 | 13 | 8 | 2024-08-19 to 2025-10-21 | 0 | LOW |
+| `SET-BOUNCY-BALL` | Bouncy ball | either | "bouncy ball", "bounce ball", "bouncyball", "bouncey ball" | 137 | 72 | 103 | 86 | 2024-09-05 to 2025-11-13 | 19 | HIGH |
+| `SET-BOUNCY-BALL-SHORT` | Bouncy ball short (weak bounce at support, then breakdown) | short | "bouncy ball short", "bouncy ball breakdown", "bouncy ball at day low", "bouncy ball breakdown short" | 18 | 13 | 27 | 17 | 2024-09-24 to 2025-09-30 | 3 | HIGH |
+| `SET-BOUNCY-BALL-LONG` | Bouncy ball long (tight hold near the high, then breakout) | long | "bouncy ball long", ‘bouncy ball 但是long 版本 (bouncy ball, but the long version)’, "bouncy ball but upside", "bouncy ball at high" | 17 | 12 | 19 | 12 | 2024-09-11 to 2025-09-24 | 2 | MEDIUM |
+| `SET-BREAKDOWN-SHORT` | Breakdown short (short the break of a support level) | short | "breakdown short", "breakdown", "short every breakdown", "short every possible break" | 134 | 108 | 189 | 88 | 2024-08-20 to 2025-10-23 | 16 | HIGH |
+| `SET-DAY-LOW-BREAKDOWN` | Day low breakdown | short | "day low breakdown", "breakdown day low", ‘short every break of day low’, "short day low breakdown" | 21 | 13 | 20 | 17 | 2024-08-20 to 2025-10-03 | 2 | HIGH |
+| `SET-BREAKOUT-LONG` | Breakout long (buy the break of resistance) | long | "breakout long", "breakout", "long breakout", "premarket high breakout" | 205 | 143 | 229 | 99 | 2024-08-20 to 2025-11-13 | 27 | HIGH |
+| `SET-RANGE-AT-TOP-BREAKOUT` | Range-at-top breakout (consolidation near the high, flat top, VCP) | long | "small range at top", "range at top", ‘consolidation at high breakout’, "flat top breakout" | 51 | 42 | 62 | 36 | 2024-09-11 to 2025-10-06 | 1 | HIGH |
+| `SET-MULTIDAY-BREAKOUT` | Multi-day (daily) breakout or breakdown, day-3 play | either | "multi day breakout", "multiday breakout", "daily breakout", "daily break" | 39 | 24 | 44 | 23 | 2024-09-13 to 2025-10-06 | 3 | MEDIUM |
+| `SET-PULLBACK-LONG` | Pullback long / dip buy (in an uptrending stock) | long | "pullback trade", "first pullback", "low float pullback trade", "dip buy" | 35 | 27 | 56 | 22 | 2024-09-06 to 2025-10-17 | 7 | HIGH |
+| `SET-SUPPORT-LONG` | Support long / false-breakdown long | long | "support play", "support long", "false breakdown", ‘failed breakdown’ | 26 | 18 | 29 | 23 | 2024-10-28 to 2025-10-22 | 2 | MEDIUM |
+| `SET-OPENING-DRIVE` | Opening drive | either | "opening drive", "opening drive up", "opening drive down", "opening drive long" | 73 | 42 | 88 | 53 | 2024-08-29 to 2025-11-10 | 10 | MEDIUM |
+| `SET-OPENING-DRIVE-FAILED` | Failed opening drive (fade the drive once it fails) | either | "opening drive failed", "opening drive fail", "opening drive failed long", "opening drive failed short" | 18 | 16 | 24 | 15 | 2024-09-30 to 2025-09-11 | 0 | MEDIUM |
+| `SET-OPENING-RANGE-BREAK` | Opening range breakout / breakdown | either | "opening range breakout", "opening range breakdown", ‘opening range low breakdown’, ‘tight opening range breakout’ | 22 | 15 | 27 | 20 | 2024-08-22 to 2025-10-15 | 5 | MEDIUM |
+| `SET-SECOND-DAY-PLAY` | Second day play (day 2) | either | "second day play", ‘seond day play (sic)’, "day 2", "day 2 play" | 34 | 19 | 22 | 20 | 2024-08-23 to 2025-10-15 | 4 | MEDIUM |
+| `SET-RANGE-SCALP` | Range scalp (buy the range low, sell the range high) | either | "range scalp", "range play", "range low long", "area scalp" | 6 | 5 | 11 | 6 | 2024-10-23 to 2025-07-11 | 0 | LOW |
+| `SET-TRAPPED-GAP` | Trapped gap (stops triggered at the open) | short | "gap analysis", ‘stop loss trigger’, ‘case 1 (TME post, distance between open and stops)’, ‘trapped buyers’ | 0 | 0 | 0 | 0 | - to - | 2 | LOW |
 
 ## Setup definitions
 
@@ -103,6 +105,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20240827-006-a, EV-R-20250123-017-a, EV-R-20250123-015-a, EV-R-20250212-048-a, EV-R-20251022-005-a, EV-R-20250730-004-a, EV-S-20241231-001-b, EV-S-20241231-001-c
 - **Confidence:** HIGH — Named on many separate dates; the defining conditions are stated directly on 2025-01-22, 2025-02-11 and 2025-10-21 and were checked in the original messages; decision-time accounts exist.
 - **Notes:** Parent of the short and long forms. The bare label 'capitulation'/'capi' carries no direction. Oliver's Trade Ideas scans named after it use 5-day falls or rises of at least 10% (EV-S-20241231-001-b/-c). His playbook case list (S-20241214-002, posted 2024-12-14) also cites historical cases back to 2019; first_seen/last_seen cover the archive window only.
+- **Later evidence:** 23 evidence records and 17 trades carry a label of this setup (2025-12-15 to 2026-04-23).
 
 ### SET-CAPITULATION-SHORT · Capitulation short (upside capitulation, short the top or turn)
 
@@ -119,6 +122,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20250123-017-a, EV-R-20241114-048-a, EV-R-20241114-036-a, EV-R-20240830-007-a, EV-R-20250123-024-a, EV-R-20251021-016-a, EV-R-20241001-014-a, EV-R-20250122-019-a
 - **Confidence:** HIGH — Conditions and trigger stated directly on separate dates (2024-11-13, 2025-01-22, 2025-10-20), checked in the original messages, with trades described from decision time; the timing tension with 'wait for the turn' is logged as CON-004.
 - **Notes:** Matched labels include 'short the top' and 'keep shorting the top' (RXRX, ABSI 2025-01-22), which Oliver described as his method that day (EV-R-20250123-024-a) while also saying the capitulation was not enough for an A setup (EV-R-20250123-015-a).
+- **Later evidence:** 0 evidence records and 0 trades carry a label of this setup.
 
 ### SET-CAPITULATION-LONG · Capitulation long (downside capitulation, buy the bottom or turn)
 
@@ -135,6 +139,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20250131-026-a, EV-R-20250108-016-a, EV-R-20250715-016-a, EV-R-20250402-018-a, EV-R-20250402-014-a, EV-R-20250716-029-a, EV-R-20240827-006-a
 - **Confidence:** HIGH — Conditions stated on several separate dates (2025-01-07, 2025-01-30, 2025-04-01, 2025-07-14); entry rule checked in the original message (R-20250402-018); many taken trades with decision-time accounts.
 - **Notes:** The 'dip buy' label is matched here as well as under SET-PULLBACK-LONG because Oliver said those dip buys are 'capitulation trade 既一種變化' (a variation of the capitulation trade). Generic 'bounce long' labels (KSS, IREN, NVDA) are NOT matched here; they sit under MOD-BOUNCE.
+- **Later evidence:** 2 evidence records and 2 trades carry a label of this setup (2026-03-20 to 2026-04-20).
 
 ### SET-DAILY-OVEREXTENDED-TURN · Daily over-extended turn (daily capitulation playbook)
 
@@ -152,6 +157,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20240914-007-a, EV-R-20241003-004-a, EV-R-20241220-010-a, EV-R-20250101-002-a, EV-R-20250108-005-a, EV-R-20250106-001-a, EV-R-20250312-019-a, EV-R-20250305-008-a, EV-R-20250408-001-a, EV-R-20250515-005-a, EV-R-20250925-031-a
 - **Confidence:** HIGH — Named and planned explicitly on many dates from 2024-09-13 to 2025-10-20, including a PRE_DECISION plan (EV-R-20250106-001-a); plans checked in the original messages; details evolved (CON-002, CON-005).
 - **Notes:** In Sept 2024 Oliver called it 'outside my playbook, but I'm building it into my playbook' (EV-R-20240914-007-a); by 2025 it was a Patreon 'Daily Capitulation Playbook' (EV-R-20250408-001-a) and a class topic (EV-R-20250703-011-a). 'Daily over extended' also acts as a context modifier (MOD-DAILY-OVEREXTENDED) for capitulation, ANTI, bounce short and bouncy ball. Historical cases from 2019 in the case list S-20241214-002 are outside the first_seen/last_seen window.
+- **Later evidence:** 5 evidence records and 2 trades carry a label of this setup (2025-12-11 to 2026-05-29).
 
 ### SET-ANTI · ANTI (first lower high / higher low after a capitulation, 關鍵買賣點)
 
@@ -168,6 +174,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20250122-025-a, EV-R-20250122-027-a, EV-R-20250122-034-a, EV-R-20250122-036-a, EV-R-20250122-040-a, EV-R-20250814-021-a, EV-R-20251008-046-a, EV-R-20240827-006-a, EV-R-20250925-023-a, EV-R-20250926-019-a
 - **Confidence:** MEDIUM — Explicit definition checked in the original messages (R-20250122-025 to -037) and restated on 2025-10-07, but few documented trades, almost all evidence retrospective, and one labelled trade lost against the precondition (CON-006).
 - **Notes:** Charts: IMG-ef0f78d14650 (RGTI, short-side spots 1-4) and IMG-c1fa226102bf (WBA, mirrored long side). 'Form Higher lower' (PDD, 2024-08-26; Oliver's second bounce setup, EV-R-20240827-006-a) is matched here as the long mirror: membership INFERRED, since the ANTI name appears only from 2025-01-21. 'Anti Opening drive' (UAA title, EV-R-20250404-001-a) is excluded as ambiguous. Oliver links the '123 low' to the same course (EV-R-20251022-013-a).
+- **Later evidence:** 3 evidence records and 2 trades carry a label of this setup (2026-01-05 to 2026-01-06).
 
 ### SET-BOUNCE-SHORT · Bounce short (lower-high short)
 
@@ -184,6 +191,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20250917-021-a, EV-R-20251008-050-a, EV-R-20251008-053-a, EV-R-20250106-014-a, EV-R-20250926-018-a, EV-R-20250107-005-a, EV-R-20250107-007-a, EV-R-20241108-025-a
 - **Confidence:** MEDIUM — Conditions stated directly on 2025-09-17 and 2025-10-07 (checked in the original messages), late in the period; earlier uses include resistance shorts on gap-ups near the daily high; few decision-time accounts.
 - **Notes:** Oliver says the mindset comes from Steven Dux (EV-R-20250107-007-a) and that he rarely plays lower-high shorts (R-20251008-050). Gap-up-near-daily-high shorts (EV-R-20250107-005-a) are matched here because Oliver labelled them bounce shorts.
+- **Later evidence:** 3 evidence records and 3 trades carry a label of this setup (2025-12-04 to 2026-03-04).
 
 ### SET-REVERSAL-PATTERN · Classic reversal chart pattern (double/triple top or bottom, head and shoulders, 123 low)
 
@@ -199,6 +207,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20240820-004-a, EV-R-20240820-007-a, EV-R-20241004-004-a, EV-R-20251022-013-a, EV-R-20251022-020-a, EV-R-20251022-025-a, EV-R-20240912-001-b
 - **Confidence:** LOW — A mixed group of shapes with few dated uses; the one head-and-shoulders idea failed (EV-R-20240820-007-a) and Oliver says he rarely plays the 123 low (EV-R-20251022-025-a).
 - **Notes:** Kept as a single setup because no shape has enough evidence on its own; split it if later evidence grows.
+- **Later evidence:** 0 evidence records and 0 trades carry a label of this setup.
 
 ### SET-BOUNCY-BALL · Bouncy ball
 
@@ -215,6 +224,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20241015-007-a, EV-R-20240912-004-a, EV-R-20241015-010-a, EV-S-20241231-001-d, EV-S-20241231-001-e, EV-S-20251001-006-a, EV-R-20250208-024-a, EV-R-20251009-029-a, EV-R-20251022-026-a
 - **Confidence:** HIGH — Named on many separate dates with direct descriptions checked in the original messages (R-20241015-007, R-20240912-004, R-20241015-010, S-20251001-006); Oliver built Trade Ideas scans under this name.
 - **Notes:** Parent label: most occurrences are the bare 'bouncy ball' with no direction. Two Trade Ideas scans named 'Bouncy Ball' (EV-S-20241231-001-d/-e). Daily bouncy ball: 'no bounce at the low for days = support not holding' (EV-R-20251022-026-a, short) and 'daily bouncy ball near high' (EV-R-20250724-003-a, long).
+- **Later evidence:** 35 evidence records and 19 trades carry a label of this setup (2025-12-09 to 2026-06-07).
 
 ### SET-BOUNCY-BALL-SHORT · Bouncy ball short (weak bounce at support, then breakdown)
 
@@ -231,6 +241,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20241015-007-a, EV-R-20250131-034-a, EV-R-20250416-009-a, EV-R-20250128-016-a, EV-S-20251001-006-a, EV-R-20250228-002-a, EV-R-20250211-006-a
 - **Confidence:** HIGH — Direct descriptions on separate dates (2024-10-14, 2025-01-30, 2025-09-30), checked in the original messages, plus decision-time use (NVDA 2025-01-27, EV-R-20250128-016-a).
 - **Notes:** Only labels that state the short form are matched; most short bouncy balls carry the bare 'bouncy ball' label (see the parent).
+- **Later evidence:** 7 evidence records and 3 trades carry a label of this setup (2026-03-18 to 2026-05-20).
 
 ### SET-BOUNCY-BALL-LONG · Bouncy ball long (tight hold near the high, then breakout)
 
@@ -245,6 +256,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Usage:** 17 evidence records (17 Oliver), 12 trades, 19 chart records, 12 dates (2024-09-11 to 2025-09-24). Typical chart timeframes: 2m, 1D, 1m.
 - **Key evidence:** EV-R-20240912-004-a, EV-R-20241015-010-a, EV-R-20241016-006-a, EV-R-20241227-016-a, EV-R-20250709-007-a, EV-R-20250716-005-a, EV-R-20250724-003-a
 - **Confidence:** MEDIUM — Named explicitly on separate dates (checked: R-20240912-004, R-20241015-010), but mostly in hindsight reviews of missed or unclear trades, with few taken trades.
+- **Later evidence:** 4 evidence records and 2 trades carry a label of this setup (2025-12-09 to 2026-06-07).
 
 ### SET-BREAKDOWN-SHORT · Breakdown short (short the break of a support level)
 
@@ -261,6 +273,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20250108-008-a, EV-R-20250111-007-a, EV-R-20241114-048-a, EV-R-20241127-016-a, EV-R-20250130-023-a, EV-R-20240922-001-b, EV-R-20250320-007-a
 - **Confidence:** HIGH — Direct statements on separate dates (2024-11-13, 2024-11-26, 2025-01-07, 2025-03-19), checked in the original messages, and many taken trades with decision-time accounts.
 - **Notes:** 'Breakout short' labels (TIGR, a student's HOOD trade) describe breakdowns and are matched here. 'False/failed breakdown' is excluded (support long).
+- **Later evidence:** 18 evidence records and 16 trades carry a label of this setup (2025-12-11 to 2026-04-22).
 
 ### SET-DAY-LOW-BREAKDOWN · Day low breakdown
 
@@ -275,6 +288,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Usage:** 21 evidence records (18 Oliver), 13 trades, 20 chart records, 17 dates (2024-08-20 to 2025-10-03). Typical chart timeframes: 2m, 1D.
 - **Key evidence:** EV-R-20240821-002-a, EV-R-20241127-016-a, EV-R-20250128-016-a, EV-R-20250130-023-a, EV-R-20251005-049-a, EV-R-20251005-069-a
 - **Confidence:** HIGH — Named directly on many separate dates from 2024-08-19 ('Easiest Play: VIPS Short Day low breakdown', checked) to 2025-09-30, with decision-time use.
+- **Later evidence:** 2 evidence records and 2 trades carry a label of this setup (2026-02-06 to 2026-04-22).
 
 ### SET-BREAKOUT-LONG · Breakout long (buy the break of resistance)
 
@@ -291,6 +305,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20250517-011-a, EV-R-20250520-015-a, EV-R-20250520-020-a, EV-R-20250607-016-a, EV-R-20250724-041-a, EV-R-20241029-017-a
 - **Confidence:** HIGH — Checklists stated directly on separate dates (2025-05-16, 2025-05-19, 2025-06-06), checked in the original messages, and many taken trades with decision-time accounts.
 - **Notes:** Broad parent: many labels only say 'breakout'. 'Big dog consolidation breakout long' is an SMB setup Oliver says is not in his playbook (EV-R-20250214-010-a) and is excluded (MOD-THIRD-PARTY).
+- **Later evidence:** 35 evidence records and 27 trades carry a label of this setup (2025-12-02 to 2026-06-07).
 
 ### SET-RANGE-AT-TOP-BREAKOUT · Range-at-top breakout (consolidation near the high, flat top, VCP)
 
@@ -307,6 +322,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20240912-003-a, EV-R-20241017-014-a, EV-R-20241017-015-a, EV-R-20250214-012-a, EV-R-20250517-011-a, EV-R-20241227-016-a, EV-R-20240912-001-b
 - **Confidence:** HIGH — Direct descriptions on separate dates (2024-09-11, 2024-10-16, 2025-02-13, 2025-05-16), checked in the original messages, with taken trades.
 - **Notes:** 'DRC breakout' labels (third-party course term) are matched here as tight-base breakouts; check them if the DRC meaning becomes clearer.
+- **Later evidence:** 1 evidence records and 1 trades carry a label of this setup (2026-01-14 to 2026-01-14).
 
 ### SET-MULTIDAY-BREAKOUT · Multi-day (daily) breakout or breakdown, day-3 play
 
@@ -322,6 +338,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20241030-007-a, EV-R-20241111-025-a, EV-R-20250507-027-a, EV-R-20250507-039-a, EV-R-20251003-003-a, EV-R-20240914-004-a
 - **Confidence:** MEDIUM — Described directly on several dates (2024-10-29, 2025-05-06, 2025-10-02) but almost entirely in retrospective reviews; few taken trades.
 - **Notes:** Direction is mostly long; the few short trades come from 'daily breakdown' labels.
+- **Later evidence:** 5 evidence records and 3 trades carry a label of this setup (2025-12-03 to 2026-02-05).
 
 ### SET-PULLBACK-LONG · Pullback long / dip buy (in an uptrending stock)
 
@@ -338,6 +355,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Usage:** 35 evidence records (35 Oliver), 27 trades, 56 chart records, 22 dates (2024-09-06 to 2025-10-17). Typical chart timeframes: 2m, 1D, 1m, D.
 - **Key evidence:** EV-R-20250117-005-a, EV-R-20250117-014-a, EV-R-20250117-030-a, EV-R-20250213-009-a, EV-R-20250213-013-a, EV-R-20250401-039-a, EV-R-20250724-041-a, EV-R-20250716-029-a
 - **Confidence:** HIGH — Direct statements on separate dates (2025-01-16, 2025-03-31, 2025-07-23), checked in the original messages, plus taken trades described from decision time (e.g., LYFT 2025-02-12, EV-R-20250213-013-a).
+- **Later evidence:** 13 evidence records and 7 trades carry a label of this setup (2025-12-03 to 2026-04-22).
 
 ### SET-SUPPORT-LONG · Support long / false-breakdown long
 
@@ -352,6 +370,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Usage:** 26 evidence records (25 Oliver), 18 trades, 29 chart records, 23 dates (2024-10-28 to 2025-10-22). Typical chart timeframes: 2m, 1D, 1m, D.
 - **Key evidence:** EV-R-20250109-014-a, EV-R-20250213-007-a, EV-R-20250504-008-a, EV-R-20251009-029-a, EV-R-20250228-002-a, EV-R-20241029-017-a
 - **Confidence:** MEDIUM — Named explicitly on many dates but for varied situations (intraday and daily supports, reclaims); few decision-time accounts.
+- **Later evidence:** 2 evidence records and 2 trades carry a label of this setup (2025-12-16 to 2026-03-10).
 
 ### SET-OPENING-DRIVE · Opening drive
 
@@ -367,6 +386,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20251008-003-a, EV-R-20250107-014-a, EV-R-20250116-035-a, EV-R-20240922-001-b, EV-R-20251005-043-a, EV-R-20241029-017-a
 - **Confidence:** MEDIUM — Named on many dates, but the label covers both the opening move as context and trades with it; entry rules for trading with the drive are thinly documented.
 - **Notes:** Direction follows the drive. 'Anti Opening drive' is excluded (ambiguous title only).
+- **Later evidence:** 16 evidence records and 10 trades carry a label of this setup (2025-12-11 to 2026-04-17).
 
 ### SET-OPENING-DRIVE-FAILED · Failed opening drive (fade the drive once it fails)
 
@@ -381,6 +401,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Usage:** 18 evidence records (18 Oliver), 16 trades, 24 chart records, 15 dates (2024-09-30 to 2025-09-11). Typical chart timeframes: 2m, 1D, 1m.
 - **Key evidence:** EV-R-20240914-010-a, EV-R-20241003-004-a, EV-R-20241001-012-a, EV-R-20250408-018-a, EV-R-20250515-005-a, EV-R-20250730-010-a, EV-R-20250605-026-a
 - **Confidence:** MEDIUM — Stated as a plan on several dates (2024-09-13, 2024-10-02, 2025-04-07, 2025-05-14, 2025-07-29), but every Oliver evidence item for it is retrospective.
+- **Later evidence:** 0 evidence records and 0 trades carry a label of this setup.
 
 ### SET-OPENING-RANGE-BREAK · Opening range breakout / breakdown
 
@@ -395,6 +416,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Usage:** 22 evidence records (22 Oliver), 15 trades, 27 chart records, 20 dates (2024-08-22 to 2025-10-15). Typical chart timeframes: 2m, 1D, 1m.
 - **Key evidence:** EV-R-20241017-012-a, EV-R-20241003-006-a, EV-R-20241122-001-a, EV-R-20250320-007-a, EV-R-20250515-005-a, EV-S-20241214-002-f
 - **Confidence:** MEDIUM — Named on many dates with decision-time use, but Oliver himself folds it into support breakdowns and breakouts.
+- **Later evidence:** 9 evidence records and 5 trades carry a label of this setup (2025-12-04 to 2026-04-09).
 
 ### SET-SECOND-DAY-PLAY · Second day play (day 2)
 
@@ -410,6 +432,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Key evidence:** EV-R-20240826-002-a, EV-R-20240826-009-a, EV-R-20240914-004-a, EV-R-20240914-017-a, EV-R-20241018-007-a, EV-R-20250925-031-a
 - **Confidence:** MEDIUM — Named as a playbook item ('Playbook: Second day play', 2024-08-23) and used on many dates, but in both directions and mostly retrospectively.
 - **Notes:** Labels that are only a day count ('day 2') are matched; MOD-DAY-2 records the count as a modifier as well.
+- **Later evidence:** 11 evidence records and 4 trades carry a label of this setup (2025-12-04 to 2026-04-17).
 
 ### SET-RANGE-SCALP · Range scalp (buy the range low, sell the range high)
 
@@ -423,6 +446,26 @@ This document names the trading setups that recur in Oliver's training-period ma
 - **Usage:** 6 evidence records (6 Oliver), 5 trades, 11 chart records, 6 dates (2024-10-23 to 2025-07-11). Typical chart timeframes: 2m, 1D.
 - **Key evidence:** EV-R-20241024-021-a, EV-R-20250213-004-a
 - **Confidence:** LOW — Few dates and few explicit statements; usage is informal.
+- **Later evidence:** 0 evidence records and 0 trades carry a label of this setup.
+
+<!-- later-evidence:start SET-TRAPPED-GAP -->
+### SET-TRAPPED-GAP · Trapped gap (stops triggered at the open)
+
+- **Direction:** short · **Family:** opening
+- **Working definition:** A strong day on heavy volume draws in new buyers. The next day the stock opens just under the price where those buyers probably have their stops. He shorts at the open or at the break of the premarket low, because the stop orders then reach the market together. ‘Trapped gap’ is the name on Chan's setup card; Oliver files the trade under "gap analysis".
+- **How to tell it apart:**
+  - Asks who has just bought and where they get out; an opening drive asks whether gap, daily trend and premarket agree (EV-R-20260318-009-a, EV-R-20260226-004-a)
+  - The open lies just under the likely stops, 3 to 13% in the documented cases (my measurement); far below them the holders may wait or buy more (EV-R-20260318-015-a)
+  - The stops can only fire once the regular session opens; some NYSE stocks open late (EV-R-20260318-019-a)
+  - At a daily support close below he takes the other side: HUMA, PSTG (EV-R-20251008-024-a, EV-R-20251204-020-a)
+  - A 'Tier 1 gap' or 'professional gap' names the kind of gap, not this trade (EV-R-20251008-003-a, EV-R-20251204-006-a)
+- **Aliases:** "gap analysis", ‘stop loss trigger’, ‘case 1 (TME post, distance between open and stops)’, ‘trapped buyers’
+- **Related setups:** `SET-OPENING-DRIVE`, `SET-BREAKDOWN-SHORT`, `SET-OPENING-RANGE-BREAK`, `SET-CAPITULATION-LONG`
+- **Usage:** 0 evidence records (0 Oliver), 0 trades, 0 chart records, 0 dates (- to -). Typical chart timeframes: UNKNOWN.
+- **Key evidence:** EV-R-20260318-009-a, EV-R-20260318-015-a, EV-R-20260318-019-a, EV-R-20260320-003-a, EV-R-20260320-007-a, EV-R-20260320-010-a, EV-R-20251008-006-a, EV-R-20240925-018-a
+- **Confidence:** LOW — The idea is stated in his own words on seven stocks and six dates, but only two trades in one week show the marked stop price, both told afterwards, without fills, stop or cover.
+- **Later evidence:** 0 evidence records and 2 trades carry a label of this setup (2026-03-17 to 2026-03-19).
+<!-- later-evidence:end SET-TRAPPED-GAP -->
 
 ## Modifiers
 
@@ -535,6 +578,7 @@ Taxonomy-level conflicts: the same name used for different things, or different 
 ### CON-002 · daily over-extended vs daily capitulation
 
 daily over-extended vs daily capitulation: same playbook under both names (EV-R-20250408-001-a vs EV-R-20250408-018-a same review; EV-S-20241214-002-f) vs "over extended 唔等於 Capitulation" (EV-R-20251022-005-a; bar-size rule EV-R-20250212-048-a). OPEN (daily naming vs intraday definition).
+- **Later evidence:** leans to one side (Different: capitulation adds a climax to over-extension). His February sheet labels over-extension and capitulation separately. On IBM he doubts a true capitulation but calls it over-extended enough; on RERE he waits for volume capitulation. The daily naming is still not defined. EV-S-20260205-003-b, EV-S-20260205-003-c, EV-R-20260424-005-a, EV-R-20260312-004-a
 
 ### CON-003 · dip buy
 
@@ -543,10 +587,12 @@ daily over-extended vs daily capitulation: same playbook under both names (EV-R-
 ### CON-004 · capitulation short timing
 
 capitulation short timing: "short the top" (EV-R-20250123-024-a, EV-R-20250123-017-a, EV-R-20251021-016-a, EV-R-20240830-007-a) vs front-side shorting lost / wait for the turn (EV-R-20241001-014-a, EV-R-20250122-019-a, EV-R-20251008-046-a). OPEN, context-dependent.
+- **Later evidence:** leans to one side (Wait for the back side on daily capitulation shorts). WVE and DVLT reviews wait for the prior daily bar low to break. Against this, an intraday three-leg run into yesterday's high is graded A+ short, though he had no shares to borrow. EV-R-20251212-004-a, EV-R-20260107-003-a, EV-R-20251218-013-a, EV-R-20251218-017-a
 
 ### CON-005 · daily turn timing
 
 daily turn timing: first day breaking prior daily bar low = best attack day (EV-R-20250101-002-a, EV-R-20250108-005-a) vs ‘often what I earn is their Day 2 ... Day 1 turn I can't make money’ (EV-R-20250925-031-a). OPEN.
+- **Later evidence:** still open. A first-red-day short plan (TPET) sits beside later day-2 short plans. No outcomes allow a comparison. EV-R-20260305-007-a, EV-S-20260205-003-c, EV-R-20260418-014-a
 
 ### CON-006 · ANTI label on RR 2025-09-25 Day-3 short in an over-extended down move (EV-R-20250925-023-a, EV-R-20250925-057-a, EV-R-20250926-019-a; TRD-20250925-RR-01 loss) vs ANTI precondition (EV-R-20250122-027-a, EV-R-20251008-046-a). EXPLAINED (Oliver's own lesson).
 

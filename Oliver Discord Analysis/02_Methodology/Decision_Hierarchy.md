@@ -2,11 +2,11 @@
 title: Decision Hierarchy
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-DH
 generated_by: methodology-researcher
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology, decision-framework]
 ---
@@ -16,7 +16,7 @@ tags: [oliver-research, methodology, decision-framework]
 
 This document tests the candidate 12-stage decision hierarchy (1 market environment, 2 stock selection, 3 higher-timeframe thesis, 4 intraday context, 5 key levels, 6 setup recognition, 7 confirmation, 8 risk assessment, 9 execution, 10 trade management, 11 exit, 12 review) against Oliver's documented decisions and replaces it with the sequence the evidence supports. It integrates the eleven Phase 5 methodology documents and their 236 principles, the 22 setup entries and the 28 comparative case pairs. It cites them instead of repeating their research, and adds principles (KR-0900 to KR-0909) only for findings about order, precedence and interaction between stages.
 
-Training material only (US Eastern trading dates 2024-08-19 to 2025-11-24). The holdout was not opened, and the existing rulebook and monthly summaries were not read. The companion document [Discretionary_Reasoning.md](Discretionary_Reasoning.md) covers which signals dominate in conflicts, worked reasoning chains, grading and conviction, and the limits of the reconstruction.
+Training material only (US Eastern trading dates 2024-08-19 to 2025-11-24). The existing rulebook and monthly summaries were not read. What came later is added in the parts marked ‘Later evidence’. The companion document [Discretionary_Reasoning.md](Discretionary_Reasoning.md) covers which signals dominate in conflicts, worked reasoning chains, grading and conviction, and the limits of the reconstruction.
 
 This is a reconstruction of a documented discretionary method for study. It is not trading advice and makes no performance claims.
 
@@ -346,6 +346,7 @@ Setup-level and stage-level contradictions already recorded elsewhere are cited 
 - **Position B:** on 2025-01-21 he shorted only once "spy 真係出red bar 似要跌" (SPY really printed a red bar that looked like falling), because the stocks had little tape to read (EV-R-20250123-029-a); on 2025-05-06: "i keep watching the spy dropping huge ... i short very very earily and expect to breakdown ... so i got huge size ... this is the moment, far before the breakdown" (EV-R-20250507-008-a).
 - **Possible explanation:** the index can stand in for the stock's own tape as confirmation (KR-0306); on 2025-05-06 it replaced the stock's trigger, which is an anticipation variant (KR-0316). He graded the 2025-05-06 entries neither as a mistake nor as a rule, so whether index momentum alone is an accepted trigger is unknown.
 - **Status:** OPEN.
+- **Later evidence:** leans to one side (A: index picks focus, the stock's own break triggers). SPY breaking down on intraday and daily charts tells him to look for stock breakdowns to chase. The marked entries still sit on each stock's own line breaks. One session, written afterwards. EV-R-20260213-009-a, EV-R-20260213-002-a
 
 ### CON-022 · Judge the process, not the money, versus choose the setup that currently makes money
 - **Position A:** "this pre market I just told myself : I don't need to make money ... follow plan= successful day" (2025-03-06, EV-R-20250307-004-a); KR-0812.
@@ -369,6 +370,21 @@ Setup-level and stage-level contradictions already recorded elsewhere are cited 
 - **The four-stage market model** of 2025-10-23 is known only through an extraction summary of a screenshot (KR-1117, KR-1121); its stage playbooks could restructure S1. Escalation ESC-TB-R-2025-10-b-03 concerns the dating of that post.
 - **Overnight holds** (2025-11) add a branch to S7 that is too thin to model (KR-1123, CON-082).
 - **Validation.** The hierarchy has not been tested on unseen sessions; that is the holdout step in `06_Validation/Holdout_Evaluation.md`.
+
+<!-- later-evidence:start topic -->
+## Later evidence (December 2025 to June 2026)
+
+The rules above were frozen on evidence up to 30 November 2025. They were compared with the later months through the 60 master rules ([Holdout_Rule_Check.md](../06_Validation/Holdout_Rule_Check.md)); a rule that is not listed here gained nothing new. New rules: [Later_Evidence.md](Later_Evidence.md), [Support_After_a_Fall.md](Support_After_a_Fall.md).
+
+| Rules here | What the later months add | Source |
+|---|---|---|
+| KR-0909 | **Through KR-0002.** Being able to watch a name acts as a further near-gate: he does not enter what he cannot watch unless the odds are high, and then smaller (late January). | EV-R-20260424-012-a, EV-R-20260110-008-a, EV-R-20251218-017-a, EV-R-20260317-021-a |
+| KR-0902 | **Through KR-0010.** The row now reads 'Risk today: B' rather than 'max stop'. No amount, stopping use or link to losses is shown. | EV-S-20260205-003-a |
+| KR-0903 | **Through KR-0036.** A measured-move area, or sheer extension in a range-bound name, can also locate an entry without a chart level. | EV-R-20260107-011-a, EV-R-20260130-008-a, EV-R-20260306-010-a, EV-R-20260113-032-a |
+| KR-0905 | **Through KR-0070.** Fix the potential reward before entry and manage against it. EV falls near the target when the trailing stop is far; far from target it justifies holding. | EV-S-20251220-008-a, EV-S-20251220-009-a, EV-S-20260319-062-a, EV-R-20260113-043-a |
+
+Contradictions logged here, by June 2026: CON-021 leans to one side. Each block above has the details.
+<!-- later-evidence:end topic -->
 
 ## Related documents
 

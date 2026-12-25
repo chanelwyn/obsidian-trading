@@ -7,9 +7,9 @@ family: reversal
 task_id: P5-ENC-A
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -205,6 +205,25 @@ Upside-capitulation shorts with a documented win (8). All results are Oliver's o
 - Examples: LOW to MEDIUM. 11 of 39 classified trades have a documented result (8 win, 3 loss, plus one unlabelled front-side loss); KULR and IREN are scalps; selection of what he reviewed is unknown.
 - Classification of trades into this child is the researcher's (INFERRED); the child digest itself captures only 15 trades.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | As in the parent entry, plus the following. | held, on one date | Only the turn-wait part is visible: on WVE's "daily capitulation backside short" (11 December) he waits until the daily bar breaks the prior low. No intraday capitulation short appears in the holdout. | EV-R-20251212-002-a, EV-R-20251212-004-a |
+| 2 | For an A-grade or full-size short of the top, the stock must actually have capitulated. RXRX … | held, on one date | WVE (11 December), labelled "daily capitulation backside short": after a huge run he waits until the daily bar breaks the prior daily low, then shorts breakdowns. No fill stated. The IRBT "A+ short" (17 December) names over-extension, not capitulation. | EV-R-20251212-002-a, EV-R-20251212-004-a |
+| 3 | Above VWAP, no short without a real capitulation: as lance said, if above vwap, don't short … | not seen | Nothing states or tests the above-VWAP ban on shorting without a capitulation. | – |
+| 4 | Grade, not gate: "this also not my A setup ... because capitulation not enough"; he still … | not seen | No holdout case of an insufficient upside capitulation being graded down or scalped short. | – |
+
+**Later rules that bear on it:** KR-1338 Back side: confirmed only when the prior daily bar low breaks ([Later_Evidence.md](../Later_Evidence.md)); KR-1341 Three-leg run into yesterday's high ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades:** none carries a label of this setup.
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-206 · Short the top versus wait for the turn (tests taxonomy CON-004)
@@ -219,6 +238,7 @@ Upside-capitulation shorts with a documented win (8). All results are Oliver's o
 - **Position B:** PAGS "capitulate from price 9.30 to pre market Resistance 9.90" and NU "Capitulation to pre market high 14.60" use the label for a fast up-move off a low into a drawn level, which the bounce-short setup also covers. EV-R-20240906-001-b, EV-R-20241115-015-a, EV-R-20240906-001-c
 - **Possible explanation:** Oliver defines capitulation by bar behaviour and distance from the EMA ("and the difference between EMA !"), not by the prior trend, so a fast, stretched bounce into resistance qualifies by his own terms. [SET-BOUNCE-SHORT](SET-BOUNCE-SHORT.md) expects a stock that has already turned down and enters a lower high at resistance. Where the two overlap, the label decides; there is no documented rule.
 - **Status:** OPEN (taxonomy boundary)
+- **Later evidence:** no new evidence. No later case tests the capitulation label on a fast bounce into resistance.
 
 ## Open questions and evidence gaps
 - Whether the intended ESPR short entry was at the peak or after the first drop: no entry mark on the chart (ESC-VB-R-2025-07-d-01; viewed IMG-0446382a69d9).

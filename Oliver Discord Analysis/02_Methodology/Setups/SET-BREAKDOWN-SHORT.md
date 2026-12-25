@@ -7,9 +7,9 @@ family: continuation_break
 task_id: P5-ENC-C2
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: HIGH
 tags: [oliver-research, setup]
@@ -663,6 +663,43 @@ Limitations:
 - Several trade reconstructions rest on unclear chart marks (ESC-VB-R-2024-09-b-01, ESC-TB-R-2025-08-a-01).
 - Records shared with the bouncy-ball digest are counted in both.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A short bias formed before the break, from the daily chart, news or the premarket: - when you … | held and extended, on three or more dates | Bias is formed first from the daily chart and gap, then he trades breaks: "short every possible setup" (TPET, 4 March, credited to Lance). New: Bias can also come from modelling trapped breakout buyers' stops (TME, DVLT) or from SPY breaking down intraday and daily together. | EV-R-20260305-013-a, EV-R-20260305-019-a, EV-R-20260318-009-a |
+| 2 | The right stock (section 5; KR-0214 in Stock_Selection.md). Stated on 2025-01-28 and … | held, on three or more dates | Name choice matters: IRBT was A+ because bankrupt, TPET had failed repeatedly, and after SPY breaks he looks for stocks to chase down. | EV-R-20251217-002-a, EV-R-20260305-003-a, EV-R-20260213-009-a |
+| 3 | A defined support level and an actual break of it. The entry comes on the break, unlike the … | held, on three or more dates | Breaks of defined levels: GUTS premarket range, SIDU 4.8 premarket low, DVLT 0.78 flat support, IRBT premarket low, MVIS 0.68 range low, SIDU day low. | EV-R-20260130-008-a, EV-R-20260421-006-a, EV-R-20260320-010-a |
+
+**Later rules that bear on it:** KR-1300 Place first: level held, or air below ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1302 No new short into a fast leg ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1306 Room: short towards the next level, not at it ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1307 Weak premarket at the low: short the opening break ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1339 When the index breaks down, search for bases that break ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 16 (unclear 11, taken 2, missed 1, watched 1, rejected 1). Results of the trades taken: win 2. Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-11 | WVE | short | unclear | – | TRD-20251211-WVE-01 | IMG-c4b0114232ab |
+| 2025-12-22 | DVLT | short | unclear | – | TRD-20251222-DVLT-01 | IMG-35c6acea0854 |
+| 2026-01-29 | GUTS | short | taken | win | TRD-20260129-GUTS-01 | IMG-868a1d6874ab, IMG-5d580f303b7c, IMG-624217c8cdac |
+| 2026-02-04 | ASST | short | unclear | – | TRD-20260204-ASST-01 | IMG-db0cb596982a |
+| 2026-02-05 | FFAI | short | unclear | – | TRD-20260205-FFAI-01 | IMG-b12f322315f2, IMG-9491e7938dce |
+| 2026-02-06 | COTY | short | unclear | – | TRD-20260206-COTY-01 | IMG-f0ab2c2e02fe |
+| 2026-02-10 | UPWK | short | unclear | – | TRD-20260210-UPWK-01 | IMG-5e4b19cc3662 |
+| 2026-02-12 | INFY | short | unclear | – | TRD-20260212-INFY-01 | IMG-99612865ca23 |
+| 2026-03-04 | TPET | short | unclear | – | TRD-20260304-TPET-01 | IMG-e7cf9ab3b6f4, IMG-f30b7a9b7387, IMG-814c5c228000 |
+| 2026-03-05 | MVIS | short | missed | – | TRD-20260305-MVIS-02 | IMG-58280f3cba37 |
+| 2026-03-09 | OLMA | short | watched | – | TRD-20260309-OLMA-02 | IMG-d1df3fb4179e, IMG-bfc79d425327 |
+| 2026-03-10 | ORBS | short | rejected | – | TRD-20260310-ORBS-01 | IMG-ee8c8561e393 |
+| 2026-03-19 | DVLT | short | taken | win | TRD-20260319-DVLT-01 | IMG-fc118e2ca69d, IMG-054af257477e, IMG-c449bed42654 |
+| 2026-04-17 | NFLX | short | unclear | – | TRD-20260417-NFLX-01 | IMG-18b59471a5bb, IMG-e83812389c7d |
+| 2026-04-20 | SIDU | short | unclear | – | TRD-20260420-SIDU-01 | IMG-958dfa0df1a7 |
+| 2026-04-22 | FFAI | short | unclear | – | TRD-20260422-FFAI-01 | IMG-e2a27fca76dc, IMG-5d2914e7a97e |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-236 · "Short every possible break" versus waiting for a base after a stretched drop
@@ -687,6 +724,7 @@ Limitations:
   - The win-rate claim cannot be tested: 83 of 107 trades have no documented result, and reviews select their cases.
   - His later insistence that the stock matters more than the pattern (2025-01-28, 2025-03-31) suggests he no longer relied on the pattern alone.
 - **Status:** OPEN.
+- **Later evidence:** still open. Later reviews show both clean breakdowns and false ones. They are selected cases, so the win-rate claim remains untested. EV-R-20260319-014-a, EV-R-20251217-027-a, EV-R-20260418-010-a
 
 ### CON-238 · Stop on the bar high versus holding until the level is reclaimed
 

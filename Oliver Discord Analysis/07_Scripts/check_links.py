@@ -3,7 +3,8 @@
 
 Usage: python3 check_links.py [--pending-ok] [paths...]
 Default scope: every .md file under "Oliver Discord Analysis/" plus CLAUDE.md, except git-ignored working files
-(caches, synthesis digests) and agent drafts in folders named "drafts".
+(caches, synthesis digests), agent drafts in folders named "drafts" and text parts in folders named "fragments",
+whose links count from the document that they are built into.
 A link is broken when its target file does not exist (case-sensitive, as on Linux and GitHub) or its
 #anchor matches no heading in the target. With --pending-ok, links to files that are planned but not yet
 written (listed in PENDING below) are reported as pending instead of broken. Exit code 1 on broken links.
@@ -23,6 +24,7 @@ if hasattr(sys.stdout, "reconfigure"):
 
 REPO = OUTPUT_DIR.parent
 LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)|!\[[^\]]*\]\(([^)\s]+)\)")
+SKIP = {"_cache", "drafts", "fragments"}
 PENDING_DIRS = ("03_Visual_Library", "04_Manual_Mastery", "05_AI_Assistant", "06_Validation", "09_External_Audit")
 PENDING_FILES = {"Master_Rulebook.md", "Entry_Logic.md", "Exit_Logic.md", "Trade_Management.md",
                  "Discretionary_Reasoning.md", "Decision_Hierarchy.md", "Strategy_Evolution.md",
@@ -64,7 +66,7 @@ def main():
     if a.paths:
         files = [Path(p).resolve() for p in a.paths]
     else:
-        cand = [f for f in sorted(OUTPUT_DIR.rglob("*.md")) if "_cache" not in f.parts and "drafts" not in f.parts]
+        cand = [f for f in sorted(OUTPUT_DIR.rglob("*.md")) if not SKIP & set(f.parts)]
         ignored = set(subprocess.run(["git", "-C", str(REPO), "check-ignore", "--stdin"], input="\n".join(
             str(f.relative_to(REPO)) for f in cand), capture_output=True, text=True).stdout.splitlines())
         files = [f for f in cand if str(f.relative_to(REPO)) not in ignored] + [REPO / "CLAUDE.md"]

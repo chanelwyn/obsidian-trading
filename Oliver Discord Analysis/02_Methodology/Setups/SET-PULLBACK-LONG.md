@@ -7,9 +7,9 @@ family: continuation_pullback
 task_id: P5-ENC-E
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: HIGH
 tags: [oliver-research, setup]
@@ -263,6 +263,34 @@ Results are documented for 6 of 27 trades. Five are wins, listed here. The 21 tr
 - **Timing of the evidence.** 34 of 35 items are review-channel posts written after the session. The ten DURING_EXECUTION items are retrospective accounts of execution; material from the session itself is limited to intraday screenshots (for example the LYFT status line at 10:48) and one live-room post.
 - **Extraction uncertainty.** The digest's label match pulls in breakout-type "first pullback breakout" trades and capitulation-type dip buys. These are separated in sections 11 and 22.
 - **Open questions:** the stop in the knife-catch form; whether tape confirmation is required before entry or only validates it afterwards; how far below the support a false breakdown may go before it counts as a real break.
+
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | An up-trending, strong stock. He states this on three dates in different words: - 1 bullish … | held, on three or more dates | He cites "uptrend, strong upmove" (IRBT, 17 December) and "daily uptrend" (SPCE); his course slide lists a strong leg first (posted 8 February). | EV-R-20251218-010-a, EV-R-20251210-011-a, EV-S-20260208-011-a |
+| 2 | A clear support area that the pullback reaches. He states it as "form intraday support area" … | held and extended, on three or more dates | IRBT and SPCE used named intraday or daily support. The slide lists no separate support condition, and the EMA area is a bonus, not a requirement. New: Course slide: retracement no more than 50%, two to three pullback bars on lower volume, entry over the last red bar; reaching the 10/20 EMA area only adds points. | EV-R-20251218-010-a, EV-R-20251210-011-a, EV-S-20260208-011-a, EV-S-20260208-012-a |
+| 3 | Speed for the at-support entry. The pullback into the area should be fast: fast pullback is … | held, on two dates | He wrote "Speed and slope is most important factor to play bounce" (29 January), and bought DVLT after a fast drive into daily support (23 December); neither is labelled a pullback long. | EV-S-20260130-015-a, EV-S-20260130-014-a, EV-R-20251224-003-a |
+
+**Later rules that bear on it:** KR-1328 Fix the possible reward before the entry, then manage against it ([Later_Evidence.md](../Later_Evidence.md)); KR-1334 A proper consolidation: enough time and tight bars ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 7 (unclear 3, taken 2, hypothetical 1, missed 1). Results of the trades taken: unknown 2. Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-03 | SERV | long | hypothetical | – | TRD-20251203-SERV-01 | IMG-1a02c196d9fc |
+| 2025-12-08 | WVE | long | missed | – | TRD-20251208-WVE-01 | IMG-ded893f69a9c, IMG-4a015faa4675 |
+| 2025-12-09 | SPCE | long | unclear | – | TRD-20251209-SPCE-01 | IMG-f504595cd933, IMG-32dd95ee814a |
+| 2026-01-14 | ASST | long | taken | unknown | TRD-20260114-ASST-01 | IMG-b3f57bf56b09 |
+| 2026-01-14 | ASST | long | taken | unknown | TRD-20260114-ASST-03 | IMG-b3f57bf56b09 |
+| 2026-03-19 | DVLT | long | unclear | – | TRD-20260319-DVLT-02 | IMG-32ff6d33e573, IMG-9666689dbf19 |
+| 2026-04-22 | FFAI | short | unclear | – | TRD-20260422-FFAI-02 | IMG-e2a27fca76dc |
+<!-- later-evidence:end setup -->
 
 ## Contradictions
 

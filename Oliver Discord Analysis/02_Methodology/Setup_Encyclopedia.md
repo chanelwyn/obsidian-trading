@@ -2,10 +2,10 @@
 title: Setup Encyclopedia
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 generated_by: 07_Scripts/build_encyclopedia_index.py (index); methodology-researcher (entries)
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology, setups]
 ---
@@ -13,7 +13,7 @@ tags: [oliver-research, methodology, setups]
 
 ## Purpose and scope
 
-Index of the 22 setup entries reconstructed from Oliver's training-period material (US Eastern trading dates up to 2025-11-30). Each entry is a separate page in [Setups/](Setups/) with the same 27 numbered sections, so the same question can be compared across setups. Names, aliases and label mapping come from the [Setup Taxonomy](Setup_Taxonomy.md).
+Index of the 23 setup entries. 22 were reconstructed from Oliver's training-period material (US Eastern trading dates up to 2025-11-30); 1 was added after the framework freeze. Each entry is a separate page in [Setups/](Setups/) with the same 27 numbered sections, so the same question can be compared across setups. Section 28 of the frozen entries adds what December 2025 to June 2026 showed. Names, aliases and label mapping come from the [Setup Taxonomy](Setup_Taxonomy.md).
 
 How to read an entry:
 
@@ -26,38 +26,39 @@ How to read an entry:
 
 ## Setups at a glance
 
-| Setup | Direction | Confidence | Evidence (Oliver) | Trades | Period | Fields UNKNOWN | Contradictions |
-|---|---|---|---|---|---|---|---|
-| **reversal** | | | | | | | |
-| [Capitulation (intraday exhaustion reversal) (SET-CAPITULATION)](Setups/SET-CAPITULATION.md) | either | HIGH | 219 (214) | 121 | 2019-10-01 to 2025-11-12 | 0 | 6 |
-| ↳ [Capitulation short (upside capitulation, short the top or the turn) (SET-CAPITULATION-SHORT)](Setups/SET-CAPITULATION-SHORT.md) | short | MEDIUM | 28 (28) | 15 | 2024-05-13 to 2025-10-20 | 0 | 2 |
-| ↳ [Capitulation long (downside capitulation, buy the turn) (SET-CAPITULATION-LONG)](Setups/SET-CAPITULATION-LONG.md) | long | HIGH | 52 (52) | 40 | 2024-11-06 to 2025-10-23 | 0 | 1 |
-| [Daily over-extended turn (SET-DAILY-OVEREXTENDED-TURN)](Setups/SET-DAILY-OVEREXTENDED-TURN.md) | either | HIGH | 76 (72) | 53 | 2019-11-06 to 2025-11-13 | 0 | 3 |
-| [ANTI (SET-ANTI)](Setups/SET-ANTI.md) | either | MEDIUM | 15 (15) | 8 | 2024-08-26 to 2025-10-07 | 0 | 2 |
-| [Bounce short (SET-BOUNCE-SHORT)](Setups/SET-BOUNCE-SHORT.md) | short | MEDIUM | 37 (35) | 21 | 2024-08-28 to 2025-10-23 | 0 | 3 |
-| [Classic reversal chart pattern (SET-REVERSAL-PATTERN)](Setups/SET-REVERSAL-PATTERN.md) | either | LOW | 12 (11) | 8 | 2024-08-19 to 2025-10-21 | 2 | 2 |
-| **continuation break** | | | | | | | |
-| [Bouncy ball (SET-BOUNCY-BALL)](Setups/SET-BOUNCY-BALL.md) | either | MEDIUM | 137 (121) | 72 | 2024-09-05 to 2025-11-13 | 0 | 5 |
-| ↳ [Bouncy ball short (SET-BOUNCY-BALL-SHORT)](Setups/SET-BOUNCY-BALL-SHORT.md) | short | MEDIUM | 18 (15) | 13 | 2024-09-24 to 2025-09-30 | 0 | 3 |
-| ↳ [Bouncy ball long (SET-BOUNCY-BALL-LONG)](Setups/SET-BOUNCY-BALL-LONG.md) | long | MEDIUM | 17 (17) | 12 | 2024-09-11 to 2025-09-24 | 2 | 0 |
-| [Breakdown short (SET-BREAKDOWN-SHORT)](Setups/SET-BREAKDOWN-SHORT.md) | short | HIGH | 134 (127) | 108 | 2024-08-20 to 2025-10-23 | 0 | 5 |
-| ↳ [Day low breakdown (SET-DAY-LOW-BREAKDOWN)](Setups/SET-DAY-LOW-BREAKDOWN.md) | short | MEDIUM | 21 (18) | 13 | 2024-08-20 to 2025-10-03 | 1 | 1 |
-| [Breakout long (SET-BREAKOUT-LONG)](Setups/SET-BREAKOUT-LONG.md) | long | HIGH | 205 (200) | 143 | 2024-08-20 to 2025-11-13 | 0 | 6 |
-| ↳ [Range-at-top breakout (SET-RANGE-AT-TOP-BREAKOUT)](Setups/SET-RANGE-AT-TOP-BREAKOUT.md) | long | HIGH | 51 (51) | 42 | 2024-09-11 to 2025-10-06 | 0 | 3 |
-| **multi day** | | | | | | | |
-| [Multi-day (daily) breakout or breakdown (SET-MULTIDAY-BREAKOUT)](Setups/SET-MULTIDAY-BREAKOUT.md) | either | MEDIUM | 39 (39) | 24 | 2024-09-13 to 2025-10-06 | 0 | 1 |
-| [Second day play (SET-SECOND-DAY-PLAY)](Setups/SET-SECOND-DAY-PLAY.md) | either | MEDIUM | 34 (33) | 19 | 2024-08-23 to 2025-10-15 | 0 | 0 |
-| **continuation pullback** | | | | | | | |
-| [Pullback long / dip buy (SET-PULLBACK-LONG)](Setups/SET-PULLBACK-LONG.md) | long | HIGH | 35 (35) | 27 | 2024-09-06 to 2025-10-17 | 0 | 3 |
-| [Support long / false-breakdown long (SET-SUPPORT-LONG)](Setups/SET-SUPPORT-LONG.md) | long | MEDIUM | 26 (25) | 18 | 2024-10-28 to 2025-10-22 | 0 | 0 |
-| **opening** | | | | | | | |
-| [Opening drive (SET-OPENING-DRIVE)](Setups/SET-OPENING-DRIVE.md) | either | MEDIUM | 73 (73) | 42 | 2024-08-29 to 2025-11-10 | 0 | 2 |
-| [Failed opening drive (SET-OPENING-DRIVE-FAILED)](Setups/SET-OPENING-DRIVE-FAILED.md) | either | MEDIUM | 18 (18) | 16 | 2024-09-30 to 2025-09-11 | 2 | 2 |
-| [Opening range breakout / breakdown (SET-OPENING-RANGE-BREAK)](Setups/SET-OPENING-RANGE-BREAK.md) | either | MEDIUM | 22 (22) | 15 | 2024-08-22 to 2025-10-15 | 1 | 1 |
-| **range** | | | | | | | |
-| [Range scalp (SET-RANGE-SCALP)](Setups/SET-RANGE-SCALP.md) | either | LOW | 6 (6) | 5 | 2024-10-23 to 2025-07-11 | 5 | 1 |
+| Setup | Direction | Confidence | Evidence (Oliver) | Trades | Period | Later trades | Fields UNKNOWN | Contradictions |
+|---|---|---|---|---|---|---|---|---|
+| **reversal** | | | | | | | | |
+| [Capitulation (intraday exhaustion reversal) (SET-CAPITULATION)](Setups/SET-CAPITULATION.md) | either | HIGH | 219 (214) | 121 | 2019-10-01 to 2025-11-12 | 17 | 0 | 6 |
+| ↳ [Capitulation short (upside capitulation, short the top or the turn) (SET-CAPITULATION-SHORT)](Setups/SET-CAPITULATION-SHORT.md) | short | MEDIUM | 28 (28) | 15 | 2024-05-13 to 2025-10-20 | 0 | 0 | 2 |
+| ↳ [Capitulation long (downside capitulation, buy the turn) (SET-CAPITULATION-LONG)](Setups/SET-CAPITULATION-LONG.md) | long | HIGH | 52 (52) | 40 | 2024-11-06 to 2025-10-23 | 2 | 0 | 1 |
+| [Daily over-extended turn (SET-DAILY-OVEREXTENDED-TURN)](Setups/SET-DAILY-OVEREXTENDED-TURN.md) | either | HIGH | 76 (72) | 53 | 2019-11-06 to 2025-11-13 | 2 | 0 | 3 |
+| [ANTI (SET-ANTI)](Setups/SET-ANTI.md) | either | MEDIUM | 15 (15) | 8 | 2024-08-26 to 2025-10-07 | 2 | 0 | 2 |
+| [Bounce short (SET-BOUNCE-SHORT)](Setups/SET-BOUNCE-SHORT.md) | short | MEDIUM | 37 (35) | 21 | 2024-08-28 to 2025-10-23 | 3 | 0 | 3 |
+| [Classic reversal chart pattern (SET-REVERSAL-PATTERN)](Setups/SET-REVERSAL-PATTERN.md) | either | LOW | 12 (11) | 8 | 2024-08-19 to 2025-10-21 | 0 | 2 | 2 |
+| **continuation break** | | | | | | | | |
+| [Bouncy ball (SET-BOUNCY-BALL)](Setups/SET-BOUNCY-BALL.md) | either | MEDIUM | 137 (121) | 72 | 2024-09-05 to 2025-11-13 | 19 | 0 | 5 |
+| ↳ [Bouncy ball short (SET-BOUNCY-BALL-SHORT)](Setups/SET-BOUNCY-BALL-SHORT.md) | short | MEDIUM | 18 (15) | 13 | 2024-09-24 to 2025-09-30 | 3 | 0 | 3 |
+| ↳ [Bouncy ball long (SET-BOUNCY-BALL-LONG)](Setups/SET-BOUNCY-BALL-LONG.md) | long | MEDIUM | 17 (17) | 12 | 2024-09-11 to 2025-09-24 | 2 | 2 | 0 |
+| [Breakdown short (SET-BREAKDOWN-SHORT)](Setups/SET-BREAKDOWN-SHORT.md) | short | HIGH | 134 (127) | 108 | 2024-08-20 to 2025-10-23 | 16 | 0 | 5 |
+| ↳ [Day low breakdown (SET-DAY-LOW-BREAKDOWN)](Setups/SET-DAY-LOW-BREAKDOWN.md) | short | MEDIUM | 21 (18) | 13 | 2024-08-20 to 2025-10-03 | 2 | 1 | 1 |
+| [Breakout long (SET-BREAKOUT-LONG)](Setups/SET-BREAKOUT-LONG.md) | long | HIGH | 205 (200) | 143 | 2024-08-20 to 2025-11-13 | 27 | 0 | 6 |
+| ↳ [Range-at-top breakout (SET-RANGE-AT-TOP-BREAKOUT)](Setups/SET-RANGE-AT-TOP-BREAKOUT.md) | long | HIGH | 51 (51) | 42 | 2024-09-11 to 2025-10-06 | 1 | 0 | 3 |
+| **multi day** | | | | | | | | |
+| [Multi-day (daily) breakout or breakdown (SET-MULTIDAY-BREAKOUT)](Setups/SET-MULTIDAY-BREAKOUT.md) | either | MEDIUM | 39 (39) | 24 | 2024-09-13 to 2025-10-06 | 3 | 0 | 1 |
+| [Second day play (SET-SECOND-DAY-PLAY)](Setups/SET-SECOND-DAY-PLAY.md) | either | MEDIUM | 34 (33) | 19 | 2024-08-23 to 2025-10-15 | 4 | 0 | 0 |
+| **continuation pullback** | | | | | | | | |
+| [Pullback long / dip buy (SET-PULLBACK-LONG)](Setups/SET-PULLBACK-LONG.md) | long | HIGH | 35 (35) | 27 | 2024-09-06 to 2025-10-17 | 7 | 0 | 3 |
+| [Support long / false-breakdown long (SET-SUPPORT-LONG)](Setups/SET-SUPPORT-LONG.md) | long | MEDIUM | 26 (25) | 18 | 2024-10-28 to 2025-10-22 | 2 | 0 | 0 |
+| **opening** | | | | | | | | |
+| [Opening drive (SET-OPENING-DRIVE)](Setups/SET-OPENING-DRIVE.md) | either | MEDIUM | 73 (73) | 42 | 2024-08-29 to 2025-11-10 | 10 | 0 | 2 |
+| [Failed opening drive (SET-OPENING-DRIVE-FAILED)](Setups/SET-OPENING-DRIVE-FAILED.md) | either | MEDIUM | 18 (18) | 16 | 2024-09-30 to 2025-09-11 | 0 | 2 | 2 |
+| [Opening range breakout / breakdown (SET-OPENING-RANGE-BREAK)](Setups/SET-OPENING-RANGE-BREAK.md) | either | MEDIUM | 22 (22) | 15 | 2024-08-22 to 2025-10-15 | 5 | 1 | 1 |
+| [Trapped gap (SET-TRAPPED-GAP)](Setups/SET-TRAPPED-GAP.md) | short | LOW | by hand, see the page | 0 | 2026-03-17 to 2026-03-19 | 2 | 4 | 0 |
+| **range** | | | | | | | | |
+| [Range scalp (SET-RANGE-SCALP)](Setups/SET-RANGE-SCALP.md) | either | LOW | 6 (6) | 5 | 2024-10-23 to 2025-07-11 | 0 | 5 | 1 |
 
-Counts come from the taxonomy's label matching (a parent's counts include its children). 13 of 594 entry fields are UNKNOWN.
+Counts come from the taxonomy's label matching (a parent's counts include its children) and cover the training period; ‘Later trades’ counts December 2025 to June 2026. 17 of 621 entry fields are UNKNOWN.
 
 Period runs from the first to the last trading date of the matched evidence and trades. The Discord messages start on 2024-08-19; earlier dates are 12 historical example trades from slides Oliver shared (S-20241214-002: his own May 2024 examples and 2019 examples he credits to another trader; TRD-20191001-AXSM-01 to TRD-20240531-SMMT-01), not sessions in the archive.
 
@@ -115,6 +116,8 @@ Period runs from the first to the last trading date of the matched evidence and 
 
 - **[Opening range breakout / breakdown (SET-OPENING-RANGE-BREAK)](Setups/SET-OPENING-RANGE-BREAK.md)** — The opening-range break trades the break of the range a stock builds in its first minutes. That range is sometimes merged with the premarket range and once stretched to 30 minutes. The short side sells the break of the opening-range low in a weak or daily-capitulated stock (SNOW, TGT, BEKE, FUBO, OGN, NFE, BURU). The long side buys the break of the opening-range high in a strong stock (SMR, TSLA, PONY, UNCY, BURU on Day 2). Oliver himself folds the short side into "just short every intraday support breakdown", and once calls a planned opening-range break "more like bouncy ball". The opening range is also information: a range that will not fall when it should ("this opening range tell me fubo so strong!!!") reverses his bias.
 
+- **[Trapped gap (SET-TRAPPED-GAP)](Setups/SET-TRAPPED-GAP.md)** — A strong day on heavy volume brings in new buyers. The next day the stock opens just under the price where those buyers probably have their stops. He shorts at the open, because the stop orders then reach the market together and press the price down. He showed this on two stocks in one week: TME (17 March 2026) and DVLT (19 March 2026). Both were wins in his own words, and both were explained after the session. The idea of trapped holders is older: five gaps between June and December 2025 carry it, but without a marked stop price.
+
 ### Range
 
 - **[Range scalp (SET-RANGE-SCALP)](Setups/SET-RANGE-SCALP.md)** — The range scalp buys the bottom and sells or shorts the top of an intraday range that forms after a big move. It is repeated in small size and has no trend thesis. Oliver documents it on six dates (2024-10-23 to 2025-07-11) and grades it low: - "nothing special or A+" (BBY); - a "C setup" that is "not any meaningful" (PDD); - "無乜值得討論" (nothing much worth discussing, OPEN).
@@ -147,6 +150,7 @@ Which of the 27 fields each entry documents (✓) or marks UNKNOWN (U). Gaps sho
 | `SET-OPENING-RANGE-BREAK` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | U | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `SET-SECOND-DAY-PLAY` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | `SET-RANGE-SCALP` | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | U | U | ✓ | ✓ | U | U | ✓ | ✓ | ✓ | U | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| `SET-TRAPPED-GAP` | ✓ | ✓ | ✓ | U | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | U | U | ✓ | U | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 
 Field numbers: 1 Setup name; 2 Alternative terminology; 3 Underlying trading thesis; 4 Suitable market environment; 5 Stock selection requirements; 6 Higher-timeframe context; 7 Intraday structure; 8 Visual recognition characteristics; 9 Mandatory conditions; 10 Optional confirmation; 11 Entry triggers; 12 Entry timing; 13 Invalidation conditions; 14 Stop placement; 15 Risk considerations; 16 Profit-taking logic; 17 Trade management; 18 Disqualifying conditions; 19 Common execution mistakes; 20 Successful historical examples; 21 Failed historical examples; 22 Similar-looking counterexamples; 23 Missed opportunities; 24 Exceptions and discretionary variations; 25 Evolution over time; 26 Supporting evidence references; 27 Confidence and limitations.
 

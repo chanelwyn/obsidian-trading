@@ -2,11 +2,11 @@
 title: No-Trade Conditions
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-NOTRADE
 generated_by: methodology-researcher
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology]
 ---
@@ -16,7 +16,7 @@ tags: [oliver-research, methodology]
 
 This document reconstructs when Oliver does not trade, trades less, waits, passes on a candidate he has seen, or misses a trade his own rules called for. It covers market and day conditions, stock disqualifiers, timing (too early, too late, waiting for confirmation), the personal conditions he states, rejected and missed opportunities, and a table of documented waits. It is research into a documented method, not advice.
 
-- **Evidence base:** training period only (US Eastern trading dates up to 2025-11-24; the holdout from 2025-12-01 is sealed). Starting slices: the no-trade topic digest (182 evidence records tagged `no_trade`, `waiting` or `missed`); the trade records with status `rejected` (7), `watched` (11) and `missed` (94) out of 655; the `no_trade` field of the 227 session records (17 non-empty); sections 18 and 23 of the setup entries in [Setups/](Setups/); and the original messages behind every load-bearing quote, opened with `show.py`. Two chart images were inspected directly (IMG-cb304b3e2e81, IMG-962a06adf297).
+- **Evidence base:** training period only (US Eastern trading dates up to 2025-11-24). What came later is added in the parts marked ‘Later evidence’ (from 2025-12-01). Starting slices: the no-trade topic digest (182 evidence records tagged `no_trade`, `waiting` or `missed`); the trade records with status `rejected` (7), `watched` (11) and `missed` (94) out of 655; the `no_trade` field of the 227 session records (17 non-empty); sections 18 and 23 of the setup entries in [Setups/](Setups/); and the original messages behind every load-bearing quote, opened with `show.py`. Two chart images were inspected directly (IMG-cb304b3e2e81, IMG-962a06adf297).
 - **Not repeated here:** stopping for the day, loss caps, overtrading and discipline are in [Risk_Management.md](Risk_Management.md) and [Psychology.md](Psychology.md); market regime is in [Market_Context.md](Market_Context.md); candidate filters are in [Stock_Selection.md](Stock_Selection.md). The principles below cite those KR IDs instead of restating them.
 - **Terms:** a *pass* (status `rejected`) is a candidate Oliver saw and declined for a stated reason; a *wait* is a decision to hold off until a named trigger prints; a *miss* is a trade his own rules called for that he did not take (absent, slow, biased); a *no-trade day* is a day on which he says he made no trade, or no meaningful one.
 - **Decision quality versus outcome:** anything known only after the decision is labelled "after the fact" and kept in separate columns. A pass that followed his stated conditions is recorded as consistent with them even when the stock later moved. Outcomes come from his own words, his execution screenshots or chart records, never from outside price data.
@@ -52,7 +52,7 @@ This document reconstructs when Oliver does not trade, trades less, waits, passe
 - **Statement:** Beyond single days, Oliver describes stretches without news or earnings in which his setups do not work. His stated responses are to trade smaller, accept small losses, step away ("何不如襯悶市抽離返股市", why not step away from the market while it is dull), or study swing charts. At the end of the training period he set a day-trading loss cap of "about 200 usd" because swing trading high-beta stocks "now is better EV than what I normally did in day trading".
 - **Type:** context-dependent
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — stated on 2025-06-13, 2025-06-25, 2025-09-19, 2025-10-27 and 2025-11-24, all in reviews; KR-0821 covers the June 2025 statements in detail.
-- **Applies when:** pre-earnings or news-less periods, or when he judges that his strategy currently "唔work" (does not work); **Does not apply / limits:** no rule says how long to step away; the November 2025 shift sits at the edge of the training window and its continuation is in the sealed holdout
+- **Applies when:** pre-earnings or news-less periods, or when he judges that his strategy currently "唔work" (does not work); **Does not apply / limits:** no rule says how long to step away; the November 2025 shift sits at the edge of the training window; what became of it is in the section ‘Later evidence’
 - **Evidence:** EV-R-20250614-008-a, EV-R-20250614-009-a, EV-R-20250626-007-a, EV-R-20250920-002-a, EV-R-20251028-001-a, EV-R-20251125-008-a, EV-R-20251125-009-a
 - **Counterexamples / exceptions:** EV-R-20250714-001-a with EV-R-20250714-008-a (on 2025-07-11, "classic boring day + CS lag", he stayed past his usual hours and scalped an afternoon range for "almost another 4k" instead of stepping away).
 - **Support timing:** decision-time accounts 0, after the fact 7, posted live 0, on 5 dates · **Period:** 2025-06-13 to 2025-11-24
@@ -352,6 +352,7 @@ Three contradictions are recorded here. Related ones recorded elsewhere: CON-040
 - **Position B:** the one-way move was the opportunity. NFE "呢隻大單Trend 就咁睇應該要賺好多" (looking at this big one-way trend, it should have made a lot) and "so sad,, so strong down move today, and i can't earn money from it" (2025-05-15, EV-R-20250516-004-a, EV-R-20250516-026-a); ARBE missed "because it did'nt do any bouncy ball" (2025-01-08, EV-R-20250109-029-a); RGTI "so many time i only try to short the top ... and i missed this drop" (2025-01-21, EV-R-20250122-019-a).
 - **Possible explanation:** the wait-for-bounce rule has a known blind spot on one-way trend days. He keeps the rule (no later statement drops it) and treats fresh opening-drive breakdowns as the case he will chase (CON-061 in Psychology.md). Nothing in the training evidence tells him, before the fact, whether a fall is a one-way trend or an over-extended flush that will bounce.
 - **Status:** OPEN.
+- **Later evidence:** settled (A: do not chase the extended leg; wait for a bounce). He now does this repeatedly: no interest after a fast deep bar, wait for the bouncy ball after an over-extended drive, rarely chases. He notes IBRX's easiest trade went to early shorts, yet did not chase. EV-S-20260131-032-a, EV-R-20260311-006-a, EV-R-20260319-006-a, EV-R-20260325-048-a
 
 ### CON-182 · ‘Set an alert and move on’ versus ‘don't give up on it’
 - **Position A:** when a stock does not set up, set an alert and leave it. CRML "I set alert at 26.5 for later watch (no time to keep watching it if stay above 28) ... this also my style" (2025-10-15, EV-R-20251016-008-a); SMMT not monitored at the open because "today no gap up" (2025-04-25, EV-R-20250426-020-a); names no longer in play are dropped (KR-0203).
@@ -368,9 +369,28 @@ Three contradictions are recorded here. Related ones recorded elsewhere: CON-040
 5. **Trade counts on thin days:** ‘trade less’ is stated, but trade counts exist only for three journal cards (KR-0627).
 6. **The opening minutes:** there is no Oliver rule on the first one or two minutes; the only explicit rule is a student's (EV-S-20250115-010-p).
 7. **Day of week:** two remarks ("monday without news"; "星期5無乜選擇", a Friday without much choice) and no rule.
-8. **The November 2025 move towards swing trading**, with a day-trading cap of about 200 USD (KR-0701), sits at the end of the training window; whether it continued lies in the sealed holdout.
+8. **The November 2025 move towards swing trading**, with a day-trading cap of about 200 USD (KR-0701), sits at the end of the training window. It did not last: by March 2026 he had put swings aside (KR-1333).
 9. **Chart-dependent outcomes:** the after-the-fact column of Table 1 relies on Oliver's words and on chart records; only the PSKY and OPEN images were inspected for this document. Chart-based outcome readings could go to the advanced-chart-reviewer if a principle comes to depend on them.
 10. **Escalations:** ESC-TB-R-2025-02-a-02 and ESC-TB-R-2025-05-a-02 are answered in [escalations.md](../08_Intermediate/Synthesis/P5-NOTRADE/escalations.md); ESC-TB-R-2025-07-a-01 (the CRCL review date) stays open and does not change the broker-restriction reading in KR-0706.
+
+<!-- later-evidence:start topic -->
+## Later evidence (December 2025 to June 2026)
+
+The rules above were frozen on evidence up to 30 November 2025. They were compared with the later months through the 60 master rules ([Holdout_Rule_Check.md](../06_Validation/Holdout_Rule_Check.md)); a rule that is not listed here gained nothing new. New rules: [Later_Evidence.md](Later_Evidence.md), [Support_After_a_Fall.md](Support_After_a_Fall.md).
+
+| Rules here | What the later months add | Source |
+|---|---|---|
+| KR-0718 | **Through KR-0020.** A development order: master one easy money setup and add size to it before adding other playbooks. A new style such as swing would have to be traded smaller. | EV-S-20260607-007-a, EV-S-20260607-012-a, EV-S-20260319-066-a, EV-S-20260320-047-a |
+| KR-0709 | **Through KR-0024.** A very strong open drive, or a premarket uptrend that breaks its high, can override the bigger-picture bias for the day. | EV-S-20260131-033-a, EV-R-20260305-013-a, EV-S-20260607-003-a, EV-R-20260310-005-a |
+| KR-0710 | **Through KR-0028.** News type matters: offerings are judged by price, size and at-the-market terms; capitulation on news is 'hard mode'. For swing longs he now checks gap-up news first. | EV-R-20251209-004-a, EV-S-20251209-007-a, EV-R-20251224-010-a, EV-R-20260317-005-a |
+| KR-0714 | **Through KR-0035.** Prepared plans can be two-sided (long above, short below a range). A watchlist sheet also carries a market view and a day-level risk grade. | EV-R-20251205-047-a, EV-R-20260130-008-a, EV-R-20260310-010-a, EV-R-20260310-014-a |
+| KR-0708, KR-0705 | **Through KR-0036.** A measured-move area, or sheer extension in a range-bound name, can also locate an entry without a chart level. | EV-R-20260107-011-a, EV-R-20260130-008-a, EV-R-20260306-010-a, EV-R-20260113-032-a |
+| KR-0715 | **Through KR-0042.** He describes trading from 9:00 to 2:00 (HKT evening onwards), regrets resting before an 11:52 setup, and reviews many midday and afternoon breakdowns. No 10:30 scan appears. | EV-R-20260130-012-a, EV-R-20260226-004-a, EV-S-20260320-068-a, EV-R-20251223-004-a |
+| KR-0713 | **Through KR-0046.** Proper consolidation is judged on time (back to the 10/20 EMA) and tightness. A daily backside needs a real break of the prior daily bar low. | EV-R-20260319-006-a, EV-S-20260319-056-a, EV-R-20260106-002-a, EV-R-20251212-004-a |
+| KR-0717, KR-0719 | **Through KR-0087.** Misses also come from no shares to borrow, a platform update, and attention on another name. He calls leaving DCH for another stock a big mistake. | EV-R-20260311-006-a, EV-R-20260319-006-a, EV-R-20251209-003-a, EV-R-20260130-015-a |
+
+Contradictions logged here, by June 2026: CON-181 settled. Each block above has the details.
+<!-- later-evidence:end topic -->
 
 ## Related documents
 

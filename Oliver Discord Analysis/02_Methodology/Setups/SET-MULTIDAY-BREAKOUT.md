@@ -7,9 +7,9 @@ family: multi_day
 task_id: P5-ENC-E
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -262,6 +262,30 @@ Results are documented for 5 of 24 trades. Listed here are Oliver's own trades w
   - whether the day count starts from a gap or from the volume day;
   - how the swing portion is handled.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A defined daily level or multi-day range, named in advance. Every documented case names one: … | held, on three or more dates | Levels are named: IRBT 3.25 and 3.5 marked ahead, IRBT 2.51, UAVS equal day-2 and day-3 highs, FFAI 1.00 daily breakdown, BIAF day-2 high. | EV-R-20251205-047-a, EV-R-20251204-060-a, EV-R-20260109-008-a |
+| 2 | For the day-3 form, a strong high-volume Day 1 and a quiet Day 2 (small range, or a low-volume … | held and extended, on three or more dates | He restates it: IRBT huge-volume day 1 then pullback (5 December), UAVS "Strong Day1 move" (8 January), BIAF "day 2 , no vol" (17 March). New: The pullback may run into day 3. Equal day-2 and day-3 highs give an early entry below the day-1 high. | EV-R-20251208-006-a, EV-R-20260109-004-a, EV-R-20260318-029-a |
+| 3 | An intraday break that agrees with the daily one. He calls this "align with intraday". The … | held and extended, on two dates | Plans ask for an intraday break agreeing with the daily (IRBT, UAVS, BIAF). The IRBT fills on 5 December were instead a 3.50 reclaim and a first EMA pullback. New: Entry can also be a dip that breaks a level and reclaims it, or the first pullback into the EMA (IRBT). | EV-R-20251205-050-a, EV-R-20260109-008-a, EV-R-20260318-029-a, EV-R-20251208-012-a, EV-R-20251208-013-a |
+
+**Later rules that bear on it:** KR-1321 Trapped shorts: a hold after a collapse, or a break above the pullback ([Later_Evidence.md](../Later_Evidence.md)); KR-1340 Early entry over the pullback highs, before the day-1 high ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 3 (unclear 2, missed 1). Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-03 | IRBT | long | missed | – | TRD-20251203-IRBT-01 | IMG-8fa91a2d3b59 |
+| 2026-02-04 | ASST | short | unclear | – | TRD-20260204-ASST-01 | IMG-db0cb596982a |
+| 2026-02-05 | FFAI | short | unclear | – | TRD-20260205-FFAI-01 | IMG-b12f322315f2, IMG-9491e7938dce |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-263 · Day-trade exits versus holding the multi-day breakout as a swing
@@ -269,6 +293,7 @@ Results are documented for 5 of 24 trades. Listed here are Oliver's own trades w
 - **Position B: these are the entries to hold longer** (2024-12-04, 2025-08-04, 2025-09-19, 2025-10-06). Unity 2024-12-04: he regretted not holding any of it as a swing although the daily supported one, since ‘a day-trade stop meant it could not become a swing’. On JOBY he would consider holding at least 30% as a swing and wondered ‘when he can really apply’ daily setups to swing trading. He reads another trader's best swing entries as multi-day strong breakouts "不過變hold 埋" (just held longer), and he calls swing momentum breakout ‘a new playbook’. EV-R-20241205-011-a, EV-R-20250805-008-a, EV-R-20250805-011-a, EV-R-20250920-009-a, EV-S-20251006-003-a.
 - **Possible explanation.** Position A governs the entry and the first risk (a day trade); Position B concerns what to do with a working position. He states the wish repeatedly but no swing hold is documented in the training material. This looks like an evolving intention (August-October 2025) under a bull-market regime, not a settled rule.
 - **Status: OPEN.** [EXPLICIT · MEDIUM]
+- **Later evidence:** leans to one side (Entry chart sets the exit chart). A swing entered on the daily chart is to be exited on the daily chart. He does not say when a multiday breakout day trade should become a swing. EV-R-20251205-062-a, EV-R-20251204-060-a, EV-S-20260320-027-a
 
 ## Related documents
 - [Setup_Taxonomy.md](../Setup_Taxonomy.md) · [SET-SECOND-DAY-PLAY](SET-SECOND-DAY-PLAY.md) · [SET-BREAKOUT-LONG](SET-BREAKOUT-LONG.md) · [SET-RANGE-AT-TOP-BREAKOUT](SET-RANGE-AT-TOP-BREAKOUT.md) · [SET-OPENING-DRIVE](SET-OPENING-DRIVE.md) · [SET-DAILY-OVEREXTENDED-TURN](SET-DAILY-OVEREXTENDED-TURN.md) · [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md) · [SET-BOUNCY-BALL-LONG](SET-BOUNCY-BALL-LONG.md) · [SET-ANTI](SET-ANTI.md)

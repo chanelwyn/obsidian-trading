@@ -2,7 +2,8 @@
 """Render 02_Methodology/Setup_Encyclopedia.md, the index of the per-setup entries in 02_Methodology/Setups/.
 
 Reads setup_taxonomy.json (families, parents, counts) and each Setups/<SETUP_ID>.md (front matter, title,
-summary paragraph, the 27 numbered sections and contradiction headings). Re-run after any entry changes.
+summary paragraph, the 27 numbered sections and contradiction headings). Section 28 of an entry holds the later
+evidence and is not a field. Re-run after any entry changes.
 """
 import json
 import re
@@ -63,7 +64,8 @@ def parse(path):
     for m in re.finditer(r"^## (\d{1,2})\. [^\n]*\n(.*?)(?=^## |\Z)", body, re.M | re.S):
         sections[int(m.group(1))] = m.group(2).strip()
     unknown = sorted(n for n, s in sections.items()
-                     if re.match(r"^(-\s*)?\**UNKNOWN", s) or (len(s) < 400 and "UNKNOWN" in s and "EV-" not in s))
+                     if n <= len(FIELDS) and re.match(r"^(-\s*)?\**UNKNOWN", s)
+                     or n <= len(FIELDS) and len(s) < 400 and "UNKNOWN" in s and "EV-" not in s)
     cons = re.findall(r"^### (CON-\d{3}) · (.+)$", body, re.M)
     return {"fm": fm, "title": title.group(1).strip() if title else path.stem, "summary": summary,
             "sections": sections, "unknown": unknown, "cons": cons, "size": len(text)}
@@ -79,15 +81,18 @@ def main():
     fam = defaultdict(list)
     for s in tax["setups"]:
         fam[s["family"]].append(s)
+    added = [s["setup_id"] for s in tax["setups"] if s.get("added_in")]
     n_unknown = sum(len(e["unknown"]) for e in entries.values())
-    L = ["---", "title: Setup Encyclopedia", "type: methodology", "status: draft", "version: 0.1", "phase: 5",
+    L = ["---", "title: Setup Encyclopedia", "type: methodology", "status: draft", "version: 0.2", "phase: 5",
          "generated_by: 07_Scripts/build_encyclopedia_index.py (index); methodology-researcher (entries)",
-         "holdout_status: pre_freeze", f"source_revision: {SRC_REV}", "tags: [oliver-research, methodology, setups]",
+         "holdout_status: later_evidence_marked", f"source_revision: {SRC_REV}", "tags: [oliver-research, methodology, setups]",
          "---", "# Setup Encyclopedia", "",
          "## Purpose and scope", "",
-         f"Index of the {len(entries)} setup entries reconstructed from Oliver's training-period material (US "
-         "Eastern trading dates up to 2025-11-30). Each entry is a separate page in [Setups/](Setups/) with the "
-         "same 27 numbered sections, so the same question can be compared across setups. Names, aliases and label "
+         f"Index of the {len(entries)} setup entries. {len(entries) - len(added)} were reconstructed from Oliver's "
+         f"training-period material (US Eastern trading dates up to 2025-11-30); {len(added)} was added after the framework "
+         "freeze. Each entry is a separate page in [Setups/](Setups/) with the "
+         "same 27 numbered sections, so the same question can be compared across setups. Section 28 of the frozen entries "
+         "adds what December 2025 to June 2026 showed. Names, aliases and label "
          "mapping come from the [Setup Taxonomy](Setup_Taxonomy.md).", "",
          "How to read an entry:", "",
          "- Every statement ends with a tag such as `[EXPLICIT · HIGH]` (classification and confidence of that "
@@ -107,25 +112,28 @@ def main():
          "range scalp) says nothing about its real success rate.",
          "- This is a reconstruction of a documented discretionary method for study, not trading advice.", "",
          "## Setups at a glance", "",
-         "| Setup | Direction | Confidence | Evidence (Oliver) | Trades | Period | Fields UNKNOWN | Contradictions |",
-         "|---|---|---|---|---|---|---|---|"]
+         "| Setup | Direction | Confidence | Evidence (Oliver) | Trades | Period | Later trades | Fields UNKNOWN | Contradictions |",
+         "|---|---|---|---|---|---|---|---|---|"]
     for f, items in fam.items():
-        L.append(f"| **{f.replace('_', ' ')}** | | | | | | | |")
+        L.append(f"| **{f.replace('_', ' ')}** | | | | | | | | |")
         for s in items:
             e = entries.get(s["setup_id"])
             if not e:
-                L.append(f"| {s['name']} (`{s['setup_id']}`) — entry not written | | | | | | | |")
+                L.append(f"| {s['name']} (`{s['setup_id']}`) — entry not written | | | | | | | | |")
                 continue
             indent = "↳ " if s.get("parent") else ""
+            use = (f"{s['evidence_count']} ({s['oliver_evidence_count']}) | {s['trade_count']} | "
+                   f"{s['first_seen']} to {s['last_seen']}" if s["setup_id"] not in added else
+                   f"by hand, see the page | 0 | {s['later']['first_seen']} to {s['later']['last_seen']}")
             L.append(f"| {indent}[{e['title']}](Setups/{s['setup_id']}.md) | {s['direction']} | "
-                     f"{e['fm'].get('confidence', '-')} | {s['evidence_count']} ({s['oliver_evidence_count']}) | "
-                     f"{s['trade_count']} | {s['first_seen']} to {s['last_seen']} | {len(e['unknown'])} | "
+                     f"{e['fm'].get('confidence', '-')} | {use} | {s['later']['trade_count']} | {len(e['unknown'])} | "
                      f"{len(e['cons'])} |")
     early_tr = [t for t in map(json.loads, (DATA / "Trades.jsonl").read_text(encoding="utf-8").splitlines())
                 if (t.get("trading_date") or "9") < "2024-08-19"]
     early = sorted(t["trade_id"] for t in early_tr)
     early_msgs = ", ".join(sorted({m for t in early_tr for m in t.get("message_ids") or []}))
-    L += ["", f"Counts come from the taxonomy's label matching (a parent's counts include its children). "
+    L += ["", f"Counts come from the taxonomy's label matching (a parent's counts include its children) and cover the "
+          f"training period; ‘Later trades’ counts December 2025 to June 2026. "
           f"{n_unknown} of {27 * len(entries)} entry fields are UNKNOWN.", "",
           f"Period runs from the first to the last trading date of the matched evidence and trades. The Discord "
           f"messages start on 2024-08-19; earlier dates are {len(early)} historical example trades from slides "

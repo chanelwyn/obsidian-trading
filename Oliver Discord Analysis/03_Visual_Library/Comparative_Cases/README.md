@@ -6,7 +6,7 @@ version: 0.1
 phase: 5
 task_id: P5-CONTRAST
 generated_by: contrastive-analyst (content); 07_Scripts/build_comparative_cases.py (links, index tables)
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, visual-library, comparative-cases]
 ---
@@ -16,7 +16,7 @@ tags: [oliver-research, visual-library, comparative-cases]
 
 This folder pairs historical cases that look alike but differ in the decision taken or in the outcome, and isolates the contextual variable that separates each pair. For every pair it asks what changed the decision, which condition was missing, which signal dominated, what invalidated the thesis, and whether the difference was recognisable with decision-time information only. The recurring variables at the end of this file feed the decision framework.
 
-All cases come from the training period (trading dates 2024-08-19 to 2025-11-13). No holdout material (ET dates from 2025-12-01) was opened. The existing rulebook and monthly summaries were not used.
+All cases come from the training period (trading dates 2024-08-19 to 2025-11-13). They were chosen before the later period (ET dates from 2025-12-01) was opened; comparable later decisions at a support are in [Support_After_a_Fall.md](../../02_Methodology/Support_After_a_Fall.md). The existing rulebook and monthly summaries were not used.
 
 28 pairs in 8 categories. Recognisable beforehand (decision-time information only): YES 21, PARTLY 7. Confidence that the named variable separates the pair: MEDIUM 22, HIGH 5, LOW 1.
 
@@ -119,18 +119,21 @@ What this suggests for the decision framework (INFERRED from the pattern of pair
 - **Position B:** "I have Very Strong bias short ... I saw so many time, first day turn, 90% going down" (CRML, 2025-10-15, lost through a chase), and RZLV on 2025-09-11, a first-turn short he called "the pecfect picture daily capi + opening drive failed short" (won). EV-R-20251016-003-a, EV-R-20250912-020-a
 - **Possible explanation:** the Day-1 turn works only with a fresh failure trigger at the top (RZLV) and fails when chased (CRML; CC-007, CC-028), which may be what ‘hard to catch’ means. Not stated by Oliver. Related to the day-count question in the taxonomy (CON-005).
 - **Status:** OPEN.
+- **Later evidence:** still open. TPET shows a strong first-day short bias; day-2 plans continue. He does not restate that day 1 is hard to catch. EV-R-20260305-013-a, EV-S-20260205-003-c
 
 ### CON-285 · ‘Wait for volume x2’ versus a loss taken on volume x2
 - **Position A:** "如果只打最best capitulation, 可以等到vol x2 之後先嘗試出手" (if I only play the best capitulations, I can wait for volume x2 before trying) (NAK, 2025-07-17); "price and vol spike x2 ... then target ema 20" (2025-10-08). EV-R-20250718-028-a, EV-R-20251009-022-a
 - **Position B:** on GPUS (2025-10-09) he went long after the first volume-doubling bar ("我留意到vol x2 ... 開始打反彈"), and a second x2 flush hit him: "仆街 vol 再x2 ... 一秒輸1k". EV-R-20251010-017-a, EV-R-20251010-020-a, EV-R-20251010-025-a
 - **Possible explanation:** x2 is necessary but not sufficient. He names the right side of the V as the missing piece on the same evening (EV-R-20251010-025-a) and as an explicit condition on 2025-10-30 (EV-R-20251031-006-a); the winning GPUS trade four days later also had a daily support under the flush (CC-018).
 - **Status:** OPEN.
+- **Later evidence:** leans to one side (x2 is needed but not enough). On RERE and IBRX doubled volume is followed by a turn or break trigger and a level for the stop. A stated day-low stop sits under the x2 bar. EV-R-20260312-009-a, EV-R-20260325-031-a, EV-R-20260325-030-a
 
 ### CON-286 · ‘Short every setup’ versus "don't chase shorting in day 3"
 - **Position A:** once the daily has turned, short every setup: "FUBO daily 決定了Short every possible setup" (2025-01-10); "if you spot stock over extended, and turn , you can just stupidly short every breakdown" (PSKY, 2025-08-13); "for every bouncy ball , I just try short it" (ENVX, 2024-10-31). EV-R-20250111-003-a, EV-R-20250814-042-a, EV-R-20241101-003-a
 - **Position B:** "anyway, today lesson summary : don't chase shorting in day 3 over extended down move" (RR, 2025-09-25). EV-R-20250926-019-a
 - **Possible explanation:** day count and room. Position A cases were early in the down move with daily room; RR was Day 3 with the move already extended on the daily and 15-minute charts (CC-004). Oliver does not state where ‘every setup’ ends. Related: CON-006, CON-215.
 - **Status:** OPEN.
+- **Later evidence:** leans to one side (Short each fresh setup; never chase an extended leg). Once daily history and a gap down agree, he shorts every pop or breakdown (TPET). After an extended drive he waits for a bounce. Where day count ends this is unstated. EV-R-20260305-013-a, EV-R-20260305-019-a, EV-R-20260319-006-a, EV-R-20260311-006-a
 
 ### CON-287 · A capitulation short praised versus a capitulation short called idiotic
 - **Position A:** "我覺得最易係KULR capi short ... daily capi" (I think the easiest was the KULR capitulation short) (2024-12-26), entered because "4.45 have seller". EV-R-20241227-006-a, EV-R-20241227-009-a

@@ -2,11 +2,11 @@
 title: Trading Glossary
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-GLOSS
 generated_by: methodology-researcher
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology, glossary]
 ---
@@ -14,7 +14,7 @@ tags: [oliver-research, methodology, glossary]
 
 ## Purpose and scope
 
-This glossary lets a learner read Oliver's English-Cantonese trading talk and the research documents that quote it. It records what each term means in Oliver's own usage during the training period (US Eastern trading dates before 2025-12-01; the holdout stays sealed). It is not a dictionary of trading and it gives no advice. Where translation would lose meaning the original form is kept: English slang (`capi`, `bouncy ball`, `hold bid`), Cantonese (食, 炒, 琴日), Traditional Chinese (關鍵買賣點, 雙頂) and platform names (DAS).
+This glossary lets a learner read Oliver's English-Cantonese trading talk and the research documents that quote it. It records what each term means in Oliver's own usage during the training period (US Eastern trading dates before 2025-12-01; terms that came later are in the section ‘Later evidence’). It is not a dictionary of trading and it gives no advice. Where translation would lose meaning the original form is kept: English slang (`capi`, `bouncy ball`, `hold bid`), Cantonese (食, 炒, 琴日), Traditional Chinese (關鍵買賣點, 雙頂) and platform names (DAS).
 
 How the entries were built:
 
@@ -418,7 +418,6 @@ Basis labels describe Oliver's meaning, not the dictionary one: `EXPLICIT` means
 - **Related setups and modifiers:** `MOD-DAILY-ALIGNMENT`
 - **Ambiguity or change of meaning:** CON-082 in Strategy_Evolution records the 2025-08 versus 2025-11 contrast. 'Swing' is not defined in hours or days in the quotes read.
 
-
 ### Price action and levels
 
 #### over extended
@@ -559,7 +558,6 @@ Basis labels describe Oliver's meaning, not the dictionary one: `EXPLICIT` means
 - **Related setups and modifiers:** `MOD-TREND-STRUCTURE`; [SET-PULLBACK-LONG](Setups/SET-PULLBACK-LONG.md)
 - **Ambiguity or change of meaning:** See the Cantonese entry 逆勢.
 
-
 ### Volume, tape and order flow
 
 #### tape
@@ -689,7 +687,6 @@ Basis labels describe Oliver's meaning, not the dictionary one: `EXPLICIT` means
 - **Related setups and modifiers:** `MOD-LOW-FLOAT`
 - **Ambiguity or change of meaning:** 35 Oliver records mention 'float'; they include scanner URLs, so the count overstates trading comments.
 
-
 ### Execution and orders
 
 #### 2 min bar low / bar low break
@@ -797,7 +794,6 @@ Basis labels describe Oliver's meaning, not the dictionary one: `EXPLICIT` means
 - **Related setups and modifiers:** `MOD-SSR`
 - **Ambiguity or change of meaning:** Four dates (2024-12-14 to 2025-10-29). It is also a ticker-like token in narratives; the rule meaning is the one Oliver uses. See Strategy_Evolution KR-1107.
 
-
 ### Risk and sizing
 
 #### size up / size big
@@ -891,7 +887,6 @@ Basis labels describe Oliver's meaning, not the dictionary one: `EXPLICIT` means
 - **Example:** "i hold 5050 both side long and short" (EV-R-20250501-034-a, 2025-04-30)
 - **First and last use (training period):** 2024-08-26 to 2025-11-10 (3 Oliver evidence records on 3 dates whose quote text matches; trading date, or posting date where none)
 - **Ambiguity or change of meaning:** Three uses on three dates; the second is about directional bias, the first about luck.
-
 
 ### Review, grading and psychology
 
@@ -1005,7 +1000,6 @@ Basis labels describe Oliver's meaning, not the dictionary one: `EXPLICIT` means
 - **Related setups and modifiers:** `MOD-BIAS`
 - **Ambiguity or change of meaning:** 28 Oliver quotes on 18 dates. Bias is formed from the daily chart and premarket; it is a preparation tool, not a rule to ignore the tape.
 
-
 ### Platforms and tools
 
 #### DAS (DAS Trader)
@@ -1106,7 +1100,6 @@ Basis labels describe Oliver's meaning, not the dictionary one: `EXPLICIT` means
 - **First and last use (training period):** 2024-10-02 to 2025-10-20 (68 Oliver evidence records on 43 dates whose quote text matches; trading date, or posting date where none)
 - **Related setups and modifiers:** `MOD-THIRD-PARTY`
 - **Ambiguity or change of meaning:** 68 Oliver records on 43 dates (2024-10-02 to 2025-10-20). Lance's own charts carry other dates and are not Oliver's trades. Other cited sources: Steven Dux (bounce short), SMB (back through open, 'big dog' setups), james (stage 1234).
-
 
 ### Cantonese and Chinese expressions
 
@@ -1526,7 +1519,6 @@ Basis labels describe Oliver's meaning, not the dictionary one: `EXPLICIT` means
 - **First and last use (training period):** 2025-10-28 to 2025-10-28 (2 Oliver evidence records on 1 dates whose quote text matches; trading date, or posting date where none)
 - **Ambiguity or change of meaning:** Two records on 2025-10-28. The 5-minute window suggests a volatility pause; the mechanism is my reading.
 
-
 ### Abbreviations
 
 #### capi
@@ -1631,7 +1623,6 @@ Basis labels describe Oliver's meaning, not the dictionary one: `EXPLICIT` means
 - **First and last use (training period):** 2024-09-30 to 2024-09-30 (1 Oliver evidence records on 1 dates whose quote text matches; trading date, or posting date where none)
 - **Ambiguity or change of meaning:** One use (2024-09-30).
 
-
 ## Terminology conflicts
 
 These are conflicts in what a term means or which day or direction it names. Setup-definition conflicts stay in the taxonomy and Strategy_Evolution (for example CON-080 to CON-087 there); the entries below add the glossary view.
@@ -1659,6 +1650,7 @@ These are conflicts in what a term means or which day or direction it names. Set
 - **Caught by a move:** "食中一下大lot 炸落去 ... 一秒輸1k" (EV-R-20251010-020-a, 2025-10-09), an adverse hit; against "食中炸0.46" (EV-R-20251010-031-a, same day), where the direction of benefit is not clear.
 - **Possible explanation:** one verb ("eat") used for taking, absorbing and being hit; sense follows the object (profit, prints, a flush). The two 食中 uses on 2025-10-09 are UNCLEAR as to benefit or harm.
 - **Status:** OPEN for 食中; the profit sense is settled.
+- **Later evidence:** no new evidence. Later uses of 食 mean taking profit, a middle slice or slippage; no new use settles 食中.
 
 ### CON-323 · 琴日 ("yesterday") relative to which day?
 
@@ -1667,6 +1659,7 @@ These are conflicts in what a term means or which day or direction it names. Set
 - **Other cases:** "但都係琴日講既low float setup" (EV-R-20250402-033-a, posted 2025-04-02 HKT, trading date 2025-04-01).
 - **Possible explanation:** 琴日 is "yesterday" in the Hong Kong calendar, where the US session ends the next morning, so it can name the US date of the review or the day before it. The extraction field `trading_date` equals the posting date minus one day in all 26 Oliver records that use 琴日, so the field cannot separate the two readings (it comes from the date header). Do not assign a trading date from 琴日 alone.
 - **Status:** OPEN (route to data-engineer if a temporal correction is needed).
+- **Later evidence:** leans to one side (A: usually the session being reviewed). Several later uses of 琴日 name the reviewed session. Some uses remain ambiguous, so a date still needs its context. EV-R-20251205-010-a, EV-R-20251209-003-a, EV-R-20260113-017-a
 
 ### CON-324 · "A", "A+" and "tier" are used for different things
 
@@ -1676,6 +1669,7 @@ These are conflicts in what a term means or which day or direction it names. Set
 - **Gap type:** "Tier 1 gap" (EV-R-20251008-003-a, 2025-10-07), unrelated to "tier A".
 - **Possible explanation:** the same letters were reused as the trading grade developed. What "A" means as a maximum stop is UNCLEAR.
 - **Status:** OPEN for "max stop = A"; EXPLAINED for the others.
+- **Later evidence:** no new evidence. A, A+ and tier 1 keep their mixed uses. A new sheet rates day risk B, but nothing explains "max stop =A".
 
 ### CON-325 · "bouncy ball" names opposite directions and a contrast case
 
@@ -1684,6 +1678,7 @@ These are conflicts in what a term means or which day or direction it names. Set
 - **Contrast:** "this is not bouncy ball ... this is price rejection" (EV-R-20251009-029-a, 2025-10-08), a bounce that held and was a long.
 - **Possible explanation:** the label describes the shape (tight, weak bounce against a level, then a break) and not the direction; the direction follows the prior move. The 2025-10-08 contrast adds that a bounce which holds support is a different thing. Whether the 2025-10 contrast is a new refinement is not settled.
 - **Status:** OPEN.
+- **Later evidence:** leans to one side (Label means consolidation shape; direction follows the break). He uses it for a breakout long on KITT and short breakdowns elsewhere, and says the concept is proper consolidation. He never states that direction follows the prior move. EV-R-20251210-002-a, EV-R-20260211-001-a, EV-R-20260110-004-a, EV-S-20260319-056-a
 
 ### CON-326 · "bounce short": 2024 numbered play or a 2025 borrowed mindset
 
@@ -1691,17 +1686,37 @@ These are conflicts in what a term means or which day or direction it names. Set
 - **Position B:** on 2025-01-03 the gap-up-near-daily-high bounce-short mindset "is come from steven dux Bounce short ... not come from lance" (EV-R-20250107-007-a), and on 2025-09-16 he states two conditions (two big up moves, at least one crash) and adds "呢個係steven dux 教" (EV-R-20250917-021-a).
 - **Possible explanation:** two related ideas under one name: a generic short of a bounce to the EMA in 2024, and Steven Dux's conditioned version in 2025. This is INFERRED; the quotes do not say they differ.
 - **Status:** OPEN.
-
+- **Later evidence:** no new evidence. No later mention of Steven Dux or the numbered 2024 bounce short.
 
 ## Open questions and evidence gaps
 
-- `bouncy ball`, `capi`, `hold bid`: no definition sentence exists in the training data; the meanings here are built from usage. A direct definition in the holdout (if any) cannot be checked until the freeze.
+- `bouncy ball`, `capi`, `hold bid`: no definition sentence exists in the training data; the meanings here are built from usage. None was found in the later period either.
 - 食中, 夾, 格 (tick size per 格), 打 (trade or break) and `tough money` are UNCLEAR; the cited uses are in the entries.
 - DRC, Hammerstone and TD are not defined in Oliver's own quotes; the readings are INFERRED or UNKNOWN.
 - 琴日 and the `trading_date` field cannot be separated (CON-323); any correction belongs to the data-engineer.
 - Terms the month narratives list that have no Oliver quote support here: hidden bid, absorption, iceberg, plan A/B/C, and Level 2 ladder tags such as LU (student room only). These were left out rather than defined.
 - Quote counts are record counts and repeat within a post; they show use, not importance.
 - Open escalations in `01_Data/Escalations.jsonl` that touch terms (for example how Oliver's capitulation direction is named in the student room) were not re-resolved here.
+
+<!-- later-evidence:start glossary -->
+## Later evidence (December 2025 to June 2026)
+
+### New or shifted terms
+
+Dates are US posting dates of the first message in his own text that uses the words. Images were not searched.
+
+| Term | Meaning in his use | First seen |
+|---|---|---|
+| "gap analysis" | Asking what a gap does to people who already hold the stock, above all where their stops lie. Points to class notes that are not in the archive (KR-1320) | 2026-03-17 |
+| "professional gap" | A gap that changes the view of recent days and traps holders | 2025-12-03 |
+| "trapped" | Holders under water after a gap; since March 2026 tied to the place of their stops | 2025-10-07 |
+| "easy mode", "hard mode" | First a way of trading to choose or to avoid; in March 2026 the grade of a flush: without news easy, with news hard (KR-1326) | 2024-09-22 |
+| "back side" for a long | Also the turn of a fallen stock, for example "Backside long" on DCH; the short meaning stays the rule | 2025-12-16 |
+| "偷步" | ‘Early start’: an entry before the usual trigger, over the shared high of the pullback days (KR-1340) | 2026-01-08 |
+| "3 halt" | The third trading halt in one fall, after which he expects a bounce (KR-1324) | 2025-12-02 |
+| "super capitulation" | An unusually large climax | 2026-03-18 |
+| "case 1", "case 2" | Ad hoc numbering inside one post. Not the numbered gap cases of October 2025 | 2025-12-02 |
+<!-- later-evidence:end glossary -->
 
 ## Related documents
 

@@ -7,9 +7,9 @@ family: opening
 task_id: P5-ENC-F
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -297,6 +297,24 @@ The nearest case is ZONE. Oliver labelled it "opening drive", but the trade has 
 - 12 of 16 trades have no documented result. Several are plans (CTMX), studied third-party trades (FUTU, OPEN) or trades he only watched (KDP, SMCI).
 - Much of the material is attributed to Lance or an SMB instructor; how far it is Oliver's own practice rests on six taken trades.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | An opening drive that fails. The entry comes after the failure, not into the drive (Short … | held and extended, on three or more dates | After-failure entries: JOBY "opening drive go down and failed long" (29 January), IBM on the prior 1-minute bar high (23 April). PSTG (3 December) and DVLT (23 December) were bought into the drive. New: The into-the-drive variant also occurs long, with a bid or buy at daily support while the drive is still falling (PSTG, DVLT). | EV-R-20260130-017-a, EV-R-20260115-006-a, EV-R-20260424-010-a, EV-R-20251204-022-a, EV-R-20251224-004-a |
+| 2 | A level where the failure happens: premarket resistance or support, the prior daily bar high, … | held, on three or more dates | Each fade has a level: PSTG daily support near 69, DVLT daily support area, IBM 221-223.5, a seller at 98.2 on NFLX, UAVS 1.9. | EV-R-20251204-022-a, EV-R-20251224-007-a, EV-R-20260424-008-a |
+| 3 | Daily over-extension is how he plans most cases, but the HIMS and ZONE gap fades show it is … | held and extended, on three or more dates | Fades occur without daily over-extension being named: JOBY offering dip, PSTG and IBM into daily support, NFLX short at a returning seller. Little tests the short-side claim directly. New: Holdout fades often rest on offering news or intraday over-extension into daily support, without a stated multi-day daily run. Most of these are longs. | EV-R-20260130-019-a, EV-R-20251204-020-a, EV-R-20260424-005-a |
+
+**Later rules that bear on it:** KR-1303 The first bounce shows who holds the level ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1304 He prefers a turn sign, yet often buys into the fall ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1323 The offering price is target and turning area ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades:** none carries a label of this setup.
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-274 · The drive into premarket resistance: "Easy Play" short (HIMS) vs ‘should long’ (ZONE)
@@ -312,3 +330,4 @@ The nearest case is ZONE. Oliver labelled it "opening drive", but the trade has 
 - **Position B (plan 2, lower highs then any support breakdown):** the extraction summary of EV-R-20241003-004-a reads the arrow as introducing plan 2. Lance's documented habit of shorting "every stipid breakdown" on the turn day fits plan 2 as well. EV-R-20241003-004-a, EV-R-20250312-019-a
 - **Possible explanation:** the message is a single line, so the arrow can attach either way. On 2024-09-30 Oliver called both the failed drive and the uptrend turning to lower highs "The Best ideal case" (EV-R-20241001-012-a). Both plans are documented as Lance's practice, and neither is ranked above the other elsewhere.
 - **Status:** OPEN (the ranking cannot be settled from the text; the setup definition does not depend on it).
+- **Later evidence:** no new evidence. No later statement ranks Lance's two plans.

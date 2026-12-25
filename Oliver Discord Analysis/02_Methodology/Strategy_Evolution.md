@@ -1,20 +1,20 @@
 ---
-title: Strategy Evolution, August 2024 to November 2025
+title: Strategy Evolution, August 2024 to June 2026
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-EVO
 generated_by: chronology-analyst
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology]
 ---
-# Strategy Evolution, August 2024 to November 2025
+# Strategy Evolution, August 2024 to June 2026
 
 ## 1. Purpose and scope
 
-This document separates enduring principles from temporary adaptations in Oliver's documented method and states the most recent training-period view. It uses training material only (US trading date up to 2025-11-30; the sealed holdout was not opened). It is a research reconstruction, not advice, and it makes no performance claim.
+This document separates enduring principles from temporary adaptations in Oliver's documented method and states the most recent training-period view. It uses training material only (US trading date up to 2025-11-30) up to section 11; the section ‘Later evidence’ covers December 2025 to June 2026. It is a research reconstruction, not advice, and it makes no performance claim.
 
 Conventions used throughout:
 
@@ -431,7 +431,7 @@ Enduring principles are those stated or applied in at least three separate month
 
 ## 8. Latest documented methodology (September to November 2025)
 
-> **Most recent training-period view, not a final view.** The training data ends with US trading date 2025-11-24 for Oliver's last review items (posted 2025-11-25). Later behaviour is in the sealed holdout and is not used. Several items below rest on one or two weeks of material and are recorded as the latest statements, not as settled method. The swing-trading item (KR-1123) may change the decision hierarchy and is flagged to the coordinator.
+> **Most recent training-period view, not a final view.** The training data ends with US trading date 2025-11-24 for Oliver's last review items (posted 2025-11-25). Later behaviour is in the section ‘Later evidence’ and is not used here. Several items below rest on one or two weeks of material and are recorded as the latest statements, not as settled method. The swing-trading item (KR-1123) may change the decision hierarchy and is flagged to the coordinator.
 
 The state of the method at the end of the training period, read from the principles above:
 
@@ -514,30 +514,35 @@ Contradictions already recorded elsewhere and not repeated: CON-100 (bouncy-ball
 - **Position B (2025-09-25):** "好多時, 我賺既係佢地既day 2 ... day 1 turn 好難捉 ... 所以day 2 ... 問題不大", and "the question now is how to catch the day 1" (EV-R-20250925-031-a, EV-R-20250926-010-a).
 - **Possible explanation:** evolution (experience of failing to catch day 1), or a definition difference between ‘first day below the prior bar low’ and ‘day 1 of the turn’. Extends CON-102 in [Market_Context.md](Market_Context.md) with dates.
 - **Status:** OPEN.
+- **Later evidence:** still open. Both days still appear: a first-red-day short plan on TPET and day-2 plans elsewhere. He makes no new statement on which is better. EV-R-20260305-007-a, EV-S-20260205-003-c
 
 ### CON-082 · Swing trading: "I don't know how" (2025-08) versus overnight holds as a playbook (2025-11)
 - **Position A (2025-08-04):** "i don't know how I can play swing trading ... i can only swing, if the intraday align with daily, and win immediately" (EV-R-20250805-013-a); on 2024-12-26 swing is listed among the harder paths he is not taking (EV-R-20241226-003-a).
 - **Position B (2025-11-21 and 2025-11-24):** "my swing trading style also very short timeframe, but at least I over night them"; "swing provide better EV"; "不存在 swing vs day" (EV-R-20251122-002-a, EV-R-20251125-009-a, EV-R-20251125-010-a).
 - **Possible explanation:** evolution plus an environment effect that he names, or a difference of definition (his swings are short-timeframe and conditional on early profit in both statements). Evidence covers about two weeks for position B.
-- **Status:** OPEN. Escalate if the holdout shows the shift persists (decision hierarchy).
+- **Status:** OPEN at the freeze.
+- **Later evidence:** settled (Day trade first; swing when day trading stops paying). He explains that he looked at swing only when day trading did not earn in November; its expected value is now far larger. He would swing again after a big market fall with a new theme. EV-S-20260320-027-a, EV-S-20260320-042-a, EV-S-20260320-048-a
 
 ### CON-083 · Trading window: end at 10:30, or trade to 1:30
 - **Position A (2025-06-04, 2025-07-11):** "i just 10:30 want to end" and "平時係我炒到1030 都限制自己" (EV-R-20250605-005-a, EV-R-20250714-012-a).
 - **Position B (2025-07-11):** while chatting with others he will trade until 1:30 (EV-R-20250714-012-a).
 - **Possible explanation:** a context difference (trading alongside a chat) in the same message, not a change of method; no later item shows whether it persisted. Extends CON-060 in [Psychology.md](Psychology.md).
 - **Status:** OPEN.
+- **Later evidence:** leans to one side (B: no fixed end while setups remain). No later 10:30 limit is stated. He regrets resting early, agrees that trading from 9:00 to 2:00 (Hong Kong time) is tiring, and reviews midday entries. EV-R-20251223-004-a, EV-S-20260320-068-a, EV-R-20260214-006-a
 
 ### CON-084 · Bar-low stop: 1-minute or 2-minute
 - **Position A:** 2-minute bar low to "sit whole trend" (2024-10-16, EV-R-20241017-019-a); 2-minute bar low 0.01 to 0.02 below entry (2025-06-04, EV-R-20250605-007-a); 2-minute prior bar low as the turn signal (2025-04-01, EV-R-20250402-018-a).
 - **Position B:** 1-minute breakout bar low as the long-breakout stop (2024-11-08, EV-R-20241111-012-a); 1-minute bar low breakdown as the capitulation entry (2024-11-13, EV-R-20241114-048-a).
 - **Possible explanation:** setup difference (breakout bar and capitulation entry at 1 minute, trend-sitting and tiny-distance stops at 2 minutes), observed but never stated as a rule; both are present in each period, so it is not a time change.
 - **Status:** OPEN (ESC-TB-R-2025-05-b-01 UNRESOLVED).
+- **Later evidence:** still open. 1-minute and 2-minute stops both recur, with complaints about tight stops on TTD and HUMA. No timeframe rule is stated. EV-R-20260227-009-a, EV-R-20260321-008-a, EV-S-20251220-010-a
 
 ### CON-085 · Capitulation short: a checklist in 2025-01 and 2025-07, ‘I cannot short the top’ in 2025-10
 - **Position A:** an A+ capitulation to short "should be running higher, more vol, move more" (2025-01-22, EV-R-20250123-017-a); ‘一個好既capitulation ... daily capitulate into daily resistance ... Vol x2 x3’ (2025-07-24, EV-R-20250725-005-a), a checklist framed on the upside.
 - **Position B (2025-10-20):** short-the-top capitulation is ‘like me, I missed it, 唔識short 個頂’ (EV-R-20251021-016-a), with the long side named the "capi era" (EV-R-20251015-018-a).
 - **Possible explanation:** he can define a good short capitulation without being able to execute it (a skill statement), plus a regime effect; whether the 2025-07-24 checklist was for shorts or longs is not clear from the extraction.
 - **Status:** OPEN.
+- **Later evidence:** still open. He waits for the back side on WVE and grades an IRBT run into yesterday's high an A+ short, but it was not borrowable. His ability to short the top stays untested. EV-R-20251212-004-a, EV-R-20251218-013-a, EV-R-20251218-017-a
 
 ### CON-086 · "Back side": intraday lower highs, a 2-minute breakout, a daily prior-bar-low break, or the first big red bar
 - **Position A (2024-09-30):** "steady uptrend, then turn to backside, become lower high lower low" (EV-R-20241001-012-a); (2024-11-18) "i still wait for breakout 2 min bar high to confirm me back side" (EV-R-20241119-008-a).
@@ -545,6 +550,7 @@ Contradictions already recorded elsewhere and not repeated: CON-100 (bouncy-ball
 - **Position C (2025-10-07):** the first big red bar after daily and intraday over-extension "can be a signal the stock turn back side" (EV-R-20251008-046-a).
 - **Possible explanation:** the term widens from an intraday trend change to a daily one (timeframe difference), with Lance's daily definition imported in 2024-12. Restates CON-103 in [Market_Context.md](Market_Context.md) with dates.
 - **Status:** OPEN.
+- **Later evidence:** leans to one side (Daily sense: prior daily bar low break). The daily meaning is used consistently on three dates. Intraday, back side still means a turn after an over-extended move, including turns upward. EV-R-20251212-004-a, EV-R-20260107-003-a, EV-R-20260305-010-a, EV-R-20260214-005-a
 
 ### CON-087 · "Short every breakdown" versus restraint on stretched or random stocks
 - **Position A (2025-01-27, 2025-09-30):** wait for the NVDA bouncy-ball day-low break, then "short every thing i can" (EV-R-20250128-016-a); case 3, ‘short every break of the day low’ (EV-R-20251005-049-a, EV-R-20251005-069-a).
@@ -570,7 +576,7 @@ Checks run on all 2,574 evidence records, 655 trades and 227 sessions in the tra
 ## 11. Open questions and evidence gaps
 
 - **2025-08:** why only 15 trades (2 taken) and 87 Oliver items are recorded: UNKNOWN; no item in the cited records explains it.
-- **Swing and overnight holding (KR-1123, CON-082):** whether it persisted after 2025-11-25 and whether it changes the decision hierarchy cannot be answered without the holdout.
+- **Swing and overnight holding (KR-1123, CON-082):** whether it persisted after 2025-11-25 and whether it changes the decision hierarchy could not be answered from the training period; the section ‘Later evidence’ does.
 - **Stage model (KR-1117, KR-1121):** the playbooks for stages 1 to 4 are known only through a summary of a screenshot (EV-R-20251024-004-a); the original post text is not quoted in the evidence.
 - **Capitulation short side (CON-085):** whether the 2025-07-24 checklist is for shorts is unresolved; why ‘the capi I used to play has changed’ in 2024-11 is not detailed.
 - **Day 1 versus day 2 (CON-081)** and **bar-low timeframe (CON-084)** have no stated resolving rule.
@@ -578,6 +584,108 @@ Checks run on all 2,574 evidence records, 655 trades and 227 sessions in the tra
 - **Student-room coverage after 2025-03 is thin** (9 or fewer items per month), so live evidence for the late changes is scarce.
 - **Escalations answered here:** ESC-TB-R-2024-12-a-02, ESC-TB-R-2025-07-a-01 and ESC-TB-R-2025-01-a-01 RESOLVED; ESC-TB-R-2025-05-b-01 and ESC-TB-R-2024-09-a-01 UNRESOLVED (see `08_Intermediate/Synthesis/P5-EVO/escalations.md`).
 - **To the coordinator:** the stage model (KR-1117, KR-1121) and swing as a playbook (KR-1123) are candidate decision-hierarchy changes; the QBTS date discrepancy (EV-S-20241226-002-a, EV-S-20241226-003-a) is a data correction.
+
+<!-- later-evidence:start evolution -->
+## Later evidence (December 2025 to June 2026)
+
+### Activity
+
+Counted by script. Messages and charts go by US Eastern posting month; reviewed dates, trade records and evidence items go by trading date. Six student-written messages under his account are left out.
+
+| Month | Messages, review room | Messages, student room | Reviewed trading dates | Trade records (taken / student's) | Price and order-book images | Oliver evidence items |
+|---|---|---|---|---|---|---|
+| 2025-12 | 346 | 48 | 14 | 36 (12 / 0) | 71 | 137 |
+| 2026-01 | 146 | 53 | 9 | 21 (12 / 1) | 28 | 69 |
+| 2026-02 | 54 | 25 | 8 | 27 (3 / 2) | 19 | 40 |
+| 2026-03 | 279 | 98 | 13 | 32 (13 / 3) | 59 | 109 |
+| 2026-04 | 80 | 16 | 8 | 16 (2 / 1) | 19 | 38 |
+| 2026-05 | 0 | 15 | 0 | 5 (0 / 4) | 0 | 5 |
+| 2026-06 | 0 | 41 | 0 | 0 | 0 | 0 |
+
+A further 72 evidence items have no trading date, including all 17 posted in June. Many trade records have an unclear status.
+
+The last review-room message is R-20260424-020, on 24 April. So May and June show his answers to students, not his trading. A setup that is ‘not seen’ there tells us almost nothing.
+
+The falling numbers do not show that he traded less, dropped a setup or changed method. The fall is also uneven: November 2025 was thin, then December recovered. Some gaps have a stated cause: a platform update (EV-R-20260317-001-a), connection lag (EV-R-20260116-002-a), too little journalling (EV-R-20260410-010-a).
+
+### Month by month
+
+**December 2025.** He traded robotics theme names, ABTC halts, offering and bankruptcy gaps, and sold options. He said he would rely more on daily and 15-minute charts (EV-R-20251210-013-a), now checks gap-up news first because he swings long (EV-R-20251204-035-a), and hoped for monthly income from BIL and options (EV-R-20251202-022-a).
+
+**January 2026.** DVLT, GUTS, UAVS and ASST. He studied repeated scalps on one idea (EV-R-20260113-047-a) and one stock's habit at the open (EV-R-20260116-005-a). He named an old mistake, reading the tape before finding a setup (EV-R-20260107-013-a). He said his course had to be rebuilt from zero (EV-S-20260118-006-a).
+
+**February 2026.** Breakdown shorts (FFAI, INFY, SPY days), a DCH back-side long, a TTD stop error (EV-R-20260227-009-a) and a watchlist sheet with day risk (EV-S-20260205-003-a). In the room he answered on consolidation and pullback entries (EV-S-20260208-008-a, EV-S-20260208-012-a). No change of method is stated.
+
+**March 2026.** TPET, TME, NFE, IBRX and HUMA. He put expected value above a mechanical stop (EV-R-20260321-009-a), waited for doubled volume once he knew of news (EV-R-20260325-015-a), had put swing trading aside (EV-S-20260320-027-a) and told readers to defend in a slow market (EV-R-20260326-001-a).
+
+**April 2026.** SMPL, LITE, NFLX, SIDU, IBM, FFAI and RDW: tape levels, offering price as target, capitulation bounces. He said he had been lazy about journalling (EV-R-20260410-010-a) and was forcing himself to review (EV-R-20260421-012-a).
+
+**May 2026.** Room only. No trade of his own. He answered on a hard-to-fill DVLT short (EV-S-20260529-001-a, EV-S-20260529-010-a) and posted scanner filters for capitulation (EV-S-20260529-006-a). He states no change.
+
+**June 2026.** Room only. He retold his learning path (EV-S-20260607-007-a, EV-S-20260607-012-a). He said he was inclined not to do the weekend review and would think again at month end (EV-S-20260621-001-a).
+
+### What held, what moved
+
+‘Held’ means later evidence says or does the same. It does not mean the rule worked. Rule texts are in this document.
+
+| Rule | Verdict | How, and what kind of change | Later evidence |
+|---|---|---|---|
+| KR-1100 daily first | held | Limit added: a very strong open drive against the bias is followed. | EV-R-20251210-013-a, EV-R-20251205-068-a, EV-S-20260607-003-a |
+| KR-1101 easy, in play | held | Adds what he can watch; futures-linked names rank low. | EV-S-20260131-041-a, EV-R-20260214-008-a, EV-S-20260320-005-a |
+| KR-1102 adapt | held | Defence in slow periods; style chosen by expected value. | EV-R-20260326-001-a, EV-S-20260320-048-a |
+| KR-1103 turn needs a sign | held | Exception: small first lots before the turn in a news flush. | EV-R-20251216-004-a, EV-R-20260325-015-a, EV-R-20260325-025-a |
+| KR-1104 stop at structure | moved | A reason for the width is now stated: the reward still open. Refinement; CON-084 is only partly answered. | EV-S-20251220-009-a, EV-S-20251220-010-a, EV-R-20260227-012-a, EV-R-20260321-008-a |
+| KR-1105 learns from others | held | Lance and SMB still named. | EV-R-20260305-019-a, EV-S-20260615-002-a |
+| KR-1106 long lean | held, thin | Taken long/short: 10/2, 5/4, 2/1, 9/2, 2/0 (December to April). All April records, any status, lean short (10 of 16). No new regime statement. Two-sided plans are written out. | EV-R-20251217-036-a, EV-R-20260130-008-a, EV-R-20260310-010-a |
+| KR-1107 short access | held | SSR and lack of borrow both block or shrink shorts. | EV-R-20251218-018-a, EV-R-20260214-004-a, EV-R-20260317-021-a |
+| KR-1108 over-extended daily | held | The back-side test is firm: break of the prior daily bar low. The 2025-09 ‘do not know how’ is not repeated. | EV-R-20251212-004-a, EV-R-20260107-003-a, EV-R-20260305-010-a |
+| KR-1109 capitulation direction | held | Records labelled ‘capi’ from January to April are long. Shorting after a run appears as a back-side short. | EV-R-20251212-002-a, EV-R-20260325-055-a, EV-R-20260424-019-a |
+| KR-1110 volume x2 | held | Still the signal. IBRX first lots came before the doubled bar. | EV-R-20260312-004-a, EV-R-20260325-031-a, EV-R-20260414-002-a |
+| KR-1111 crowded names, relative volume | not seen | The relative-volume point is not restated. IBM was taken as over-extended. | EV-R-20260424-005-a |
+| KR-1112 lower-high turn | held, thin | ‘Anti’ used once more. | EV-R-20260107-001-a |
+| KR-1113 bouncy-ball short conditions | moved | NFE and DVLT break the gap-down or over-extended condition. It was stated once before, so it was probably read too broadly. Not a proven change. | EV-R-20260319-001-a, EV-R-20260319-004-a, EV-R-20260110-004-a |
+| KR-1114 numbered gap cases | moved | Case numbers 1, 3, 4 are not reused in that sense. He now asks who is trapped and where their stops lie. Finer reasoning, not a reversal. | EV-R-20251204-006-a, EV-R-20260318-009-a, EV-R-20260318-015-a |
+| KR-1115 range at top, 10:30 scan | not seen | No later message uses either wording. | none |
+| KR-1116 day 1, 2, 3 | held | Adds an early entry over a shared pullback high. | EV-R-20251208-006-a, EV-R-20260109-004-a, EV-R-20260109-008-a |
+| KR-1117 stages, news database | not seen | Neither is mentioned again. | none |
+| KR-1118 size and drawdown | held | Both emphases appear: size up, and do not give back. | EV-R-20251217-036-a, EV-S-20260607-012-a, EV-R-20260326-001-a |
+| KR-1119 trading window | moved, thin | No 10:30 limit is restated. He regrets an early rest; one day ended on a choppy range. | EV-R-20251223-004-a, EV-R-20251217-031-a |
+| KR-1120 nothing abandoned | held | Old labels return. Swing was put aside with a condition for return. | EV-R-20251208-003-a, EV-R-20260107-001-a, EV-S-20260320-048-a |
+| KR-1121 three spots, four stages | held in part | Back-side short continues. The stage model is not seen. | EV-R-20251205-054-a, EV-R-20260305-013-a |
+| KR-1122 news before shorting a large gap | held | Widened to offering type and price. | EV-R-20251209-004-a, EV-R-20251224-010-a, EV-R-20260317-005-a |
+| KR-1123 swing as a playbook | moved | Used in early December, then put aside. He gives the reasons: day trading had not paid that November, it offers chances again, and his day-trading edge is far larger. A response to conditions, not a lasting change. | EV-R-20251204-032-a, EV-R-20251205-062-a, EV-S-20260320-027-a, EV-S-20260320-042-a |
+| KR-1124 process and risk | held in part | Expected value and defence recur. The fixed daily loss cap is not restated. | EV-R-20260321-009-a, EV-R-20260326-001-a |
+| KR-1125 ‘capi era’ | not seen | No such market read later. He mentions boring days, and day trading paying again. | EV-R-20260422-006-a, EV-S-20260320-027-a |
+| KR-1126 bounce targets | held | EMAs and VWAP. | EV-R-20251204-025-a, EV-R-20260113-047-a, EV-R-20260424-011-a |
+
+CON-082 (swing) can now be closed as explained. The possible change to the decision hierarchy did not last in the record.
+
+### Words
+
+Dates are posting dates (ET) of the first message in his text that uses the word. Images were not searched.
+
+| Label | First seen | Later use or shift |
+|---|---|---|
+| "gap analysis" | 2026-03-17 (R-20260318-025) | New. Points to class notes that are not in the archive. |
+| "professional gap" | 2025-12-03 (R-20251204-006) | New: a gap that changes recent views and traps holders. |
+| "trapped" | 2025-10-07 (R-20251008-004) | Not new. By March 2026 tied to where holders' stops lie. |
+| "Tier 1 gap" | 2025-10-07 (R-20251008-003) | Last seen 2025-12-01. |
+| "case 1", "case 2" | numbered gap cases, October 2025 | Reused for other splits (R-20251203-010, R-20260318-015). Do not read them as the same list. |
+| "back side" / "backside" | 2024-09-30 (R-20241001-012) | Also names a long after a fallen stock turns: from 2025-12-16 (R-20251217-022), and "DCH Backside long" (2026-02-13, R-20260214-003). |
+| "hard mode" / "easy mode" | 2024-09-22 (R-20240922-013, -014) | First a way of trading to avoid or choose. On 2026-03-24 it grades capitulation with and without news (R-20260325-051, "難mode"). |
+| "super capitulation" | 2026-03-18 (R-20260319-014) | New. |
+| "偷步" | 2026-01-08 (R-20260109-009) | ‘Early start’: entry before the usual trigger. |
+| "3 halt" | 2025-12-02 (R-20251203-004) | New. |
+| "Anti" | 2025-01-22 (R-20250122-026) | Last seen 2026-01-06. |
+| "attack mode" | ‘attack’ and ‘defence’ days since 2024 (R-20241112-017) | Restated 2026-03-26 (R-20260326-002). Not new. |
+| "capi upside" | 2025-01-06 (R-20250107-003) | Last seen 2025-10-20. |
+
+### Latest documented view
+
+As of June 2026, from answers to students only. Learn one easy setup first; his was the bouncy ball breakout. Then add size, then further playbooks (EV-S-20260607-007-a, EV-S-20260607-012-a). A big-picture short bias gives way to a very strong open drive (EV-S-20260607-003-a). On DVLT he would not reduce on a pause, and would enter early on a clean chart (EV-S-20260529-002-a, EV-S-20260529-010-a). Below one dollar he scalps far more (EV-S-20260613-006-a).
+
+No longer documented: reviews and his own trades after April; options selling and swing trades after early December; a posted watchlist sheet after early February; numbered gap cases, the stage model and the 10:30 scan. Not documented does not mean stopped.
+<!-- later-evidence:end evolution -->
 
 ## 12. Related documents
 

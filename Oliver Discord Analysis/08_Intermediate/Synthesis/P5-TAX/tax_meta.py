@@ -13,7 +13,7 @@ SETUP_META = {
     related_setups=["SET-DAILY-OVEREXTENDED-TURN", "SET-ANTI", "SET-BOUNCE-SHORT", "SET-PULLBACK-LONG", "SET-OPENING-DRIVE-FAILED"],
     key_evidence_ids=["EV-R-20240827-006-a", "EV-R-20250123-017-a", "EV-R-20250123-015-a", "EV-R-20250212-048-a", "EV-R-20251022-005-a", "EV-R-20250730-004-a", "EV-S-20241231-001-b", "EV-S-20241231-001-c"],
     confidence="HIGH",
-    confidence_reason="Named on many separate dates; the defining conditions are stated directly on 2025-01-22, 2025-02-11 and 2025-10-21 and were checked in the original messages; contemporaneous evidence exists.",
+    confidence_reason="Named on many separate dates; the defining conditions are stated directly on 2025-01-22, 2025-02-11 and 2025-10-21 and were checked in the original messages; decision-time accounts exist.",
     notes="Parent of the short and long forms. The bare label 'capitulation'/'capi' carries no direction. Oliver's Trade Ideas scans named after it use 5-day falls or rises of at least 10% (EV-S-20241231-001-b/-c). His playbook case list (S-20241214-002, posted 2024-12-14) also cites historical cases back to 2019; first_seen/last_seen cover the archive window only."),
 "SET-CAPITULATION-SHORT": dict(
     aliases=["capi short", "capitulation short", "capitulation upside", "top capi short", "short the top", "short the turn", "capi upmove short"],
@@ -26,7 +26,7 @@ SETUP_META = {
     related_setups=["SET-ANTI", "SET-BOUNCE-SHORT", "SET-DAILY-OVEREXTENDED-TURN", "SET-OPENING-DRIVE-FAILED"],
     key_evidence_ids=["EV-R-20250123-017-a", "EV-R-20241114-048-a", "EV-R-20241114-036-a", "EV-R-20240830-007-a", "EV-R-20250123-024-a", "EV-R-20251021-016-a", "EV-R-20241001-014-a", "EV-R-20250122-019-a"],
     confidence="HIGH",
-    confidence_reason="Conditions and trigger stated directly on separate dates (2024-11-13, 2025-01-22, 2025-10-20), checked in the original messages, with contemporaneous trades; the timing tension with 'wait for the turn' is logged as CON-004.",
+    confidence_reason="Conditions and trigger stated directly on separate dates (2024-11-13, 2025-01-22, 2025-10-20), checked in the original messages, with trades described from decision time; the timing tension with 'wait for the turn' is logged as CON-004.",
     notes="Matched labels include 'short the top' and 'keep shorting the top' (RXRX, ABSI 2025-01-22), which Oliver described as his method that day (EV-R-20250123-024-a) while also saying the capitulation was not enough for an A setup (EV-R-20250123-015-a)."),
 "SET-CAPITULATION-LONG": dict(
     aliases=["capitulation long", "capi long", "capi bounce", "capitulation bounce", "capitulation downside", "buy the turn", "bottom long", "flush long", "dip buy"],
@@ -39,7 +39,7 @@ SETUP_META = {
     related_setups=["SET-PULLBACK-LONG", "SET-SUPPORT-LONG", "SET-ANTI", "SET-OPENING-DRIVE-FAILED"],
     key_evidence_ids=["EV-R-20250131-026-a", "EV-R-20250108-016-a", "EV-R-20250715-016-a", "EV-R-20250402-018-a", "EV-R-20250402-014-a", "EV-R-20250716-029-a", "EV-R-20240827-006-a"],
     confidence="HIGH",
-    confidence_reason="Conditions stated on several separate dates (2025-01-07, 2025-01-30, 2025-04-01, 2025-07-14); entry rule checked in the original message (R-20250402-018); many taken trades with contemporaneous evidence.",
+    confidence_reason="Conditions stated on several separate dates (2025-01-07, 2025-01-30, 2025-04-01, 2025-07-14); entry rule checked in the original message (R-20250402-018); many taken trades with decision-time accounts.",
     notes="The 'dip buy' label is matched here as well as under SET-PULLBACK-LONG because Oliver said those dip buys are 'capitulation trade 既一種變化' (a variation of the capitulation trade). Generic 'bounce long' labels (KSS, IREN, NVDA) are NOT matched here; they sit under MOD-BOUNCE."),
 "SET-DAILY-OVEREXTENDED-TURN": dict(
     aliases=["daily over extended", "daily over extended turn", "daily capitulation", "daily capi", "daily capitulation playbook", "daily turn", "first day break prior bar low", "attack day"],
@@ -79,7 +79,7 @@ SETUP_META = {
     related_setups=["SET-ANTI", "SET-CAPITULATION-SHORT", "SET-DAILY-OVEREXTENDED-TURN", "SET-BOUNCY-BALL-SHORT", "SET-OPENING-DRIVE-FAILED"],
     key_evidence_ids=["EV-R-20250917-021-a", "EV-R-20251008-050-a", "EV-R-20251008-053-a", "EV-R-20250106-014-a", "EV-R-20250926-018-a", "EV-R-20250107-005-a", "EV-R-20250107-007-a", "EV-R-20241108-025-a"],
     confidence="MEDIUM",
-    confidence_reason="Conditions stated directly on 2025-09-17 and 2025-10-07 (checked in the original messages), late in the period; earlier uses include resistance shorts on gap-ups near the daily high; few contemporaneous items.",
+    confidence_reason="Conditions stated directly on 2025-09-17 and 2025-10-07 (checked in the original messages), late in the period; earlier uses include resistance shorts on gap-ups near the daily high; few decision-time accounts.",
     notes="Oliver says the mindset comes from Steven Dux (EV-R-20250107-007-a) and that he rarely plays lower-high shorts (R-20251008-050). Gap-up-near-daily-high shorts (EV-R-20250107-005-a) are matched here because Oliver labelled them bounce shorts."),
 "SET-REVERSAL-PATTERN": dict(
     aliases=["double top", "雙頂 (double top)", "雙底 (double bottom)", "3底 (triple bottom)", "head and shoulder", "123 low"],
@@ -117,7 +117,7 @@ SETUP_META = {
     related_setups=["SET-DAY-LOW-BREAKDOWN", "SET-BREAKDOWN-SHORT", "SET-BOUNCE-SHORT"],
     key_evidence_ids=["EV-R-20241015-007-a", "EV-R-20250131-034-a", "EV-R-20250416-009-a", "EV-R-20250128-016-a", "EV-S-20251001-006-a", "EV-R-20250228-002-a", "EV-R-20250211-006-a"],
     confidence="HIGH",
-    confidence_reason="Direct descriptions on separate dates (2024-10-14, 2025-01-30, 2025-09-30), checked in the original messages, plus contemporaneous use (NVDA 2025-01-27, EV-R-20250128-016-a).",
+    confidence_reason="Direct descriptions on separate dates (2024-10-14, 2025-01-30, 2025-09-30), checked in the original messages, plus decision-time use (NVDA 2025-01-27, EV-R-20250128-016-a).",
     notes="Only labels that state the short form are matched; most short bouncy balls carry the bare 'bouncy ball' label (see the parent)."),
 "SET-BOUNCY-BALL-LONG": dict(
     aliases=["bouncy ball long", "bouncy ball 但是long 版本 (bouncy ball, but the long version)", "bouncy ball but upside", "bouncy ball at high", "bouncy ball breakout long", "daily bouncy ball near high"],
@@ -142,7 +142,7 @@ SETUP_META = {
     related_setups=["SET-DAY-LOW-BREAKDOWN", "SET-BOUNCY-BALL-SHORT", "SET-OPENING-RANGE-BREAK", "SET-DAILY-OVEREXTENDED-TURN"],
     key_evidence_ids=["EV-R-20250108-008-a", "EV-R-20250111-007-a", "EV-R-20241114-048-a", "EV-R-20241127-016-a", "EV-R-20250130-023-a", "EV-R-20240922-001-b", "EV-R-20250320-007-a"],
     confidence="HIGH",
-    confidence_reason="Direct statements on separate dates (2024-11-13, 2024-11-26, 2025-01-07, 2025-03-19), checked in the original messages, and many taken trades with contemporaneous evidence.",
+    confidence_reason="Direct statements on separate dates (2024-11-13, 2024-11-26, 2025-01-07, 2025-03-19), checked in the original messages, and many taken trades with decision-time accounts.",
     notes="'Breakout short' labels (TIGR, a student's HOOD trade) describe breakdowns and are matched here. 'False/failed breakdown' is excluded (support long)."),
 "SET-DAY-LOW-BREAKDOWN": dict(
     aliases=["day low breakdown", "breakdown day low", "short every break of day low", "short day low breakdown"],
@@ -154,7 +154,7 @@ SETUP_META = {
     related_setups=["SET-BREAKDOWN-SHORT", "SET-BOUNCY-BALL-SHORT"],
     key_evidence_ids=["EV-R-20240821-002-a", "EV-R-20241127-016-a", "EV-R-20250128-016-a", "EV-R-20250130-023-a", "EV-R-20251005-049-a", "EV-R-20251005-069-a"],
     confidence="HIGH",
-    confidence_reason="Named directly on many separate dates from 2024-08-19 ('Easiest Play: VIPS Short Day low breakdown', checked) to 2025-09-30, with contemporaneous use.",
+    confidence_reason="Named directly on many separate dates from 2024-08-19 ('Easiest Play: VIPS Short Day low breakdown', checked) to 2025-09-30, with decision-time use.",
     notes=""),
 "SET-BREAKOUT-LONG": dict(
     aliases=["breakout long", "breakout", "long breakout", "premarket high breakout", "day high breakout", "hold ask breakout", "huge ask breakout", "a+ breakout"],
@@ -167,7 +167,7 @@ SETUP_META = {
     related_setups=["SET-RANGE-AT-TOP-BREAKOUT", "SET-MULTIDAY-BREAKOUT", "SET-BOUNCY-BALL-LONG", "SET-OPENING-RANGE-BREAK", "SET-PULLBACK-LONG"],
     key_evidence_ids=["EV-R-20250517-011-a", "EV-R-20250520-015-a", "EV-R-20250520-020-a", "EV-R-20250607-016-a", "EV-R-20250724-041-a", "EV-R-20241029-017-a"],
     confidence="HIGH",
-    confidence_reason="Checklists stated directly on separate dates (2025-05-16, 2025-05-19, 2025-06-06), checked in the original messages, and many taken trades with contemporaneous evidence.",
+    confidence_reason="Checklists stated directly on separate dates (2025-05-16, 2025-05-19, 2025-06-06), checked in the original messages, and many taken trades with decision-time accounts.",
     notes="Broad parent: many labels only say 'breakout'. 'Big dog consolidation breakout long' is an SMB setup Oliver says is not in his playbook (EV-R-20250214-010-a) and is excluded (MOD-THIRD-PARTY)."),
 "SET-RANGE-AT-TOP-BREAKOUT": dict(
     aliases=["small range at top", "range at top", "consolidation at high breakout", "flat top breakout", "flat breakout", "bull flag", "VCP", "tight hold at high breakout"],
@@ -206,7 +206,7 @@ SETUP_META = {
     related_setups=["SET-CAPITULATION-LONG", "SET-SUPPORT-LONG", "SET-BREAKOUT-LONG"],
     key_evidence_ids=["EV-R-20250117-005-a", "EV-R-20250117-014-a", "EV-R-20250117-030-a", "EV-R-20250213-009-a", "EV-R-20250213-013-a", "EV-R-20250401-039-a", "EV-R-20250724-041-a", "EV-R-20250716-029-a"],
     confidence="HIGH",
-    confidence_reason="Direct statements on separate dates (2025-01-16, 2025-03-31, 2025-07-23), checked in the original messages, plus contemporaneous taken trades (e.g., LYFT 2025-02-12, EV-R-20250213-013-a).",
+    confidence_reason="Direct statements on separate dates (2025-01-16, 2025-03-31, 2025-07-23), checked in the original messages, plus taken trades described from decision time (e.g., LYFT 2025-02-12, EV-R-20250213-013-a).",
     notes=""),
 "SET-SUPPORT-LONG": dict(
     aliases=["support play", "support long", "false breakdown", "failed breakdown", "price rejection", "gap down into support", "hold above support"],
@@ -218,7 +218,7 @@ SETUP_META = {
     related_setups=["SET-PULLBACK-LONG", "SET-CAPITULATION-LONG", "SET-BOUNCY-BALL", "SET-RANGE-SCALP"],
     key_evidence_ids=["EV-R-20250109-014-a", "EV-R-20250213-007-a", "EV-R-20250504-008-a", "EV-R-20251009-029-a", "EV-R-20250228-002-a", "EV-R-20241029-017-a"],
     confidence="MEDIUM",
-    confidence_reason="Named explicitly on many dates but for varied situations (intraday and daily supports, reclaims); few contemporaneous items.",
+    confidence_reason="Named explicitly on many dates but for varied situations (intraday and daily supports, reclaims); few decision-time accounts.",
     notes=""),
 "SET-OPENING-DRIVE": dict(
     aliases=["opening drive", "opening drive up", "opening drive down", "opening drive long", "opening drive short", "short open", "open breakout"],
@@ -254,7 +254,7 @@ SETUP_META = {
     related_setups=["SET-BREAKDOWN-SHORT", "SET-BREAKOUT-LONG", "SET-OPENING-DRIVE"],
     key_evidence_ids=["EV-R-20241017-012-a", "EV-R-20241003-006-a", "EV-R-20241122-001-a", "EV-R-20250320-007-a", "EV-R-20250515-005-a", "EV-S-20241214-002-f"],
     confidence="MEDIUM",
-    confidence_reason="Named on many dates with contemporaneous use, but Oliver himself folds it into support breakdowns and breakouts.",
+    confidence_reason="Named on many dates with decision-time use, but Oliver himself folds it into support breakdowns and breakouts.",
     notes=""),
 "SET-SECOND-DAY-PLAY": dict(
     aliases=["second day play", "seond day play (sic)", "day 2", "day 2 play", "second day breakout", "second day breakdown", "day 2 short"],

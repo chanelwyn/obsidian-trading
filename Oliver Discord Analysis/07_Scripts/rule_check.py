@@ -6,9 +6,11 @@
   rule_check.py                 merge 06_Validation/Rule_Check/RC*.jsonl (and Audit.jsonl) into Holdout_Rule_Check.md
   rule_check.py --check         validate the result files and compare the page with a fresh build
   rule_check.py --audit-sample  print the items for the auditor: every 'contradicted' and 'not seen', plus a seeded random draw
+  rule_check.py --save-items    write Rule_Check/Items.json (names of all items at the freeze) from the frozen commit
 
-Items are the master rules (KR-0001 ...) and each setup's mandatory conditions (SET-ANTI-M1 ...).
-Only the standard library is used.
+Items are the master rules (KR-0001 ...) and each setup's mandatory conditions (SET-ANTI-M1 ...) as they stood at the
+framework freeze. Later edits of the documents do not change them: the texts are read from the frozen Git commit, the
+names from Items.json. Only the standard library is used.
 """
 from __future__ import annotations
 
@@ -20,10 +22,11 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from common import DATA, METHOD, VALIDATION
+from common import DATA, OUTPUT_DIRNAME, VALIDATION, git, read_json, write_json
 
 RC = VALIDATION / "Rule_Check"
 PAGE = VALIDATION / "Holdout_Rule_Check.md"
+ITEMS = RC / "Items.json"
 VERDICTS = ("supported", "extended", "contradicted", "not_seen")
 STRENGTH = ("strong", "some", "thin", "none")
 AUDIT_SEED = 20261227
@@ -69,8 +72,17 @@ def clip(v, n=400):
 
 # ---------------------------------------------------------------- items
 
+def frozen(name):
+    """A file of 02_Methodology as it stood at the framework freeze."""
+    commit = read_json(VALIDATION / "Framework_Freeze.json")["git_commit"]
+    text = git("show", f"{commit}:{OUTPUT_DIRNAME}/02_Methodology/{name}")
+    if not text:
+        sys.exit(f"rule_check: git cannot show {name} at the frozen commit {commit[:7]} (full clone needed)")
+    return text + "\n"
+
+
 def master_rules():
-    t = (METHOD / "Master_Rulebook.md").read_text(encoding="utf-8")
+    t = frozen("Master_Rulebook.md")
     body = t[t.index("## Master rules"):t.index("## Setup map")]
     out = []
     for m in re.finditer(r"(?ms)^### (KR-\d{4}) · (.*?)\n(.*?)(?=^#{2,3} |\Z)", body):
@@ -84,10 +96,10 @@ def master_rules():
 
 
 def setup_conditions():
-    tax = json.loads((METHOD / "setup_taxonomy.json").read_text(encoding="utf-8"))
+    tax = json.loads(frozen("setup_taxonomy.json"))
     out = []
     for s in tax["setups"]:
-        d = (METHOD / "Setups" / f"{s['setup_id']}.md").read_text(encoding="utf-8")
+        d = frozen(f"Setups/{s['setup_id']}.md")
         m = re.search(r"(?ms)^## 9\. [^\n]*\n(.*?)(?=^## )", d)
         bullets = [re.sub(r"\s+", " ", b).strip() for b in re.split(r"(?m)^- ", m[1])[1:]] if m else []
         out.append({"setup": s["setup_id"], "name": s["name"], "definition": s["working_definition"],
@@ -103,7 +115,9 @@ def groups():
     return res
 
 
-def items():
+def items(fresh=False):
+    if ITEMS.exists() and not fresh:
+        return read_json(ITEMS)
     out = {}
     for g, blk in groups().items():
         for r in blk["rules"]:
@@ -293,7 +307,11 @@ def main():
     ap.add_argument("--prepare")
     ap.add_argument("--check", action="store_true")
     ap.add_argument("--audit-sample", action="store_true")
+    ap.add_argument("--save-items", action="store_true")
     a = ap.parse_args()
+    if a.save_items:
+        write_json(ITEMS, items(fresh=True))
+        return 0
     if a.audit_sample:
         print("\n".join(audit_sample()))
         return 0

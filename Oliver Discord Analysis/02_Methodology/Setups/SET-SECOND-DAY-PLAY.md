@@ -7,9 +7,9 @@ family: multi_day
 task_id: P5-ENC-E
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -252,6 +252,31 @@ Results are documented for 4 of Oliver's 17 trades, all wins; 13 have no documen
 - **Examples: LOW.** 4 of 17 of Oliver's trades have a documented result, all wins, one of them at LOW confidence (Unity). No documented loss.
 - **Timing of the evidence.** All of Oliver's items are retrospective, apart from the scanner layout. The PRE_DECISION items are plans told in reviews.
 - **Overlap.** Many Day-2 trades are also breakout, breakdown, bouncy-ball or dip-buy entries; their entry and exit rules live in those entries.
+
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A Day-1 event the stock is known for: a news gap, big volume, a daily break, a large drop or a … | held, on three or more dates | Day-2 names carry a known day-1 event: SERV large rise, IRBT bankruptcy news, FFAI daily breakdown, NVO guidance news. | EV-R-20251205-020-a, EV-R-20251217-005-a, EV-R-20260207-005-a |
+| 2 | Day-1 reference levels mapped before the open. Examples: the Day-1 low (IQ 2.53, alert at … | held, on three or more dates | Day-1 references are used: IRBT and KITT highs marked ahead, IRBT premarket against the day-1 low, SERV day-1 close, PYPL "alert day 1 low". | EV-R-20251205-047-a, EV-R-20251217-005-a, EV-R-20251205-019-a |
+| 3 | Direction is set by Day 1's character and the Day-2 price action at the Day-1 level, not fixed … | held and extended, on three or more dates | Direction waits for price: "price action need to prove me" (IRBT, KITT), three scenarios for IRBT, a short-cover long only if the open holds. His 4 February sheet plans "day 2 short". New: He may write an intended day-2 direction before the session; price action at the level still has to trigger it. | EV-R-20251205-050-a, EV-R-20251217-006-a, EV-R-20251205-038-a, EV-S-20260205-003-a |
+
+**Later rules that bear on it:** KR-1309 Back at the level on a later day without a bounce: weaker ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1321 Trapped shorts: a hold after a collapse, or a break above the pullback ([Later_Evidence.md](../Later_Evidence.md)); KR-1340 Early entry over the pullback highs, before the day-1 high ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 4 (unclear 2, missed 1, student trade 1). Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2026-02-04 | NVO | unclear | unclear | – | TRD-20260204-NVO-01 | IMG-db0cb596982a |
+| 2026-02-06 | FFAI | short | unclear | – | TRD-20260206-FFAI-01 | IMG-23201bd807f1 |
+| 2026-04-17 | LCID | short | missed | – | TRD-20260417-LCID-01 | IMG-85d4a591cb83 |
+| 2026-04-17 | LCID | short | student trade | – | TRD-20260417-LCID-02 | IMG-ebc13cabd6c1 |
+<!-- later-evidence:end setup -->
 
 ## Contradictions
 - No new contradiction found. Searched: day 2, second-day and day-1 terms with loss, mistake and "don't" words, and the Day-1 turn versus Day-2 statements.

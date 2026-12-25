@@ -21,11 +21,12 @@ import sys
 from collections import Counter
 
 import rule_check
-from common import CONTROL, DATA, INTERMEDIATE, METHOD, OUTPUT_DIR, OUTPUT_DIRNAME, VALIDATION, git, read_json, read_jsonl
+from common import ASSISTANT, CONTROL, DATA, INTERMEDIATE, METHOD, OUTPUT_DIR, OUTPUT_DIRNAME, VALIDATION, git, read_json, read_jsonl
 from extract_principles import EV_RX, IMG_RX, STATUS_RX, blocks, fields, sources
+from integrate_later_evidence import CON_WORD, LATER_LINE
 
-AI = OUTPUT_DIR / "05_AI_Assistant"
-VERSION = "0.1"
+AI = ASSISTANT
+VERSION = "0.2"
 TRD_RX = re.compile(r"\bTRD-\d{8}-[A-Z0-9.]+-\d{2}\b")
 MSG_RX = re.compile(r"\b[RS]-\d{8}-\d{3}\b")
 KR_RX = re.compile(r"\bKR-\d{4}\b")
@@ -119,12 +120,6 @@ class Frozen:
 def setup_list():
     tax = read_json(METHOD / "setup_taxonomy.json")["setups"]
     have = {s["setup_id"] for s in tax}
-    extra = INTERMEDIATE / "Synthesis" / "P7-NEW" / "taxonomy_entry.json"
-    if extra.exists():
-        e = read_json(extra)
-        if e["setup_id"] not in have and (METHOD / "Setups" / f"{e['setup_id']}.md").exists():
-            tax.append(e)
-            have.add(e["setup_id"])
     for page in sorted((METHOD / "Setups").glob("SET-*.md")):
         if page.stem not in have:
             fm = front(page.read_text(encoding="utf-8"))
@@ -452,33 +447,21 @@ def doc_records(data, frozen, rows, terms, revision, checked_on):
                 found = STATUS_RX.findall((f.get("status") or body).upper()) or STATUS_RX.findall(body.upper())
                 status = (found[0] if f.get("status") else found[-1]) if found else "UNSTATED"
                 positions = [f"{k.capitalize()}: {clean(v)}" for k, v in f.items()
-                             if k not in ("status", "related") and "explanation" not in k]
+                             if k not in ("status", "related", "evidence", "later evidence") and "explanation" not in k]
                 why = clean(" ".join(v for k, v in f.items() if "explanation" in k)) or None
-                ids = uniq(EV_RX.findall(body))
+                ids = uniq(EV_RX.findall(LATER_LINE.sub("", body)))
+                lv = con_later(bid, new)
+                state = f"Status: {status}" if bid not in updates else (
+                    f"Status at the freeze: {status}; by June 2026: {CON_WORD[updates[bid]['verdict']]}")
                 conf = re.search(r"\((LOW|MEDIUM|HIGH)\b", f.get("status", ""))
                 out.append(record(
                     **common, record_type="contradiction", category="contradiction",
-                    principle=clean(" ".join(positions or [body])) + f" Status: {status}.", reasoning=why,
+                    principle=f"{clean(' '.join(positions or [body]))} {state}.", reasoning=why,
                     related_setups=sets, supporting_evidence_ids=ids,
                     counterexample_ids=uniq(TRD_RX.findall(body)), date_range=evidence_dates(data, ids),
                     evidence_classification=["CONTRADICTED"], confidence=conf[1] if conf else "UNKNOWN",
                     confidence_reason="Level stated in the status line." if conf else "No level stated for this conflict.",
-                    limitations=[f"Status: {status}"], retrieval_keywords=keywords(data, terms, body, ids),
-                    later_evidence=con_later(bid, new)))
-    for c in read_jsonl(INTERMEDIATE / "Synthesis" / "P7-CON" / "new_contradictions.jsonl"):
-        if c["con_id"] in seen:
-            continue
-        ids = uniq(x for x in c["evidence"] if x.startswith("EV-"))
-        out.append(record(
-            id=c["con_id"], record_type="contradiction", category="contradiction", title=clean(c["title"]),
-            principle=clean(f"Position a: {c['position_a']} Position b: {c['position_b']} Status: {c['status']}."),
-            reasoning=clean(c.get("explanation")) or None, supporting_evidence_ids=ids,
-            date_range=evidence_dates(data, ids), evidence_classification=["CONTRADICTED"],
-            confidence_reason="No level stated for this conflict.", limitations=[f"Status: {c['status']}"],
-            retrieval_keywords=keywords(data, terms, c["position_a"] + c["position_b"], ids),
-            holdout_status="added_after_holdout", source_revision=revision,
-            source_document="08_Intermediate/Synthesis/P7-CON/new_contradictions.jsonl",
-            later_evidence=later(c["con_id"], {}, True)))
+                    limitations=[state], retrieval_keywords=keywords(data, terms, body, ids), later_evidence=lv))
     return out
 
 
@@ -752,8 +735,6 @@ def build():
         "08_Intermediate/Synthesis/P7-CON", "00_Control/SOURCE_REVISION.json",
         *(f"01_Data/{n}{s}.jsonl" for n in ("Trades", "Evidence", "Chart_Records") for s in ("", "_Holdout")),
         "01_Data/Messages.jsonl"})
-    if (INTERMEDIATE / "Synthesis" / "P7-NEW" / "taxonomy_entry.json").exists():
-        used.append("08_Intermediate/Synthesis/P7-NEW/taxonomy_entry.json")
     definitions = {"version": VERSION, "source_revision": revision, "generated_from": used, "setups": setups}
     assert set(family) == {s["setup_id"] for s in setups}
     validate(data, kb, setups, ex, cx)

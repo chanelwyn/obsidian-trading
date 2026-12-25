@@ -87,6 +87,7 @@ def main():
                     "counterexamples_text": f.get("counterexamples / exceptions", ""),
                     "support_timing": timing.split("· **Period:**")[0].strip(),
                     "period": {"first": period.group(1), "last": period.group(2)} if period else None,
+                    "later_evidence": f.get("later evidence", ""),
                 })
             else:
                 f = fields(b["lines"])
@@ -95,6 +96,7 @@ def main():
                 status = found[0] if f.get("status") and found else (found[-1] if found else "UNSTATED")
                 cons.append({"con_id": b["id"], "doc": rel, "title": b["title"], "status": status,
                              "evidence_ids": list(dict.fromkeys(EV_RX.findall(body))),
+                             "later_evidence": f.get("later evidence", ""),
                              "text": " ".join(body.split())[:1200]})
     OUT.mkdir(parents=True, exist_ok=True)
     with (OUT / "principles.jsonl").open("w", encoding="utf-8") as fh:

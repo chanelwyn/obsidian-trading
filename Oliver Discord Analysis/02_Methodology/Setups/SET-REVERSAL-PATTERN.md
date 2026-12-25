@@ -7,9 +7,9 @@ family: reversal
 task_id: P5-ENC-B
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: LOW
 tags: [oliver-research, setup]
@@ -156,6 +156,24 @@ Trades with no documented result (counted, not listed): BILI double top (graded 
 - Exits: MEDIUM for targets (support, VWAP, 20 EMA), stated on three dates.
 - Examples: LOW. One Oliver win (small) and one failed idea; four of Oliver's six taken trades have no documented result.
 - Limits: 11 Oliver items; mixed shapes; two charts viewed for this entry, the rest from chart records.
+
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | 123 low: a first breakdown and a second breakdown that both fail immediately at the bottom. … | not seen | No 123 low. The IRBT "123 breakout long" (5 December) is a daily breakout pattern, not two failed breakdowns. | – |
+| 2 | Double top: a defined resistance level tested twice (BILI 28, KULR equal highs). Drawn from … | not seen | No double-top short. His UAVS premarket plan (13 January) gave "40% top here go back to 1.7" at a twice-tested 1.9, but he does not call it a double top and planned the long. | – |
+| 3 | Head and shoulders, double or triple bottom: UNKNOWN — no conditions stated (searched as in … | not seen | No conditions given for head and shoulders or double or triple bottoms. A multiple bottom is mentioned only for an options strike, which does not count. | – |
+
+**Later rules that bear on it:** none.
+
+**Later trades:** none carries a label of this setup.
+<!-- later-evidence:end setup -->
 
 ## Contradictions
 

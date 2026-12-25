@@ -2,11 +2,11 @@
 title: Market Context
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-CTX
 generated_by: methodology-researcher
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology]
 ---
@@ -47,7 +47,6 @@ How to read the principle blocks:
 - The candidate hierarchy needs two changes. The daily thesis (stage 3) feeds stock selection (stage 2) rather than following it. The index check (stage 1) comes back at execution as a timing filter (KR-0129).
 
 ## Principles
-
 
 ### A. Market regime and sentiment
 
@@ -550,12 +549,14 @@ These are pairwise observations, not a strict ranking; no single statement order
 - **Position B (September and October 2025):** he does not yet know how to handle daily over-extended up names, and "好多時, 我賺既係佢地既day 2" (many times I earn on their day 2) (EV-R-20250925-028-a). After the day-1 big-drop turn, he looks for bounce shorts in the following days with a stop at the high (EV-R-20250926-018-a). CRML, attacked on day 1, became his worst trade when the open ran against him (EV-R-20251016-008-a, EV-R-20251016-014-a).
 - **Possible explanation:** evolution (more day-2 focus by September 2025), or a difference in stock type (the January examples are quantum names with a clean prior-bar-low break). Outcomes by day are not documented, so neither position can be tested from the archive.
 - **Status:** OPEN.
+- **Later evidence:** still open. TPET was planned short only on its first red day; other later plans are day-2 shorts and a day-2 bouncy ball. Both days are still attacked. EV-R-20260305-007-a, EV-R-20260305-013-a, EV-S-20260205-003-c, EV-R-20260418-014-a
 
 ### CON-103 · "Back side": a prior-bar-low break or intraday lower highs?
 - **Position A (January and April 2025):** back side starts when price breaks the prior daily bar low; a big drop without that break is "still not back side" (EV-R-20250106-001-a, EV-R-20250108-002-a, EV-R-20250429-004-a).
 - **Position B (September 2024 to October 2025):** on 2024-09-30 a steady uptrend "turn to backside, become lower high lower low" (EV-R-20241001-012-a), and on 2025-10-07 "the first big red bar" can signal the turn to back side (EV-R-20251008-046-a), neither tied to a gap-up day. SMMT on day 3 with a 21% news gap up: "this is classic daily turn if intraday show lower high lower low, -> back side" (EV-R-20250426-007-a).
 - **Possible explanation:** Position B applies on a gap-up day, when the prior bar low is far below and the turn has to be read from the day's own structure. Position A is the default definition.
 - **Status:** OPEN. The gap-up-day explanation covers SMMT only, and CON-086 keeps the same term OPEN. Which marker governs on a given day is not stated.
+- **Later evidence:** leans to one side (A: daily back side needs a prior daily bar low break). Three later dates use the prior daily bar low as the daily back-side marker. No later gap-up day tests the intraday reading, and he also uses back side for intraday turns. EV-R-20251212-004-a, EV-R-20260107-003-a, EV-R-20260305-010-a
 
 ### CON-104 · After an index drop: buy the bounce or short early?
 - **Position A (20 February 2025):** "spy, 我覺得愈急跌, 反彈既機會愈大" (the sharper SPY drops, the bigger the chance of a rebound); buy the strongest no-news names when SPY rebounds (EV-R-20250221-006-a, EV-R-20250221-009-a).
@@ -573,7 +574,29 @@ These are pairwise observations, not a strict ranking; no single statement order
 6. **VWAP:** his own stance on VWAP as a filter, apart from the rules he attributes to lance, is UNKNOWN.
 7. **Undefined terms:** "strong", "weak" and "over-extended" on the daily are used without numeric definitions. A chart-based study (advanced-chart-reviewer) could test whether the cases share measurable features.
 8. **Open escalations:** ESC-TB-S-2024-12-a-01 (premarket "only") and ESC-TB-R-2025-07-a-02 (source of the day-3 patterns) remain open; see `08_Intermediate/Synthesis/P5-CTX/escalations.md`.
-9. **Late-period shift:** in November 2025 he judged swing trading of high-beta stocks to have better EV than his day trading (EV-R-20251125-009-a). Evidence from after the freeze is sealed, so whether this shift continued is not covered here.
+9. **Late-period shift:** in November 2025 he judged swing trading of high-beta stocks to have better EV than his day trading (EV-R-20251125-009-a). It did not last: by March 2026 he had put swings aside (KR-1333, [Later_Evidence.md](Later_Evidence.md)).
+
+<!-- later-evidence:start topic -->
+## Later evidence (December 2025 to June 2026)
+
+The rules above were frozen on evidence up to 30 November 2025. They were compared with the later months through the 60 master rules ([Holdout_Rule_Check.md](../06_Validation/Holdout_Rule_Check.md)); a rule that is not listed here gained nothing new. New rules: [Later_Evidence.md](Later_Evidence.md), [Support_After_a_Fall.md](Support_After_a_Fall.md).
+
+| Rules here | What the later months add | Source |
+|---|---|---|
+| KR-0118 | **Adds.** Early entry over a shared pullback high; squeeze over the day-2 high; long after a collapse day that holds. | KR-1321, KR-1340 |
+| KR-0128 | **Through KR-0002.** Being able to watch a name acts as a further near-gate: he does not enter what he cannot watch unless the odds are high, and then smaller (late January). | EV-R-20260424-012-a, EV-R-20260110-008-a, EV-R-20251218-017-a, EV-R-20260317-021-a |
+| KR-0110 | **Through KR-0024.** A very strong open drive, or a premarket uptrend that breaks its high, can override the bigger-picture bias for the day. | EV-S-20260131-033-a, EV-R-20260305-013-a, EV-S-20260607-003-a, EV-R-20260310-005-a |
+| KR-0115, KR-0114, KR-0117, KR-0119 | **Through KR-0025.** Room is also measured to non-chart references: an offering price acts as target and floor, and a market-cap-based fair-drop estimate shows whether room remains. | EV-R-20251204-020-a, EV-R-20251224-007-a, EV-R-20260214-012-a, EV-R-20260226-002-a |
+| KR-0111, KR-0112, KR-0113 | **Through KR-0026.** Backside needs the daily bar to really break the prior low, with prior bar high as stop. He also waits for a 'backside' turn to go long after over-extended falls (DCH, 13 Feb). | EV-R-20251212-004-a, EV-R-20260107-003-a, EV-R-20260305-010-a, EV-R-20260305-019-a |
+| KR-0107 | **Through KR-0030.** On a theme day he bought the laggard so as not to chase peers that had already gapped (a swing, not a day trade). A leveraged ETF can replace a wide-spread stock. | EV-R-20251204-030-a, EV-R-20251204-027-a, EV-R-20251202-008-a |
+| KR-0127 | **Through KR-0036.** A measured-move area, or sheer extension in a range-bound name, can also locate an entry without a chart level. | EV-R-20260107-011-a, EV-R-20260130-008-a, EV-R-20260306-010-a, EV-R-20260113-032-a |
+| KR-0120 | **Through KR-0037.** After a massive gap down, a premarket range with no opening selling supports a long against the gap. A name's own opening habit can replace the premarket structure. | EV-R-20251202-003-a, EV-R-20260320-010-a, EV-R-20260310-005-a, EV-R-20260116-005-a |
+| KR-0124 | **Through KR-0038.** He calls the offering price the target every time on offering news. The expected reward set at entry then governs management: tighter near the target. | EV-S-20260211-003-a, EV-S-20251220-003-a, EV-R-20251224-005-a, EV-R-20260421-005-a |
+| KR-0106, KR-0108 | **Through KR-0041.** When the index breaks down intraday and on the daily together, he turns the stock search to names that can be shorted on a breakdown. | EV-R-20260213-009-a, EV-S-20260607-003-a |
+| KR-0123 | **Through KR-0042.** He describes trading from 9:00 to 2:00 (HKT evening onwards), regrets resting before an 11:52 setup, and reviews many midday and afternoon breakdowns. No 10:30 scan appears. | EV-R-20260130-012-a, EV-R-20260226-004-a, EV-S-20260320-068-a, EV-R-20251223-004-a |
+
+Contradictions logged here, by June 2026: CON-102 still open, CON-103 leans to one side. Each block above has the details.
+<!-- later-evidence:end topic -->
 
 ## Related documents
 

@@ -2,11 +2,11 @@
 title: Psychology and Discipline
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-PSY
 generated_by: risk-psychology-analyst
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology, psychology, discipline]
 ---
@@ -16,7 +16,7 @@ tags: [oliver-research, methodology, psychology, discipline]
 
 This document reconstructs how Oliver describes and manages his own behaviour: overtrading, chasing and FOMO, emotional execution, discipline, adaptation after losses and wins, the psychological conditions under which he trades less or stops, and how he reviews and frames his mistakes. It ends with a catalogue of recurring execution and psychological mistakes.
 
-- Training material only (US Eastern trading date before 2025-12-01). The holdout, the existing rulebook and the monthly knowledge base were not opened.
+- Training material only (US Eastern trading date before 2025-12-01). The existing rulebook and the monthly knowledge base were not opened. What came later is added in the parts marked ‘Later evidence’.
 - The mechanics of risk (maximum daily loss, the "max stop" A/C scale, size reduction rules and stops) belong to `Risk_Management.md`. This document covers only the psychological side and links to that file.
 - Almost all of the evidence is **retrospective**. Of 545 psychology, discipline and mistake records, 398 are RETROSPECTIVE, 88 POST_OUTCOME, 45 DURING_EXECUTION and 14 PRE_DECISION. Most of it is Oliver describing himself after the session. Where a principle has decision-time accounts or live posts behind it, its support timing line says so.
 - Motives: this document reports only the reasons Oliver gives himself. Where he gives none, it describes the behaviour and does not guess at a motive.
@@ -370,6 +370,7 @@ Denominators: **trades** = taken trades with a recorded mistake (86 of 287 taken
 - **Position B (criticised):** "because of yesterday i size down a lot in ixhl ... can be 20k day" (2025-07-23; EV-R-20250724-040-a); holding shorter because of earlier losses (2024-11-12; EV-R-20241113-005-a); a smaller first leg because he was shaken (2025-10-09; EV-R-20251010-040-a).
 - **Possible explanation:** reducing size because conditions are poor is endorsed; reducing size on an A-grade setup because of an earlier loss is criticised. Oliver does not state this distinction himself, and in the moment the two may be hard to tell apart.
 - **Status:** OPEN (no explicit rule for separating the two).
+- **Later evidence:** no new evidence. No later evidence on reducing size after a loss.
 
 ### CON-063 · "Money is not important" vs criticism of P&L shortfall
 - **Position A:** "money is not important" (2024-10-17; EV-R-20241018-014-a); "follow plan= successful day" (2025-03-06; EV-R-20250307-004-a); a few hundred dollars "完全唔值一回事" (‘doesn't matter at all’, 2025-11-12; EV-R-20251113-007-a).
@@ -387,6 +388,24 @@ Denominators: **trades** = taken trades with a recorded mistake (86 of 287 taken
 - **Win-rate and P&L figures** are Oliver's own (journal-app screenshots, round numbers in text) and cannot be verified against executions.
 - **Overtrading frequency** cannot be counted at trade level, because the overtrades are not itemised.
 - ESC-VB-R-2025-10-e-01 (CRML chart marks and alert level 26.2 vs 26.5) is still OPEN. It does not affect KR-0804, which rests on text.
+
+<!-- later-evidence:start topic -->
+## Later evidence (December 2025 to June 2026)
+
+The rules above were frozen on evidence up to 30 November 2025. They were compared with the later months through the 60 master rules ([Holdout_Rule_Check.md](../06_Validation/Holdout_Rule_Check.md)); a rule that is not listed here gained nothing new. New rules: [Later_Evidence.md](Later_Evidence.md), [Support_After_a_Fall.md](Support_After_a_Fall.md).
+
+| Rules here | What the later months add | Source |
+|---|---|---|
+| KR-0818 | **Through KR-0012.** A choppy range can end his day after a productive morning; yet a name without a smooth move can also be scalped all day in small slices. | EV-R-20251217-031-a, EV-R-20251217-033-a, EV-R-20260113-003-a, EV-S-20260320-068-a |
+| KR-0814, KR-0800, KR-0827 | **Through KR-0020.** A development order: master one easy money setup and add size to it before adding other playbooks. A new style such as swing would have to be traded smaller. | EV-S-20260607-007-a, EV-S-20260607-012-a, EV-S-20260319-066-a, EV-S-20260320-047-a |
+| KR-0813 | **Through KR-0035.** Prepared plans can be two-sided (long above, short below a range). A watchlist sheet also carries a market view and a day-level risk grade. | EV-R-20251205-047-a, EV-R-20260130-008-a, EV-R-20260310-010-a, EV-R-20260310-014-a |
+| KR-0806 | **Through KR-0073.** A further reconciliation: set the potential reward before entry, then keep the bar stop while far from it and tighten near it. He calls a 1-minute stop too tight on big movers. | EV-R-20260227-012-a, EV-R-20260313-005-a, EV-R-20260410-006-a, EV-R-20260214-008-a |
+| KR-0822 | **Through KR-0085.** Reviews lapsed around April 2026: he says he was too lazy about journalling and trading. In June he says he is inclined to drop the weekend review. | EV-R-20260109-002-a, EV-R-20251216-003-a, EV-R-20260410-010-a, EV-R-20260421-012-a |
+| KR-0805, KR-0819 | **Through KR-0087.** Misses also come from no shares to borrow, a platform update, and attention on another name. He calls leaving DCH for another stock a big mistake. | EV-R-20260311-006-a, EV-R-20260319-006-a, EV-R-20251209-003-a, EV-R-20260130-015-a |
+| KR-0806, KR-0800, KR-0804, KR-0816 | **Through KR-0089.** Named errors also include a stop too tight for the reward (TTD, HUMA) and dropping a working name after one leg (DCH). | EV-R-20260107-013-a, EV-R-20260313-005-a, EV-R-20260325-036-a, EV-R-20260227-009-a |
+
+Contradictions logged here, by June 2026: CON-062 no new evidence. Each block above has the details.
+<!-- later-evidence:end topic -->
 
 ## Related documents
 

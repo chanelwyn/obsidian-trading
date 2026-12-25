@@ -2,11 +2,11 @@
 title: Stock Selection
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-SEL
 generated_by: methodology-researcher
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology]
 ---
@@ -24,7 +24,7 @@ This document reconstructs how Oliver decides which stocks to watch and trade. I
 - how selection differs by direction and setup;
 - when selection happens and how a candidate is dropped.
 
-It uses training-period evidence only (US Eastern trading dates before 2025-12-01). The holdout, the existing rulebook and the existing knowledge base were not opened. Market regime, entries, exits and risk are covered elsewhere: see [Market_Context.md](Market_Context.md), [Entry_Logic.md](Entry_Logic.md), [Exit_Logic.md](Exit_Logic.md) and [Risk_Management.md](Risk_Management.md).
+It uses training-period evidence only (US Eastern trading dates before 2025-12-01). The existing rulebook and the existing knowledge base were not opened. What came later is added in the parts marked ‘Later evidence’. Market regime, entries, exits and risk are covered elsewhere: see [Market_Context.md](Market_Context.md), [Entry_Logic.md](Entry_Logic.md), [Exit_Logic.md](Exit_Logic.md) and [Risk_Management.md](Risk_Management.md).
 
 How to read a principle:
 
@@ -127,7 +127,6 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - Evidence: EV-R-20250426-020-a, EV-R-20250426-026-a; TRD-20250425-SMMT-01.
 
 ## Principles
-
 
 ### A. Selection primacy, grading and "in play"
 
@@ -741,6 +740,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - HUMA "Tier 1 gap", 2025-10-07, ‘liked the capitulation long’: EV-R-20251008-019-a, EV-R-20251008-024-a.
 - **Possible explanation:** a setup difference. The no-news preference targets intraday capitulation reversals. Fresh-news gaps are judged as a separate family where the news itself is weighed (bounce value relative to fundamentals, KR-0215; Tier 1 gap, EV-R-20251008-003-a). The FLNC loss and his remark that he already knew the lesson fit Position A.
 - **Status:** OPEN (partly explained).
+- **Later evidence:** settled (Tradable but hard; no news is the easy case). He names the condition: without news, a tape-driven capitulation is easy mode; with news it is hard unless you are very sure of the impact. He bought IBRX after learning the news, waiting for a doubled-volume bar. EV-R-20260325-051-a, EV-R-20260325-043-a, EV-R-20260325-015-a
 
 ### CON-121 · "A real news catalyst" versus no-news candidates
 - **Position A:**
@@ -762,6 +762,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - Large caps holding against SPY and QQQ became longs (2025-03-04): EV-R-20250305-016-a, EV-R-20250305-018-a.
 - **Possible explanation:** the daily position decides how relative strength is read. In A the names had just spiked to an upside extreme with their group, so holding at the top read as exhaustion. In B the names were holding near support during a market sell-off.
 - **Status:** OPEN. The Position A shorts were small or impulsive and have no documented result, and four days later he regretted shorting the front side (EV-R-20241001-014-a). A change of method explains the pair as well as the daily position does, and the evidence cannot separate them.
+- **Later evidence:** no new evidence. No later case of a name holding up while its peers fall.
 
 ### CON-123 · Short bias versus long preference
 - **Position A:**
@@ -802,6 +803,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Position B:** a WULF long as the laggard after missing the leader CORZ (2025-07-07): EV-R-20250708-013-a, EV-S-20250708-004-a.
 - **Possible explanation:** a substitute trade after a missed leader. It is a single case.
 - **Status:** OPEN.
+- **Later evidence:** still open. He still selects the names most in play by premarket volume. Once he bought TSLA, up 1%, rather than chase robotics names up over 10%: a single swing trade. EV-R-20260130-003-a, EV-R-20260115-008-a, EV-R-20251204-030-a
 
 ### CON-127 · Offering gap-downs: bounce or continuation?
 - **Position A:**
@@ -812,6 +814,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
   - Stocks that gap down on an offering open around the offering price: EV-R-20251029-019-a.
 - **Possible explanation:** the ‘unless huge’ clause, and where the stock opens relative to the offering price, may reconcile them. Oliver described this as an observation in progress.
 - **Status:** OPEN.
+- **Later evidence:** settled (Price versus offering price decides). The offering price is the target: room above it favours continuation down; once there, no short chase and a bounce long is possible. At-the-market offerings differ and depend on float and size. EV-R-20260421-005-a, EV-R-20260421-006-a, EV-R-20260317-005-a, EV-R-20260317-021-a
 
 ## Open questions and evidence gaps
 
@@ -835,8 +838,27 @@ The evidence supports this order. The order itself is the researcher's reading; 
 
    Most rationales describe the chart, not how the stock was found. These are researcher keyword counts on paraphrases and are indicative only; a manual coding pass would be needed for reliable shares.
 7. **Open contradictions.** CON-120, CON-126 and CON-127 remain open. The offering study (KR-0216) covers one month only.
-8. **Holdout.** Whether the late-period practices persist after 2025-11-30 (news database, offering checklist, afternoon sheet, long preference) is a question for the holdout evaluation.
+8. **Late-period practices.** Whether the news database, the offering checklist, the afternoon sheet and the long preference lasted after 2025-11-30: see the section ‘Later evidence’ here and in [Strategy_Evolution.md](Strategy_Evolution.md).
 9. **Charts.** No selection claim depended on a disputed chart reading. The watchlist and scanner screenshots cited were viewed directly: IMG-e538757f667b, IMG-4ff0e8a0f523, IMG-f0d0c453653e, IMG-04cf95c0ef53, IMG-13434cc9f874, IMG-55077d54cbd3, IMG-258d6411e60c.
+
+<!-- later-evidence:start topic -->
+## Later evidence (December 2025 to June 2026)
+
+The rules above were frozen on evidence up to 30 November 2025. They were compared with the later months through the 60 master rules ([Holdout_Rule_Check.md](../06_Validation/Holdout_Rule_Check.md)); a rule that is not listed here gained nothing new. New rules: [Later_Evidence.md](Later_Evidence.md), [Support_After_a_Fall.md](Support_After_a_Fall.md).
+
+| Rules here | What the later months add | Source |
+|---|---|---|
+| KR-0217 | **Adds.** Trigger and stop: buy the first move up, stop at the day low. A bankruptcy stays a short. | EV-R-20251212-014-a, EV-R-20251217-002-a; KR-1308 |
+| KR-0216 | **Adds.** First ask whether a price is named. KR-0404 now has five dates instead of two. | KR-1322, KR-1323 |
+| KR-0201 | **Through KR-0005.** His 4 February watchlist sheet grades names with numbers (1, 2, 3, 7), not letters. An A+ grade can rest on news knowledge (IRBT bankruptcy), implying holding rather than quick covering. | EV-R-20260109-012-a, EV-R-20251217-002-a, EV-R-20251218-017-a, EV-R-20251223-004-a |
+| KR-0219 | **Through KR-0024.** A very strong open drive, or a premarket uptrend that breaks its high, can override the bigger-picture bias for the day. | EV-S-20260131-033-a, EV-R-20260305-013-a, EV-S-20260607-003-a, EV-R-20260310-005-a |
+| KR-0211, KR-0212, KR-0213, KR-0214, KR-0215 | **Through KR-0028.** News type matters: offerings are judged by price, size and at-the-market terms; capitulation on news is 'hard mode'. For swing longs he now checks gap-up news first. | EV-R-20251209-004-a, EV-S-20251209-007-a, EV-R-20251224-010-a, EV-R-20260317-005-a |
+| KR-0228, KR-0229, KR-0230 | **Through KR-0030.** On a theme day he bought the laggard so as not to chase peers that had already gapped (a swing, not a day trade). A leveraged ETF can replace a wide-spread stock. | EV-R-20251204-030-a, EV-R-20251204-027-a, EV-R-20251202-008-a |
+| KR-0221 | **Through KR-0035.** Prepared plans can be two-sided (long above, short below a range). A watchlist sheet also carries a market view and a day-level risk grade. | EV-R-20251205-047-a, EV-R-20260130-008-a, EV-R-20260310-010-a, EV-R-20260310-014-a |
+| KR-0222, KR-0223 | **Through KR-0037.** After a massive gap down, a premarket range with no opening selling supports a long against the gap. A name's own opening habit can replace the premarket structure. | EV-R-20251202-003-a, EV-R-20260320-010-a, EV-R-20260310-005-a, EV-R-20260116-005-a |
+
+Contradictions logged here, by June 2026: CON-120 settled, CON-122 no new evidence, CON-126 still open, CON-127 settled. Each block above has the details.
+<!-- later-evidence:end topic -->
 
 ## Related documents
 

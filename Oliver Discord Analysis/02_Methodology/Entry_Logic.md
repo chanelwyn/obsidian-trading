@@ -2,11 +2,11 @@
 title: Entry Logic
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-ENTRY
 generated_by: methodology-researcher
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology]
 ---
@@ -568,6 +568,7 @@ The table compares the default entry of each family. Each row condenses sections
 
   Oliver never states this. The early-entry cases are all reviews of trades that worked or nearly worked, so selection bias is possible.
 - **Status:** OPEN.
+- **Later evidence:** still open. Early entries (resting bid, starter lots, short at the open) and waiting for reclaim or bounce both recur. He says a clean chart makes him enter as early as possible; no boundary covers all cases. EV-R-20251204-022-a, EV-R-20260325-019-a, EV-R-20260311-006-a, EV-S-20260529-010-a
 
 ### CON-142 · A 1-minute or a 2-minute trigger bar
 - **Position A:** "1min bar low break is the best timing" and "1 min bar low break as entry" (2024-11-12 and 2024-11-13); "for the long side, i like to use 1 min bar" (2025-05-21). EV-R-20241113-004-a, EV-R-20241114-036-a, EV-R-20250522-037-a
@@ -578,6 +579,7 @@ The table compares the default entry of each family. Each row condenses sections
 
   CON-041 in [Risk_Management.md](Risk_Management.md) asks the same question for trailing stops.
 - **Status:** OPEN.
+- **Later evidence:** still open. Later entries use both: the break of a 1-minute prior bar high on IBM, a 2-minute prior bar high on IBRX. He states no rule for choosing. EV-R-20260424-010-a, EV-R-20260325-032-a
 
 ## Open questions and evidence gaps
 
@@ -590,6 +592,28 @@ The table compares the default entry of each family. Each row condenses sections
 7. **Tape confirmation before premarket-range breakdowns.** The student question of 2025-01-05 (EV-S-20250105-020-a) has no answer in the archive. ESC-TB-S-2025-01-a-03 remains UNRESOLVED (another tape question deferred to a monthly review that does not appear).
 8. **No starter fraction is stated** (KR-0321). Size at entry depends on grade, confirmation and recent results, and the rules for these are in [Risk_Management.md](Risk_Management.md).
 9. **Selection bias.** The cases that illustrate early entries, re-entries and overrides come from reviews he chose to write. The archive records few failed versions of the same tactics.
+
+<!-- later-evidence:start topic -->
+## Later evidence (December 2025 to June 2026)
+
+The rules above were frozen on evidence up to 30 November 2025. They were compared with the later months through the 60 master rules ([Holdout_Rule_Check.md](../06_Validation/Holdout_Rule_Check.md)); a rule that is not listed here gained nothing new. New rules: [Later_Evidence.md](Later_Evidence.md), [Support_After_a_Fall.md](Support_After_a_Fall.md).
+
+| Rules here | What the later months add | Source |
+|---|---|---|
+| KR-0311 | **Through KR-0035.** Prepared plans can be two-sided (long above, short below a range). A watchlist sheet also carries a market view and a day-level risk grade. | EV-R-20251205-047-a, EV-R-20260130-008-a, EV-R-20260310-010-a, EV-R-20260310-014-a |
+| KR-0306 | **Through KR-0041.** When the index breaks down intraday and on the daily together, he turns the stock search to names that can be shorted on a breakdown. | EV-R-20260213-009-a, EV-S-20260607-003-a |
+| KR-0313, KR-0314 | **Through KR-0042.** He describes trading from 9:00 to 2:00 (HKT evening onwards), regrets resting before an 11:52 setup, and reviews many midday and afternoon breakdowns. No 10:30 scan appears. | EV-R-20260130-012-a, EV-R-20260226-004-a, EV-S-20260320-068-a, EV-R-20251223-004-a |
+| KR-0323, KR-0325 | **Through KR-0046.** Proper consolidation is judged on time (back to the 10/20 EMA) and tightness. A daily backside needs a real break of the prior daily bar low. | EV-R-20260319-006-a, EV-S-20260319-056-a, EV-R-20260106-002-a, EV-R-20251212-004-a |
+| KR-0304 | **Through KR-0047.** The climax is also read on price (bar about double) and distance from the EMA. News-driven capitulation is a hard mode. A very large company may qualify on over-extension alone. | EV-R-20260113-025-a, EV-R-20260312-004-a, EV-R-20260325-015-a, EV-R-20260414-002-a |
+| KR-0315, KR-0301, KR-0323 | **Through KR-0055.** Some entries use no price trigger: starter lots caught into a flush, and a short at the opening bell on a prepared expectation. | EV-R-20260311-009-a, EV-R-20260424-010-a, EV-R-20260325-019-a, EV-R-20260113-021-a |
+| KR-0316 | **Through KR-0056.** More variants: starter lots in a measured-move area, a short at the open on habit, an early equal-high break ahead of the day-1 high. On a clean, hard-to-fill chart he enters early. | EV-R-20260109-008-a, EV-R-20260306-010-a, EV-S-20260529-010-a, EV-R-20260325-021-a |
+| KR-0320 | **Through KR-0059.** A large potential reward justifies the wider day-low stop over a tighter bar stop, and a small starter size can replace a stop altogether. | EV-R-20260306-010-a, EV-R-20260306-013-a, EV-S-20251220-009-a, EV-R-20260321-008-a |
+| KR-0304, KR-0306, KR-0302, KR-0309, KR-0310 | **Through KR-0061.** He often enters only when he can watch the book. A held-ask break he had watched premarket can itself be the trigger for huge size. | EV-R-20260321-004-a, EV-R-20260424-012-a, EV-R-20260325-040-a, EV-S-20260127-002-a |
+| KR-0317, KR-0318, KR-0319, KR-0311, KR-0312 | **Through KR-0062.** When the book is very lopsided, an order at the level will not fill, so he wants to be positioned before the break. | EV-R-20251217-035-a, EV-S-20260529-001-a, EV-S-20260131-028-b, EV-R-20251203-005-a |
+| KR-0321 | **Through KR-0063.** In a flush he planned starter lots, a second lot lower with no new trigger, then adds only on the turn, the largest last. Add-backs are also made on pullbacks. | EV-R-20260312-021-a, EV-R-20260113-038-a, EV-R-20260310-018-a, EV-R-20260325-025-a |
+
+Contradictions logged here, by June 2026: CON-141 still open, CON-142 still open. Each block above has the details.
+<!-- later-evidence:end topic -->
 
 ## Related documents
 

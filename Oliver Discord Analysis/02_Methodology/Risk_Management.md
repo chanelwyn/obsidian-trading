@@ -2,11 +2,11 @@
 title: Risk Management
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-RISK
 generated_by: risk-psychology-analyst
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology, risk, position-sizing, stops]
 ---
@@ -16,7 +16,7 @@ tags: [oliver-research, methodology, risk, position-sizing, stops]
 
 This document reconstructs how Oliver controls risk in his discretionary day trading. It covers position sizing and risk allocation, stop placement and adjustment, scaling in and out, loss containment, the conditions under which he reduces exposure or stops for the day, and his recurring risk mistakes. For each point it separates what Oliver **says** (EXPLICIT) from what he **does** in documented trades, fill tables and watchlist screenshots (OBSERVED), and notes where the two differ.
 
-- Training material only: ET trading dates up to 2025-11-30. The holdout is sealed. Existing summaries and rulebooks were not used.
+- Training material only: ET trading dates up to 2025-11-30. What came later is added in the parts marked ‘Later evidence’. Existing summaries and rulebooks were not used.
 - Trade management while a position is open and exit targets are treated in [Trade_Management.md](Trade_Management.md) and [Exit_Logic.md](Exit_Logic.md). This document covers only their risk side (where the stop sits, how size is reduced). Emotional state, discipline and fatigue are treated in [Psychology.md](Psychology.md). Here they appear only as conditions that change exposure.
 - This is research into a documented method, not advice. Dollar figures are Oliver's own statements about his trades or examples. They are not account data, and none of them were verified against broker records.
 - Working notes and the verification log are in `08_Intermediate/Synthesis/P5-RISK/notes.md`.
@@ -400,24 +400,28 @@ Counts by category (32 items; #11, #17 and #18 carry two categories): SIZE 8, UN
 - **Position B (trade longer):** building a habit "hoping can trade until 12:00" because of missed trades (2024-08-21, EV-R-20240822-008-a). Self-criticism for stopping early on good days: 2024-11-15 (EV-R-20241116-001-a), 2025-01-30 (EV-R-20250131-038-a), 2025-05-21, when he shut down and then ‘missed the best opportunity’ (EV-R-20250522-027-a). In July 2025 he tried trading to 1:30 and made "almost another 4k" (EV-R-20250714-008-a, EV-R-20250714-016-a).
 - **Possible explanation:** Oliver frames it himself on 2024-11-15: his habit was to keep trading until 11:30-12:00 on poor days and finish very early on good days, and he calls this behaviour 好唔要得 (‘really not acceptable’, translated; R-20241116-003, EV-R-20241116-004-a). The implied rule ties session length to opportunity quality, not to the clock. The July 2025 change is an explicit experiment to raise income ("trade more time", EV-R-20250714-016-a), so evolution also plays a part.
 - **Status:** OPEN. No consolidated rule is stated after July 2025.
+- **Later evidence:** leans to one side (B: keep trading while setups last). No later post states a 10:30 limit. He regrets resting early and missing an A+ short, and reviews trades taken after 10:30. 22 December gives no reason for the rest. EV-R-20251223-004-a, EV-R-20260214-006-a, EV-R-20260115-013-a
 
 ### CON-041 · Trailing stop timeframe: 1-minute or 2-minute bar?
 - **Position A:** "just stop at 2min bar low, can sit whole trend" (2024-10-17, EV-R-20241017-019-a); 2-minute bar high for shorts (2024-11-14, EV-R-20241115-009-a; 2025-04-15, EV-R-20250416-016-a); "using 2min bar low close" on NIO (2025-09-10, EV-R-20250911-003-a); hold 1/3 on a "2min bar low stop" (2025-05-02, EV-R-20250504-030-a).
 - **Position B:** "for the long side, i like to use 1 min bar … if i use 1min bar low as stop, today can be 10k day" (2025-05-21, EV-R-20250522-042-a); RXRX "min bar low" (2025-06-06, EV-R-20250607-010-a).
 - **Possible explanation:** the 1-minute bar is used for the initial stop (KR-0608) and possibly for trailing fast low-float longs. The 2-minute bar is used for slower or larger stocks and for shorts. This is not stated (escalation ESC-TB-R-2025-05-b-01). It could also be evolution, but September 2025 again uses 2-minute bars.
 - **Status:** OPEN.
+- **Later evidence:** still open. He faults a 1-minute stop on TTD and not holding by the 2-minute low on IRBT, but advises the 1-minute low to a student far from target. EV-R-20260227-009-a, EV-R-20260227-012-a, EV-R-20251208-014-a, EV-S-20251220-010-a
 
 ### CON-042 · Stated daily loss caps versus documented losses above them
 - **Position A (stated):** max stop C means "give up" after about 300, 200-400 on boring days, A about 700-800 (2025-04-29/30, EV-R-20250429-019-a, EV-R-20250501-006-a); "max day trading loss about 200 usd" (2025-11-24, EV-R-20251125-008-a); ‘losses on bad days 200-300’ (2025-06-13, EV-R-20250614-008-a).
 - **Position B (observed losses):** about 1k on ENPH (2025-05-22, EV-R-20250523-007-a); -1,000 on day 1 of the June streak (EV-R-20250614-004-a); 1.4k "goose play" (2025-06-25, EV-R-20250626-001-a); about 1k in one second on GPUS (2025-10-09, EV-R-20251010-020-a); 700 at the open on BITF (2025-10-15, EV-R-20251016-020-a).
 - **Possible explanation:** a daily give-up level cannot bound a single gap or flush loss (KR-0619). The max-stop grade for these days is documented only for 2025-05-21 (A), not for the loss days. Compliance with the cap therefore cannot be tested.
 - **Status:** OPEN.
+- **Later evidence:** no new evidence. No later statement of a daily loss cap and no documented day large enough to test one.
 
 ### CON-043 · Reduce size after losses, or keep A+ size regardless of recent losses?
 - **Position A:** after a big open loss he goes small and aims for break-even (2025-02-21, 2025-03-04; EV-R-20250222-006-a, EV-R-20250305-025-a); after the GPUS flush, ‘the first leg only 20k because still shaken’ (EV-R-20251010-040-a); after three losing days he shut down early (EV-R-20251113-002-d).
 - **Position B:** "because of yesterday i size down a lot in ixhl … can be 20k day" (EV-R-20250724-040-a); "i cut my size very quick to underperformance" (EV-R-20250728-015-a); earlier capitulation losses made him close the real turn too early (EV-R-20241113-005-a).
 - **Possible explanation (INFERRED):** his stated sizing rule keys on the EV of the current opportunity (KR-0600, KR-0601). Reductions driven by recent P&L are acceptable on ordinary setups but criticised when the setup is A+.
 - **Status:** OPEN. Same evidence and tension as CON-062, which is OPEN; Oliver never states the split, and EV-R-20250728-015-a is about trimming a position, not about sizing after a loss.
+- **Later evidence:** no new evidence. No later evidence on sizing an A+ setup after recent losses.
 
 ### CON-044 · ‘Hold part on the bar stop’ versus full early exits
 - **Position A (stated):** exits are split, with one part left to the bar-low stop (2025-09-24, EV-S-20250925-006-a); "hold winning position … trust the bar low stop" (2025-05-21, EV-R-20250522-042-a).
@@ -437,6 +441,29 @@ Counts by category (32 items; #11, #17 and #18 carry two categories): SIZE 8, UN
 8. **Swing and overnight sizing** is undocumented (KR-0630).
 9. **Escalations touched:** ESC-TB-R-2025-05-b-01, ESC-TB-R-2025-02-a-02 and ESC-TB-R-2025-07-b-02 remain unresolved; see `08_Intermediate/Synthesis/P5-RISK/escalations.md`.
 10. **Temporal limitation:** nearly all support is post-session review. Items posted during a session are few: the FUTU review (posted the next morning, 2024-12-10), the max-stop screenshot (2025-04-29 RTH), student-room answers (2025-08-21, 2025-10-14), and the 2025-09-30 watchlist screenshot. Rules here describe how Oliver explains his risk control after the fact. Real-time compliance is largely unobserved.
+
+<!-- later-evidence:start topic -->
+## Later evidence (December 2025 to June 2026)
+
+The rules above were frozen on evidence up to 30 November 2025. They were compared with the later months through the 60 master rules ([Holdout_Rule_Check.md](../06_Validation/Holdout_Rule_Check.md)); a rule that is not listed here gained nothing new. New rules: [Later_Evidence.md](Later_Evidence.md), [Support_After_a_Fall.md](Support_After_a_Fall.md).
+
+| Rules here | What the later months add | Source |
+|---|---|---|
+| KR-0607, KR-0609 | **Confirms, adds the reason.** The width follows the reward still open. He still set stops too tight on HUMA and TTD. | KR-1327 |
+| KR-0630 | **Narrows.** Daily chart in, daily chart out, size steps; set aside since March 2026. | KR-1333 |
+| KR-0600 | **Through KR-0005.** His 4 February watchlist sheet grades names with numbers (1, 2, 3, 7), not letters. An A+ grade can rest on news knowledge (IRBT bankruptcy), implying holding rather than quick covering. | EV-R-20260109-012-a, EV-R-20251217-002-a, EV-R-20251218-017-a, EV-R-20251223-004-a |
+| KR-0617 | **Through KR-0010.** The row now reads 'Risk today: B' rather than 'max stop'. No amount, stopping use or link to losses is shown. | EV-S-20260205-003-a |
+| KR-0625, KR-0621 | **Through KR-0012.** A choppy range can end his day after a productive morning; yet a name without a smooth move can also be scalped all day in small slices. | EV-R-20251217-031-a, EV-R-20251217-033-a, EV-R-20260113-003-a, EV-S-20260320-068-a |
+| KR-0600, KR-0601, KR-0604, KR-0605, KR-0603 | **Through KR-0060.** Short-sale restriction and scarce borrow lower EV. For swings he gives a ladder of equity: 2-3%, 5%, at most 10%, or 20% for large caps. | EV-R-20260109-012-a, EV-R-20260110-008-a, EV-R-20260113-030-a, EV-S-20260131-028-b |
+| KR-0624 | **Through KR-0061.** He often enters only when he can watch the book. A held-ask break he had watched premarket can itself be the trigger for huge size. | EV-R-20260321-004-a, EV-R-20260424-012-a, EV-R-20260325-040-a, EV-S-20260127-002-a |
+| KR-0614, KR-0615 | **Through KR-0063.** In a flush he planned starter lots, a second lot lower with no new trigger, then adds only on the turn, the largest last. Add-backs are also made on pullbacks. | EV-R-20260312-021-a, EV-R-20260113-038-a, EV-R-20260310-018-a, EV-R-20260325-025-a |
+| KR-0613, KR-0618, KR-0619 | **Through KR-0071.** In a capitulation, small starter lots carried no price stop until a 2x volume bar printed, sized to sit through further fall. A one or two tick pullback is not invalidation. | EV-S-20260131-028-a, EV-R-20260113-042-a, EV-S-20260211-003-a, EV-R-20260325-031-a |
+| KR-0611, KR-0616 | **Through KR-0072.** Partials also go at 10 EMA, 20 EMA and VWAP, and size can be added back. Choose between momentum exit, 1-minute and 2-minute bar by the reward still left. | EV-R-20260130-011-a, EV-R-20260424-011-a, EV-S-20260131-028-c, EV-R-20260113-037-a |
+| KR-0628 | **Through KR-0073.** A further reconciliation: set the potential reward before entry, then keep the bar stop while far from it and tighten near it. He calls a 1-minute stop too tight on big movers. | EV-R-20260227-012-a, EV-R-20260313-005-a, EV-R-20260410-006-a, EV-R-20260214-008-a |
+| KR-0626, KR-0627, KR-0628 | **Through KR-0089.** Named errors also include a stop too tight for the reward (TTD, HUMA) and dropping a working name after one leg (DCH). | EV-R-20260107-013-a, EV-R-20260313-005-a, EV-R-20260325-036-a, EV-R-20260227-009-a |
+
+Contradictions logged here, by June 2026: CON-040 leans to one side, CON-041 still open, CON-042 no new evidence, CON-043 no new evidence. Each block above has the details.
+<!-- later-evidence:end topic -->
 
 ## Related documents
 

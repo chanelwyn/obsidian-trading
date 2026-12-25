@@ -5,7 +5,7 @@
 
 This folder pairs historical cases that look alike but differ in the decision taken or in the outcome, and isolates the contextual variable that separates each pair. For every pair it asks what changed the decision, which condition was missing, which signal dominated, what invalidated the thesis, and whether the difference was recognisable with decision-time information only. The recurring variables at the end of this file feed the decision framework.
 
-All cases come from the training period (trading dates 2024-08-19 to 2025-11-13). No holdout material (ET dates from 2025-12-01) was opened. The existing rulebook and monthly summaries were not used.
+All cases come from the training period (trading dates 2024-08-19 to 2025-11-13). They were chosen before the later period (ET dates from 2025-12-01) was opened; comparable later decisions at a support are in {{DOC-Support_After_a_Fall}}. The existing rulebook and monthly summaries were not used.
 
 {{COUNTS}}
 

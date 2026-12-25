@@ -7,9 +7,9 @@ family: opening
 task_id: P5-ENC-F
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -325,6 +325,37 @@ Viewed for this entry: APLS (IMG-a987131049d2), BMEA (IMG-b921fd8b064a), OGN (IM
 - Several examples (IREN, ZONE) sit between this setup and the failed-drive fade, so the label boundary is fuzzy.
 - Borrowed third-party material (Lance, a room learned from in September 2025) is mixed with his own trades; borrowed items are marked where the text says so.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A gap, and agreement between the daily and the premarket. For his opening-drive plays, a gap … | held and extended, on three or more dates | Aligned cases: LUNR opened below daily support, DVLT gapped under breakout buyers' stops, NFLX large gap down. DVLT (12 January) was shorted against its gap up. New: A no-news gap up in a daily downtrend name that faded before is shorted at the open. A massive gap down can instead give an upward drive. | EV-R-20260226-002-a, EV-R-20260320-007-a, EV-R-20260418-003-a, EV-R-20260113-017-a, EV-R-20251212-014-a |
+| 2 | A premarket level for the break to act on: premarket support or low, a premarket higher low, a … | held and extended, on three or more dates | Premarket levels appear for RZLT, UAVS, SIDU and NFLX. But DVLT was "easy opening drive as usual ... target pre market low", and LUNR was shorted at the open off a daily level. New: He also enters on the opening bar on an expected drive, with the premarket low as target rather than break level (DVLT, 20 March). | EV-R-20251212-010-a, EV-R-20260115-006-a, EV-R-20260113-021-a, EV-R-20260321-011-a, EV-R-20260226-004-a |
+| 3 | No other mandatory condition is documented. Volume, float, price and time limits are not … | held and extended, on two dates | No volume, float or time limit is made general. He does state conditions for one variant (RZLT, 11 December) and a price condition for one stock habit (DVLT, 15 January). New: Massive gap-down variant: premarket range into the open, no selling at the open, price rising; day-low stop. A DVLT-only habit applies while it is under 1. | EV-R-20251212-010-a, EV-R-20251212-014-a, EV-R-20260116-005-a |
+
+**Later rules that bear on it:** KR-1307 Weak premarket at the low: short the opening break ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1308 Massive gap: let the open decide ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1320 Trapped buyers: a gap under their likely stops ([Later_Evidence.md](../Later_Evidence.md)); KR-1331 Habit of one stock: trade the repeat ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 10 (unclear 5, taken 4, missed 1). Results of the trades taken: unknown 3, win 1. Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-11 | RZLT | long | unclear | – | TRD-20251211-RZLT-01 | IMG-966ef7460c52 |
+| 2025-12-23 | DVLT | long | taken | unknown | TRD-20251223-DVLT-01 | IMG-dc572ee25a27, IMG-46a95fba6f91 |
+| 2025-12-23 | SIDU | long | unclear | – | TRD-20251223-SIDU-01 | IMG-ecd3526456b5, IMG-f5d83b5c0d7e |
+| 2026-01-08 | UAVS | long | missed | – | TRD-20260108-UAVS-01 | IMG-ebc883e0e279, IMG-c12830bf4f82 |
+| 2026-01-12 | DVLT | short | taken | unknown | TRD-20260112-DVLT-01 | IMG-3f0ffa80b3ee, IMG-a2fd04059cbc, IMG-76d233914d03 |
+| 2026-01-13 | UAVS | long | unclear | – | TRD-20260113-UAVS-01 | IMG-30cf89785ef1, IMG-f62119897ed4, IMG-b7911ff93d34 |
+| 2026-01-15 | DVLT | short | taken | win | TRD-20260115-DVLT-01 | IMG-f56f8f46bf9b, IMG-a82bd0f119c2 |
+| 2026-01-29 | JOBY | long | taken | unknown | TRD-20260129-JOBY-02 | IMG-690dde0d3a40 |
+| 2026-03-20 | DVLT | short | unclear | – | TRD-20260320-DVLT-01 | IMG-e7ea86e42cc7 |
+| 2026-04-17 | NFLX | short | unclear | – | TRD-20260417-NFLX-01 | IMG-18b59471a5bb, IMG-e83812389c7d |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-272 · Opening-drive leg: a taught classic vs ‘normally I will miss this opening drive leg’
@@ -346,3 +377,4 @@ Viewed for this entry: APLS (IMG-a987131049d2), BMEA (IMG-b921fd8b064a), OGN (IM
 - **Position B:** the BMEA "Tier 1 gap" (a fall of about 30% by the open bar's low) "make the opening drive momentum more likely to happen", and its drive down was "classic ... just easy money" (2025-10-07). EV-R-20251008-003-a, EV-R-20251008-015-a · Charts: IMG-b921fd8b064a
 - **Possible explanation:** gap type. The Tier 1 gap follows a fresh-news gap against holders who bought a breakout the day before. The crash gaps in Position A are extreme falls, where long-side interest is strong (KR-0217). Oliver states no rule that tells the two apart before the open, and the two statements are eight days apart.
 - **Status:** OPEN.
+- **Later evidence:** leans to one side (A: do not guess; act on the first move). After massive gap-downs he plans to buy only if the open goes up without a drive down. A Tier 1 gap is still read as washing out bounce buyers; no pre-open test separates the two. EV-R-20251212-014-a, EV-R-20251224-017-a, EV-R-20251202-005-a

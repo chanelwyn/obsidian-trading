@@ -7,9 +7,9 @@ family: continuation_break
 task_id: P5-ENC-C1
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -91,7 +91,7 @@ As in the parent entry (section 8). On the short charts I viewed (TIGR IMG-02e91
 
 As in the parent entry (section 9), stated for the short side:
 
-- Gap down or daily over-extended uptrend. Stated once (2025-09-30); HE 2024-09-24 was taken from an intraday run-up rather than a gap down (section 24). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20240925-006-a
+- **No longer a condition, a preference since the later evidence (section 28).** Gap down or daily over-extended uptrend. Stated once (2025-09-30); HE 2024-09-24 was taken from an intraday run-up rather than a gap down (section 24). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20240925-006-a
 - Intraday weakness or downtrend before the base. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a
 - A weak bounce or base that "can't bounce" at a support level. [EXPLICIT · HIGH] EV-S-20241226-003-a, EV-R-20250722-025-a, EV-R-20241015-007-a
 - The stock is in play and can be shorted. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20250429-018-a, EV-R-20250903-009-a
@@ -238,6 +238,31 @@ As in the parent entry (section 24) for the daily, premarket, day-2, index and r
 - 11 of the 15 label-matched Oliver records are retrospective; the 40 short trade records under the parent label have 33 without a result.
 - The child's label filter misses most short bouncy balls; read the parent for the full set.
 - The JOBY selection rule is from a single after-hours answer; its scope (does "gap down" include gap-downs into support?) is resolved only by combining it with other dates (CON-229).
+
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | Gap down or daily over-extended uptrend. Stated once (2025-09-30); HE 2024-09-24 was taken … | contradicted, on two dates | NFE, graded A+, was a daily downtrend with no gap down (chart) and no over-extended uptrend; DVLT (9 January) faded a gap-up. INFY (gap down) and UPWK (intraday run-up, the listed exception) fit. New: A daily downtrend with intraday weakness into support is enough (NFE). | EV-R-20260213-002-a, EV-R-20260211-001-a, EV-R-20260319-001-a, EV-R-20260319-004-a, EV-R-20260110-004-a |
+| 2 | Intraday weakness or downtrend before the base. | held, on three or more dates | Intraday weakness precedes the base in every labelled short: NFE drive down, COTY and UPWK lower highs, LAES range breaking down, ALLO and LCID under VWAP. | EV-R-20260319-006-a, EV-R-20260207-007-a, EV-R-20260211-001-a |
+| 3 | A weak bounce or base that "can't bounce" at a support level. | held and extended, on three or more dates | He wants a weak base at support: "time consoilidation into ema" (NFE), "bouncy ball more 1-2 bar" (ORBS plan), and no bounce at 0.4500 (DVLT). New: Time consolidation into the EMA with drying volume; one or two more bars of base at support before the break. | EV-S-20260319-056-a, EV-R-20260319-008-a, EV-S-20260529-003-a |
+| 4 | The stock is in play and can be shorted. | held, on three or more dates | Shortability matters: LAES was "good bouncy ball, but CS no share to short" (16 March). NFE and LCID were in play (scanner rank, Day 2). | EV-R-20260317-021-a, EV-S-20260319-049-a, EV-R-20260418-014-a |
+
+**Later rules that bear on it:** KR-1300 Place first: level held, or air below ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1303 The first bounce shows who holds the level ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1306 Room: short towards the next level, not at it ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1334 A proper consolidation: enough time and tight bars ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 3 (unclear 1, student trade 1, hypothetical 1). Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2026-03-20 | DVLT | short | unclear | – | TRD-20260320-DVLT-03 | IMG-d32ff7e80a6a |
+| 2026-05-20 | DVLT | short | student trade | – | TRD-20260520-DVLT-01 | IMG-0048ce3ea53f, IMG-14bab494fc7a |
+| 2026-05-20 | DVLT | short | hypothetical | – | TRD-20260520-DVLT-02 | – |
+<!-- later-evidence:end setup -->
 
 ## Contradictions
 

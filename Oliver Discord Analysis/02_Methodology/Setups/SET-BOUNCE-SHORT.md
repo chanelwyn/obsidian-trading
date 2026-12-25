@@ -7,9 +7,9 @@ family: reversal
 task_id: P5-ENC-B
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -201,6 +201,30 @@ All four results are inferred in the trade records from his exit wording; no P&L
 - Examples: LOW-MEDIUM. 5 of Oliver's taken trades have a result, four of them inferred from exit wording; 15 of 21 linked trades have none.
 - Limits: 27 of 35 Oliver items are retrospective; 15 come from October 2025; the student question is used only as context for Oliver's answer.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | (1) A big up-move before, and (2) at least one crash after it: "只要呢兩個情況無發生, 都唔好撚試bounce short" … | held, on one date | TPET (4 March) has both: a run over 100% in two days, then the "first red day" with a gap down, and he planned to short every bounce pop or breakdown. | EV-R-20260305-007-a, EV-R-20260305-013-a |
+| 2 | (3) A resistance to short into (level, area or lower high), with the stop at the high. | held, on two dates | Shorts into resistance, though not labelled bounce short: a seller at 98.2 near the premarket high (NFLX, 17 April) and a 20 EMA pullback (FFAI, 22 April). No stop at the high is stated. New: The resistance can be a refreshing tape seller (NFLX) or the 20 EMA on a pullback (FFAI). | EV-R-20260418-003-a, EV-R-20260418-005-a, EV-R-20260423-003-a |
+| 3 | Daily over-extension is a strong preference from October 2025, stated once; not part of the … | held, on one date | TPET's "daily run over 100%" preceded his short-every-bounce plan (4 March). He does not state daily over-extension as a general bounce-short preference. | EV-R-20260305-007-a, EV-R-20260305-013-a |
+
+**Later rules that bear on it:** KR-1303 The first bounce shows who holds the level ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1306 Room: short towards the next level, not at it ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1338 Back side: confirmed only when the prior daily bar low breaks ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 3 (unclear 3). Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-04 | KITT | short | unclear | – | TRD-20251204-KITT-01 | IMG-239b145b05a9 |
+| 2025-12-11 | WVE | short | unclear | – | TRD-20251211-WVE-01 | IMG-c4b0114232ab |
+| 2026-03-04 | TPET | short | unclear | – | TRD-20260304-TPET-01 | IMG-e7cf9ab3b6f4, IMG-f30b7a9b7387, IMG-814c5c228000 |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-217 · ‘I rarely play lower-high shorts’ versus a run of documented ones
@@ -225,7 +249,7 @@ All four results are inferred in the trade records from his exit wording; no P&L
 - The result of the AIIO short ("only shit") and the PONY lower-high shorts is not documented.
 - Whether the bounce must happen in regular hours or can be premarket was asked but not answered (EV-S-20251021-003-a).
 - No stated position-size rule for bounce shorts beyond ‘small without tape’.
-- Holdout material is sealed; nothing after 2025-11-30 was read.
+- The later months are covered in section 28.
 
 ## Related documents
 - [Setup_Taxonomy.md](../Setup_Taxonomy.md) · [SET-ANTI](SET-ANTI.md) · [SET-DAILY-OVEREXTENDED-TURN](SET-DAILY-OVEREXTENDED-TURN.md) · [SET-CAPITULATION-SHORT](SET-CAPITULATION-SHORT.md) · [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md) · [SET-BOUNCY-BALL-SHORT](SET-BOUNCY-BALL-SHORT.md)

@@ -5,22 +5,26 @@ Inputs (written by the methodology-researcher task P5-TAX):
   08_Intermediate/Synthesis/P5-TAX/tax_patterns.py   SETUPS and MODIFIERS with label regexes
   08_Intermediate/Synthesis/P5-TAX/tax_meta.py       definitions, features, key evidence, confidence
   08_Intermediate/Synthesis/P5-TAX/notes.md          taxonomy-level contradictions (CON-001..)
+  08_Intermediate/Synthesis/P7-NEW/taxonomy_entry.json  the setup added after the framework freeze
 Outputs:
   02_Methodology/setup_taxonomy.json   machine-readable taxonomy (counts computed here)
   02_Methodology/Setup_Taxonomy.md     human-readable rendering
 Patterns are applied with re.search (IGNORECASE) to each raw label in Evidence.jsonl and Trades.jsonl
-and to the JSON dump of each chart record's interpretation.setup_candidates.
+and to the JSON dump of each chart record's interpretation.setup_candidates. The counts of each setup rest on the
+training data; `later` holds the same counts for the holdout (trading dates from 2025-12-01).
 """
 import importlib.util
 import json
 import re
 from collections import Counter, defaultdict
-from datetime import datetime, timezone
 
-from common import DATA, METHOD, INTERMEDIATE
+from common import DATA, METHOD, INTERMEDIATE, read_json
+from check_quotes import honest_marks
+from integrate_later_evidence import with_contradiction_lines
 
 SRC_REV = "42f680f4f13a4145918362d4f4d87f0d69590d54"
 TAX_DIR = INTERMEDIATE / "Synthesis" / "P5-TAX"
+ADDED = INTERMEDIATE / "Synthesis" / "P7-NEW" / "taxonomy_entry.json"
 
 
 def load_module(name):
@@ -39,49 +43,53 @@ def date_of(r):
     return r.get("trading_date") or (r.get("posted_hkt") or "")[:10] or None
 
 
+def matcher(pats):
+    cps = [re.compile(p, re.I) for p in pats]
+    return lambda s: any(c.search(s) for c in cps)
+
+
+def usage(hit, ev, tr, ch):
+    """How often the labels of one setup occur in evidence, trades and chart records."""
+    E = [e for e in ev if any(hit(str(x)) for x in e.get("setup_labels_raw") or [])]
+    T = [t for t in tr if any(hit(str(x)) for x in t.get("setup_labels_raw") or [])]
+    C = [c for c in ch if hit(json.dumps((c.get("interpretation") or {}).get("setup_candidates") or [], ensure_ascii=False))]
+    dates = sorted({d for d in (date_of(r) for r in E + T) if d})
+    tf = Counter(str(x) for c in C for x in c.get("timeframe") or [])
+    return {"evidence_count": len(E), "oliver_evidence_count": sum(e.get("author_role") == "oliver" for e in E),
+            "trade_count": len(T), "chart_count": len(C), "distinct_dates": len(dates),
+            "first_seen": dates[0] if dates else None, "last_seen": dates[-1] if dates else None,
+            "trade_status": dict(Counter(t.get("status") for t in T)),
+            "trade_direction": dict(Counter(t.get("direction") for t in T))}, [k for k, _ in tf.most_common(4)]
+
+
 def main():
     tp, tm = load_module("tax_patterns"), load_module("tax_meta")
-    ev, tr, ch = jl("Evidence.jsonl"), jl("Trades.jsonl"), jl("Chart_Records.jsonl")
+    data = [jl(f"{n}.jsonl") for n in ("Evidence", "Trades", "Chart_Records")]
+    later = [jl(f"{n}_Holdout.jsonl") for n in ("Evidence", "Trades", "Chart_Records")]
+    ev, tr, _ = data
     label_occ = Counter()
     for r in ev + tr:
         for x in r.get("setup_labels_raw") or []:
             label_occ[str(x)] += 1
 
-    def matcher(pats):
-        cps = [re.compile(p, re.I) for p in pats]
-        return lambda s: any(c.search(s) for c in cps)
-
     setups, mapped_setup, mapped_any = [], Counter(), Counter()
-    for s in tp.SETUPS:
+    for s in tp.SETUPS + [read_json(ADDED)]:
         hit = matcher(s["label_patterns"])
-        E = [e for e in ev if any(hit(str(x)) for x in e.get("setup_labels_raw") or [])]
-        T = [t for t in tr if any(hit(str(x)) for x in t.get("setup_labels_raw") or [])]
-        C = [c for c in ch if hit(json.dumps((c.get("interpretation") or {}).get("setup_candidates") or [],
-                                             ensure_ascii=False))]
         for lab in label_occ:
             if hit(lab):
                 mapped_setup[lab] = label_occ[lab]
-        dates = sorted({d for d in (date_of(r) for r in E + T) if d})
-        tf = Counter()
-        for c in C:
-            for x in c.get("timeframe") or []:
-                tf[str(x)] += 1
-        meta = tm.SETUP_META[s["setup_id"]]
-        setups.append({
-            "setup_id": s["setup_id"], "name": s["name"], "direction": s["direction"], "family": s["family"],
-            "parent": s.get("parent"), "aliases": meta["aliases"], "label_patterns": s["label_patterns"],
-            "working_definition": meta["working_definition"],
-            "distinguishing_features": meta["distinguishing_features"],
-            "typical_timeframes": [k for k, _ in tf.most_common(4)],
-            "related_setups": meta["related_setups"],
-            "evidence_count": len(E), "oliver_evidence_count": sum(e.get("author_role") == "oliver" for e in E),
-            "trade_count": len(T), "chart_count": len(C), "distinct_dates": len(dates),
-            "first_seen": dates[0] if dates else None, "last_seen": dates[-1] if dates else None,
-            "trade_status": dict(Counter(t.get("status") for t in T)),
-            "trade_direction": dict(Counter(t.get("direction") for t in T)),
-            "key_evidence_ids": meta["key_evidence_ids"], "confidence": meta["confidence"],
-            "confidence_reason": meta["confidence_reason"], "notes": meta.get("notes", ""),
-        })
+        counts, frames = usage(hit, *data)
+        meta = tm.SETUP_META.get(s["setup_id"], s)
+        entry = {"setup_id": s["setup_id"], "name": s["name"], "direction": s["direction"], "family": s["family"],
+                 "parent": s.get("parent"), "aliases": meta["aliases"], "label_patterns": s["label_patterns"],
+                 "working_definition": meta["working_definition"],
+                 "distinguishing_features": meta["distinguishing_features"], "typical_timeframes": frames,
+                 "related_setups": meta["related_setups"], **counts, "later": usage(hit, *later)[0],
+                 "key_evidence_ids": meta["key_evidence_ids"], "confidence": meta["confidence"],
+                 "confidence_reason": meta["confidence_reason"], "notes": meta.get("notes", "")}
+        if s.get("added_in"):
+            entry["added_in"] = s["added_in"]
+        setups.append(entry)
     modifiers = []
     for m in tp.MODIFIERS:
         hit = matcher(m["label_patterns"])
@@ -112,14 +120,14 @@ def main():
         "labels_ge3_unmapped": sum(1 for u in unmapped if u["count"] >= 3),
         "unmapped_without_reason": sum(1 for u in unmapped if not u["reason"]),
     }
-    out = {"version": "0.1", "task_id": "P5-TAX", "source_revision": SRC_REV,
-           "generated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    out = {"version": "0.2", "task_id": "P5-TAX", "source_revision": SRC_REV,
            "generated_by": "07_Scripts/build_taxonomy.py from 08_Intermediate/Synthesis/P5-TAX (methodology-researcher)",
            "label_matching": "Python re.search with re.IGNORECASE on each raw label; chart records matched on the "
                              "JSON dump of interpretation.setup_candidates; a label can match several setups and modifiers",
            "setups": setups, "modifiers": modifiers, "unmapped_labels": unmapped, "coverage": coverage}
     (METHOD / "setup_taxonomy.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    (METHOD / "Setup_Taxonomy.md").write_text(render_md(out), encoding="utf-8")
+    (METHOD / "Setup_Taxonomy.md").write_text(
+        with_contradiction_lines(honest_marks(render_md(out))), encoding="utf-8")
     print(json.dumps(coverage), len(setups), "setups", len(modifiers), "modifiers")
 
 
@@ -140,15 +148,15 @@ def contradictions_from_notes():
 
 def render_md(t):
     S = t["setups"]
-    by_id = {s["setup_id"]: s for s in S}
     cov = t["coverage"]
-    L = ["---", "title: Setup Taxonomy", "type: methodology", "status: draft", "version: 0.1", "phase: 5",
+    L = ["---", "title: Setup Taxonomy", "type: methodology", "status: draft", "version: 0.2", "phase: 5",
          "task_id: P5-TAX", "generated_by: methodology-researcher (content); 07_Scripts/build_taxonomy.py (rendering)",
-         "holdout_status: pre_freeze", f"source_revision: {SRC_REV}",
+         "holdout_status: later_evidence_marked", f"source_revision: {SRC_REV}",
          "tags: [oliver-research, methodology, setups, taxonomy]", "---", "# Setup Taxonomy", "",
          "## Purpose and scope", "",
          "This document names the trading setups that recur in Oliver's training-period material (US Eastern trading "
-         "dates up to 2025-11-30) and maps his raw labels onto them. It is the reference list for the "
+         "dates up to 2025-11-30) and maps his raw labels onto them. One setup, the trapped gap, was added after the "
+         "framework freeze. It is the reference list for the "
          f"[Setup Encyclopedia](Setup_Encyclopedia.md) and every other methodology document. The machine-readable "
          f"version is [setup_taxonomy.json](setup_taxonomy.json).", "",
          "- A **setup** is a repeatable pattern with a thesis and an entry. A **modifier** qualifies a setup: context "
@@ -156,7 +164,8 @@ def render_md(t):
          "- Raw labels were recorded verbatim during extraction. Each canonical entry lists the regular expressions that "
          "map labels to it; one label can belong to several setups and modifiers (for example \"bouncy ball "
          "breakdown short\").",
-         "- Counts are computed by script from `01_Data` (training data only). Evidence counts include student "
+         "- Counts are computed by script from `01_Data`. They cover the training period; the column ‘Later trades’ and the "
+         "lines ‘Later evidence’ give December 2025 to June 2026. Evidence counts include student "
          "statements; `oliver_evidence_count` in the JSON gives Oliver's share. Counts measure how often a name was "
          "used, not how good or reliable the setup is.", "",
          "## Summary", "",
@@ -184,15 +193,17 @@ def render_md(t):
             if s["parent"] and s["parent"] not in {x["setup_id"] for x in items}:
                 L.append(f"  - `{s['setup_id']}` {s['name']} (child of `{s['parent']}`)")
     L += ["", "## Setups at a glance", "",
-          "| ID | Name | Direction | Main aliases | Evidence | Trades | Charts | Dates | Period | Confidence |",
-          "|---|---|---|---|---|---|---|---|---|---|"]
+          "| ID | Name | Direction | Main aliases | Evidence | Trades | Charts | Dates | Period | Later trades | Confidence |",
+          "|---|---|---|---|---|---|---|---|---|---|---|"]
     for s in S:
         al = ", ".join(f"\"{a}\"" for a in s["aliases"][:4])
         L.append(f"| `{s['setup_id']}` | {s['name']} | {s['direction']} | {al} | {s['evidence_count']} | "
                  f"{s['trade_count']} | {s['chart_count']} | {s['distinct_dates']} | "
-                 f"{s['first_seen'] or '-'} to {s['last_seen'] or '-'} | {s['confidence']} |")
+                 f"{s['first_seen'] or '-'} to {s['last_seen'] or '-'} | {s['later']['trade_count']} | {s['confidence']} |")
     L += ["", "## Setup definitions", ""]
     for s in S:
+        if s.get("added_in"):
+            L += [f"<!-- later-evidence:start {s['setup_id']} -->"]
         L += [f"### {s['setup_id']} · {s['name']}", "",
               f"- **Direction:** {s['direction']} · **Family:** {s['family']}" +
               (f" · **Parent:** `{s['parent']}`" if s["parent"] else ""),
@@ -208,6 +219,10 @@ def render_md(t):
               f"- **Confidence:** {s['confidence']} — {s['confidence_reason']}"]
         if s["notes"]:
             L.append(f"- **Notes:** {s['notes']}")
+        x = s["later"]
+        L += [f"- **Later evidence:** {x['evidence_count']} evidence records and {x['trade_count']} trades carry a label of "
+              f"this setup" + (f" ({x['first_seen']} to {x['last_seen']})." if x["first_seen"] else ".")]
+        L += [f"<!-- later-evidence:end {s['setup_id']} -->"] if s.get("added_in") else []
         L.append("")
     L += ["## Modifiers", "", "Modifiers are not setups. They describe the context, quality or execution of a setup "
           "and are kept so that later documents can ask, for example, how a daily over-extended context changes a "

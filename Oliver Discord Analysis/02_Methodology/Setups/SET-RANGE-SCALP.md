@@ -7,9 +7,9 @@ family: range
 task_id: P5-ENC-F
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: LOW
 tags: [oliver-research, setup]
@@ -205,6 +205,23 @@ No losing range scalp is documented (searched the digest's 5 trades). The neares
 - Oliver himself rates the setup low, so it is a minor part of the method, mostly a fallback.
 - The LYFT item is a daily pattern caught by the label pattern, not a scalp.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A visible range with a defined top and bottom; he draws or marks both edges in BBY, PDD and … | not seen | No trade is labelled a range scalp with drawn edges. DVLT scalps (12 January) faded large moves without stated edges, and on 6 January trading a sideways range lost. | – |
+| 2 | Nothing else is stated. Range width, duration and number of touches are UNKNOWN (searched the … | not seen | Nothing on range width, duration or number of touches for a range scalp. | – |
+
+**Later rules that bear on it:** KR-1330 One idea, many executions, one trade ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades:** none carries a label of this setup.
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-277 · Range scalps: a low-grade fallback vs a deliberate source of income
@@ -223,3 +240,4 @@ No losing range scalp is documented (searched the digest's 5 trades). The neares
   EV-R-20250714-008-a, EV-R-20250714-012-a, EV-R-20250617-013-a, EV-R-20250617-014-a
 - **Possible explanation:** grade and income are different measures. He grades setups by quality (A+ to C), and range scalps stay C; with larger size in mid-2025, C-grade scalps produce meaningful money. Whether scalping became a planned part of his day after July 2025 is not stated in the training material; the trading-hours side is CON-060 in [Psychology.md](../Psychology.md).
 - **Status:** OPEN.
+- **Later evidence:** leans to one side (B: deliberate income, though low EV). With no outstanding move on DVLT, scalps made much of the day's profit. He calls later breakout scalps lower EV and says he scalps far more below 1 dollar. EV-R-20260113-003-a, EV-R-20260113-005-a, EV-R-20260310-025-a, EV-S-20260613-006-a

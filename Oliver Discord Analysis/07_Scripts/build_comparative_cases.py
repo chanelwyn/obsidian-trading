@@ -14,11 +14,13 @@ from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
 
-from common import DATA, METHOD, OUTPUT_DIR, INTERMEDIATE
+from check_quotes import honest_marks
+from common import DATA, INTERMEDIATE, METHOD, VISUAL
+from integrate_later_evidence import MARKED, with_contradiction_lines
 
 SRC_REV = "42f680f4f13a4145918362d4f4d87f0d69590d54"
 TASK = INTERMEDIATE / "Synthesis" / "P5-CONTRAST"
-DEST = OUTPUT_DIR / "03_Visual_Library" / "Comparative_Cases"
+DEST = VISUAL / "Comparative_Cases"
 EV_RX = re.compile(r"\bEV-[RS]-\d{8}-\d{3}-[a-z]{1,2}\b")
 TRD_RX = re.compile(r"\bTRD-\d{8}-[A-Z0-9.]+-\d{2}\b")
 IMG_RX = re.compile(r"\bIMG-[0-9a-f]{12}\b")
@@ -129,11 +131,11 @@ def parse_pairs(f):
     return pairs
 
 
-def front(title):
+def front(title, status="pre_freeze"):
     return "\n".join(["---", f"title: {title}", "type: visual_library", "status: draft", "version: 0.1", "phase: 5",
                       "task_id: P5-CONTRAST",
                       "generated_by: contrastive-analyst (content); 07_Scripts/build_comparative_cases.py (links, index tables)",
-                      "holdout_status: pre_freeze", f"source_revision: {SRC_REV}",
+                      f"holdout_status: {status}", f"source_revision: {SRC_REV}",
                       "tags: [oliver-research, visual-library, comparative-cases]", "---", ""])
 
 
@@ -172,7 +174,9 @@ def main():
         left = re.findall(r"\{\{[^}]*\}\}", text)
         if left:
             problems.append(f"{f['name']}: unfilled {sorted(set(left))[:5]}")
-        (DEST / f["name"]).write_text(front(f["title"]) + text, encoding="utf-8")
+        text = with_contradiction_lines(honest_marks(text))
+        status = MARKED if "- **Later evidence:**" in text else "pre_freeze"
+        (DEST / f["name"]).write_text(front(f["title"], status) + text, encoding="utf-8")
     with (TASK / "comparative_cases.jsonl").open("w", encoding="utf-8") as fh:
         for p in pairs:
             fh.write(json.dumps(p, ensure_ascii=False) + "\n")

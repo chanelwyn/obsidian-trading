@@ -7,9 +7,9 @@ family: reversal
 task_id: P5-ENC-A
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: HIGH
 tags: [oliver-research, setup]
@@ -212,6 +212,29 @@ Downside-capitulation longs with a documented win (14). All results are Oliver's
 - Examples: MEDIUM. 19 of 60 classified trades have a documented result (14 win, 4 loss, 1 mixed); amounts are mostly unstated and self-reported; the share of wins says nothing reliable about the edge.
 - Classification of trades into this child is the researcher's (INFERRED); one "dip buy" pullback was excluded and FLNC's direction is inferred.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | As in the parent entry (real price capitulation; volume x2 for full size; known news that does … | held and extended, on three or more dates | Price and volume capitulation then a turn or reclaim appear on RERE, ORBS and DVLT. IBRX was bought on news-driven selling; he wrote that news makes capitulation hard. New: The news condition does not hold as a gate (IBRX), and a no-bounce fall can be scalped without a capitulation (JOBY). | EV-R-20260312-004-a, EV-R-20260414-002-a, EV-R-20260311-009-a, EV-R-20260325-015-a, EV-S-20260130-007-a |
+| 2 | A floor beneath: daily support is a ‘common point’ of the good cases and its absence makes the … | held, on three or more dates | Daily support is named under IBM (221-223.5), DCH, DVLT (23 December) and the first IBRX try. Cases without it (RERE, LITE) fit the grade reading. No statement about downtrends with fresh bad news. | EV-R-20260424-008-a, EV-R-20260214-012-a, EV-R-20251224-007-a |
+| 3 | Do not buy before the turn shows: the breakdown 2 min prior bar low, can't push lower alert … | held and extended, on three or more dates | He usually waits for the turn (GPUS, RERE, IBM). DVLT (12 January) and IBRX (24 March) were bought early, as the rule's own default-not-gate wording allows; on IBRX two 400-share starters had no stop until the doubled-volume bar. New: Buying before the turn is tied to a small starter size that can sit through a further 1-2 dollars; the day-low stop comes only after the doubled-volume bar. | EV-R-20260106-002-a, EV-R-20260312-009-a, EV-R-20260424-010-a |
+
+**Later rules that bear on it:** KR-1301 A fast leg into a held level favours the bounce ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1304 He prefers a turn sign, yet often buys into the fall ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1305 Volume climax: strongest buy sign, most needed without a level ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1324 Halts: the bounce after the third down-halt, and little held into the next ([Later_Evidence.md](../Later_Evidence.md)); KR-1325 Measured move: an area where the fall may end ([Later_Evidence.md](../Later_Evidence.md)); KR-1326 Capitulation in stages, with an easy and a hard mode ([Later_Evidence.md](../Later_Evidence.md)); KR-1327 Stop width follows the reward still open ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 2 (unclear 1, hypothetical 1). Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2026-03-20 | DVLT | long | unclear | – | TRD-20260320-DVLT-04 | IMG-dcd16ad95a42 |
+| 2026-04-20 | SIDU | long | hypothetical | – | TRD-20260420-SIDU-02 | IMG-512635b2931b |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-208 · Buy the exact bottom versus wait for the right side of the V
@@ -219,6 +242,7 @@ Downside-capitulation longs with a documented win (14). All results are Oliver's
 - **Position B:** "even want to take capi, still have to wait for the V turn" (2024-11-12); "buy the turn" after a failed 2-minute break (2025-04-01); after the GPUS loss, "right side of the V" (2025-10-09); FMC "No reason to play long until it make right side of V" (2025-10-30). EV-R-20241113-012-a, EV-R-20250402-018-a, EV-R-20251010-025-a, EV-R-20251031-006-a
 - **Possible explanation:** exact-low entries come with tape evidence at the low (a holding bid, green prints) and a day-low stop a few cents away, in liquid names; the right-side rule is the default without that tape read and is stressed for low-float sub-$1 names. Documented results of exact-low entries are mixed: HIMS won; CLF he called "最on9"; IOVA "both didn't hold well"; NFE "just didn't go"; SOUN, PLRX, ATYR and ABSI have no separate result.
 - **Status:** OPEN (context-dependent; no stated rule for when the tape justifies the low)
+- **Later evidence:** leans to one side (B: turn first; earlier only with small starter size). On IBRX he bought small lots before the bottom volume bar, then added after the turn. Other low buys (DVLT, PSTG) did not wait, so size is not yet a rule. EV-R-20260325-031-a, EV-R-20260325-032-a, EV-R-20260311-009-a, EV-R-20251224-004-a
 
 ## Open questions and evidence gaps
 - When does the tape justify buying the exact low rather than the turn bar (CON-208)?

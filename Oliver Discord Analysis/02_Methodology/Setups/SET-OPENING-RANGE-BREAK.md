@@ -7,9 +7,9 @@ family: opening
 task_id: P5-ENC-F
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -100,7 +100,7 @@ Viewed for this entry: SNOW (IMG-4c5db26629be), BURU 2025-10-15 (IMG-f3b5ba03e99
 ## 9. Mandatory conditions
 
 - An opening range with a clear edge, and a break of that edge. [EXPLICIT · HIGH] EV-R-20240823-003-a, EV-R-20250515-005-a, EV-R-20251016-043-a
-- A daily bias that the break agrees with. When the range contradicted the daily (FUBO 2025-01-08), he did not short. One documented trade does not follow the daily trend: BURU 2025-10-15, long after the daily "drop a lot" (section 24). [EXPLICIT · MEDIUM] EV-R-20250111-003-a, EV-R-20250109-011-a, EV-R-20251016-043-a
+- **No longer a condition, a preference since the later evidence (section 28).** A daily bias that the break agrees with. When the range contradicted the daily (FUBO 2025-01-08), he did not short. One documented trade does not follow the daily trend: BURU 2025-10-15, long after the daily "drop a lot" (section 24). [EXPLICIT · MEDIUM] EV-R-20250111-003-a, EV-R-20250109-011-a, EV-R-20251016-043-a
 
 ## 10. Optional confirmation
 
@@ -252,6 +252,31 @@ No losing trade under this label is documented (searched the digest's 15 trades:
 - No evidence item was posted during the session. Items tagged `DURING_EXECUTION` are review accounts written after the close.
 - 11 of 15 trades have no documented result. The deck item (TIGR) is a slide label without execution details.
 - Overlap: OGN, BEKE and CTMX also sit in the opening-drive entries, so the counts here are not independent of them.
+
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | An opening range with a clear edge, and a break of that edge. | held, on three or more dates | He trades a marked range edge: SERV day-2 opening range high, ASST 0.99, OLMA "clean opening range" through 14, SMPL opening range breakout. | EV-R-20251205-019-a, EV-R-20260115-014-a, EV-R-20260310-014-a |
+| 2 | A daily bias that the break agrees with. When the range contradicted the daily (FUBO … | contradicted, on three or more dates | GUTS (29 January): "long above the range or short below the range ... thats it". OLMA (9 March): "we should plan for both side", then bought despite "OLMA daily gap down huge". TPET (5 March): long break planned after a one-day collapse. New: Both sides can be planned and the side that breaks is traded. After a collapse, a stable premarket and an opening-range break is a long because shorts must cover. | EV-S-20260131-033-a, EV-R-20251205-019-a, EV-R-20260130-008-a, EV-R-20260310-010-a, EV-R-20260310-023-a |
+
+**Later rules that bear on it:** KR-1308 Massive gap: let the open decide ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1321 Trapped shorts: a hold after a collapse, or a break above the pullback ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 5 (taken 3, student trade 1, unclear 1). Results of the trades taken: unknown 2, win 1. Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2026-01-14 | ASST | long | taken | win | TRD-20260114-ASST-02 | IMG-b3f57bf56b09 |
+| 2026-01-30 | UAMY | long | student trade | – | TRD-20260130-UAMY-01 | IMG-6eb076545dbd, IMG-88ac81090ccc, IMG-442a8f917c90 |
+| 2026-03-05 | TPET | long | unclear | – | TRD-20260305-TPET-01 | IMG-ffdcc88ff9d8, IMG-8550791bfeb3 |
+| 2026-03-09 | OLMA | long | taken | unknown | TRD-20260309-OLMA-01 | IMG-e41206685fc9, IMG-a1d4076d4b42, IMG-5d040d2a39a8 |
+| 2026-04-09 | SMPL | long | taken | unknown | TRD-20260409-SMPL-01 | IMG-0eb73511fd7f |
+<!-- later-evidence:end setup -->
 
 ## Contradictions
 

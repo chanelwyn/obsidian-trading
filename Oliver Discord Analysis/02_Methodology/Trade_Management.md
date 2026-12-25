@@ -2,11 +2,11 @@
 title: Trade Management
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-EXIT
 generated_by: methodology-researcher
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology]
 ---
@@ -281,6 +281,22 @@ Training material only (US Eastern trading dates before 2025-12-01). This is a r
 - **Remedies:** whether the stated remedies changed behaviour is not visible within the training period (KR-0514).
 - **Live flip notes:** the two AIIO flip statements are read from screenshot crops (EV-S-20250924-006-a, EV-S-20250926-018-b).
 - **Escalations:** ESC-DB-S-01-01 (is the students' management grade his framework?) stays open; ESC-TB-R-2025-01-a-04 (LICY "stop when break $1") is unresolved; verdicts on ESC-TB-R-2025-06-a-01, ESC-TB-R-2025-05-a-01 and ESC-TB-R-2024-08-a-01 are in `08_Intermediate/Synthesis/P5-EXIT/escalations.md`.
+
+<!-- later-evidence:start topic -->
+## Later evidence (December 2025 to June 2026)
+
+The rules above were frozen on evidence up to 30 November 2025. They were compared with the later months through the 60 master rules ([Holdout_Rule_Check.md](../06_Validation/Holdout_Rule_Check.md)); a rule that is not listed here gained nothing new. New rules: [Later_Evidence.md](Later_Evidence.md), [Support_After_a_Fall.md](Support_After_a_Fall.md).
+
+| Rules here | What the later months add | Source |
+|---|---|---|
+| KR-0501 | **Exception.** Small first lots may go in before the turn, sized to sit through a further fall. | KR-1326 |
+| KR-0504 | **Adds.** Many orders on one idea count as one trade. | KR-1330 |
+| KR-0511 | **Through KR-0070.** Fix the potential reward before entry and manage against it. EV falls near the target when the trailing stop is far; far from target it justifies holding. | EV-S-20251220-008-a, EV-S-20251220-009-a, EV-S-20260319-062-a, EV-R-20260113-043-a |
+| KR-0508 | **Through KR-0071.** In a capitulation, small starter lots carried no price stop until a 2x volume bar printed, sized to sit through further fall. A one or two tick pullback is not invalidation. | EV-S-20260131-028-a, EV-R-20260113-042-a, EV-S-20260211-003-a, EV-R-20260325-031-a |
+| KR-0509, KR-0510 | **Through KR-0077.** Swing was a fallback while day trading did not pay; set aside by March, to return after a big market fall with a new theme. Swings exit on the daily chart. | EV-R-20251204-030-a, EV-R-20251205-062-a, EV-R-20251204-060-a, EV-S-20260320-027-a |
+| KR-0512 | **Through KR-0085.** Reviews lapsed around April 2026: he says he was too lazy about journalling and trading. In June he says he is inclined to drop the weekend review. | EV-R-20260109-002-a, EV-R-20251216-003-a, EV-R-20260410-010-a, EV-R-20260421-012-a |
+| KR-0513 | **Through KR-0089.** Named errors also include a stop too tight for the reward (TTD, HUMA) and dropping a working name after one leg (DCH). | EV-R-20260107-013-a, EV-R-20260313-005-a, EV-R-20260325-036-a, EV-R-20260227-009-a |
+<!-- later-evidence:end topic -->
 
 ## Related documents
 

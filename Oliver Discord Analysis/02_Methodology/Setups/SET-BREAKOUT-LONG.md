@@ -7,9 +7,9 @@ family: continuation_break
 task_id: P5-ENC-D
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: HIGH
 tags: [oliver-research, setup]
@@ -403,6 +403,56 @@ Three records have no trading date. Trades by month follow the same shape (peak 
   - What volume, size or time limits applied to non-low-float breakouts?
   - No stop distance or loss figures exist beyond single cases.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A strong stock. The intraday move should be strong, and ideally the daily too. Stated on … | held and extended, on three or more dates | Intraday strength is still required (OLMA's higher lows, TPET holding at the open), but both daily charts were badly weak. He would not long UAMY with nothing on its daily. New: Daily weakness can be the fuel: after a large gap or fall, a stock holding and breaking out forces shorts to cover (TPET, OLMA). | EV-R-20260306-006-a, EV-R-20260310-005-a, EV-R-20260306-004-a |
+| 2 | A defined level, and entry only once it breaks. - Asked live at 10:26 ET which print is the … | held, on three or more dates | Entries are tied to levels breaking: "if breakout 14, then i will long" (OLMA), held-ask breaks on SMPL and TTD. TPET's 0.9999 bid is the listed enter-just-before variation. | EV-R-20260310-020-a, EV-R-20251205-050-a, EV-R-20260306-010-a |
+| 3 | Momentum must follow at once, or he cuts (section 13). This is a management rule after entry, … | held and extended, on three or more dates | He cuts at once if entry does not go his way (31 January) and on a failed breakout ("cut all"), but does not cut just because price gives back a tick or two (11 February). New: A one or two tick pullback is not failure; judge by news, daily and intraday charts and volume. A failed breakout means exit all. | EV-S-20260131-028-a, EV-S-20260131-028-c, EV-R-20260113-042-a, EV-S-20260211-002-a |
+| 4 | A tight stop at the trigger structure (section 14). | held and extended, on three or more dates | He planned a very tight stop under 1.00 on TPET. But he called his TTD 1-minute-low stop a mistake (26 February) and regretted being shaken out of SMPL (9 April). New: Stop width depends on the name: a 1-minute bar low proved too tight on TTD; a choppy stock needs buffer. | EV-R-20260306-010-a, EV-R-20251218-002-a, EV-R-20260227-009-a, EV-R-20260227-012-a, EV-R-20260410-006-a |
+| 5 | What I treat as grade, not gate. News, a strong sector, daily alignment, a volume spike and a … | held, on three or more dates | He grades breakouts: later OLMA breakouts were "lower EV setup" yet traded as scalps; a UAMY breakout without flag was low EV; a strong daily plus intraday case merits "A+ size". | EV-R-20260310-025-a, EV-S-20260131-031-a, EV-R-20260109-012-a |
+
+**Later rules that bear on it:** KR-1328 Fix the possible reward before the entry, then manage against it ([Later_Evidence.md](../Later_Evidence.md)); KR-1329 No follow-through while he watches the book: out; strong follow-through: sit ([Later_Evidence.md](../Later_Evidence.md)); KR-1330 One idea, many executions, one trade ([Later_Evidence.md](../Later_Evidence.md)); KR-1340 Early entry over the pullback highs, before the day-1 high ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 27 (taken 11, unclear 7, missed 4, student trade 3, hypothetical 2). Results of the trades taken: unknown 6, win 4, loss 1. Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-02 | ABTC | long | taken | unknown | TRD-20251202-ABTC-01 | IMG-b5d78cb05877, IMG-1c8b91c7b500 |
+| 2025-12-02 | ABTC | long | unclear | – | TRD-20251202-ABTC-02 | IMG-b3d083933c9b, IMG-a3ba47219381 |
+| 2025-12-03 | IRBT | long | missed | – | TRD-20251203-IRBT-01 | IMG-8fa91a2d3b59 |
+| 2025-12-03 | KITT | long | missed | – | TRD-20251203-KITT-01 | IMG-26eba750188b, IMG-2c0eb970f1b0 |
+| 2025-12-05 | IRBT | long | taken | unknown | TRD-20251205-IRBT-01 | IMG-0384cd56ef5e, IMG-745b4b33ee06, IMG-751281234e2c |
+| 2025-12-05 | KITT | long | hypothetical | – | TRD-20251205-KITT-01 | IMG-0384cd56ef5e, IMG-09c50c0c40aa |
+| 2025-12-08 | WVE | long | missed | – | TRD-20251208-WVE-01 | IMG-ded893f69a9c, IMG-4a015faa4675 |
+| 2025-12-09 | KITT | long | unclear | – | TRD-20251209-KITT-01 | IMG-91975b7fc12a, IMG-a6fc61ac9315, IMG-29ae492baccc |
+| 2025-12-17 | IRBT | long | unclear | – | TRD-20251217-IRBT-01 | IMG-df408733c477, IMG-413880206372 |
+| 2026-01-08 | UAVS | long | missed | – | TRD-20260108-UAVS-01 | IMG-ebc883e0e279, IMG-c12830bf4f82 |
+| 2026-01-13 | UAVS | long | unclear | – | TRD-20260113-UAVS-01 | IMG-30cf89785ef1, IMG-f62119897ed4, IMG-b7911ff93d34 |
+| 2026-01-14 | ASST | long | taken | win | TRD-20260114-ASST-02 | IMG-b3f57bf56b09 |
+| 2026-01-14 | ASST | long | taken | unknown | TRD-20260114-ASST-03 | IMG-b3f57bf56b09 |
+| 2026-02-27 | AAOI | long | student trade | – | TRD-20260227-AAOI-02 | IMG-4333cee96bef |
+| 2026-03-05 | TPET | long | unclear | – | TRD-20260305-TPET-01 | IMG-ffdcc88ff9d8, IMG-8550791bfeb3 |
+| 2026-03-09 | OLMA | long | taken | unknown | TRD-20260309-OLMA-01 | IMG-e41206685fc9, IMG-a1d4076d4b42, IMG-5d040d2a39a8 |
+| 2026-03-09 | OLMA | long | taken | unknown | TRD-20260309-OLMA-03 | IMG-76019b778150 |
+| 2026-03-11 | KITT | long | taken | win | TRD-20260311-KITT-01 | IMG-9f988a568d85, IMG-d70f379850fb |
+| 2026-03-11 | RERE | long | taken | win | TRD-20260311-RERE-01 | IMG-cc1770782e7a, IMG-d061a81fd8cc |
+| 2026-03-17 | BIAF | long | hypothetical | – | TRD-20260317-BIAF-01 | IMG-811e4bf481e7 |
+| 2026-03-18 | ALDX | long | student trade | – | TRD-20260318-ALDX-01 | IMG-9191250c6347 |
+| 2026-03-20 | HUMA | long | taken | loss | TRD-20260320-HUMA-01 | IMG-7ea5eb4a8edd |
+| 2026-03-24 | IBRX | long | taken | win | TRD-20260324-IBRX-02 | IMG-5d6d7eecf7ed, IMG-6a87c19d6d41, IMG-430fa9f50632 |
+| 2026-04-09 | SMPL | long | taken | unknown | TRD-20260409-SMPL-01 | IMG-0eb73511fd7f |
+| 2026-04-23 | FFAI | short | unclear | – | TRD-20260423-FFAI-01 | IMG-a6cf0ed2d700 |
+| 2026-04-23 | FFAI | long | unclear | – | TRD-20260423-FFAI-02 | IMG-a6cf0ed2d700 |
+| 2026-05-12 | QUBT | short | student trade | – | TRD-20260512-QUBT-01 | IMG-4ab8e59ef4fa |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-248 · SMB consolidation breakout "not in my playbook" vs adopted the same day
@@ -421,6 +471,7 @@ Three records have no trading date. Trades by month follow the same shape (peak 
   - The March rule may be a lesson drawn after December.
   - The 12-10 trade was a fallback on a dull day ("周圍搵野炒", looking around for anything to trade).
 - **Status:** OPEN
+- **Later evidence:** leans to one side (B: gap-up breakout long after a pause day). IRBT, day 3 gapping above the day-1 high after a day-2 pullback, is called a perfect daily chart. This is not the capitulating gap-up runner that the March rule excluded. EV-R-20251208-003-a, EV-R-20251208-006-a, EV-R-20260318-029-a
 
 ### CON-250 · "Hold it" with the bar low vs selling into the first spike
 
@@ -428,6 +479,7 @@ Three records have no trading date. Trades by month follow the same shape (peak 
 - **Position B:** His executions often sell the first spike. The RXRX example he used for the holding rule was sold at 5.37-5.42 within eight minutes (IMG-5b8c6896ea74). RR: "fast and slow i take all". QBTS: "eat 4.30 fast". PTIX: all out at 10.20. EV-R-20250123-009-a, EV-R-20241213-010-a, EV-R-20250520-014-a, EV-R-20250607-010-a
 - **Possible explanation:** KR-0611 records that he banks a vertical spike when the bar-low stop has fallen far behind (NIO), which fits RXRX. It does not fit the exits he himself calls mistakes. The gap is partly behavioural.
 - **Status:** OPEN
+- **Later evidence:** settled (Remaining reward decides: far, hold bar stop; near, take). Same stated condition as CON-160: set the reward before entry; strong momentum is held, partials are taken when it slows near the target. Early exits still happen in practice. EV-S-20251220-002-a, EV-S-20251220-010-a, EV-S-20260131-028-c
 
 ### CON-251 · Chase long accepted vs rejected
 

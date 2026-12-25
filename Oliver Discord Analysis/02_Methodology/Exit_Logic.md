@@ -2,11 +2,11 @@
 title: Exit Logic
 type: methodology
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
 task_id: P5-EXIT
 generated_by: methodology-researcher
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 tags: [oliver-research, methodology]
 ---
@@ -279,12 +279,14 @@ Families follow [Setup_Taxonomy.md](Setup_Taxonomy.md). Each cell summarises the
 - **Position B (behaviour):** LUMN, GPUS, HIVE, RXRX, PTIX, UNCY sold into the first burst (2024-10-21 to 2025-10-20; KR-0405); CAN "out all 0.81 and missed the whole trend" (EV-R-20250715-006-a); HUMA "close all ... bad decision" (EV-R-20251008-040-a); CYPH covered at the next open spike, "so stupid ... if hold, this is another 1k profit" (2025-11-24, EV-R-20251125-004-a).
 - **Possible explanation:** mainly an execution gap that he names himself (KR-0806); partly a grade and context difference (scalps versus A+ setups, daily room); partly the blow-off rule (KR-0611). The setup-level versions are CON-044 ([Risk_Management.md](Risk_Management.md)), CON-205 ([SET-CAPITULATION](Setups/SET-CAPITULATION.md)), CON-226 ([SET-BOUNCY-BALL](Setups/SET-BOUNCY-BALL.md)) and CON-250 ([SET-BREAKOUT-LONG](Setups/SET-BREAKOUT-LONG.md)). The gap persists to the end of the training period.
 - **Status:** OPEN
+- **Later evidence:** settled (Remaining reward decides: far, hold bar stop; near, take). In December student answers, near the target he handles the position aggressively; far from it he keeps the 1-minute bar low stop. January repeats partial profit on slowing near a target. His own execution lapses continue. EV-S-20251220-002-a, EV-S-20251220-009-a, EV-S-20251220-010-a, EV-S-20260131-028-c
 
 ### CON-161 · "You don't need to watch tape for exit" versus tape exits at levels
 - **Position A:** for a winning position, "you don't need to watch tape for exit"; the tape would have given him a reason to close at 3-5k instead of riding the trend (2025-04-07, EV-R-20250408-012-b).
 - **Position B:** tape exits: LICY cut when 1.06 kept re-offering (2025-01-15, EV-R-20250116-045-a); "30 bid drop cut" (2025-08-21, EV-S-20250821-007-a); NIO "out when 5.70 big bid drop" (2025-09-10, EV-R-20250911-003-a); NAKA sold most at the 1.45 stall (2025-09-16, EV-R-20250917-033-a); HUMA half out on the "1.65 seller holding" (2025-10-07, EV-R-20251008-036-a).
 - **Possible explanation:** tape exits protect level trades where one bid or ask defines the trade, and the bar stop governs a trend ride. NIO used both (the bar-low close, then the bid). He never states the boundary, and two of the tape exits (NAKA, HUMA) are on his own list of early exits, which suggests Position A is the lesson he means to keep.
 - **Status:** OPEN
+- **Later evidence:** still open. He says not to cut everything on a 0.01 tape pullback and to weigh news, charts and volume. Yet he left RERE, a wide-spread name, when the 5.72 bid dropped. EV-S-20260211-008-a, EV-R-20260312-016-a, EV-R-20260312-011-a
 
 ### CON-162 · Momentum-loss exit versus ‘let the bar stop decide’ on capitulation longs (October 2025)
 - **Position A:** "I try to catch the bottom and bounce with first momentum, if momentum gone, then i take profit"; ELBM exits at the prior bar high when momentum was absent (2025-10-15, EV-R-20251016-067-a, EV-R-20251016-060-a, EV-R-20251016-063-a).
@@ -304,6 +306,25 @@ Families follow [Setup_Taxonomy.md](Setup_Taxonomy.md). Each cell summarises the
 - **Fill data.** Only 59 of 287 taken trades carry an exit price; most exits are Oliver's descriptions, and the RXRX, KULR, HOND and SMR fill tables are the exceptions.
 - **Extraction correction.** EV-R-20250408-012-c's summary reverses the meaning of the TAL/XPEV message (KR-0409); the coordinator may want to correct the evidence record.
 - **Escalations.** Verdicts on ESC-TB-R-2025-06-a-01 ("eat" for failed exits), ESC-TB-R-2025-05-a-01 (NFE "700"), ESC-TB-R-2024-08-a-01 (ASTS 33.00 stop) and ESC-TB-R-2025-01-a-04 (LICY, unresolved) are in `08_Intermediate/Synthesis/P5-EXIT/escalations.md`.
+
+<!-- later-evidence:start topic -->
+## Later evidence (December 2025 to June 2026)
+
+The rules above were frozen on evidence up to 30 November 2025. They were compared with the later months through the 60 master rules ([Holdout_Rule_Check.md](../06_Validation/Holdout_Rule_Check.md)); a rule that is not listed here gained nothing new. New rules: [Later_Evidence.md](Later_Evidence.md), [Support_After_a_Fall.md](Support_After_a_Fall.md).
+
+| Rules here | What the later months add | Source |
+|---|---|---|
+| KR-0411 | **Open conflict.** He also regrets leaving a good name. | CON-430 |
+| KR-0404 | **Adds.** First ask whether a price is named. KR-0404 now has five dates instead of two. | KR-1322, KR-1323 |
+| KR-0413 | **Adds.** Third halt down; at most a third held, with a far better average. | KR-1324 |
+| KR-0400, KR-0401, KR-0402, KR-0403 | **Through KR-0038.** He calls the offering price the target every time on offering news. The expected reward set at entry then governs management: tighter near the target. | EV-S-20260211-003-a, EV-S-20251220-003-a, EV-R-20251224-005-a, EV-R-20260421-005-a |
+| KR-0411 | **Through KR-0070.** Fix the potential reward before entry and manage against it. EV falls near the target when the trailing stop is far; far from target it justifies holding. | EV-S-20251220-008-a, EV-S-20251220-009-a, EV-S-20260319-062-a, EV-R-20260113-043-a |
+| KR-0410, KR-0412 | **Through KR-0071.** In a capitulation, small starter lots carried no price stop until a 2x volume bar printed, sized to sit through further fall. A one or two tick pullback is not invalidation. | EV-S-20260131-028-a, EV-R-20260113-042-a, EV-S-20260211-003-a, EV-R-20260325-031-a |
+| KR-0405, KR-0407, KR-0408 | **Through KR-0072.** Partials also go at 10 EMA, 20 EMA and VWAP, and size can be added back. Choose between momentum exit, 1-minute and 2-minute bar by the reward still left. | EV-R-20260130-011-a, EV-R-20260424-011-a, EV-S-20260131-028-c, EV-R-20260113-037-a |
+| KR-0416, KR-0406, KR-0409 | **Through KR-0073.** A further reconciliation: set the potential reward before entry, then keep the bar stop while far from it and tighten near it. He calls a 1-minute stop too tight on big movers. | EV-R-20260227-012-a, EV-R-20260313-005-a, EV-R-20260410-006-a, EV-R-20260214-008-a |
+
+Contradictions logged here, by June 2026: CON-160 settled, CON-161 still open. Each block above has the details.
+<!-- later-evidence:end topic -->
 
 ## Related documents
 

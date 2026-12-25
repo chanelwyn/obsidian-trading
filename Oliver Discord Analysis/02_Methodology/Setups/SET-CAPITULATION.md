@@ -7,9 +7,9 @@ family: reversal
 task_id: P5-ENC-A
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: HIGH
 tags: [oliver-research, setup]
@@ -289,6 +289,46 @@ Oliver evidence items and trades in the parent digest by month (trading date; tr
 - Extraction uncertainty: several directions are inferred (FLNC, BBAI, APLD); some "short" trades are bounce shorts after a downside flush; scanner thresholds rest on an XML read of one shared layout (2024-12-30).
 - Much of the vocabulary is borrowed from Lance; what Oliver adds (the specific targets, the vol x2 trigger, the four-point list) is stated in his own words, but the boundary is not always clear.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A real price capitulation, not just distance. you have to make sure the stock really panic … | held and extended, on three or more dates | RERE, LITE, NFE and IBRX show real price capitulation. But on IBM (23 April) he wrote "over extended enough", and JOBY (29 January) was a bounce scalp although there was no capitulation. New: Over-extension without a true capitulation can justify a small bounce trade, in a very large company (IBM) or a scalp after a fall with no bounce (JOBY). | EV-R-20260312-004-a, EV-R-20260414-002-a, EV-R-20260319-014-a, EV-R-20260424-005-a, EV-S-20260130-007-a |
+| 2 | A volume capitulation (about x2-x3), for a full-size or A-grade trade. Capitulation must look … | held and extended, on three or more dates | He waits for volume: "i must wait for vol capi to signal me to entry" (RERE, 11 March); "vol x2 , price x2" (LITE, 13 April); after learning the IBRX news he waited for a 2x volume bar. New: The doubled-volume bar's low then anchors the stop. On IBRX (24 March) two small starter lots went in before that bar, without a stop. | EV-R-20260312-004-a, EV-R-20260414-002-a, EV-R-20260325-015-a |
+| 3 | No stock-specific news, or at least known news that does not drive the trend. A must in the … | held and extended, on two dates | He keeps the preference: no news is "easy mode", news is hard unless its impact can be judged (24 March). Yet he bought IBRX knowing the FDA warning, and the 4 February sheet waits for a U long after news. New: News is a difficulty grade rather than a bar: he waits for a doubled-volume bar instead of buying a fast drop, and needs confidence in the news impact. | EV-R-20260325-051-a, EV-R-20260325-043-a, EV-R-20260325-015-a, EV-S-20260205-003-c |
+| 4 | A daily level at the extreme (resistance for upside, support for downside), stated as a must … | held and extended, on three or more dates | Daily support is named for IBM, DCH and NFE; LITE and RERE name none, fitting grade not gate. On IBRX, below broken 7.79 support, he used the two legs to estimate about 6.6. New: A measured move (second leg about equal to the first) can mark the extreme when the daily level has already broken (IBRX). | EV-R-20260424-008-a, EV-R-20260319-004-a, EV-R-20260214-012-a |
+| 5 | A turn signal before entry. even want to take capi, still have to wait for the V turn ... … | held and extended, on three or more dates | Turn signals precede RERE, GPUS, IBM and ORBS entries. IBRX's first two lots had no turn or stop (24 March), and DVLT was bought "最低點" (at the lowest point, 12 January). New: A small starter may go in before any turn, sized to survive further fall without a stop; larger adds wait for bar or big-ask breaks. | EV-R-20260312-009-a, EV-R-20260106-002-a, EV-R-20260424-010-a, EV-R-20260325-031-a, EV-R-20260113-034-a |
+
+**Later rules that bear on it:** KR-1301 A fast leg into a held level favours the bounce ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1305 Volume climax: strongest buy sign, most needed without a level ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1325 Measured move: an area where the fall may end ([Later_Evidence.md](../Later_Evidence.md)); KR-1326 Capitulation in stages, with an easy and a hard mode ([Later_Evidence.md](../Later_Evidence.md)); KR-1327 Stop width follows the reward still open ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 17 (taken 8, unclear 7, missed 1, hypothetical 1). Results of the trades taken: win 5, unknown 2, loss 1. Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-15 | MIST | unclear | missed | – | TRD-20251215-MIST-01 | – |
+| 2026-01-09 | DVLT | long | unclear | – | TRD-20260109-DVLT-02 | IMG-8df9a4f6bb9b |
+| 2026-01-12 | DVLT | long | taken | win | TRD-20260112-DVLT-02 | IMG-f67cd4b14953, IMG-e1d125c7c826, IMG-6bd39776c599 |
+| 2026-02-04 | U | long | unclear | – | TRD-20260204-U-01 | IMG-db0cb596982a |
+| 2026-03-10 | ORBS | long | taken | win | TRD-20260310-ORBS-02 | IMG-25a7d9a5c994, IMG-f01cb98e36ac |
+| 2026-03-11 | RERE | long | taken | win | TRD-20260311-RERE-01 | IMG-cc1770782e7a, IMG-d061a81fd8cc |
+| 2026-03-12 | NTSK | long | taken | unknown | TRD-20260312-NTSK-01 | IMG-f451820d66e3, IMG-b73afd5f9d33 |
+| 2026-03-18 | NFE | long | unclear | – | TRD-20260318-NFE-02 | IMG-77c7e5abec9d, IMG-a48b28a31671 |
+| 2026-03-19 | HUMA | long | unclear | – | TRD-20260319-HUMA-01 | IMG-9666689dbf19 |
+| 2026-03-20 | DVLT | long | unclear | – | TRD-20260320-DVLT-04 | IMG-dcd16ad95a42 |
+| 2026-03-20 | HUMA | long | taken | loss | TRD-20260320-HUMA-01 | IMG-7ea5eb4a8edd |
+| 2026-03-24 | IBRX | long | taken | unknown | TRD-20260324-IBRX-01 | IMG-b84909cab17f, IMG-59e34088b9ca, IMG-5d6d7eecf7ed |
+| 2026-03-24 | IBRX | long | taken | win | TRD-20260324-IBRX-02 | IMG-5d6d7eecf7ed, IMG-6a87c19d6d41, IMG-430fa9f50632 |
+| 2026-04-13 | LITE | long | unclear | – | TRD-20260413-LITE-01 | IMG-d024675855a3, IMG-2f0fa11a7ca1 |
+| 2026-04-20 | SIDU | long | hypothetical | – | TRD-20260420-SIDU-02 | IMG-512635b2931b |
+| 2026-04-23 | IBM | long | taken | win | TRD-20260423-IBM-01 | IMG-adb7d5e6bd90, IMG-8a8bae730c6f, IMG-d237a15466b3 |
+| 2026-04-23 | RDW | long | unclear | – | TRD-20260423-RDW-01 | IMG-0bf1fc64143d, IMG-0ac52be8f559 |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-200 · Over-extended versus capitulation (tests taxonomy CON-002)
@@ -314,18 +354,21 @@ Oliver evidence items and trades in the parent digest by month (trading date; tr
 - **Position B:** on NAK the volume looked big but ‘the real capitulation volume always comes later’; on GPUS the next bar printed "vol 再x2" (vol x2 again) and cost him about 1k in a second. EV-R-20250718-026-a, EV-R-20251010-020-a
 - **Explanation:** his fix is the right side of the V: let the turn show before acting. No rule is documented for telling the final x2 bar from an earlier one.
 - **Status:** OPEN
+- **Later evidence:** leans to one side (Volume x2 arms the trade; a turn confirms). RERE, ORBS and IBRX pair doubled volume with a turn trigger. IBRX shows another x2 bar can follow and that the low can be pierced first. EV-R-20260312-009-a, EV-R-20260311-009-a, EV-R-20260325-030-a, EV-R-20260325-046-a
 
 ### CON-204 · "No news" as a must versus a winning capitulation long on a news gap
 - **Position A:** "no news" is one of the four must-haves (2025-07-24); "capitulation is not good , if stock have news" (2024-09-16); CODX and GEO lost or were avoided because of news. EV-R-20250725-005-a, EV-R-20240918-005-a, EV-R-20251029-038-a, EV-R-20241107-015-a
 - **Position B:** HUMA (2025-10-07) "also is a Tier 1 gap" (a fresh-news gap down, about -32%), yet he took and won the capitulation long, noting "the daily support 1.5-1.6". EV-R-20251008-019-a, EV-R-20251008-024-a, EV-R-20251008-036-a
 - **Explanation:** possibly the type of news matters: news fully priced into a large opening gap, with daily support below, versus news that keeps driving the trend intraday (CODX offering). He also says the point is to know the news ("有必要知道個news"), not only to avoid it. This explanation is INFERRED; Oliver does not state it.
 - **Status:** OPEN
+- **Later evidence:** settled (No news is preferred, not a must). News makes capitulation hard mode, to be played only if the impact can be judged. He bought IBRX knowing of the FDA warning, after waiting for doubled volume. EV-R-20260325-051-a, EV-R-20260325-015-a, EV-R-20260325-043-a
 
 ### CON-205 · Quick EMA/VWAP targets versus holding for more
 - **Position A:** targets are the 10 EMA, then the 20 EMA and VWAP; he takes profit at the first momentum loss. EV-R-20250402-014-a, EV-R-20251016-067-a, EV-R-20250619-008-a
 - **Position B:** VWAP was "wrong" on VFF given the daily; "should hold some" (ELBM, BULL); on an A+ short "the EV become better and better when it can't pullback". EV-R-20250905-044-a, EV-R-20251009-009-a, EV-R-20251016-067-a, EV-R-20250307-021-a
 - **Explanation:** the targets set the base exit; the daily context (room to the next daily level, strong daily structure) argues for holding a remainder. He states the lesson repeatedly but no rule for the size of the remainder; see KR-0628 and KR-0630 in [Risk_Management.md](../Risk_Management.md).
 - **Status:** OPEN
+- **Later evidence:** leans to one side (Scale out at EMA and VWAP, keep a runner). PSTG and IBM plans sell parts at the 10 EMA, 20 EMA and VWAP, IBM's last part on the prior bar low. He calls management an art; no remainder size is fixed. EV-R-20251204-025-a, EV-R-20260424-011-a, EV-R-20260113-043-a
 
 ## Open questions and evidence gaps
 - How to tell the final volume climax from an earlier x2 bar (CON-203).

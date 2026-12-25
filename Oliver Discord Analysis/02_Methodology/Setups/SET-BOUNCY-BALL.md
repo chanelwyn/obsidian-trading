@@ -7,9 +7,9 @@ family: continuation_break
 task_id: P5-ENC-C1
 generated_by: methodology-researcher
 status: draft
-version: 0.1
+version: 0.2
 phase: 5
-holdout_status: pre_freeze
+holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54
 confidence: MEDIUM
 tags: [oliver-research, setup]
@@ -117,7 +117,7 @@ Only conditions Oliver states as necessary are listed here; preferences are in s
 - The counter-move must be weak: "can't bounce" (short) or "can't pullback" (long). This is the defining feature rather than an extra confirmation. [EXPLICIT · HIGH] EV-S-20241226-003-a, EV-R-20250722-025-a, EV-R-20240912-001-a, EV-R-20250724-007-a
 - A level whose break is the trigger (day low, premarket low, prior-day low, flat line, flat top, range high or low). [EXPLICIT · HIGH] EV-R-20241015-007-a, EV-R-20241022-005-a, EV-R-20250128-016-a, EV-R-20250416-009-a, EV-S-20250924-015-a
 - The stock is in play (rule 1 he broke on 2024-10-08/09; WRD graded C for not being in play). [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20250429-018-a
-- For the short form, a gap down or a daily over-extended uptrend (stated once, 2025-09-30; see the [short entry](SET-BOUNCY-BALL-SHORT.md)). [EXPLICIT · MEDIUM] EV-S-20251001-006-a
+- **No longer a condition, a preference since the later evidence (section 28).** For the short form, a gap down or a daily over-extended uptrend (stated once, 2025-09-30; see the [short entry](SET-BOUNCY-BALL-SHORT.md)). [EXPLICIT · MEDIUM] EV-S-20251001-006-a
 
 ## 10. Optional confirmation
 
@@ -323,6 +323,48 @@ Oliver's bouncy-ball records by trading month (label digest, 121 records): 2024-
 - Several extracted trade directions conflict with the text or chart (CON-228), so the 23 "long" trade records overstate the long form.
 - Visual thresholds (base length, bar size, volume ratio) are not documented; section 8 rests on my reading of twelve images and the chart records.
 
+<!-- later-evidence:start setup -->
+## 28. Later evidence (December 2025 to June 2026)
+
+Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what came after the framework was frozen. Some stock-days below are replay cases, so do the [blind replays](../../04_Manual_Mastery/Replay_Exercises/README.md) first.
+
+**The conditions of section 9, compared with the later months** (full table: [Holdout_Rule_Check.md](../../06_Validation/Holdout_Rule_Check.md)):
+
+| No. | Condition, first words | Later | What was seen | Evidence |
+|---|---|---|---|---|
+| 1 | A prior move in the trade's direction: intraday weakness or a downtrend for the short (the … | held, on three or more dates | Labelled cases follow a move in the trade's direction: drives or lower highs before the short (COTY, UPWK, NFE, ALLO, LCID) and a fast run before the KITT long. | EV-R-20260207-007-a, EV-R-20260211-001-a, EV-R-20260319-006-a |
+| 2 | The counter-move must be weak: "can't bounce" (short) or "can't pullback" (long). This is the … | held and extended, on three or more dates | Weakness of the counter-move stays central: "better don't bounce so strong" (NFE); a stock that could not bounce at 0.4500 is less likely to bounce after breaking it (DVLT). New: The ideal base drifts into the EMA over time while volume becomes very small (NFE). | EV-R-20260319-008-a, EV-S-20260319-056-a, EV-S-20260529-003-a |
+| 3 | A level whose break is the trigger (day low, premarket low, prior-day low, flat line, flat … | held, on three or more dates | Each case breaks a level: day low (COTY, FFAI), opening-bar low (INFY), 0.76 support (ORBS plan), opening low (LCID), yesterday's level and morning high (KITT). | EV-R-20260207-007-a, EV-R-20260213-002-a, EV-R-20260311-004-a |
+| 4 | The stock is in play (rule 1 he broke on 2024-10-08/09; WRD graded C for not being in play). | held, on three or more dates | Cases are active names: NFE ranked first on his Bouncy Ball scanner, LCID was a Day 2 play, LAES had offering news. He does not restate in-play as a rule. | EV-S-20260319-049-a, EV-R-20260418-014-a, EV-R-20260317-005-a |
+| 5 | For the short form, a gap down or a daily over-extended uptrend (stated once, 2025-09-30; see … | contradicted, on two dates | His "A+ Trade" NFE (18 March) was in a daily downtrend and its daily chart opens above the prior close; DVLT (9 January) faded a gap-up. INFY gapped down, but the condition is not required. New: Short bouncy balls are praised in daily downtrends (NFE) and after a gap-up fade (DVLT). | EV-R-20260213-002-a, EV-R-20260319-001-a, EV-R-20260319-004-a, EV-R-20260110-004-a |
+
+**Later rules that bear on it:** KR-1303 The first bounce shows who holds the level ([Support_After_a_Fall.md](../Support_After_a_Fall.md)); KR-1334 A proper consolidation: enough time and tight bars ([Later_Evidence.md](../Later_Evidence.md)); KR-1342 One easy setup first, then size, then further setups ([Later_Evidence.md](../Later_Evidence.md)).
+
+**Later trades with a label of this setup:** 19 (unclear 9, student trade 4, missed 3, watched 1, rejected 1, hypothetical 1). Results are what he posted, not a sample of all his trades.
+
+| Date | Stock | Side | Status | Result | Trade | Charts |
+|---|---|---|---|---|---|---|
+| 2025-12-09 | KITT | long | unclear | – | TRD-20251209-KITT-01 | IMG-91975b7fc12a, IMG-a6fc61ac9315, IMG-29ae492baccc |
+| 2025-12-22 | DVLT | short | missed | – | TRD-20251222-DVLT-02 | IMG-35c6acea0854 |
+| 2026-01-09 | DVLT | short | unclear | – | TRD-20260109-DVLT-01 | IMG-8df9a4f6bb9b |
+| 2026-02-06 | COTY | short | unclear | – | TRD-20260206-COTY-01 | IMG-f0ab2c2e02fe |
+| 2026-02-10 | UPWK | short | unclear | – | TRD-20260210-UPWK-01 | IMG-5e4b19cc3662 |
+| 2026-02-12 | INFY | short | unclear | – | TRD-20260212-INFY-01 | IMG-99612865ca23 |
+| 2026-03-09 | OLMA | short | watched | – | TRD-20260309-OLMA-02 | IMG-d1df3fb4179e, IMG-bfc79d425327 |
+| 2026-03-10 | ORBS | short | rejected | – | TRD-20260310-ORBS-01 | IMG-ee8c8561e393 |
+| 2026-03-16 | LAES | short | missed | – | TRD-20260316-LAES-01 | IMG-16a0c022b999, IMG-61876a99cca8, IMG-91e0d380bd7d |
+| 2026-03-18 | NFE | short | unclear | – | TRD-20260318-NFE-01 | IMG-06ce919b10eb, IMG-fce3881e8ebc, IMG-67a183fa48b7 |
+| 2026-03-20 | DVLT | short | unclear | – | TRD-20260320-DVLT-03 | IMG-d32ff7e80a6a |
+| 2026-04-14 | ALLO | short | unclear | – | TRD-20260414-ALLO-01 | IMG-5260e5b5972f |
+| 2026-04-17 | LCID | short | missed | – | TRD-20260417-LCID-01 | IMG-85d4a591cb83 |
+| 2026-04-17 | LCID | short | student trade | – | TRD-20260417-LCID-02 | IMG-ebc13cabd6c1 |
+| 2026-04-22 | FFAI | short | unclear | – | TRD-20260422-FFAI-01 | IMG-e2a27fca76dc, IMG-5d2914e7a97e |
+| 2026-05-12 | QUBT | short | student trade | – | TRD-20260512-QUBT-01 | IMG-4ab8e59ef4fa |
+| 2026-05-13 | RCAT | short | student trade | – | TRD-20260513-RCAT-01 | – |
+| 2026-05-20 | DVLT | short | student trade | – | TRD-20260520-DVLT-01 | IMG-0048ce3ea53f, IMG-14bab494fc7a |
+| 2026-05-20 | DVLT | short | hypothetical | – | TRD-20260520-DVLT-02 | – |
+<!-- later-evidence:end setup -->
+
 ## Contradictions
 
 ### CON-224 · A failed bouncy ball: ‘not necessarily a long’ versus a long taken because bouncy balls were failing
@@ -338,6 +380,7 @@ Oliver's bouncy-ball records by trading month (label digest, 121 records): 2024-
 - **Position B (2025-05-02 and 2025-10-08):** a weak stall near the low means "still weak and drop", and a long at support is "price rejection", explicitly "not bouncy ball". EV-R-20250504-008-a, EV-R-20251009-029-a
 - **Possible explanation:** the AIIO structure is a small base pressing against a held ask, broken upward — the long-form mechanics at a low rather than a rejection wick; or the label was applied loosely in a fast room post. The evidence does not settle which.
 - **Status:** OPEN.
+- **Later evidence:** leans to one side (B: a weak stall at the low means short). Later low-of-day stalls without rejection are shorted or reviewed as breakdowns (UPWK, SIDU, FFAI). No later long is labelled bouncy ball at a low. EV-R-20260211-001-a, EV-R-20260422-005-a, EV-R-20260423-003-a
 
 ### CON-226 · Hold rules versus repeated quick exits
 
@@ -361,3 +404,4 @@ Oliver's bouncy-ball records by trading month (label digest, 121 records): 2024-
 - **OP 2025-07-21** ("OP is the one bouncy ball at high and break") is matched to the long child by its label, but the chart holds both a tiny-bar premarket base near 1.45 that broke down and a regular-hours base near 0.55 that broke up; the sub-$1 broker ban he mentions fits the second. Direction UNKNOWN. EV-R-20250722-036-a, EV-R-20250722-034-a · IMG-ff5a75b0ee1b (TRD-20250721-OP-01)
 - **Possible explanation:** extraction inferred direction from wording such as "at low" or "at high" or "look good". Counts by direction in this entry carry that error.
 - **Status:** OPEN (records need correction by the coordinator).
+- **Later evidence:** no new evidence. This concerns extraction of earlier trades; later evidence cannot resolve it.

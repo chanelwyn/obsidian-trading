@@ -182,7 +182,9 @@
    "script": "build_taxonomy.py",
    "inputs": [
     "08_Intermediate/Synthesis/P5-TAX/",
-    "01_Data/"
+    "01_Data/",
+    "08_Intermediate/Synthesis/P7-NEW/",
+    "08_Intermediate/Synthesis/P7-CON/"
    ],
    "check": null
   },
@@ -206,6 +208,22 @@
    "check": "fill_support_timing.py --check"
   },
   {
+   "output": "02_Methodology/ later-evidence blocks",
+   "kind": "generated",
+   "script": "integrate_later_evidence.py",
+   "inputs": [
+    "06_Validation/Rule_Check/",
+    "08_Intermediate/Synthesis/P7-CON/",
+    "08_Intermediate/Synthesis/P7-EVO/",
+    "08_Intermediate/Synthesis/P7-INT/",
+    "02_Methodology/Later_Evidence.md",
+    "02_Methodology/Support_After_a_Fall.md",
+    "02_Methodology/setup_taxonomy.json",
+    "01_Data/Trades_Holdout.jsonl"
+   ],
+   "check": "integrate_later_evidence.py --check"
+  },
+  {
    "output": "02_Methodology/Setup_Encyclopedia.md",
    "kind": "generated",
    "script": "build_encyclopedia_index.py",
@@ -217,23 +235,13 @@
    "check": null
   },
   {
-   "output": "02_Methodology/ later-evidence blocks",
-   "kind": "generated",
-   "script": "integrate_later_evidence.py",
-   "inputs": [
-    "06_Validation/Rule_Check/",
-    "01_Data/"
-   ],
-   "check": null,
-   "planned": true
-  },
-  {
    "output": "03_Visual_Library/Comparative_Cases/",
    "kind": "generated",
    "script": "build_comparative_cases.py",
    "inputs": [
     "08_Intermediate/Synthesis/P5-CONTRAST/drafts/",
-    "01_Data/Chart_Records.jsonl"
+    "01_Data/Chart_Records.jsonl",
+    "08_Intermediate/Synthesis/P7-CON/"
    ],
    "check": "check_links.py"
   },
@@ -589,15 +597,6 @@
    "note": "the frozen framework is not rewritten; mark additions as later evidence"
   },
   {
-   "id": "later",
-   "when": [
-    "added",
-    "method"
-   ],
-   "script": "integrate_later_evidence.py",
-   "command": "python3 integrate_later_evidence.py"
-  },
-  {
    "id": "support",
    "when": [
     "method",
@@ -606,6 +605,15 @@
    ],
    "script": "fill_support_timing.py",
    "command": "python3 fill_support_timing.py"
+  },
+  {
+   "id": "later",
+   "when": [
+    "added",
+    "method"
+   ],
+   "script": "integrate_later_evidence.py",
+   "command": "python3 integrate_later_evidence.py"
   },
   {
    "id": "encyclopedia",
