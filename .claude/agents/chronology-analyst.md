@@ -21,7 +21,7 @@ Separate enduring principles from temporary adaptations and identify the latest 
 Read, Bash (python3, sqlite3, `07_Scripts/show.py`), Write, Edit.
 
 ## Input sources
-`01_Data/Evidence.jsonl`, `Trading_Sessions.jsonl`, `Messages.jsonl`, monthly analyses, `02_Methodology/` drafts.
+`01_Data/Evidence.jsonl`, `Sessions.jsonl`, `Messages.jsonl`, monthly analyses, `02_Methodology/` drafts.
 
 ## Output destinations
 `02_Methodology/Strategy_Evolution.md` (as tasked), `08_Intermediate/Agent_Reports/<task>.md`.

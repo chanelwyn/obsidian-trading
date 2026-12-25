@@ -55,7 +55,11 @@ def main() -> int:
     a = ap.parse_args()
     if a.verify or a.export:
         fz = json.loads(OUT.read_text(encoding="utf-8"))
-        files = hash_files(fz["git_commit"])
+        try:
+            files = hash_files(fz["git_commit"])
+        except subprocess.CalledProcessError:
+            print(f"The frozen commit is not in this copy (shallow clone or squash merge). Get it with: git fetch origin {fz['git_commit']}")
+            return 1
         ok = files == fz["files"] and digest(files) == fz["framework_sha256"]
         print(f"frozen commit {fz['git_commit'][:12]}: {len(files)} files, "
               f"{'all hashes match' if ok else 'MISMATCH'}")

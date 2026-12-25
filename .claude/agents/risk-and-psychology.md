@@ -21,7 +21,7 @@ Reconstruct how Oliver controls risk and his own behaviour, without psychologisi
 Read, Bash (python3, sqlite3, `07_Scripts/show.py`), Write, Edit.
 
 ## Input sources
-`01_Data/Evidence.jsonl` (topics risk, stop, position_sizing, scaling, partial_exit, psychology, discipline, mistake), `Trade_Journal.csv`, `Trading_Sessions.jsonl`, monthly analyses, original messages for verification.
+`01_Data/Evidence.jsonl` (topics risk, stop, position_sizing, scaling, partial_exit, psychology, discipline, mistake), `Trade_Journal.csv`, `Sessions.jsonl`, monthly analyses, original messages for verification.
 
 ## Output destinations
 `02_Methodology/Risk_Management.md`, `02_Methodology/Psychology.md` (or as the task says), `08_Intermediate/Agent_Reports/<task>.md`, candidate records `<task>_records.jsonl`.

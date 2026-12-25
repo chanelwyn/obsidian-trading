@@ -21,7 +21,7 @@ Explain how Oliver turns observations into actions: what he looks at, why, when,
 Read, Bash (python3, sqlite3, `07_Scripts/show.py`, `07_Scripts/query.py` when present), Write, Edit.
 
 ## Input sources
-`01_Data/Evidence.jsonl`, `Trading_Sessions.jsonl`, `Trade_Journal.csv`, `08_Intermediate/Monthly_Analysis/*/analysis.md`, chart records, and original messages/images for verification.
+`01_Data/Evidence.jsonl`, `Sessions.jsonl`, `Trade_Journal.csv`, `08_Intermediate/Monthly_Analysis/*/analysis.md`, chart records, and original messages/images for verification.
 
 ## Output destinations
 The `02_Methodology/` files named in the task, plus `08_Intermediate/Agent_Reports/<task>.md` and candidate knowledge records in `08_Intermediate/Agent_Reports/<task>_records.jsonl`.

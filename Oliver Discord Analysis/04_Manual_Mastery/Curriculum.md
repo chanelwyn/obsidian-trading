@@ -25,14 +25,14 @@ Ordered by how much is documented and how often he used them. Counts come from l
 | 1 | [SET-CAPITULATION](../02_Methodology/Setups/SET-CAPITULATION.md) | 214 / 121 | climax on price and volume, then the turn | 11 | later |
 | 2 | [SET-BREAKOUT-LONG](../02_Methodology/Setups/SET-BREAKOUT-LONG.md) | 200 / 143 | resistance breaks with volume | 4 | first |
 | 3 | [SET-BREAKDOWN-SHORT](../02_Methodology/Setups/SET-BREAKDOWN-SHORT.md) | 127 / 108 | watched support breaks in a weak stock | 10 | later |
-| 4 | [SET-BOUNCY-BALL](../02_Methodology/Setups/SET-BOUNCY-BALL.md) | 121 / 72 | small bars stall at a level, then the break | 4, 10 | first (long side) |
+| 4 | [SET-BOUNCY-BALL](../02_Methodology/Setups/SET-BOUNCY-BALL.md) | 121 / 73 | small bars stall at a level, then the break | 4, 10 | first (long side) |
 | 5 | [SET-OPENING-DRIVE](../02_Methodology/Setups/SET-OPENING-DRIVE.md) | 73 / 42 | premarket level breaks at the open | 12 | later |
 | 6 | [SET-DAILY-OVEREXTENDED-TURN](../02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md) | 72 / 53 | daily turn confirmed, then an intraday entry | 11 | later |
 | 7 | [SET-CAPITULATION-LONG](../02_Methodology/Setups/SET-CAPITULATION-LONG.md) | 52 / 40 | buy the turn after a volume climax | 11 | later |
 | 8 | [SET-RANGE-AT-TOP-BREAKOUT](../02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md) | 51 / 42 | tight base at the high breaks | 4 | first |
 | 9 | [SET-MULTIDAY-BREAKOUT](../02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md) | 39 / 24 | daily level breaks, timed intraday | 13 | later |
 | 10 | [SET-PULLBACK-LONG](../02_Methodology/Setups/SET-PULLBACK-LONG.md) | 35 / 27 | fast dip into support holds or reclaims | 14 | later |
-| 11 | [SET-BOUNCE-SHORT](../02_Methodology/Setups/SET-BOUNCE-SHORT.md) | 35 / 21 | bounce stalls at resistance after a turn | 11 | later |
+| 11 | [SET-BOUNCE-SHORT](../02_Methodology/Setups/SET-BOUNCE-SHORT.md) | 34 / 20 | bounce stalls at resistance after a turn | 11 | later |
 | 12 | [SET-SECOND-DAY-PLAY](../02_Methodology/Setups/SET-SECOND-DAY-PLAY.md) | 33 / 19 | a Day-1 level breaks on Day 2 | 13 | later |
 | 13 | [SET-CAPITULATION-SHORT](../02_Methodology/Setups/SET-CAPITULATION-SHORT.md) | 28 / 15 | short the top or the first bar-low break | 11 | know it, do not train it first |
 | 14 | [SET-SUPPORT-LONG](../02_Methodology/Setups/SET-SUPPORT-LONG.md) | 25 / 18 | known support holds | 14 | later |
@@ -153,7 +153,7 @@ A further setup about trapped buyers was added from later sessions. Read `SET-TR
 - **Aim:** decide hold, add, trim or exit from the chart, not from the running profit.
 - **Read:** [manage to exit](../02_Methodology/Master_Rulebook.md#s7--manage-to-exit-with-risk), KR-0070 to KR-0077; [exit logic](../02_Methodology/Exit_Logic.md); [trade management](../02_Methodology/Trade_Management.md); the [live checklist](Live_Trading_Checklist.md).
 - **Look:** [CC-005](../03_Visual_Library/Comparative_Cases/Similar_Setups_Different_Outcomes.md#cc-005--smr-on-consecutive-days-a-held-break-versus-a-random-exit).
-- **Do:** replay your one setup with partials and a bar trail. Levels 9 in the [roadmap table](Learning_Roadmap.md#your-ten-practice-levels).
+- **Do:** replay your one setup with partials and a bar trail. Level 9 in the [roadmap table](Learning_Roadmap.md#your-ten-practice-levels).
 - **Explain:**
   1. Which exit is taken at once, and which is a judgement? (KR-0071)
   2. What reasons does he give to stay in a winner? (KR-0073)

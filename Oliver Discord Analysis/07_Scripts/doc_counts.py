@@ -20,9 +20,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import ASSISTANT, CONTROL, DATA, METHOD, OUTPUT_DIR, read_json, read_jsonl, write_json  # noqa: E402
+from common import ASSISTANT, CONTROL, DATA, MASTERY, METHOD, OUTPUT_DIR, read_json, read_jsonl, write_json  # noqa: E402
 
-TABLE_PAGES = ("README.md", "EXECUTIVE_SUMMARY.md", "06_Validation/Quality_Report.md", "09_External_Audit/AUDIT_HANDOFF.md")
+TABLE_PAGES = ("README.md", "EXECUTIVE_SUMMARY.md", "FINAL_REPORT.md", "06_Validation/Quality_Report.md", "09_External_Audit/AUDIT_HANDOFF.md")
 
 LIVE = ("PRE", "RTH")
 RESULTS = ("win", "loss", "mixed", "scratch")
@@ -378,6 +378,16 @@ def tables(check: bool) -> int:
             bad += 1
         elif new != text:
             path.write_text(new, encoding="utf-8", newline="\n")
+    # evidence and trades of each setup in the first table of the curriculum
+    path, setups = MASTERY / "Curriculum.md", {s["setup_id"]: s for s in read_json(METHOD / "setup_taxonomy.json")["setups"]}
+    text = path.read_text(encoding="utf-8")
+    new = re.sub(r"(/(SET-[A-Z-]+)\.md\) \| )\d+ / \d+(?= \|)",
+                 lambda m: f"{m[1]}{setups[m[2]]['oliver_evidence_count']} / {setups[m[2]]['trade_count']}", text)
+    if check and new != text:
+        print("STALE counts in the setup table of Curriculum.md")
+        bad += 1
+    elif new != text:
+        path.write_text(new, encoding="utf-8", newline="\n")
     return bad
 
 

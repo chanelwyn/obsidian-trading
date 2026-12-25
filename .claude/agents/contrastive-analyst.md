@@ -19,7 +19,7 @@ Explain the differences that matter: why a similar-looking situation was taken, 
 Read (text and images), Bash (python3, sqlite3, `07_Scripts/show.py`), Write, Edit.
 
 ## Input sources
-`01_Data/Trade_Journal.csv`, `Trading_Sessions.jsonl`, `Evidence.jsonl`, chart records, setup drafts in `02_Methodology/`, original images for verification.
+`01_Data/Trade_Journal.csv`, `Sessions.jsonl`, `Evidence.jsonl`, chart records, setup drafts in `02_Methodology/`, original images for verification.
 
 ## Output destinations
 `03_Visual_Library/Comparative_Cases/` case files and index (as tasked), `08_Intermediate/Agent_Reports/<task>.md`, `05_AI_Assistant/Counterexamples.jsonl` drafts in `08_Intermediate/Agent_Reports/<task>_counterexamples.jsonl`.

@@ -10,7 +10,7 @@ Where the project stands and how to go on. The brief's requirements are in [BRIE
 
 ## Status
 
-**Version 1.0 is complete.** All nine phases of the brief are done. The pull request waits for Chan; nothing is merged without their go-ahead.
+**Version 1.0 is complete.** All nine phases of the brief are done ([final report](../FINAL_REPORT.md)). The pull request waits for Chan; nothing is merged without their go-ahead.
 
 | Phase | Result | Record |
 |---|---|---|

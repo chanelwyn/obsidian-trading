@@ -14,7 +14,7 @@ A reconstruction of Oliver's discretionary day-trading method from the Discord a
 
 This is research for study. It is not trading advice and makes no performance claims. Students appear only as `STU-###` pseudonyms.
 
-**Short version:** [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md). **How far to trust it:** [Quality_Report.md](06_Validation/Quality_Report.md). **What changed:** [CHANGELOG.md](CHANGELOG.md).
+**Short version:** [EXECUTIVE_SUMMARY.md](EXECUTIVE_SUMMARY.md). **Report on the whole project:** [FINAL_REPORT.md](FINAL_REPORT.md). **How far to trust it:** [Quality_Report.md](06_Validation/Quality_Report.md). **What changed:** [CHANGELOG.md](CHANGELOG.md).
 
 ## Where to start
 

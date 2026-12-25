@@ -15,7 +15,7 @@ What can be rebuilt by script, what can only be read again, and how to do both. 
 ## 1. Requirements
 
 - Git, and Python 3.11 or newer. The pipeline uses the standard library only.
-- For the picture checks: Pillow, and numpy for the blind-test packet. The packet was made with Pillow 13.0.0, numpy 2.5.3 and FreeType 2.14.3. With other versions `blind_packet.py --check` can report differences in drawn text; all other checks do not depend on them.
+- For the picture checks: Pillow, and numpy for the blind-test packet: `python -m pip install -r requirements.txt` in `07_Scripts/`. The packet was made with Pillow 13.0.0, numpy 2.5.3 and FreeType 2.14.3. With another Pillow `blind_packet.py --check` can report differences in drawn text; all other checks do not depend on it.
 - Only to look at PDFs, the video and one HEIC photo again: `pdftoppm`, `pdftotext`, `ffmpeg` and `pillow-heif` (`render_media.py`). Without them a rebuild keeps the recorded page counts, playing times and picture sizes.
 - Windows needs nothing extra. Git may write other line ends into the archive there; the scripts allow for that. `.gitattributes` keeps those of this folder.
 
@@ -80,7 +80,7 @@ The records were written by AI models. A second run will not give the same words
 
 ## 6. Repeat the blind test
 
-The order can be checked in Git. Each step was committed before the next one started.
+The order can be checked in Git. Each step was committed before the next one started. A squash merge or a shallow clone does not hold these commits. `git fetch origin 5efd851835a9c6ae9895f9b23431411aed732ab0` brings the frozen one back.
 
 | Step | Commit |
 |---|---|
