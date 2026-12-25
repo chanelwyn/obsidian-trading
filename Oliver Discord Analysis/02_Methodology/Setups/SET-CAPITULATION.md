@@ -213,7 +213,7 @@ Directional misses are tabled in the child entries. Misses whose direction is no
 |---|---|---|---|---|---|---|
 | 2024-08-20 | UPC | TRD-20240820-UPC-01; EV-R-20240821-004-a | IMG-df69ed8d8fb9 | About 50% flush on rising volume | V bounce on the chart | "Most powerful Play: UPC Capitulation"; whether traded is not stated |
 | 2024-09-06 | APLD | TRD-20240906-APLD-02; EV-R-20240909-008-a, EV-R-20240909-013-a | IMG-d3156b9d2688 | Waterfall to ~4.34 on the heaviest volume near the day-1 low | Bounce to ~4.7 ("T" on the chart) | "Missed Best Opp"; missed "because Im too exited"; "this missed trade will become my database" |
-| 2024-11-15 | OKLO | TRD-20241115-OKLO-03; EV-R-20241116-013-a | IMG-61953e915b78 | Gap down, base under ~20, break of 19.5 | Drop of about 2 points to a low near 17.3 | "easy bouncy ball and capitulation that I missed ... this can be easy 3k" |
+| 2024-11-15 | OKLO | TRD-20241115-OKLO-03; EV-R-20241116-013-a | IMG-61953e915b78 | Premarket slide, drop at the open, base under ~20, break of 19.5 | Drop of about 2 points to a low near 17.3 | "easy bouncy ball and capitulation that I missed ... this can be easy 3k" |
 | 2025-06-20 | GNS | TRD-20250620-GNS-01; EV-R-20250621-015-a | IMG-70c5136705d1 | Spike top circled | Not stated | "GNS capi" (label only) |
 | 2025-10-23 | TNGX | TRD-20251023-TNGX-01; EV-R-20251023-032-a | IMG-049723090fa7 | "Small Capi downside" alerts at 09:30-09:32 (-8.7% in 2 minutes) | Not stated | "if i can watch the TNGX at 9:31 ... then this is whole different story today" |
 

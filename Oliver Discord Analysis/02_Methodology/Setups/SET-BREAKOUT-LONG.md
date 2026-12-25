@@ -465,8 +465,9 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 ### CON-249 · No breakout long on gap-up daily runners vs QBTS 2024-12-10
 
 - **Position A:** On 2025-03-11: "if something daily go up capi, and gap up, just like Dec RGTI QBTS QUBT ... they gap up, but i don't trade them breakout long". For the mirror case (gap-down names) the exception is "unless, they form really really bouncy ball at low" (R-20250312-012 to R-20250312-016, checked). EV-R-20250312-012-a
-- **Position B:** On 2024-12-10 he took a "breakout bouncy ball long QBTS", "呢下打左好大, 亦都好快食" (‘I went big on this one and took profit fast’). The chart shows a gap up and a thrust at 09:30, about 35 minutes of range under 5.10, then a large-volume breakout bar (IMG-1fbd0b9ee23a; R-20241212-002 to R-20241212-005, checked). EV-R-20241212-002-a
+- **Position B:** On 2024-12-10 he took a "breakout bouncy ball long QBTS", "呢下打左好大, 亦都好快食" (‘I went big on this one and took profit fast’). The chart shows a weak premarket (about 4.5-4.8), a thrust at 09:30 without a gap, about 35 minutes of range under 5.10, then a large-volume breakout bar (IMG-1fbd0b9ee23a; R-20241212-002 to R-20241212-005, checked). EV-R-20241212-002-a
 - **Possible explanations:**
+  - It may not have been a gap-up day. The close of the day before is not in the archive, and the chart shows no gap at the bell. If there was none, the March rule does not cover this trade.
   - The bouncy-ball exception may apply symmetrically to gap-ups. He stated it only for gap-downs, so this is inferred.
   - The March rule may be a lesson drawn after December.
   - The 12-10 trade was a fallback on a dull day ("周圍搵野炒", looking around for anything to trade).

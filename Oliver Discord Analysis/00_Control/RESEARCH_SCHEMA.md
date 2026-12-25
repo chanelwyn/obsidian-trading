@@ -103,6 +103,8 @@ Setup names: during extraction, record Oliver's own labels verbatim in `setup_la
 - Replace `decision_phase` with `depicted_phase` (`pre|during|post|full_session|unclear`: what the chart covers relative to the marked decision) and `capture_timing` (`intraday|after_close|unknown`). `intraday` needs a linked message posted in PRE or RTH; the merge downgrades it to `unknown` otherwise (D-021).
 - `chart_date` is the date of the last drawn bar; record a different footer/header date in `footer_date`.
 - Bar times: count bars from a labelled time tick; give a range when unsure.
+- **‘Gap’** means a real step between two prices: against the close of the day before, inside the premarket, or at the bell. A first bar that runs on from the last premarket price is an opening drive or drop (D-038).
+- **`%PRC`** in the DAS status line compares the bar with the last daily close before the day on which the picture was saved. It is the change of the day only if the picture was saved on that same US date (D-038).
 - Platform recognition: DAS Trader = title like `TICKER--2 Minute` / `--1 Day`, legend `Price (Candle)`, `VWAP (0)`, `Moving Average (Expone@N)`, `Volume (BAR)`, status line with `%PRC`; on DAS intraday charts the second smooth line that starts at the 09:30 bar is VWAP (none on premarket-only charts). Trade Ideas = "trade ideas" watermark. TradingView = TV logo/legend style. Use `web-ohlc-platform` for the unnamed web chart with an O/H/V/C/L/D header. Decide from this image only; never copy from other records.
 - Escalate only when the ambiguity is material (changes a trade reconstruction or setup reading) and careful cropping did not resolve it.
 

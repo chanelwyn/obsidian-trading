@@ -61,10 +61,9 @@ def main() -> int:
         weak = len(h) <= 4 or pseudo in common
         pats.append((pseudo, weak, re.compile(rf"(?<![A-Za-z0-9_])(?:{alt})(?![A-Za-z0-9_])", re.I),
                      [x.casefold() for x in forms]))
-    # the repository's own owner/name slug is an address, not a mention of a room member
-    remote = subprocess.run(["git", "remote", "get-url", "origin"], cwd=REPO_ROOT, capture_output=True,
-                            text=True).stdout.strip()
-    slug = "/".join(re.sub(r"\.git$", "", remote).replace(":", "/").split("/")[-2:])
+    # the repository's own owner/name slug is an address, not a mention of a room member (it is read from the
+    # record, because a copy of the repository has another remote, or none)
+    slug = read_json(CONTROL / "SOURCE_REVISION.json")["repository"]
     definite, possible = [], []
     files = candidate_files()
     for f in files:

@@ -77,7 +77,7 @@ Text messages without a citation are mostly date headers, emoji, greetings, bare
 | methodology-researcher | UNRESOLVED | 20 |
 
 ## Corrections applied at the merge
-- Chart records: 199 (old values that did not match: 0).
-- Text records: 736; skipped because they concern free-text notes: 10.
+- Chart records: 372 (old values that did not match: 0).
+- Text records: 810; skipped because they concern free-text notes: 10.
 - Evidence IDs mapped to a new one (document batches that reused chat anchors): 4.
 - Trades with more than one account, the review channel's account leading: 26.

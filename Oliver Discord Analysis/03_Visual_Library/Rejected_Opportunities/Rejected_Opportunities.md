@@ -10,7 +10,7 @@ tags: [oliver-research, visual-library]
 ---
 # Rejected opportunities
 
-He looked at the chart and passed, or told a student why it was no trade. The reason matters more than what price did next.
+He looked at the chart and passed, his plan never triggered, or he told a student why it was no trade. The reason matters more than what price did next.
 
 - Cover the right side of the picture. Read ‘Decision point’ and ‘Visible then’, and decide. Only then read on.
 - Lines, circles and arrows are Oliver’s and were mostly added afterwards. Times are US Eastern.
@@ -40,7 +40,7 @@ The setup: [SET-CAPITULATION-LONG](../../02_Methodology/Setups/SET-CAPITULATION-
 ![FMC, 30 October 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-e8a177e53dd31801.png)
 
 - **Decision point:** Anywhere in the fall from 09:30 to about 10:10; he did not buy.
-- **Visible then:** Spike to 22 at the open, then red bars of similar size down to about 15.8, far under both averages. Volume stays roughly 400-800K with no doubling.
+- **Visible then:** Spike to 22 at the open, then red bars of similar size down to about 15.8, far under both averages. Volume stays roughly 400-800K; the tallest bar, about 830K near 10:04, hardly beats the opening bar.
 - **Afterwards:** Small bounce to about 16.4 by 10:20, then drifting near 16.1.
 - **Notice:** A very large drop is not enough. He wants red bars growing, volume doubling, or a higher low and higher high first.
 - **Caution:** The percentage fall is huge, which tempts. The red dashes are review marks on bar highs and lows ([CC-022](../Comparative_Cases/Taken_vs_Rejected.md#cc-022--uamy-versus-fmc-the-waterfall-long-he-took-versus-the-one-he-refused-nine-days-later)).
@@ -57,9 +57,9 @@ The setup: [SET-BOUNCY-BALL-SHORT](../../02_Methodology/Setups/SET-BOUNCY-BALL-S
 - **Decision point:** The red arrow on the last daily bar.
 - **Visible then:** Daily only: a stock back in a slow rise, the last bar a small down candle sitting on the 10-day average, after quiet volume.
 - **Afterwards:** Not drawn.
-- **Notice:** He saw nothing to frighten holders: no gap down, no over-extension, a tiny bar. He did not look for one.
+- **Notice:** He saw nothing to frighten holders: no gap down, no over-extension, a tiny bar. On such a chart he does not look for this short.
 - **Caution:** Cropped from a student's chart; the arrow is Oliver's. No intraday picture here.
-- **Record:** TRD-20250930-JOBY-01: he passed; no result to report. EV-S-20251001-008-a
+- **Record:** TRD-20250930-JOBY-01: he passed; no result to report. EV-S-20251001-008-a, EV-S-20251001-006-a
 
 ## Bouncy ball long
 
@@ -70,11 +70,12 @@ The setup: [SET-BOUNCY-BALL-LONG](../../02_Methodology/Setups/SET-BOUNCY-BALL-LO
 ![RGTI, 16 July 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-c451544841d7a381.png)
 
 - **Decision point:** The morning, about 09:30-11:00, where he wanted a base and saw none.
-- **Visible then:** Gap through 14.23, then large overlapping bars and long wicks on the way up, no flat pause at a high.
+- **Visible then:** A first bar that drives from 13.8 through 14.23, then large overlapping bars and long wicks on the way up, no flat pause at a high.
 - **Afterwards:** A rise to the 15.24 line.
 - **Notice:** Going up is not enough. He wanted a quiet consolidation at the high.
-- **Caution:** The status line shows 16.59 at 15:24, so the refusal looks costly. That was not knowable.
-- **Record:** TRD-20250716-RGTI-01: he did not get in; no result to report. EV-R-20250717-027-a, EV-R-20250717-029-a
+- **Caution:** The status line shows 16.59 at 15:24, but he judged this after the session, and names a later entry above 15.37 ([IMG-a7db4f5285f7](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-a1fcda5bbcc20fe1.png)).
+- **Record:** TRD-20250716-RGTI-01: he did not get in; no result to report. EV-R-20250717-027-a, EV-R-20250717-029-a, EV-R-20250717-023-a, EV-R-20250717-031-a
+- **Why here:** He found no entry on this stretch of the chart. The record counts the whole day as missed, because a later entry existed.
 
 ## Breakdown short
 
@@ -100,11 +101,12 @@ The setup: [SET-RANGE-AT-TOP-BREAKOUT](../../02_Methodology/Setups/SET-RANGE-AT-
 ![RGTI, 16 July 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-c451544841d7a381.png)
 
 - **Decision point:** The whole morning from 09:30, which he judged to offer no entry.
-- **Visible then:** Gap through the 14.23 line, then wide swings between about 14.05 and 15.35, long wicks and overlapping large bars.
-- **Afterwards:** Price reaches the 15.24 line; the status line shows 16.59 at 15:24.
+- **Visible then:** A first bar that drives from 13.8 through the 14.23 line, then wide swings between about 14.05 and 15.35, long wicks and overlapping large bars.
+- **Afterwards:** The picture ends near 11:54 at the 15.24 line. The tight pause he wanted came next, above 15.37 ([IMG-a7db4f5285f7](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-a1fcda5bbcc20fe1.png)).
 - **Notice:** Rising is not enough. Without a tight pause at the high he had nothing to buy.
-- **Caution:** Higher lows make it look tradable in hindsight. The status line leaks the afternoon.
-- **Record:** TRD-20250716-RGTI-01: he did not get in; no result to report. EV-R-20250717-027-a, EV-R-20250717-029-a
+- **Caution:** Higher lows make it look tradable in hindsight. The status line (16.59 at 15:24) leaks the afternoon. He judged this after the session and files RGTI under missed trades.
+- **Record:** TRD-20250716-RGTI-01: he did not get in; no result to report. EV-R-20250717-027-a, EV-R-20250717-029-a, EV-R-20250717-023-a, EV-R-20250717-031-a
+- **Why here:** He found no entry on this stretch of the chart. The record counts the whole day as missed, because a later entry existed.
 
 ## Opening drive
 
@@ -120,3 +122,4 @@ The setup: [SET-OPENING-DRIVE](../../02_Methodology/Setups/SET-OPENING-DRIVE.md)
 - **Notice:** Count the day: this was day 3 of an over-extended fall. He says not to chase it.
 - **Caution:** Nothing on the 2-minute panel shows the day count. He lost that day on a related bounce short.
 - **Record:** TRD-20250925-RR-01: he traded it; result: loss, stated by him. EV-R-20250925-047-a, EV-R-20250926-019-a
+- **Why here:** He warns against shorting this drive. The trade in the record is another one from the same day: a bounce short that lost.

@@ -112,12 +112,12 @@ Pairs of trades in the same direction and of a similar type where Oliver's state
 ### CC-024 · KULR versus WRD: the easiest capitulation short versus a lucky one at small size
 - **Setups:** {{SET-CAPITULATION-SHORT}}, {{SET-DAILY-OVEREXTENDED-TURN}}
 - **Case A — KULR, trading date 2024-12-26 (higher conviction: "the easiest", short, taken, win stated):** TRD-20241226-KULR-01 · Evidence: EV-R-20241227-006-a, EV-R-20241227-009-a, EV-R-20241227-011-a · Charts: {{IMG-ccc868c4bdc9|KULR daily}}, {{IMG-cd58cfa1a16b|KULR 2-minute with fills}}
-  - *Decision-time:* As in CC-008: a vertical December run on the daily ("daily capi"), a gap-and-run of about a dollar at the open, and a seller on the tape: "I short 4.43 area because 4.45 have seller" (6,600 shares per the fill table). "我覺得最易係KULR capi short" (I think the easiest was the KULR capitulation short).
+  - *Decision-time:* As in CC-008: a vertical December run on the daily ("daily capi"), a run of about a dollar at the open, and a seller on the tape: "I short 4.43 area because 4.45 have seller" (6,600 shares per the fill table). "我覺得最易係KULR capi short" (I think the easiest was the KULR capitulation short).
   - *Afterwards:* "very quick 800 usd save my day".
 - **Case B — WRD, trading date 2025-04-09 (lower conviction: short, taken, win stated, small size):** TRD-20250409-WRD-01 · Evidence: EV-R-20250410-007-a, EV-R-20250410-010-a, EV-R-20250410-013-a · Charts: {{IMG-709a2444123f|WRD daily}}, {{IMG-9b9118a3317f|WRD 2-minute}}
   - *Decision-time:* After a February spike to about 44 and a long decline to about 8.6, WRD rose almost vertically from about 8.7 at about 09:55 to about 10.6 on rising volume into the 10.69 daily line (charts): "and WRD capi to daily day 1 high" (the evidence record reads "capi" loosely here: INFERRED, LOW). Liquidity: "WRD low vol, big spread..".
   - *Afterwards:* A long red reversal bar with a lower wick to about 9.9 (chart): "lucky short and go down huge ... but only can play small size"; "nothing I think above is A trade ... but it was what it was also ... some day like this". The daily bar later closed at 10.77, above the line (chart).
-- **What changed the decision:** Liquidity and confirmation: a liquid gapper with a visible seller versus a thin stock with a wide spread.
+- **What changed the decision:** Liquidity and confirmation: a liquid runner with a visible seller versus a thin stock with a wide spread.
 - **Missing condition:** For B, liquidity for normal size and a tape signal. "capi" was his loose label for a run into a daily line, not a multi-day capitulation.
 - **Separating variables:** (1) Liquidity and spread, which set the size. (2) Tape confirmation: a seller at 4.45 versus none stated. (3) Daily context: a multi-week vertical run versus a bounce after a long decline into a line.
 - **Dominant signal:** Liquidity: it capped the size whatever the chart showed.

@@ -25,7 +25,7 @@ The setup: [SET-CAPITULATION](../02_Methodology/Setups/SET-CAPITULATION.md). Cha
 ![UAMY, 21 October 2025, 2m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-2830afb14e9e497e.png)
 
 - **Decision point:** During the opening waterfall; entry time and price are not stated.
-- **Visible then:** Premarket fade, then a run of red 2-minute bars from about 12.6 to 11.35. Bars are similar in size. After a huge first 09:30 bar, volume stays flat near 200-400K under his drawn line.
+- **Visible then:** Premarket fade, then a run of red 2-minute bars from about 12.6 to 11.35. The first red bar is the longest; the later ones do not grow. After one huge 09:30 volume bar, volume stays flat near 200-400K under his drawn line.
 - **Afterwards:** A few small bars near 11.4; the status line (10:08) still shows 11.37. He states a loss.
 - **Notice:** Steep is not climactic: no doubled range and no doubled volume. He calls this over-extended, not capitulation.
 - **Caution:** The 09:30 volume bar (about 930K) looks like a climax but it is the opening bar, at the start of the fall.
@@ -40,7 +40,7 @@ The setup: [SET-DAILY-OVEREXTENDED-TURN](../02_Methodology/Setups/SET-DAILY-OVER
 ![FUBO, 8 January 2025, 1D chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-99aa79cdbf311e5f.png)
 
 - **Decision point:** Before the 8 January open; the line at 5.07 marks the prior bar's low.
-- **Visible then:** Three-fold run in two days on huge volume. The prior bar's low is about 5.07 and price sits just under it. A red arrow sketches a fall to about 3.4.
+- **Visible then:** Price up nearly four times in two days on huge volume. The prior bar's low is about 5.07 and price sits just under it. A red arrow sketches a fall to about 3.1.
 - **Afterwards:** The 8 January bar closes green near 5.35, above the line.
 - **Notice:** A dip under the prior low that will not extend is not a turn. He switched to the long side ([CC-017](Comparative_Cases/Reversals_Successful_vs_Failed.md#cc-017--fubo-the-daily-turn-that-failed-on-8-january-versus-the-one-that-worked-on-10-january)).
 - **Caution:** The arrow is his expectation, not what happened. The green bar was added by the time of the picture.
@@ -84,7 +84,7 @@ The setup: [SET-REVERSAL-PATTERN](../02_Methodology/Setups/SET-REVERSAL-PATTERN.
 
 ![ASTS, 19 August 2024, 15m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-f7a373c222406782.png)
 
-- **Decision point:** Before the open on 19 August, price at the 33.5 line.
+- **Decision point:** The first 15-minute bar after the open on 19 August, as price runs from about 31.4 up to the 33.5 line.
 - **Visible then:** Several days on one panel: a run from 21, a left high near 33.5, a spike to 37, then a range under 33.5. A red drawing projects a right shoulder and a fall.
 - **Afterwards:** Only his drawing runs past the last bar; the real move is on [IMG-0e668da862ce](Failed_Setups/Failed_Setups.md#asts-19-august-2024--img-0e668da862ce).
 - **Notice:** The left side can look like head and shoulders while the right side does not exist yet.
@@ -108,7 +108,7 @@ The setup: [SET-BOUNCY-BALL](../02_Methodology/Setups/SET-BOUNCY-BALL.md). Chart
 
 ## Bouncy ball short
 
-The setup: [SET-BOUNCY-BALL-SHORT](../02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md). Charts here: 1.
+The setup: [SET-BOUNCY-BALL-SHORT](../02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md). Charts here: 2.
 
 ### TDOC, 27 February 2025 · IMG-7b3f3136016f, as bouncy ball short
 
@@ -121,10 +121,6 @@ The setup: [SET-BOUNCY-BALL-SHORT](../02_Methodology/Setups/SET-BOUNCY-BALL-SHOR
 - **Caution:** The daily lines and ovals were drawn afterwards.
 - **Record:** TRD-20250227-TDOC-01: the record does not say whether he traded it; result not stated. EV-R-20250228-002-a
 
-## Bouncy ball long
-
-The setup: [SET-BOUNCY-BALL-LONG](../02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md). Charts here: 1.
-
 ### GPUS, 8 October 2025 · IMG-2645f850466d
 
 ![GPUS, 8 October 2025, 2m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-e09c67d694880724.png)
@@ -132,9 +128,9 @@ The setup: [SET-BOUNCY-BALL-LONG](../02_Methodology/Setups/SET-BOUNCY-BALL-LONG.
 - **Decision point:** The circled break of the line near 0.556, about 11:00.
 - **Visible then:** A long fade from 0.70, a sharp wick at 0.55 with a strong bounce, then a slow return to the same price.
 - **Afterwards:** A rise to about 0.58.
-- **Notice:** A hard rejection wick at support is price rejection, the opposite of a ball that cannot bounce.
+- **Notice:** Small bars at a low invite a short. He says this is no bouncy ball but price rejection: the hard wick shows buyers.
 - **Caution:** The arrow points at the earlier flush, not at an entry. Status line shows 11:34.
-- **Record:** TRD-20251008-GPUS-01: he traded it; result: win, stated by him. EV-R-20251009-027-a
+- **Record:** TRD-20251008-GPUS-01: he traded it; result: win, stated by him. EV-R-20251009-027-a, EV-R-20251009-029-a
 
 ## Breakdown short
 
@@ -296,21 +292,6 @@ The setup: [SET-OPENING-RANGE-BREAK](../02_Methodology/Setups/SET-OPENING-RANGE-
 - **Notice:** No bars form a range after the bell, so this is an opening drive, not an opening range break.
 - **Caution:** The two share a flat level and volume. Only the timing separates them.
 - **Record:** TRD-20240925-CAPR-01: he did not get in; no result to report. EV-R-20240926-016-a
-
-## Second day play
-
-The setup: [SET-SECOND-DAY-PLAY](../02_Methodology/Setups/SET-SECOND-DAY-PLAY.md). Charts here: 1.
-
-### CAN, 15 July 2025 · IMG-195c5e350ace
-
-![CAN, 15 July 2025, 15m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-78f2d6d3cf981c5f.png)
-
-- **Decision point:** Day two open, 09:30: plan was a break of 0.98.
-- **Visible then:** Day one: 0.75 to 0.99. Overnight holds above lines at 0.90 and 0.88, touched several times. Day two opens falling from about 0.93.
-- **Afterwards:** The first bar reaches about 0.88. He bought the dip, not the planned breakout.
-- **Notice:** A day-two plan is a map. The open decided which of the two marked places mattered.
-- **Caution:** Circles and day labels may have been added after the session. No breakout happens on this picture.
-- **Record:** TRD-20250715-CAN-01: he traded it; result: win, stated by him. EV-R-20250716-004-a, EV-R-20250716-009-a, EV-R-20250716-015-a
 
 ## Range scalp
 

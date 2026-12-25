@@ -66,9 +66,9 @@
 - **Intraday, before the trigger:** a leg up. Small bars with flat tops, shallow dips, quiet volume, often resting on rising averages or VWAP.
 - **At the trigger:** a fast green bar through the flat top, with a jump in volume.
 - **Not visible in the picture:** fills, news.
-- **Fooled by:** a choppy climb with long wicks and no pause (IMG-d780fed339fa). A hard wick at support (IMG-2645f850466d) is rejection by buyers, not a weak pullback.
+- **Fooled by:** a choppy climb with long wicks and no pause (IMG-d780fed339fa).
 - **Start with:** IMG-312be8ea5016 (textbook flat top, 1-minute), IMG-29ae492baccc (one pause bar only, cut at the decision).
-- **How sure:** seven charts, no documented losing trade. The base ranges from one bar to about an hour.
+- **How sure:** six charts, no documented losing trade. The base ranges from one bar to about an hour.
 
 ## SET-BOUNCY-BALL-SHORT · Bouncy ball, short
 
@@ -78,9 +78,9 @@
 - **Intraday, before the trigger:** a sharp leg down, weak or lower bounces, a base with a flat floor, averages coming down on to it, volume drying up.
 - **At the trigger:** the floor of the base breaks and volume jumps with the break.
 - **Not visible in the picture:** borrow (IMG-91e0d380bd7d), tape bids, fills.
-- **Fooled by:** a flush into daily support that turns straight up with no base (IMG-7b3f3136016f). One deep bar into the low is not the base yet (IMG-ee8c8561e393). See CC-021 for a refused and a taken OPEN short.
+- **Fooled by:** a flush into daily support that turns straight up with no base (IMG-7b3f3136016f). A hard wick at support that is bought: "this is not bouncy ball", he says, "this is price rejection" (IMG-2645f850466d). One deep bar into the low is not the base yet (IMG-ee8c8561e393). See CC-021 for a refused and a taken OPEN short.
 - **Start with:** IMG-67a183fa48b7 (drying volume into the average), IMG-1e166b12cc45 (lower highs, then the base low).
-- **How sure:** seven charts. No failed short with a price chart was found, so the look of a failure is UNKNOWN. Later status lines show NIO back above its broken level.
+- **How sure:** eight charts. No failed short with a price chart was found, so the look of a failure is UNKNOWN. Later status lines show NIO back above its broken level.
 
 ## SET-OPENING-DRIVE · Opening drive
 
@@ -122,7 +122,7 @@
 
 **In one look:** after a large move, price bounces between two edges and he trades from edge to edge.
 
-- **Daily chart:** UNKNOWN, except that BBY had a large gap down (IMG-fd4f2fbd1f6c).
+- **Daily chart:** UNKNOWN, except that BBY had gapped down about 8% (IMG-fd4f2fbd1f6c).
 - **Intraday, before the trigger:** a big move first. Then both edges touched more than once, with volume falling.
 - **At the trigger:** no break. The trade is at an edge: buy low, sell high.
 - **Not visible in the picture:** bids, offers, fills, size.

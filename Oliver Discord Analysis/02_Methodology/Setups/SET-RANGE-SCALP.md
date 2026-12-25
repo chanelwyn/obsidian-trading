@@ -61,7 +61,7 @@ It shows up when better setups are missing, or after a loss at the open (KR-0622
 ## 5. Stock selection requirements
 
 - Liquidity: "流動性好大, 無乜slippage 既股票, 如果你可以好肯定咁confirm 0.1-0.2 move, Far better than soem stock move $1-2 , but with large spread and slippage". In a very liquid stock with little slippage, a confirmed 0.1-0.2 move is far better than a $1-2 move with a large spread. He adds that this is his own style. [EXPLICIT · MEDIUM] EV-R-20241115-035-a
-- The documented ranges are in liquid names after a big opening move: BBY after a -12.6% gap, RGTI after its opening breakdown, PDD after its opening drive, OPEN in an afternoon chop. [OBSERVED · MEDIUM] IMG-fd4f2fbd1f6c, IMG-d0b140e5faae, IMG-59e28a93364a, IMG-e50aa301c90e
+- The documented ranges are in liquid names after a big opening move: BBY after a gap down of about 8% and a hard first drop (-12.6% on the day), RGTI after its opening breakdown, PDD after its opening drive, OPEN in an afternoon chop. [OBSERVED · MEDIUM] IMG-fd4f2fbd1f6c, IMG-d0b140e5faae, IMG-59e28a93364a, IMG-e50aa301c90e
 - UNKNOWN: no price, float or volume filter is stated (searched the digest and the scalp-related evidence).
 
 ## 6. Higher-timeframe context
@@ -144,7 +144,7 @@ Viewed for this entry: BBY (IMG-fd4f2fbd1f6c) and RGTI (IMG-d0b140e5faae).
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
-| 2025-03-04 | BBY (both) | TRD-20250304-BBY-01; EV-R-20250305-021-a, EV-R-20250305-024-a, EV-R-20250305-025-a | IMG-fd4f2fbd1f6c | Big loss at the open elsewhere; BBY ranging about 74.3-76.0 after a -12.6% open | Short the top, buy the bottom, small size; "little scalp added up become 9xx usd" | "nothing special or A+" |
+| 2025-03-04 | BBY (both) | TRD-20250304-BBY-01; EV-R-20250305-021-a, EV-R-20250305-024-a, EV-R-20250305-025-a | IMG-fd4f2fbd1f6c | Big loss at the open elsewhere; BBY ranging about 74.3-76.0 after a gap down of about 8% and a first drop to about 74 | Short the top, buy the bottom, small size; "little scalp added up become 9xx usd" | "nothing special or A+" |
 | 2025-03-20 | PDD (both) | TRD-20250320-PDD-01; EV-R-20250321-028-a | IMG-59e28a93364a | A range of about 1.7 points after the opening drive | Bids at the bottom, asks at the top; profit, amount not stated | "C setup"; "also not any meaningful" |
 | 2025-07-11 | OPEN (unclear) | TRD-20250711-OPEN-02; EV-R-20250714-008-a, EV-R-20250714-009-a | IMG-e50aa301c90e | Afternoon low-range chop, about 12:05-15:05 | Many small scalps while chatting; "i make almost another 4k from this area scalp =.=" | "無乜值得討論, 我純粹一路傾, 一路無意識地scalp" (nothing much worth discussing; I was just chatting and scalping without thinking) |
 

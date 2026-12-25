@@ -34,6 +34,7 @@ What we know to be weak, so that an auditor need not find it first. Gaps in the 
 
 - **AI models did all of it.** They read messages, looked at pictures, translated, wrote, audited and marked. The auditors are separate runs that did not see the writers' reasoning, but they come from the same model family and can share its blind spots.
 - **Pictures.** Every picture was looked at once. Only samples had a second look: 15 in the pilot, 30 in Phase 6 and 36 entries of the chart library in Phase 9, besides the open questions. Prices read from an axis are approximate.
+- **Wording of chart notes.** The word ‘gap’ stood for a long first bar in 131 notes until a check of all 491 notes with this word corrected it. No other word has had such a check. Of the 140 entries of the chart library, 104 were compared with the trade records by script and not opened again.
 - **Translation.** Cantonese quotes stand in the original with a translation. No native speaker has checked the translations.
 - **Dates.** Hong Kong time is inferred from the posts with high confidence (D-003), not documented by the export. Four header dates were corrected as typing errors (D-006).
 - **31 of 102 difficult points** stay unresolved.

@@ -860,11 +860,32 @@ def counterexamples(data, kb, setups, pages, match, rows):
             trade_ids=[i for i in ids if i.startswith("TRD-")], evidence=[i for i in ids if i.startswith("EV-")],
             charts=[i for i in ids if i.startswith("IMG-")])
 
-    out = []
-    for n, (_, _, _, r) in enumerate(sorted(found, key=lambda x: x[:3]), 1):
+    return numbered([r for *_, r in sorted(found, key=lambda x: x[:3])])
+
+
+def numbered(rows):
+    """Give each counterexample the number it already has in the tracked file. New ones get the next free number.
+
+    A record is the same if its content is the same; else if kind, limits, source and trades are; else if kind, limits and source are.
+    """
+    path = ASSISTANT / "Counterexamples.jsonl"
+    old = read_jsonl(path) if path.exists() else []
+    free, todo = {r["id"]: r for r in old}, list(rows)
+    for fields in (("kind", "limits", "looked_like", "what_separated", "source_document"), ("kind", "limits", "source_document", "trade_ids", "evidence_ids"),
+                   ("kind", "limits", "source_document", "looked_like"), ("kind", "limits", "source_document")):
+        waiting = {}
+        for i, r in free.items():
+            waiting.setdefault(json.dumps([r[f] for f in fields]), []).append(i)
+        for r in todo:
+            ids = waiting.get(json.dumps([r[f] for f in fields]))
+            if ids:
+                r["id"] = ids.pop(0)
+                del free[r["id"]]
+        todo = [r for r in todo if not r["id"]]
+    last = max((int(r["id"][3:]) for r in old), default=0)
+    for n, r in enumerate(todo, last + 1):
         r["id"] = f"CX-{n:04d}"
-        out.append(r)
-    return out
+    return sorted(rows, key=lambda r: r["id"])
 
 
 # ------------------------------------------------------------------ build and check

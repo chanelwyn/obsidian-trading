@@ -150,7 +150,7 @@ I examined these images myself.
 
   [OBSERVED · MEDIUM] EV-R-20250506-027-a, EV-R-20250506-032-a
 - **PSKY, 2025-08-13, 2-minute (IMG-689360b89373).**
-  - The run: a gap and run from about 11.2 to 14.15 by 10:05 on the session's heaviest volume.
+  - The run: from about 11.2 at the open to 14.15 by 10:05 on the session's heaviest volume.
   - The base: about two hours sideways at 13.13-14.15 on very small volume, with two higher lows marked "HL".
   - The breaks: an inner line near 13.88 broken (circled, about 12:00), then the range top near 14.13 (circled, about 12:10), and a climb to about 15.4.
 

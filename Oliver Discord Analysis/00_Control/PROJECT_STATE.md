@@ -2,7 +2,7 @@
 title: Project State
 type: control
 status: active
-updated: 2026-12-25T09:00Z
+updated: 2026-12-25T06:58Z
 ---
 # Project State
 
@@ -20,12 +20,11 @@ Where the project stands and how to go on. The brief's requirements are in [BRIE
 | 6. Audit, freeze, blind test | 245 claims audited; frozen at `5efd851`; 34 blind cases; rules checked against the later posts | [Evidence_Audit.md](../06_Validation/Evidence_Audit.md), [Holdout_Evaluation.md](../06_Validation/Holdout_Evaluation.md) |
 | 7. Integration | 35 new principles, one new setup, contradictions reviewed, older rulebook and vault notes compared | [Contradiction_Report.md](../06_Validation/Contradiction_Report.md), [Existing_Rulebook_Comparison.md](../06_Validation/Existing_Rulebook_Comparison.md) |
 | 8. Production | learning system, chart library, assistant package 1.2 | `../03_Visual_Library/`, `../04_Manual_Mastery/`, `../05_AI_Assistant/` |
-| 9. Finish | final audit of 225 claims, handoff pack, quality report | [Quality_Report.md](../06_Validation/Quality_Report.md), [AUDIT_HANDOFF.md](../09_External_Audit/AUDIT_HANDOFF.md) |
+| 9. Finish | final audit of 225 claims and 36 library pictures, every ‘gap’ checked, handoff pack, quality report | [Quality_Report.md](../06_Validation/Quality_Report.md), [AUDIT_HANDOFF.md](../09_External_Audit/AUDIT_HANDOFF.md) |
 
 ## Waiting for Chan
 
 - Review and merge of the [pull request](https://github.com/chanelwyn/obsidian-trading/pull/1).
-- Whether the repository should be private (D-037).
 - The voice message of 91 seconds, if they want to listen to it (OQ-002).
 - Suggested corrections to their own vault notes, listed in [Existing_Rulebook_Comparison.md](../06_Validation/Existing_Rulebook_Comparison.md). The notes were not touched.
 

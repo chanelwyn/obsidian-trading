@@ -26,7 +26,7 @@ All are built by [build_assistant.py](../07_Scripts/build_assistant.py). Do not 
 
 Search the first four with [kb_search.py](../07_Scripts/kb_search.py): `search`, `cases` and `show`. `show SET-…` prints a one-page card of the setup, with the parent's conditions if it has none of its own; add `--json` for all its fields. A line that later evidence changed ends with a note in square brackets: the note decides. The evidence file is for lookup: `show EV-…` prints the record and lists what cites it, and `quote "…"` finds the records that hold these exact words, or else the nearest ones and the glossary entry about them. It is keyword search (BM25). It finds words, not meaning. If a search finds nothing, try his own terms before you conclude that nothing is documented.
 
-`CX-` numbers follow the build order. They can move when documents change. When you cite a counterexample, cite its `TRD-`, `EV-` or rule IDs as well.
+A counterexample keeps its `CX-` number when the data are rebuilt, and a new one gets the next free number. The number says nothing about the order. When you cite a counterexample, cite its `TRD-`, `EV-` or rule IDs as well.
 
 ## Order of retrieval
 

@@ -25,10 +25,10 @@ The setup: [SET-BOUNCY-BALL](../../02_Methodology/Setups/SET-BOUNCY-BALL.md). Ch
 ![UPS, 30 January 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-e43ad32a7bd4d120.png)
 
 - **Decision point:** The circled last bar at ~113.0, about 10:08.
-- **Visible then:** Two huge red bars, then ever smaller bars for half an hour, ending almost flat at 113 under the 10 EMA and VWAP, the same low touched repeatedly.
-- **Afterwards:** Not drawn: the chart stops at the decision.
+- **Visible then:** Two huge red bars, then about half an hour of much smaller bars, the last five shrinking to almost nothing at 113 under the 10 EMA and VWAP, the same low touched repeatedly.
+- **Afterwards:** Not drawn. [IMG-25559a4aed7a](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-241ef6f2aa1908d9.png) shows the short side: 113 breaks and price slides to about 110 by 11:00.
 - **Notice:** Read the bar size shrinking against the first two bars, and a low that keeps being touched.
-- **Caution:** Zoomed to the first twenty bars, with no premarket or daily context. He missed this one.
+- **Caution:** Zoomed to the first twenty bars, with no premarket or daily context. The price tag 115.64 is not from the last bar. He missed this one.
 - **Record:** TRD-20250130-UPS-03: he did not get in; no result to report. EV-R-20250131-034-a
 
 ### ZIM, 4 October 2024 · IMG-7b3a44720a70
@@ -77,7 +77,7 @@ The setup: [SET-BOUNCY-BALL-LONG](../../02_Methodology/Setups/SET-BOUNCY-BALL-LO
 ![AIIO, 24 September 2025, 1m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20my-students.txt_Files/image-fbf94cfaa712cd44.png)
 
 - **Decision point:** The right end of the flat base under 1.95, about 09:57.
-- **Visible then:** Gap up, a climb to 1.95, then about fifteen minutes of tiny bars with flat tops held on rising averages, volume quiet.
+- **Visible then:** A climb from 1.87 at the open to 1.95, then about fifteen minutes of tiny bars with flat tops held on rising averages, volume quiet.
 - **Afterwards:** A vertical break to about 2.06 on the largest volume.
 - **Notice:** Flat top, shallow dips, quiet volume. He posted it live at 10:01 as the break happened.
 - **Caution:** The 1-minute panel makes bars look smaller than on his usual 2-minute view.
@@ -202,7 +202,7 @@ The setup: [SET-RANGE-AT-TOP-BREAKOUT](../../02_Methodology/Setups/SET-RANGE-AT-
 
 ![PSKY, 13 August 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-646c565168283bf6.png)
 
-- **Decision point:** The two circles: ~13.9 at about 12:00, then the ~14.15 range top at about 12:10.
+- **Decision point:** The two circles: ~13.9 at about 12:05, then the ~14.15 range top at about 12:15.
 - **Visible then:** A run from 11.2 to 14.15 on the heaviest volume, then two hours sideways above 13.1 on very small volume, with two higher lows marked HL.
 - **Afterwards:** Both lines break and price climbs to about 15.4.
 - **Notice:** Long quiet range near the high, lows rising inside it. The inner line breaks first.

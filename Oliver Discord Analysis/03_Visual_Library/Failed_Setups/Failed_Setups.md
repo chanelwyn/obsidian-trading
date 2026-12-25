@@ -10,7 +10,7 @@ tags: [oliver-research, visual-library]
 ---
 # Failed setups
 
-The setup, or something close to it, was traded and did not work. Study these longer than the winners: before the last bars, several of them look the same.
+The setup, or something close to it, formed and did not work. He traded most of them; ‘Why here’ says where not. Study these longer than the winners: before the last bars, several of them look the same.
 
 - Cover the right side of the picture. Read ‘Decision point’ and ‘Visible then’, and decide. Only then read on.
 - Lines, circles and arrows are Oliver’s and were mostly added afterwards. Times are US Eastern.
@@ -155,8 +155,9 @@ The setup: [SET-BOUNCY-BALL](../../02_Methodology/Setups/SET-BOUNCY-BALL.md). Ch
 - **Visible then:** A gap down, a range, a drift to the low and a shelf of small bars at 14.05-14.10 with a weak bounce.
 - **Afterwards:** No break. Price rises to about 14.40.
 - **Notice:** He expected a bouncy ball break and got a hold. Only the break, or its failure, settles it.
-- **Caution:** Before circle 4 this looks exactly like the winning cases.
+- **Caution:** Before circle 4 this looks exactly like the winning cases. He did not short it: he waited for the break of 14, and wrote afterwards that he should have bought 14.01 when it failed.
 - **Record:** TRD-20241114-NU-04: he did not get in; no result to report. EV-R-20241115-017-a
+- **Why here:** The shelf did not break, and he was waiting to short the break. The record counts the trade he missed that moment: the long at 14.01.
 
 ## Breakdown short
 
@@ -198,6 +199,7 @@ The setup: [SET-DAY-LOW-BREAKDOWN](../../02_Methodology/Setups/SET-DAY-LOW-BREAK
 - **Notice:** A large volume bar at the low that goes nowhere warns that sellers are being absorbed.
 - **Caution:** Cropped: no ticker, legend or daily context on the image. Green prints on the tape are not visible.
 - **Record:** TRD-20241126-KSS-02: he traded it; result not stated. EV-R-20241127-022-a
+- **Why here:** The breakdown is what failed. The trade in the record is the long he took from that failure.
 
 ## Breakout long
 
@@ -225,8 +227,8 @@ The setup: [SET-RANGE-AT-TOP-BREAKOUT](../../02_Methodology/Setups/SET-RANGE-AT-
 - **Decision point:** Somewhere inside the circled range, about 10:10-11:05; the exact entry is not marked.
 - **Visible then:** A vertical run from 2.41 to 2.83, then about an hour in a 2.74-2.88 box above rising averages with volume fading.
 - **Afterwards:** Not drawn past about 11:05; the status line shows 2.775 at 11:38. Oliver says it could not go.
-- **Notice:** A neat high range can simply not break. Here the box is loose, with wicks on both sides.
-- **Caution:** Looks like a textbook case. Only Oliver's words say it failed.
+- **Notice:** A range near the high can simply not break. Here the box is loose, with wicks on both sides.
+- **Caution:** At first sight it looks like a textbook case. Only Oliver's words say it failed.
 - **Record:** TRD-20250331-WOLF-02: he traded it; result: mixed, stated by him. EV-R-20250401-052-a, EV-R-20250401-054-a
 
 ## Pullback long / dip buy
@@ -253,11 +255,12 @@ The setup: [SET-SUPPORT-LONG](../../02_Methodology/Setups/SET-SUPPORT-LONG.md). 
 ![FUBO, 8 January 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-d705d026846a33a6.png)
 
 - **Decision point:** First try: the break of 5.01 about 10:05. Re-entry: the higher low near 4.92, about 10:22.
-- **Visible then:** A line at 5.01, near the previous evening's base. Price rallies from 4.6, pokes above 5.0, falls back, and holds above about 4.91, where a red line is drawn.
+- **Visible then:** A line at 5.01, near the previous evening's base. First try: a steep rally from 4.6 straight into it. Re-entry: price fell back but held above about 4.91, where a red line is drawn.
 - **Afterwards:** After the reclaim, a run to about 5.44 by 10:40.
 - **Notice:** A failed first break is read by how price pulls back: a shallow hold under the level invites a second try.
-- **Caution:** The first try (FUBO-02) was stopped; the re-entry is FUBO-03, which the setup page wrongly labels the first attempt. Both are marked on one later picture.
+- **Caution:** The first try (FUBO-02) was stopped; the re-entry is FUBO-03. Both were marked here later. It looks like a breakout; the support idea comes from the undercut daily low ([IMG-5803677ee5a6](../Look_Alikes.md#fubo-8-january-2025--img-5803677ee5a6)).
 - **Record:** TRD-20250108-FUBO-02: he traded it; result: loss, inferred. EV-R-20250109-019-a, EV-R-20250109-022-a
+- **Why here:** The record files it under breakout long, his own label. ‘Caution’ says where the support idea comes from.
 
 ## Opening drive
 
@@ -293,39 +296,10 @@ The setup: [SET-OPENING-DRIVE-FAILED](../../02_Methodology/Setups/SET-OPENING-DR
 
 ![ZONE, 10 November 2025, 2m and daily chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-e9032b062e4442f2.png)
 
-- **Decision point:** His short near 0.50 as the drive met the premarket line, about 09:38.
+- **Decision point:** His short near 0.50 as the drive met the premarket line, about 09:36.
 - **Visible then:** A drive from 0.45 into the drawn 0.50 resistance, after a daily gap down of about half.
 - **Afterwards:** No failure: price goes to about 0.53. He covered at a loss.
-- **Notice:** He shorted the touch before any failure showed, and had not checked the news.
-- **Caution:** The nearest thing to a losing failed-drive trade; he labelled it an opening drive.
+- **Notice:** He shorted the touch before any failure showed. He calls the chart fine and blames the news he had not checked.
+- **Caution:** The loss grew on the way out: the stock had no liquidity, and he could not cover until 0.5150-0.5200.
 - **Record:** TRD-20251110-ZONE-01: he traded it; result: loss, inferred. EV-R-20251111-007-a, EV-R-20251111-011-a, EV-R-20251111-013-a
-
-## Opening range breakout / breakdown
-
-The setup: [SET-OPENING-RANGE-BREAK](../../02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md). Charts here: 1.
-
-### UNCY, 10 June 2025 · IMG-ed27406425eb
-
-![UNCY, 10 June 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-7c5f65ee90a53e6a.png)
-
-- **Decision point:** The boxed break of the 0.50 line, about 09:36.
-- **Visible then:** A premarket collapse from 0.96 to 0.45, a flat base on 0.50 into the open, then three small bars just under it.
-- **Afterwards:** A climb to about 0.73 by 09:55.
-- **Notice:** Badly traded, not a failed pattern. He says the same bar spiked and pulled back on him.
-- **Caution:** The picture looks like an easy winner. The pain was inside one bar and cannot be seen.
-- **Record:** TRD-20250610-UNCY-01: he traded it; result: win, inferred. EV-R-20250611-007-a
-
-## Second day play
-
-The setup: [SET-SECOND-DAY-PLAY](../../02_Methodology/Setups/SET-SECOND-DAY-PLAY.md). Charts here: 1.
-
-### PRQR, 17 October 2024 · IMG-c22acfcb196d
-
-![PRQR, 17 October 2024, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-c03200b3f307bb01.png)
-
-- **Decision point:** He says he bought near 3.75 on day two, below the 4.12 day-one high.
-- **Visible then:** Day one: a run from about 2 closing near 4.12. Day two opens near 3.45 and drives up towards the line.
-- **Afterwards:** Through 4.12 to about 4.6, back to 4.0, then held above 4.12. He says he earned little.
-- **Notice:** The idea worked; the handling did not. He blamed not trailing with the 2-minute bar low.
-- **Caution:** This is not a losing trade. Two full days on one panel make the bars too small to show a 2-minute trail.
-- **Record:** TRD-20241017-PRQR-01: he traded it; result: win, stated by him. EV-R-20241018-007-a, EV-R-20241018-009-a, EV-R-20241018-012-a
+- **Why here:** The record files it under opening drive, his own label. It is the nearest thing in the archive to a fade of a drive that lost.

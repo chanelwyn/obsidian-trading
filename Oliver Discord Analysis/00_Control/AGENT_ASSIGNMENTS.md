@@ -85,6 +85,7 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | P8-LIB-1 | visual-chart-analyst | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-LIB-2 | visual-chart-analyst | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-PACK | data-engineer | sonnet | medium | custom | 2026-12-24T23:12 | 2026-12-25T00:00 | COMPLETED | 49 of 49 charts reproduced pixel by pixel |
+| P9-ACR-V | advanced-chart-reviewer | opus |  | custom | 2026-12-25T05:38 | 2026-12-25T06:51 | COMPLETED | 36 of 140 library entries checked on the pictures: 9 pass, 16 minor, 10 partial, 1 fail; 9 material; fixes applied |
 | P9-AUD-D1 | independent-auditor | opus |  | custom | 2026-12-25T04:11 | 2026-12-25T04:23 | COMPLETED |  |
 | P9-AUD-D2 | independent-auditor | opus |  | custom | 2026-12-25T04:11 | 2026-12-25T04:23 | COMPLETED |  |
 | P9-AUD-E | independent-auditor | opus |  | custom | 2026-12-25T04:11 | 2026-12-25T04:23 | COMPLETED |  |
@@ -273,6 +274,5 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 
 ## Status counts
 
-- COMPLETED: 223
-- PENDING: 1
+- COMPLETED: 224
 - VERIFIED: 2

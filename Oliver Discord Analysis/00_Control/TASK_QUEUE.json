@@ -2183,11 +2183,29 @@
       "task_id": "P9-ACR-V",
       "kind": "audit",
       "role": "advanced-chart-reviewer",
-      "status": "PENDING",
+      "status": "COMPLETED",
       "depends_on": [],
       "description": "Final audit: visual library pictures",
-      "attempts": 0,
-      "history": []
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T06:51:05+00:00",
+          "status": "COMPLETED",
+          "note": "36 of 140 library entries checked on the pictures: 9 pass, 16 minor, 10 partial, 1 fail; 9 material; fixes applied"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "advanced-chart-reviewer",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T05:38:57+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T06:51:05+00:00",
+          "note": "36 of 140 library entries checked on the pictures: 9 pass, 16 minor, 10 partial, 1 fail; 9 material; fixes applied"
+        }
+      ]
     },
     {
       "task_id": "P9-AUD-D1",
@@ -7411,5 +7429,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-25T05:16:55+00:00"
+  "updated_at": "2026-12-25T06:51:05+00:00"
 }

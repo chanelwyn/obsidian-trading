@@ -64,3 +64,30 @@ Timing: retrospective reviews are labelled as told later throughout the sample. 
 - Videos, and charts of trades where the text alone settled the claim.
 - Fill prices beyond what the posted tables show.
 - The other 211 claims of CMP-1 and 197 of CMP-2, and the remaining trades beyond the pattern search.
+
+## Added by the coordinator, 25 December 2026: numbers of the counterexamples
+
+The `CX-` numbers in this report, in its verdicts and edits and in `06_Validation/Audit_Sample_Final.json` are those of the file as the auditor read it (commit `62723e9`, 673 records). Corrections after the audit removed some records, and the numbers moved. From version 1.0 on, a counterexample keeps its number.
+
+| In the audit | In version 1.0 |
+|---|---|
+| CX-0149 | CX-0146 |
+| CX-0207 | CX-0201 |
+| CX-0336 | CX-0330 |
+| CX-0338 | CX-0332 |
+| CX-0348 | CX-0342 |
+| CX-0352 | CX-0345 |
+| CX-0391 | CX-0381 |
+| CX-0393 | removed (TRD-20250721-OP-01 is a missed trade) |
+| CX-0397 | removed (TRD-20250917-QBTS-01 is a missed trade) |
+| CX-0398 | removed (TRD-20250917-RGTI-01 is a missed trade) |
+| CX-0504 | CX-0484 |
+| CX-0517 | CX-0496 |
+| CX-0531 | CX-0510 |
+| CX-0541 | CX-0520 |
+| CX-0599 | CX-0578 |
+| CX-0652 | CX-0631 |
+| CX-0653 | CX-0632 |
+| CX-0671 | CX-0650 |
+| CX-0672 | CX-0651 |
+| CX-0673 | CX-0652 |

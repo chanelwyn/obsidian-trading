@@ -150,9 +150,9 @@
   "VBH-S-2026-06-a": "COMPLETED"
  },
  "corrections": {
-  "chart_applied": 199,
+  "chart_applied": 372,
   "chart_old_mismatch": 0,
-  "text_applied": 736,
+  "text_applied": 810,
   "text_skipped": [
    {
     "record": "TB-R-2025-01-b analysis.md line 6",

@@ -55,7 +55,7 @@ The setup: [SET-MULTIDAY-BREAKOUT](../../02_Methodology/Setups/SET-MULTIDAY-BREA
 
 ## Second day play
 
-The setup: [SET-SECOND-DAY-PLAY](../../02_Methodology/Setups/SET-SECOND-DAY-PLAY.md). Charts here: 2.
+The setup: [SET-SECOND-DAY-PLAY](../../02_Methodology/Setups/SET-SECOND-DAY-PLAY.md). Charts here: 4.
 
 ### IQ, 23 August 2024 · IMG-a3d7ee4394ce
 
@@ -67,6 +67,28 @@ The setup: [SET-SECOND-DAY-PLAY](../../02_Methodology/Setups/SET-SECOND-DAY-PLAY
 - **Notice:** Alert set at the day-one low; the entry comes when a weak bounce there fails.
 - **Caution:** Day one's bad news and daily support break are not visible here. No fill price is stated.
 - **Record:** TRD-20240823-IQ-01: the record does not say whether he traded it; result not stated. EV-R-20240826-007-a, EV-R-20240826-009-a
+
+### PRQR, 17 October 2024 · IMG-c22acfcb196d
+
+![PRQR, 17 October 2024, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-c03200b3f307bb01.png)
+
+- **Decision point:** He says he bought near 3.75 on day two, below the 4.12 day-one high.
+- **Visible then:** Day one: a run from about 2 closing near 4.12. Day two opens near 3.45 and drives up towards the line.
+- **Afterwards:** Through 4.12 to about 4.6, back to 4.0, then held above 4.12. He says he earned little.
+- **Notice:** The idea worked; the handling did not. He blamed not trailing with the 2-minute bar low.
+- **Caution:** This is not a losing trade. Two full days on one panel make the bars too small to show a 2-minute trail.
+- **Record:** TRD-20241017-PRQR-01: he traded it; result: win, stated by him. EV-R-20241018-007-a, EV-R-20241018-009-a, EV-R-20241018-012-a
+
+### CAN, 15 July 2025 · IMG-195c5e350ace
+
+![CAN, 15 July 2025, 15m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-78f2d6d3cf981c5f.png)
+
+- **Decision point:** Day two open, 09:30: plan was a break of 0.98.
+- **Visible then:** Day one: 0.75 to 0.99. Overnight holds above lines at 0.90 and 0.88, touched several times. Day two opens falling from about 0.93.
+- **Afterwards:** The first bar reaches about 0.88. He bought the dip, not the planned breakout.
+- **Notice:** The planned break of day one's high never came. He bought the fast dip into day-one support, still on day two.
+- **Caution:** Circles and day labels may have been added after the session. No breakout happens on this picture.
+- **Record:** TRD-20250715-CAN-01: he traded it; result: win, stated by him. EV-R-20250716-004-a, EV-R-20250716-009-a, EV-R-20250716-015-a
 
 ### GPUS, 9 October 2025 · IMG-d403378c0fef
 

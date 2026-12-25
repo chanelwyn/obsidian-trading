@@ -164,7 +164,7 @@ Pairs in which the idea was the same but the entry differed: one entry met the c
 ### CC-008 · KULR versus GEO: capitulation shorts at an opening spike
 - **Setups:** {{SET-CAPITULATION-SHORT}}, {{SET-DAILY-OVEREXTENDED-TURN}}
 - **Case A — KULR, trading date 2024-12-26 (short, taken, win stated; valid entry):** TRD-20241226-KULR-01 · Evidence: EV-R-20241227-006-a, EV-R-20241227-009-a, EV-R-20241227-011-a · Charts: {{IMG-ccc868c4bdc9|KULR daily}}, {{IMG-cd58cfa1a16b|KULR 2-minute with fills}}
-  - *Decision-time:* A vertical December run on the daily (about 1.1 to 4.8, with 108.7M shares on the last bar, far above the 10 EMA): "daily capi". At 09:30 a gap-and-run of about a dollar to about 4.45; tape: "I short 4.43 area because 4.45 have seller" (6,600 shares at 09:43:51 per the fill table).
+  - *Decision-time:* A vertical December run on the daily (about 1.1 to 4.8, with 108.7M shares on the last bar, far above the 10 EMA): "daily capi". At 09:30 a run of about a dollar to about 4.45; tape: "I short 4.43 area because 4.45 have seller" (6,600 shares at 09:43:51 per the fill table).
   - *Afterwards:* Covered within about 40 seconds at 4.249-4.338: "very quick 800 usd save my day". The stock went on to about 4.92 by 10:22 (chart), so holding would have lost.
 - **Case B — GEO, trading date 2024-11-06 (short, taken, loss stated; invalid entry):** TRD-20241106-GEO-01 · Evidence: EV-R-20241107-013-a, EV-R-20241107-015-a · Charts: {{IMG-6573ac7bf267|GEO 2-minute}}
   - *Decision-time:* Election-related news on Day 1: a jump from about 15 to about 20 in extended hours, a premarket range of 18.5-19.8, then acceleration through the open; he shorted the tall green bar at about 09:44, "some how it is kind of capi short trade", at full size.

@@ -105,6 +105,7 @@ The setup: [SET-REVERSAL-PATTERN](../../02_Methodology/Setups/SET-REVERSAL-PATTE
 - **Notice:** He judged in hindsight that the double top was better than shorting each breakdown.
 - **Caution:** The marks were placed afterwards. He did not take it as a double top.
 - **Record:** TRD-20241031-ROKU-01: he traded it; result: mixed, stated by him. EV-R-20241101-019-a, EV-R-20241101-015-a
+- **Why here:** He traded the breakdowns that day. The double top is the trade he afterwards thought the best one.
 
 ## Bouncy ball
 
@@ -145,7 +146,7 @@ The setup: [SET-BOUNCY-BALL-LONG](../../02_Methodology/Setups/SET-BOUNCY-BALL-LO
 ![DJT, 14 October 2024, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-a111275ad3dcb5fb.png)
 
 - **Decision point:** The first circle, about 11:58, as price leaves the base on VWAP.
-- **Visible then:** Gap up, a drive to 27.5, a pullback, then about an hour of flat small bars at 26.9-27.1 on VWAP and the 10 EMA.
+- **Visible then:** A drive from about 25.3 at the open to 27.5, a pullback, then about 35 minutes of flat small bars at 26.9-27.1 on VWAP and the 10 EMA.
 - **Afterwards:** A run to about 30 by the afternoon.
 - **Notice:** The base can sit below the morning high, resting on VWAP, and break at midday.
 - **Caution:** The whole day and after-hours are shown. He was not watching.
@@ -175,11 +176,11 @@ The setup: [SET-DAY-LOW-BREAKDOWN](../../02_Methodology/Setups/SET-DAY-LOW-BREAK
 ![ZI, 13 November 2024, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-489bf9041f6b2324.png)
 
 - **Decision point:** The second red circle, about 10:20, on a new day low near 10.45.
-- **Visible then:** Gap down, choppy first half hour under VWAP, one break near 10:06, a bounce to 10.7 that stalls under the 10 EMA.
+- **Visible then:** Gap down, a choppy first half hour around VWAP and under the 10 EMA, one break near 10:06, a bounce to 10.7 that stalls under the 10 EMA.
 - **Afterwards:** A further slide to about 10.2.
 - **Notice:** The second break came after a small bounce. The plan was right; he could not get a fill.
 - **Caution:** Whether shares could be borrowed or filled cannot be seen.
-- **Record:** TRD-20241113-ZI-02: he did not get in; no result to report. EV-R-20241114-026-a, EV-R-20241114-032-a
+- **Record:** TRD-20241113-ZI-02: he did not get in; no result to report. EV-R-20241114-026-a, EV-R-20241114-032-a, EV-R-20241114-029-a
 
 ## Breakout long
 
@@ -220,7 +221,7 @@ The setup: [SET-MULTIDAY-BREAKOUT](../../02_Methodology/Setups/SET-MULTIDAY-BREA
 ![CPRI, 29 October 2024, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-c849b6a5e476b07d.png)
 
 - **Decision point:** The circled break of about 21, after 15:30 on day three; he did not see it.
-- **Visible then:** Crash on day one to about 21, then two days of flat trade just above it under a flat VWAP. A red line joins the lows; he had an alert at 21.
+- **Visible then:** Crash on day one to about 21, then two days of flat trade just above it around a flat VWAP. A red line joins the lows; he had an alert at 21.
 - **Afterwards:** Falls to about 20.0 within the hour, then flat after hours.
 - **Notice:** Days of rest near the low, then the break: the short mirror of the pattern. It can come very late.
 - **Caution:** Three days on one panel squash the bars; the range looks tighter than it traded. The on-screen clock is not chart time.
@@ -263,7 +264,7 @@ The setup: [SET-SUPPORT-LONG](../../02_Methodology/Setups/SET-SUPPORT-LONG.md). 
 - **Decision point:** Circle 4: about 10:37, at the 14.00 line.
 - **Visible then:** Gap down, open drive to 14.00, rally to 14.60 twice (circles 2 and 3), then a slide back to 14.01 on light volume.
 - **Afterwards:** A rally to about 14.40, then fading to 14.17 by 11:00.
-- **Notice:** The same level held at the open. A second test on lighter volume that fails to break is what he says he should have bought.
+- **Notice:** The same level held at the open. He says he should have bought 14.01 when it failed to break. Volume was much lighter this time.
 - **Caution:** He says he expected a short below 14 and missed this. The daily strength that he later cites is not on this panel.
 - **Record:** TRD-20241114-NU-04: he did not get in; no result to report. EV-R-20241115-017-a, EV-R-20241115-046-a
 
@@ -313,8 +314,8 @@ The setup: [SET-OPENING-DRIVE-FAILED](../../02_Methodology/Setups/SET-OPENING-DR
 ![PONY, 4 June 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-3be2fbe405df47bc.png)
 
 - **Decision point:** The circled low near 13.1 and the turn bar after it, about 09:34.
-- **Visible then:** A flat premarket, two large red bars down about 1.1 points on heavy volume, then a green bar that takes most of them back.
-- **Afterwards:** Price reaches about 13.95 within minutes.
+- **Visible then:** A flat premarket, two large red bars down about 1.1 points on heavy volume, then a green bar that takes back the second red bar, about 40% of the fall.
+- **Afterwards:** The next bar closes near 13.95, most of the way back, with a wick to about 14.4.
 - **Notice:** A drive that is undone in one or two bars has failed; he reads it with the daily over-extension.
 - **Caution:** The panel stops around 09:36, so the later course is not shown. The daily is not on it.
 - **Record:** TRD-20250604-PONY-01: he did not get in; no result to report. EV-R-20250605-021-a, EV-R-20250605-026-a

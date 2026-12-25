@@ -612,7 +612,7 @@ The evidence supports this order. The order itself is the researcher's reading; 
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — each pairing is stated once or twice (2024-11-14 to 2025-10-14). The setup definitions themselves belong to the setup documents and [Entry_Logic.md](Entry_Logic.md).
 - **Applies when:** matching a candidate to a setup. **Does not apply / limits:** low-float long conditions are separate (KR-0208).
 - **Evidence:** EV-S-20251001-006-a, EV-R-20251015-022-a, EV-R-20250116-023-a, EV-R-20250402-025-a, EV-R-20241115-046-a, EV-R-20250307-031-a, EV-R-20250211-002-a, EV-R-20250502-005-a, EV-R-20250502-009-a, EV-R-20250123-015-a
-- **Counterexamples / exceptions:** none found. Searched trade selection rationales for a setup taken in a daily context Oliver had excluded.
+- **Counterexamples / exceptions:** EV-R-20250222-009-a (ABR, 2025-02-21: his "perfect example" of a bouncy-ball short opened at the level of the day before, in a weak daily, so it had neither context; it is seven months older than the rule). Nothing else found in the trade selection rationales.
 - **Support timing:** decision-time accounts 0, after the fact 10, posted live 1, on 9 dates · **Period:** 2024-11-14 to 2025-10-14
 
 ### KR-0233 · The direction mix: early short bias, later long preference

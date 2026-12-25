@@ -137,6 +137,7 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 
 ## D-032 Stable IDs and updates (2026-12-24)
 - `parse_messages.py` keeps the message IDs and `STU-###` pseudonyms of the committed `Messages.jsonl`. A message that turns up later gets the next free number of its day, so a number does not say where a message stands: use file order or `posted_hkt`. Numbers of deleted messages are never used again (`Retired_IDs.json`).
+- Counterexamples keep their `CX-` number in the same way (since 25 December 2026, `numbered()` in `build_assistant.py`). The older numbers of the final audit are translated at the end of `P9-AUD-F.md`.
 - `incremental_update.py` reads the build graph in `DEPENDENCIES.json`, shows what a new export changes and what depends on it, and changes nothing itself.
 
 ## D-033 Final audit and re-reading of all trades (2026-12-25)
@@ -157,4 +158,14 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 - `run_all.py` rebuilds everything or runs all checks. Time stamps are kept when nothing else changes, so a rebuild leaves `git status` clean.
 
 ## D-037 Repository visibility (2026-12-25)
-- Chan was asked whether the repository should be private (D-005 covers only the research outputs, not the archive itself). Nothing is changed without an answer.
+- Chan was asked whether the repository should be private, because the archive on `main` shows the names and messages of 69 students and part of an account number (D-005 covers only the research outputs).
+- **Answer of 25 December 2026: keep it public.** The settings stay as they are. Do not ask again.
+
+## D-038 The word ‘gap’ and the DAS percentage (2026-12-25)
+- ‘Gap’ is kept for a real step between two prices: against the close of the day before, inside the premarket, or at the bell. A first bar that runs on from the last premarket price is an opening drive or drop. Oliver's own words stay.
+- All 491 chart records with the word were checked. 131 charts and 71 trade and evidence records were corrected (`08_Intermediate/Agent_Reports/P9-GAP.md`).
+- The `%PRC` of the DAS status line compares with the last daily close before the picture was saved. It is not used as the change of the day unless the picture was saved on that day.
+
+## D-039 The chart library checks itself against the trade records (2026-12-25)
+- A reviewer opened 36 of the 140 pictures again. One entry was on the wrong page and nine findings were material (`08_Intermediate/Agent_Reports/P9-ACR-V.md`).
+- `build_chart_library.py` now compares the kind and the setup of each entry with the status, result and labels of its trade. An entry that differs for a good reason says so in `why_here`, and the page shows the line. Otherwise the build stops.

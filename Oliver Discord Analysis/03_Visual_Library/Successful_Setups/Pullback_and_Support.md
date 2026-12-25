@@ -52,10 +52,11 @@ The setup: [SET-PULLBACK-LONG](../../02_Methodology/Setups/SET-PULLBACK-LONG.md)
 - **Notice:** Count legs and pauses. A pause after a strong leg stays high and near the fast average.
 - **Caution:** Posted as review, with later bars in view. The recorded ICCT trade is a breakout long; these circles are teaching marks, not documented entries.
 - **Record:** TRD-20250331-ICCT-01: he traded it; result: win, stated by him. EV-R-20250401-039-a
+- **Why here:** His recorded trade that day is the breakout. He circled these two pullbacks in the review as easy entries.
 
 ## Support long / false-breakdown long
 
-The setup: [SET-SUPPORT-LONG](../../02_Methodology/Setups/SET-SUPPORT-LONG.md). Charts here: 3.
+The setup: [SET-SUPPORT-LONG](../../02_Methodology/Setups/SET-SUPPORT-LONG.md). Charts here: 2.
 
 ### GPUS, 8 October 2025 · IMG-2645f850466d
 
@@ -63,21 +64,10 @@ The setup: [SET-SUPPORT-LONG](../../02_Methodology/Setups/SET-SUPPORT-LONG.md). 
 
 - **Decision point:** The circled bar about 11:00, near 0.556, after repeated holds of 0.55.
 - **Visible then:** Slide from about 0.70 to 0.55. The biggest volume bar, about 2.7M, comes near 10:10 with a fast rebound from 0.55. Price drifts back and holds there.
-- **Afterwards:** Green bars to about 0.59 by 11:02. He states a gain.
+- **Afterwards:** Green bars to about 0.58 by 11:02. He states a gain.
 - **Notice:** A hard rejection the first time the level is touched, then a quiet return that holds. He calls it price rejection, not a bouncy ball.
 - **Caution:** The daily support behind 0.55 is not on this panel. Price is still under VWAP. The arrow and line were added later.
 - **Record:** TRD-20251008-GPUS-01: he traded it; result: win, stated by him. EV-R-20251009-027-a, EV-R-20251009-029-a
-
-### UPS, 30 January 2025 · IMG-4a11b7c954e5
-
-![UPS, 30 January 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-88141fbe14ea1773.png)
-
-- **Decision point:** The circled bar just after 09:32 at the 113.24 line.
-- **Visible then:** A large gap down. Premarket low line at 113.24. Open pop to about 117.9, then two red bars fall straight to the line on about 890K and 730K.
-- **Afterwards:** Nothing. The picture stops at the touch. He states a bid at 113 and a leg to about 114.50.
-- **Notice:** One fast leg into a level marked before the open. He bought it without a doubled volume bar.
-- **Caution:** Status line shows 09:04, an earlier bar. The daily chart and news behind the gap are not visible.
-- **Record:** TRD-20250130-UPS-02: he traded it; result: win, stated by him. EV-R-20250131-023-a, EV-R-20250131-026-a
 
 ### SNAP, 30 April 2025 · IMG-101908324f59
 

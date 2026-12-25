@@ -34,7 +34,7 @@ Pairs in which Oliver entered the same move at two different moments, or named t
 ### CC-010 · IONQ: capitulation shorts before the turn versus the short on the turn
 - **Setups:** {{SET-CAPITULATION-SHORT}}, {{SET-CAPITULATION}}
 - **Case A — IONQ, trading date 2024-11-12 (earlier entries: several shorts, taken, loss stated):** TRD-20241112-IONQ-01 · Evidence: EV-R-20241113-005-a, EV-R-20241113-036-a · Charts: {{IMG-57c34f79c388|IONQ 1-minute}}
-  - *Decision-time:* A quiet premarket drift at about 22-22.7, then a vertical gap-and-run to about 25.45 by 09:40 (chart). He shorted the blow-off several times while it was still rising (prices and times not stated).
+  - *Decision-time:* A quiet premarket drift at about 22-22.7, then a vertical run to about 25.45 by 09:40 (chart). He shorted the blow-off several times while it was still rising (prices and times not stated).
   - *Afterwards:* "I lost so many before the real turn"; "本身capi 捉幾次輸左600幾" (the capitulation attempts themselves lost 600-odd).
 - **Case B — IONQ, trading date 2024-11-12 (later entry: short on the turn, taken; only the day total is stated):** TRD-20241112-IONQ-02 · Evidence: EV-R-20241113-002-a, EV-R-20241113-004-a, EV-R-20241113-005-a, EV-R-20241113-023-a · Charts: {{IMG-57c34f79c388|IONQ 1-minute}}
   - *Decision-time:* After the high the reversal began; his trigger was the break of a 1-minute bar low: "1min bar low break is the best timing"; "Best opp is IONQ capitulation turn".
@@ -43,7 +43,7 @@ Pairs in which Oliver entered the same move at two different moments, or named t
 - **Missing condition:** For A, the right side of the move. Without a bar-low break each short stood in front of a running trend.
 - **Separating variables:** (1) A turn trigger versus anticipation. (2) The early losses cut the good trade short: he closed at the EMA because of them.
 - **Dominant signal:** The 1-minute bar-low break at the turn.
-- **What invalidated the thesis:** For A, the gap-and-run kept making new highs; a capitulation short without a turn has no stop logic other than the next high.
+- **What invalidated the thesis:** For A, the opening run kept making new highs; a capitulation short without a turn has no stop logic other than the next high.
 - **Recognisable beforehand:** YES — a bar-low break is visible in real time, and he states the rule as entry timing, not as a result.
 - **Classification:** EXPLICIT · **Confidence:** HIGH — stated by Oliver for this pair and repeated on separate dates: "so many time i only try to short the top ... and i missed this drop" (EV-R-20250122-019-a, 2025-01-21) and "wait for the backside !!!!" (EV-R-20250722-004-a, 2025-07-21); CPRI two days later shows the same sequence (CC-009).
 - **Support timing:** retrospective 3, post-outcome 2 (posted 2024-11-12 23:37 ET, after the session); retrospective 2 on other dates.

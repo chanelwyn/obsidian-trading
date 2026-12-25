@@ -388,7 +388,7 @@ All entries are Oliver's own descriptions in reviews (RETROSPECTIVE or POST_OUTC
 | 28 | 2025-09-29 | BYND | CHASE | Chased 1.87 instead of 1.85, so no huge size | (none stated) | EV-R-20250930-016-a |
 | 29 | 2025-10-07 | HUMA | UNDER | Closed all in the 1.70 range instead of the bar stop | Let the bar stop work or cut another half | EV-R-20251008-040-a |
 | 30 | 2025-10-09 | GPUS | SIZE | About 40k long hit by a flush, 1k in one second | "right side of the V" in sub-$1 low floats | EV-R-20251010-020-a, EV-R-20251010-045-a |
-| 31 | 2025-10-15 | CRML, BITF | CHASE | FOMO chase of the low of day against an opening gap up; -700 | Never chase an over-extended run into a level | EV-R-20251016-020-a, EV-R-20251016-030-a |
+| 31 | 2025-10-15 | CRML, BITF | CHASE | FOMO chase of the low of day against an open that went up; -700 | Never chase an over-extended run into a level | EV-R-20251016-020-a, EV-R-20251016-030-a |
 | 32 | 2025-11-12 | (after PSNY) | OVER | Overtrading after a fast 1.5k; down to 500 | Shut down to control the drawdown; fix the process | EV-R-20251113-002-c, EV-R-20251113-002-d |
 
 Counts by category (32 items; #11, #17 and #18 carry two categories): SIZE 8, UNDER 8, OVER 5, FIGHT 5, CHASE 3, PLAT 3, HOPE 1, CONT 1, unclassified 1. These are counts of documented episodes, not frequencies. Losing trades are under-reported in the archive (26 labelled losses among 282 taken trades).

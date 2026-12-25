@@ -25,7 +25,7 @@ The setup: [SET-RANGE-SCALP](../../02_Methodology/Setups/SET-RANGE-SCALP.md). Ch
 ![BBY, 4 March 2025, daily and 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-79ab7c541e18a76e.png)
 
 - **Decision point:** The drawn edges near 74.3 and 75.9, after about 09:45.
-- **Visible then:** Daily: a gap down of about 12%. Intraday: the fall stops, bars chop between two flat edges under the falling averages, volume fading.
+- **Visible then:** Daily: a gap down of about 8% on a day that fell about 12%. Intraday: the fall stops, bars chop between two flat edges under the falling averages, volume fading.
 - **Afterwards:** Price stays inside the edges to about 11:15.
 - **Notice:** Flat on both edges after one big move, with volume drying up. He calls it nothing special.
 - **Caution:** The lines are drawn after several touches. No fills are marked.

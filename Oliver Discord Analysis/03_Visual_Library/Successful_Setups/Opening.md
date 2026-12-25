@@ -70,7 +70,7 @@ The setup: [SET-OPENING-DRIVE-FAILED](../../02_Methodology/Setups/SET-OPENING-DR
 
 ## Opening range breakout / breakdown
 
-The setup: [SET-OPENING-RANGE-BREAK](../../02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md). Charts here: 2.
+The setup: [SET-OPENING-RANGE-BREAK](../../02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md). Charts here: 3.
 
 ### SNOW, 22 August 2024 · IMG-4c5db26629be
 
@@ -78,10 +78,21 @@ The setup: [SET-OPENING-RANGE-BREAK](../../02_Methodology/Setups/SET-OPENING-RAN
 
 - **Decision point:** The circled break of the ~120.0 line, about 09:47.
 - **Visible then:** A sharp drop at the open, then small bars holding just above 120.0 for some minutes, a bounce to 121.2 and a turn back down.
-- **Afterwards:** One long red bar through 120 to about 118.5, on the largest volume since the open.
+- **Afterwards:** One long red bar through 120 to about 119.2 on the largest volume since the open, then about 118.5 a few minutes later.
 - **Notice:** A range made after the bell, a flat edge, a failed bounce, then the break.
 - **Caution:** The 120 line is drawn on the finished chart. He says the trade lasted about 30 seconds.
 - **Record:** TRD-20240822-SNOW-01: he traded it; result: win, stated by him. EV-R-20240823-003-a, EV-R-20240823-004-a
+
+### UNCY, 10 June 2025 · IMG-ed27406425eb
+
+![UNCY, 10 June 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-7c5f65ee90a53e6a.png)
+
+- **Decision point:** The boxed break of the 0.50 line, about 09:36.
+- **Visible then:** A premarket collapse from 0.96 to 0.45, a flat base on 0.50 into the open, then three small bars just under it.
+- **Afterwards:** A climb to about 0.73 by 09:55.
+- **Notice:** The break worked. He took profit in the first spike (T) and left the rest; the 2-minute bar lows held to 0.71.
+- **Caution:** Not a losing trade. The T marks his exit in the wick of the next bar; the gain is implied, not stated.
+- **Record:** TRD-20250610-UNCY-01: he traded it; result: win, inferred. EV-R-20250611-007-a, EV-R-20250611-008-a, EV-R-20250107-024-a
 
 ### BURU, 15 October 2025 · IMG-f3b5ba03e994
 

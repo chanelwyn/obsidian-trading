@@ -94,12 +94,15 @@ def measured() -> list[dict]:
         c = Counter(r["verdict"] for p in sorted(REPORTS.glob(pattern)) for r in read_jsonl(p))
         return sum(c.values()), c
 
-    def audit_text(pattern: str) -> str:
+    def audit_text(pattern: str, what: str = "claims") -> str:
         n, c = verdicts(pattern)
-        return (f"{n} claims: {c['PASS']} correct, {c['PASS_MINOR']} with a small fault, {c['PARTIAL']} partly right, {c['FAIL']} wrong. "
+        return (f"{n} {what}: {c['PASS']} correct, {c['PASS_MINOR']} with a small fault, {c['PARTIAL']} partly right, {c['FAIL']} wrong. "
                 "The faults were corrected.")
 
     support = read_jsonl(INTERMEDIATE / "Synthesis" / "P7-SUP" / "cases.jsonl")
+    library = sum(len(read_jsonl(p)) for p in (INTERMEDIATE / "Visual_Library").glob("P8-LIB-*_picks.jsonl"))
+    gap_charts = {r["img_id"] for p in INTERMEDIATE.glob("**/Chart_Analysis/corrections_P9-GAP.jsonl") for r in read_jsonl(p)}
+    gap_records = {r["record_id"] for r in read_jsonl(REPORTS / "P9-GAP_corrections.jsonl")}
     images = {f["image_id"] for f in files if f.get("image_id")}
     seen = {c["img_id"] for c in charts if c.get("inspected") is True}
     rows = [
@@ -138,6 +141,11 @@ def measured() -> list[dict]:
          "05_AI_Assistant/Knowledge_Base.jsonl", "build_assistant.py --check", "HIGH", ""),
         ("Knowledge base", "State of the conflicts: " + ", ".join(f"{n} {k.lower()}" for k, n in con.most_common()) + ".",
          "05_AI_Assistant/Knowledge_Base.jsonl", "build_assistant.py --check", "MEDIUM", "‘Settled’ and ‘leans’ rest on posts after the freeze."),
+        ("Audit", "Chart library compared with the pictures, " + audit_text("P9-ACR-V_verdicts.jsonl", f"of {library} entries"),
+         "08_Intermediate/Agent_Reports/P9-ACR-V.md", "count verdicts in P9-ACR-V_verdicts.jsonl", "MEDIUM",
+         "One reviewer, an AI agent of the same model family. The other entries were only compared with the trade records, by script."),
+        ("Audit", f"The word ‘gap’ was wrong in the notes of {len(gap_charts)} charts and in {len(gap_records)} trade and evidence records. It was corrected.",
+         "08_Intermediate/Agent_Reports/P9-GAP.md", "count the records in the P9-GAP correction files", "MEDIUM", "Checked by the coordinator, in part by measuring the pictures."),
     ]
     return [{"claim_id": f"VAL-{i:03d}", "claim_type": "measured result", "group": g, "claim": text, "classification": "OBSERVED", "confidence": conf,
              "confidence_reason": "counted by script from tracked records", "source_document": src, "how_to_check": how, "limitations": lim}

@@ -63,7 +63,7 @@ Follow the order of the [roadmap](../04_Manual_Mastery/Learning_Roadmap.md): one
 - **Not visible in the picture:** the news, the tape, borrow, short-sale restriction, and whether the last bar had finished.
 - **Fooled by:** a steady waterfall. Bars stay one size and volume stays flat ([IMG-278496c134f4](Look_Alikes.md#uamy-21-october-2025--img-278496c134f4); [CC-019](Comparative_Cases/Reversals_Successful_vs_Failed.md#cc-019--bull-versus-uamy-a-capitulation-long-versus-an-over-extended-drop-into-support), [CC-022](Comparative_Cases/Taken_vs_Rejected.md#cc-022--uamy-versus-fmc-the-waterfall-long-he-took-versus-the-one-he-refused-nine-days-later)). Heavy but flat volume with shrinking drops is the same trap ([IMG-e58705cedf37](Failed_Setups/Failed_Setups.md#flnc-11-february-2025--img-e58705cedf37)).
 - **Start with:** [IMG-f35355b35d23](Successful_Setups/Reversal.md#dvlt-29-october-2025--img-f35355b35d23) (the moment before anyone knows the low, then [IMG-a1ecd71f80c4](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-ffe707d3b2e19d7b.png)), [IMG-0446382a69d9](Successful_Setups/Reversal.md#espr-24-july-2025--img-0446382a69d9) (the upside version, with its wick).
-- **How sure:** medium. Five picks here and many more under the two sides. Volume can build over several bars, and at a held level he has bought without doubling ([IMG-4a11b7c954e5](Successful_Setups/Pullback_and_Support.md#ups-30-january-2025--img-4a11b7c954e5)).
+- **How sure:** medium. Five picks here and many more under the two sides. Volume can build over several bars, and at a held level he has bought without doubling ([IMG-4a11b7c954e5](Successful_Setups/Reversal.md#ups-30-january-2025--img-4a11b7c954e5)).
 - **Charts:** [successful](Successful_Setups/Reversal.md#capitulation) (2), [failed](Failed_Setups/Failed_Setups.md#capitulation) (1), [missed](Missed_Opportunities/Missed_Opportunities.md#capitulation) (1), [look-alikes](Look_Alikes.md#capitulation) (1). Rules: [SET-CAPITULATION](../02_Methodology/Setups/SET-CAPITULATION.md).
 
 #### Capitulation short
@@ -89,8 +89,8 @@ Follow the order of the [roadmap](../04_Manual_Mastery/Learning_Roadmap.md): one
 - **Not visible in the picture:** bad news, the bid and ask, the index, and whether a bigger bar is still to come.
 - **Fooled by:** a doubled bar that is followed by a bigger one ([IMG-901703d6c333](Failed_Setups/Failed_Setups.md#gpus-9-october-2025--img-901703d6c333); [CC-018](Comparative_Cases/Reversals_Successful_vs_Failed.md#cc-018--gpus-a-capitulation-long-into-daily-support-versus-a-bounce-long-on-the-first-volume-spike)), and a fast leg that turns into a base and breaks.
 - **Start with:** [IMG-1e15ad3c93e0](Successful_Setups/Reversal.md#prok-14-july-2025--img-1e15ad3c93e0) (plain two-bar climax), [IMG-a5b49eeb714f](Rejected_Opportunities/Rejected_Opportunities.md#fmc-30-october-2025--img-a5b49eeb714f) (a huge fall he did not buy).
-- **How sure:** medium to high on the shape, low on timing. Six picks; two show losses. See also the dip-buy pair [IMG-bd927bbd5595](Failed_Setups/Failed_Setups.md#nak-17-july-2025--img-bd927bbd5595-as-capitulation-long) and [CC-006](Comparative_Cases/Valid_vs_Invalid_Entries.md#cc-006--can-versus-nak-dip-buys-into-support-two-days-apart).
-- **Charts:** [successful](Successful_Setups/Reversal.md#capitulation-long) (2), [failed](Failed_Setups/Failed_Setups.md#capitulation-long) (2), [rejected](Rejected_Opportunities/Rejected_Opportunities.md#capitulation-long) (1). Rules: [SET-CAPITULATION-LONG](../02_Methodology/Setups/SET-CAPITULATION-LONG.md).
+- **How sure:** medium to high on the shape, low on timing. Seven picks; two show losses. UPS ([IMG-4a11b7c954e5](Successful_Setups/Reversal.md#ups-30-january-2025--img-4a11b7c954e5)) fell to a marked level in one fast leg, without a doubled volume bar. See also the dip-buy pair [IMG-bd927bbd5595](Failed_Setups/Failed_Setups.md#nak-17-july-2025--img-bd927bbd5595-as-capitulation-long) and [CC-006](Comparative_Cases/Valid_vs_Invalid_Entries.md#cc-006--can-versus-nak-dip-buys-into-support-two-days-apart).
+- **Charts:** [successful](Successful_Setups/Reversal.md#capitulation-long) (3), [failed](Failed_Setups/Failed_Setups.md#capitulation-long) (2), [rejected](Rejected_Opportunities/Rejected_Opportunities.md#capitulation-long) (1). Rules: [SET-CAPITULATION-LONG](../02_Methodology/Setups/SET-CAPITULATION-LONG.md).
 
 #### Daily over-extended turn
 
@@ -167,10 +167,10 @@ Follow the order of the [roadmap](../04_Manual_Mastery/Learning_Roadmap.md): one
 - **Intraday, before the trigger:** a sharp leg down, weak or lower bounces, a base with a flat floor, averages coming down on to it, volume drying up.
 - **At the trigger:** the floor of the base breaks and volume jumps with the break.
 - **Not visible in the picture:** borrow, tape bids, fills.
-- **Fooled by:** a flush into daily support that turns straight up with no base ([IMG-7b3f3136016f](Look_Alikes.md#tdoc-27-february-2025--img-7b3f3136016f-as-bouncy-ball-short)). One deep bar into the low is not the base yet. See [CC-021](Comparative_Cases/Taken_vs_Rejected.md#cc-021--open-the-short-he-refused-above-vwap-versus-the-backside-short-at-the-bid) for a refused and a taken OPEN short.
+- **Fooled by:** a flush into daily support that turns straight up with no base ([IMG-7b3f3136016f](Look_Alikes.md#tdoc-27-february-2025--img-7b3f3136016f-as-bouncy-ball-short)). A hard wick at support that is bought: "this is not bouncy ball", he says, "this is price rejection" ([IMG-2645f850466d](Look_Alikes.md#gpus-8-october-2025--img-2645f850466d)). One deep bar into the low is not the base yet. See [CC-021](Comparative_Cases/Taken_vs_Rejected.md#cc-021--open-the-short-he-refused-above-vwap-versus-the-backside-short-at-the-bid) for a refused and a taken OPEN short.
 - **Start with:** [IMG-1e166b12cc45](Successful_Setups/Continuation_Break.md#lumn-21-october-2024--img-1e166b12cc45) (lower highs, then the base low).
-- **How sure:** seven charts. No failed short with a price chart was found, so the look of a failure is UNKNOWN. Later status lines show NIO back above its broken level.
-- **Charts:** [successful](Successful_Setups/Continuation_Break.md#bouncy-ball-short) (2), [rejected](Rejected_Opportunities/Rejected_Opportunities.md#bouncy-ball-short) (1), [missed](Missed_Opportunities/Missed_Opportunities.md#bouncy-ball-short) (1), [look-alikes](Look_Alikes.md#bouncy-ball-short) (1). Rules: [SET-BOUNCY-BALL-SHORT](../02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md).
+- **How sure:** eight charts. No failed short with a price chart was found, so the look of a failure is UNKNOWN. Later status lines show NIO back above its broken level.
+- **Charts:** [successful](Successful_Setups/Continuation_Break.md#bouncy-ball-short) (2), [rejected](Rejected_Opportunities/Rejected_Opportunities.md#bouncy-ball-short) (1), [missed](Missed_Opportunities/Missed_Opportunities.md#bouncy-ball-short) (1), [look-alikes](Look_Alikes.md#bouncy-ball-short) (2). Rules: [SET-BOUNCY-BALL-SHORT](../02_Methodology/Setups/SET-BOUNCY-BALL-SHORT.md).
 
 #### Bouncy ball long
 
@@ -180,10 +180,10 @@ Follow the order of the [roadmap](../04_Manual_Mastery/Learning_Roadmap.md): one
 - **Intraday, before the trigger:** a leg up. Small bars with flat tops, shallow dips, quiet volume, often resting on rising averages or VWAP.
 - **At the trigger:** a fast green bar through the flat top, with a jump in volume.
 - **Not visible in the picture:** fills, news.
-- **Fooled by:** a choppy climb with long wicks and no pause ([IMG-d780fed339fa](Rejected_Opportunities/Rejected_Opportunities.md#rgti-16-july-2025--img-d780fed339fa-as-bouncy-ball-long)). A hard wick at support ([IMG-2645f850466d](Look_Alikes.md#gpus-8-october-2025--img-2645f850466d)) is rejection by buyers, not a weak pullback.
+- **Fooled by:** a choppy climb with long wicks and no pause ([IMG-d780fed339fa](Rejected_Opportunities/Rejected_Opportunities.md#rgti-16-july-2025--img-d780fed339fa-as-bouncy-ball-long)).
 - **Start with:** [IMG-312be8ea5016](Successful_Setups/Continuation_Break.md#aiio-24-september-2025--img-312be8ea5016) (textbook flat top, 1-minute).
-- **How sure:** seven charts, no documented losing trade. The base ranges from one bar to about an hour.
-- **Charts:** [successful](Successful_Setups/Continuation_Break.md#bouncy-ball-long) (3), [missed](Missed_Opportunities/Missed_Opportunities.md#bouncy-ball-long) (1), [rejected](Rejected_Opportunities/Rejected_Opportunities.md#bouncy-ball-long) (1), [look-alikes](Look_Alikes.md#bouncy-ball-long) (1). Rules: [SET-BOUNCY-BALL-LONG](../02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md).
+- **How sure:** six charts, no documented losing trade. The base ranges from one bar to about an hour.
+- **Charts:** [successful](Successful_Setups/Continuation_Break.md#bouncy-ball-long) (3), [missed](Missed_Opportunities/Missed_Opportunities.md#bouncy-ball-long) (1), [rejected](Rejected_Opportunities/Rejected_Opportunities.md#bouncy-ball-long) (1). Rules: [SET-BOUNCY-BALL-LONG](../02_Methodology/Setups/SET-BOUNCY-BALL-LONG.md).
 
 #### Breakdown short
 
@@ -262,8 +262,8 @@ Follow the order of the [roadmap](../04_Manual_Mastery/Learning_Roadmap.md): one
 - **Not visible in the picture:** bids on the tape, the news, the index, and higher daily levels.
 - **Fooled by:** yesterday's level lost on a slide ([IMG-d403378c0fef](Look_Alikes.md#gpus-9-october-2025--img-d403378c0fef)), and a fast leg that bases and breaks. The first real bounce is what separates them.
 - **Start with:** [IMG-2645f850466d](Successful_Setups/Pullback_and_Support.md#gpus-8-october-2025--img-2645f850466d) (rejection and retest), [IMG-1af37e0fbabd](Failed_Setups/Failed_Setups.md#fubo-8-january-2025--img-1af37e0fbabd-as-support-long--false-breakdown-long) (failed first try, then the better one).
-- **How sure:** medium. Seven picks. Results are mostly unknown, and whether to buy the touch or wait for the base is still open (CON-420).
-- **Charts:** [successful](Successful_Setups/Pullback_and_Support.md#support-long--false-breakdown-long) (3), [failed](Failed_Setups/Failed_Setups.md#support-long--false-breakdown-long) (1), [missed](Missed_Opportunities/Missed_Opportunities.md#support-long--false-breakdown-long) (2), [look-alikes](Look_Alikes.md#support-long--false-breakdown-long) (1). Rules: [SET-SUPPORT-LONG](../02_Methodology/Setups/SET-SUPPORT-LONG.md).
+- **How sure:** medium. Six picks. Results are mostly unknown, and whether to buy the touch or wait for the base is still open (CON-420).
+- **Charts:** [successful](Successful_Setups/Pullback_and_Support.md#support-long--false-breakdown-long) (2), [failed](Failed_Setups/Failed_Setups.md#support-long--false-breakdown-long) (1), [missed](Missed_Opportunities/Missed_Opportunities.md#support-long--false-breakdown-long) (2), [look-alikes](Look_Alikes.md#support-long--false-breakdown-long) (1). Rules: [SET-SUPPORT-LONG](../02_Methodology/Setups/SET-SUPPORT-LONG.md).
 
 ### Opening setups
 
@@ -300,11 +300,11 @@ Follow the order of the [roadmap](../04_Manual_Mastery/Learning_Roadmap.md): one
 - **Daily chart:** the side following the daily gap is only a preference. Both sides can be planned; the side that breaks is traded.
 - **Intraday, before the trigger:** bars after 09:30 holding a range, a flat edge tested, sometimes the same price already flat in premarket.
 - **At the trigger:** a bar closes through the edge, usually with volume.
-- **Not visible in the picture:** the fill and movement inside the breakout bar ([IMG-ed27406425eb](Failed_Setups/Failed_Setups.md#uncy-10-june-2025--img-ed27406425eb)).
+- **Not visible in the picture:** the fill and movement inside the breakout bar ([IMG-ed27406425eb](Successful_Setups/Opening.md#uncy-10-june-2025--img-ed27406425eb)).
 - **Fooled by:** an opening drive ([IMG-331242ab90cd](Look_Alikes.md#capr-25-september-2024--img-331242ab90cd)). The separating feature: no range forms after the bell.
 - **Start with:** [IMG-4c5db26629be](Successful_Setups/Opening.md#snow-22-august-2024--img-4c5db26629be) (short, clear edge), [IMG-f3b5ba03e994](Successful_Setups/Opening.md#buru-15-october-2025--img-f3b5ba03e994) (long, cut at the decision).
 - **How sure:** seven picked charts. No documented losing opening range trade with a chart was found. The range can be narrow (BURU) or wide (SMR).
-- **Charts:** [successful](Successful_Setups/Opening.md#opening-range-breakout--breakdown) (2), [failed](Failed_Setups/Failed_Setups.md#opening-range-breakout--breakdown) (1), [missed](Missed_Opportunities/Missed_Opportunities.md#opening-range-breakout--breakdown) (1), [look-alikes](Look_Alikes.md#opening-range-breakout--breakdown) (1). Rules: [SET-OPENING-RANGE-BREAK](../02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md).
+- **Charts:** [successful](Successful_Setups/Opening.md#opening-range-breakout--breakdown) (3), [missed](Missed_Opportunities/Missed_Opportunities.md#opening-range-breakout--breakdown) (1), [look-alikes](Look_Alikes.md#opening-range-breakout--breakdown) (1). Rules: [SET-OPENING-RANGE-BREAK](../02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md).
 
 #### Trapped gap
 
@@ -340,12 +340,12 @@ Follow the order of the [roadmap](../04_Manual_Mastery/Learning_Roadmap.md): one
 
 - **Daily chart:** day one is the event bar; note whether it closed near its high or near its low.
 - **Intraday, before the trigger:** day one's levels drawn; where the premarket sits against them; a first test after the open.
-- **At the trigger:** a weak bounce fails at the level (short), or price dips to it and reclaims it fast (long).
+- **At the trigger:** a weak bounce fails at the level (short), or price dips to it and reclaims it fast (long). A plan for the break of the day-one high can turn into this dip ([IMG-195c5e350ace](Successful_Setups/Multi_Day.md#can-15-july-2025--img-195c5e350ace)).
 - **Not visible in the picture:** day one's news, borrow and the plan made the night before.
 - **Fooled by:** a level that held yesterday and breaks today because price arrives sliding ([IMG-d403378c0fef](Successful_Setups/Multi_Day.md#gpus-9-october-2025--img-d403378c0fef) against [IMG-2645f850466d](Successful_Setups/Pullback_and_Support.md#gpus-8-october-2025--img-2645f850466d)).
 - **Start with:** [IMG-a3d7ee4394ce](Successful_Setups/Multi_Day.md#iq-23-august-2024--img-a3d7ee4394ce) (day-one low, weak bounce), [IMG-f8f61c304f97](Missed_Opportunities/Missed_Opportunities.md#tigr-4-october-2024--img-f8f61c304f97) (day-one high turns to support).
-- **How sure:** medium. Five picks. No losing day-two trade by him is documented; [IMG-c22acfcb196d](Failed_Setups/Failed_Setups.md#prqr-17-october-2024--img-c22acfcb196d) is poor handling, not a loss.
-- **Charts:** [successful](Successful_Setups/Multi_Day.md#second-day-play) (2), [failed](Failed_Setups/Failed_Setups.md#second-day-play) (1), [missed](Missed_Opportunities/Missed_Opportunities.md#second-day-play) (1), [look-alikes](Look_Alikes.md#second-day-play) (1). Rules: [SET-SECOND-DAY-PLAY](../02_Methodology/Setups/SET-SECOND-DAY-PLAY.md).
+- **How sure:** medium. Five picks. No losing day-two trade by him is documented; [IMG-c22acfcb196d](Successful_Setups/Multi_Day.md#prqr-17-october-2024--img-c22acfcb196d) is poor handling, not a loss.
+- **Charts:** [successful](Successful_Setups/Multi_Day.md#second-day-play) (4), [missed](Missed_Opportunities/Missed_Opportunities.md#second-day-play) (1). Rules: [SET-SECOND-DAY-PLAY](../02_Methodology/Setups/SET-SECOND-DAY-PLAY.md).
 
 ### Range trades
 
@@ -353,7 +353,7 @@ Follow the order of the [roadmap](../04_Manual_Mastery/Learning_Roadmap.md): one
 
 **In one look:** after a large move, price bounces between two edges and he trades from edge to edge.
 
-- **Daily chart:** UNKNOWN, except that BBY had a large gap down ([IMG-fd4f2fbd1f6c](Successful_Setups/Range.md#bby-4-march-2025--img-fd4f2fbd1f6c)).
+- **Daily chart:** UNKNOWN, except that BBY had gapped down about 8% ([IMG-fd4f2fbd1f6c](Successful_Setups/Range.md#bby-4-march-2025--img-fd4f2fbd1f6c)).
 - **Intraday, before the trigger:** a big move first. Then both edges touched more than once, with volume falling.
 - **At the trigger:** no break. The trade is at an edge: buy low, sell high.
 - **Not visible in the picture:** bids, offers, fills, size.

@@ -633,9 +633,9 @@ Six more were found while the later evidence was compared with the frozen rules.
 
 ### CON-405 · Bouncy ball short daily condition versus the A+ NFE case
 - **Position A:** The frozen bouncy ball rules ask for a gap down or an over-extended up move (with a listed intraday run-up exception).
-- **Position B:** NFE, graded A+ (18 March), was in a daily downtrend with neither; DVLT (9 January) faded a gap up.
+- **Position B:** NFE, graded A+ (18 March), was in a daily downtrend with neither; DVLT (9 January) faded a gap up. Older examples point the same way: ABR (21 February 2025) and NU (15 November 2024) had neither, as far as their charts show.
 - **Possible explanation:** The daily condition cannot be mandatory. What replaces it, perhaps a drive into support then a consolidation, is not stated.
-- **Evidence:** EV-R-20260319-001-a, EV-R-20260319-004-a, EV-R-20260110-004-a
+- **Evidence:** EV-R-20260319-001-a, EV-R-20260319-004-a, EV-R-20260110-004-a, EV-R-20250222-009-a, EV-R-20241116-009-a
 - **Status:** OPEN (impact on decisions: medium)
 <!-- later-evidence:end register -->
 

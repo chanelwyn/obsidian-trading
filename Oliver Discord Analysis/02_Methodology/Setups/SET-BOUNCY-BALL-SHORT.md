@@ -63,8 +63,9 @@ As in the parent entry (section 4). Short-specific points:
 
 ## 5. Stock selection requirements
 
-- Only two contexts qualify: "如果唔係gap down, 或daily over extended up trend, 我唔會去搵bouncy ball breakdown ... study more daily chart" (‘if it is not a gap down or a daily over-extended uptrend, I won't look for a bouncy ball breakdown’). Stated once, after the close on 2025-09-30, as a correction to a student. Earlier examples fit it where the context is documented: gap downs (TIGR 2024-10-14, NU and OKLO 2024-11-15, ABR, IOVA, NFE, HIMS after news) and daily over-extension (CRCL, ELBM). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20241015-007-a, EV-R-20241116-009-a, EV-R-20250222-009-a, EV-R-20250909-009-a, EV-R-20250703-003-a
+- Only two contexts qualify: "如果唔係gap down, 或daily over extended up trend, 我唔會去搵bouncy ball breakdown ... study more daily chart" (‘if it is not a gap down or a daily over-extended uptrend, I won't look for a bouncy ball breakdown’). Stated once, after the close on 2025-09-30, as a correction to a student. [EXPLICIT · MEDIUM] EV-S-20251001-006-a
 - **Later evidence:** read it as a preference. NFE (daily downtrend, no gap down) and DVLT (a gap up that had faded) were outside both contexts (section 28). EV-R-20260319-004-a, EV-R-20260110-004-a
+- Earlier examples fit it only in part. Gap downs on news: IOVA (2025-02-28), HIMS (2025-06-23) and NFE (2025-09-08). Daily over-extension: CRCL and ELBM. Outside both, as far as the charts show: ABR (2025-02-21, his "perfect example") opened at the level of the day before, in a weak daily, and collapsed after 10:00; NU (2024-11-15) opened about 1.4% lower. For TIGR (2024-10-14) and OKLO (2024-11-15) the charts show a drop from the open, not a gap. [OBSERVED · MEDIUM] EV-R-20250222-009-a, EV-R-20241116-009-a, EV-R-20241015-007-a, EV-R-20241116-013-a, EV-R-20250301-027-a, EV-R-20250624-015-a, EV-R-20250909-009-a, EV-R-20250703-003-a
 - A gap down alone is not enough (CON-229). [EXPLICIT · MEDIUM] EV-R-20250228-002-a, EV-R-20250312-010-a
 - Scanner list A of his Trade Ideas layout ("Bouncy Ball", down at least 8% from the prior close) fits this side (parent section 5); that the list serves the short form is my inference. [INFERRED · LOW] EV-S-20241231-001-d
 - The short must be available: TIGR (broker would not allow it), CRCL (Schwab would not), YYAI (unsure), ALTS (SSR, no fills). [EXPLICIT · MEDIUM] EV-R-20241015-004-a, EV-R-20250703-008-a, EV-R-20251010-054-a, EV-R-20250903-009-a
@@ -94,7 +95,7 @@ As in the parent entry (section 8). On the short charts I viewed (TIGR IMG-02e91
 
 As in the parent entry (section 9), stated for the short side:
 
-- **No longer a condition, a preference since the later evidence (section 28).** Gap down or daily over-extended uptrend. Stated once (2025-09-30); HE 2024-09-24 was taken from an intraday run-up rather than a gap down (section 24). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20240925-006-a
+- **No longer a condition, a preference since the later evidence (section 28).** Gap down or daily over-extended uptrend. Stated once (2025-09-30); HE 2024-09-24 was taken from an intraday run-up rather than a gap down (section 24), and two more early examples had neither (section 5). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20240925-006-a
 - Intraday weakness or downtrend before the base. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a
 - A weak bounce or base that "can't bounce" at a support level. [EXPLICIT · HIGH] EV-S-20241226-003-a, EV-R-20250722-025-a, EV-R-20241015-007-a
 - The stock is in play and can be shorted. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20250429-018-a, EV-R-20250903-009-a
@@ -199,7 +200,7 @@ The short misses with Oliver's words and charts are in the [parent table](SET-BO
 |---|---|---|---|---|---|---|
 | 2024-10-14 | TIGR | TRD-20241014-TIGR-01; EV-R-20241015-007-a | IMG-02e91462366b | Flat base just above the day low | Break about 12:16; he had switched off and could not short at his broker | "this is super easy" |
 | 2024-10-16 | TPST | TRD-20241016-TPST-01; EV-R-20241017-021-a | IMG-43859cc98c17 | Fade under VWAP, small base | Long red breakdown bar | "another easy money I missed" |
-| 2025-02-21 | ABR | TRD-20250221-ABR-01; EV-R-20250222-009-a | IMG-f3b98217ae6f | Earnings gap down, weak bounce | Further slide (chart) | "perfect example" |
+| 2025-02-21 | ABR | TRD-20250221-ABR-01; EV-R-20250222-009-a | IMG-f3b98217ae6f | Collapse on earnings day (no gap at the open), weak bounce | Further slide (chart) | "perfect example" |
 
 ## 24. Exceptions and discretionary variations
 

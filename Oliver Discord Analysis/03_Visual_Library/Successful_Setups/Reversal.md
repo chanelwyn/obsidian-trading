@@ -37,7 +37,7 @@ The setup: [SET-CAPITULATION](../../02_Methodology/Setups/SET-CAPITULATION.md). 
 
 - **Decision point:** Unknown. No entry is marked; the labelled climax is the 13:30 bar.
 - **Visible then:** Flat near 1.35 until 12:50, then an accelerating run. About 13:30 a bar reaches 2.08 and leaves a long upper wick on about 3.5M shares, the heaviest of the day, far above VWAP.
-- **Afterwards:** Price falls through the fast averages to about 1.42-1.50 by 14:00; a bracket marks 20%.
+- **Afterwards:** Price falls through the averages and VWAP to about 1.45 by 14:08; a bracket marks 20%.
 - **Notice:** An upside climax: steeper bars, volume two to three times, then a wick. The turn is visible only from the next bars.
 - **Caution:** Study chart drawn afterwards; execution is not documented. Status line shows 15:20, later than the last bar.
 - **Record:** TRD-20250724-ESPR-01: the record does not say whether he traded it; result not stated. EV-R-20250725-001-a, EV-R-20250725-005-a
@@ -70,7 +70,7 @@ The setup: [SET-CAPITULATION-SHORT](../../02_Methodology/Setups/SET-CAPITULATION
 
 ## Capitulation long
 
-The setup: [SET-CAPITULATION-LONG](../../02_Methodology/Setups/SET-CAPITULATION-LONG.md). Charts here: 2.
+The setup: [SET-CAPITULATION-LONG](../../02_Methodology/Setups/SET-CAPITULATION-LONG.md). Charts here: 3.
 
 ### PROK, 14 July 2025 · IMG-1e15ad3c93e0
 
@@ -82,6 +82,17 @@ The setup: [SET-CAPITULATION-LONG](../../02_Methodology/Setups/SET-CAPITULATION-
 - **Notice:** Two bars far longer than all before, with volume about three times the earlier bars, after a fall that was already steep.
 - **Caution:** The status line gives away the bounce. He posted it as an example; no fill is stated. The first doubled bar was not the last one.
 - **Record:** TRD-20250714-PROK-01: the record does not say whether he traded it; result not stated. EV-R-20250715-016-a, EV-R-20250715-019-a
+
+### UPS, 30 January 2025 · IMG-4a11b7c954e5
+
+![UPS, 30 January 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-88141fbe14ea1773.png)
+
+- **Decision point:** The circled bar just after 09:32 at the 113.24 line.
+- **Visible then:** A large gap down. Premarket low line at 113.24. Open pop to about 117.9, then two red bars fall straight to the line on about 890K and 730K.
+- **Afterwards:** Nothing. The picture stops at the touch. He states a bid at 113 and a leg to about 114.50.
+- **Notice:** One fast leg into a level marked before the open. He calls it a capitulation long, though no volume bar doubled.
+- **Caution:** Status line shows 09:04, an earlier bar. The daily chart and news behind the gap are not visible.
+- **Record:** TRD-20250130-UPS-02: he traded it; result: win, stated by him. EV-R-20250131-023-a, EV-R-20250131-026-a, EV-R-20250131-028-a
 
 ### BULL, 8 October 2025 · IMG-fa24f32d8d12
 
@@ -114,7 +125,7 @@ The setup: [SET-DAILY-OVEREXTENDED-TURN](../../02_Methodology/Setups/SET-DAILY-O
 ![RZLV, 11 September 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-9ff0ba7ea1e9dd51.png)
 
 - **Decision point:** The first red bar after the spike high, about 09:37, near 7.30.
-- **Visible then:** Premarket flat near 6.6, gap-and-run to about 7.36, then a red bar. Daily panel ([IMG-fc04b2f44d2a](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-a051b29610e8d87e.png)): five or so large green days from about 3 to above 7.
+- **Visible then:** Premarket flat near 6.6, an opening run to about 7.36, then a red bar. Daily panel ([IMG-fc04b2f44d2a](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-a051b29610e8d87e.png)): five or so large green days from about 3 to above 7.
 - **Afterwards:** Cover diamonds near 7.08 and 6.74; price then recovers to about 7.35 by 10:15.
 - **Notice:** Daily stretched plus a failed opening drive. The entry is on the first bar that breaks the bar before it.
 - **Caution:** The same day later returned to the entry area, so the exits mattered. The diamonds are a tool's fill marks; nothing names the account.

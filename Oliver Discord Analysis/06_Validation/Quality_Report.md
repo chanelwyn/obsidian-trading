@@ -37,7 +37,7 @@ How well the work was checked, what the checks found, and how far to trust the r
 | Principles | 350 |
 | Contradictions | 131: 70 explained or corrected, 6 settled, 18 lean to one side, 37 open |
 | Glossary terms | 160 |
-| Examples and counterexamples for the assistant | 793 and 652 |
+| Examples and counterexamples for the assistant | 793 and 653 |
 | Difficult points passed on for a second look | 102: 71 resolved, 31 unresolved |
 
 <!-- counts:end -->
@@ -57,7 +57,7 @@ How well the work was checked, what the checks found, and how far to trust the r
 
 ## Checks by reading
 
-All of these were done by AI agents that had not written what they checked. The one exception is the last row, where the coordinator marked the answers.
+All of these were done by AI agents that had not written what they checked, with two exceptions: the coordinator checked the word ‘gap’ and marked the answers of the assistant.
 
 | Check | Size | Result | What was done |
 |---|---|---|---|
@@ -67,6 +67,8 @@ All of these were done by AI agents that had not written what they checked. The 
 | Frozen rules against later posts ([Holdout_Rule_Check.md](Holdout_Rule_Check.md)) | 133 rules and conditions, 66 checked twice | 49 supported, 67 extended, 3 contradicted, 14 not seen | later evidence added to each rule |
 | Older rulebook and vault notes ([Existing_Rulebook_Comparison.md](Existing_Rulebook_Comparison.md)) | 432 statements, 24 read twice | 204 confirmed, 122 overstated, 41 contradicted | list of corrections for the notes |
 | Final audit | 225 claims written after the freeze | 148 correct, 38 small faults, 36 partly right, 3 wrong | 287 records and many texts corrected |
+| Chart library on the pictures ([P9-ACR-V.md](../08_Intermediate/Agent_Reports/P9-ACR-V.md)) | 36 of 140 entries | 9 correct, 16 small faults, 10 partly right, 1 wrong | all corrected; the other 104 compared with the trade records by script |
+| The word ‘gap’ in chart notes ([P9-GAP.md](../08_Intermediate/Agent_Reports/P9-GAP.md)) | 491 chart records | wrong in 131 charts and in 71 trade and evidence records | corrected; one condition of the bouncy-ball short is weaker than thought |
 | Reading of all trade records for hindsight | 792 records | 340 fields in 272 trades held something known only later | moved or reworded |
 | Assistant ([Assistant_Acceptance.md](Assistant_Acceptance.md)) | 15 prompts, 2 models, 5 rounds | every point met in 13 and 12 of 15; nothing forbidden in the last three rounds | package repaired after each round |
 
@@ -89,7 +91,7 @@ All of these were done by AI agents that had not written what they checked. The 
 |---|---|
 | Form of all records, 148 batches | pass |
 | IDs in 136 documents exist, later evidence only in marked places | pass |
-| Words in double quotation marks occur in the archive | 6,200 found, 0 missing |
+| Words in double quotation marks occur in the archive | 6,210 found, 0 missing |
 | Counts and timing lines quoted in the text | current |
 | Links | no broken link |
 | Generated pages, assistant data, audit tables | equal to a fresh build |
@@ -108,6 +110,7 @@ These slipped through several checks. They show where others may still hide.
 2. **Hindsight in ‘known before the decision’.** Every third trade record held some. Reviews are written afterwards, and the first readers did not always separate the two.
 3. **Doubtful blind-test cases.** In 17 of 34 the picture, a statement or the key had a weak point. The judges had not been asked about that.
 4. **Rules stated too strictly.** One remark about one stock easily becomes a rule. The older rulebook has the same fault more often.
+5. **‘Gap’ written for a long first bar.** A reviewer found it on four of 36 pictures of the library. The check of all such notes then found it on 131. Other words of the chart notes have not been checked one by one like this.
 
 ## Completion criteria of the brief
 

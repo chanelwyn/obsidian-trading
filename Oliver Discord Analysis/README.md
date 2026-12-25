@@ -67,7 +67,7 @@ Whole archive:
 | Principles | 350 |
 | Contradictions | 131: 70 explained or corrected, 6 settled, 18 lean to one side, 37 open |
 | Glossary terms | 160 |
-| Examples and counterexamples for the assistant | 793 and 652 |
+| Examples and counterexamples for the assistant | 793 and 653 |
 | Difficult points passed on for a second look | 102: 71 resolved, 31 unresolved |
 
 <!-- counts:end -->

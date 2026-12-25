@@ -45,9 +45,9 @@ FOLDER = {"clear_example": "Successful_Setups", "second_example": "Successful_Se
 INTRO = {
     "Successful_Setups": "The setup formed, and price then moved as he describes. A few charts stop before the move. "
                          "‘Successful’ speaks about the chart. Whether money was made is under ‘Record’, and often it is not stated.",
-    "Failed_Setups": "The setup, or something close to it, was traded and did not work. Study these longer than the winners: "
-                     "before the last bars, several of them look the same.",
-    "Rejected_Opportunities": "He looked at the chart and passed, or told a student why it was no trade. "
+    "Failed_Setups": "The setup, or something close to it, formed and did not work. He traded most of them; ‘Why here’ says where not. "
+                     "Study these longer than the winners: before the last bars, several of them look the same.",
+    "Rejected_Opportunities": "He looked at the chart and passed, his plan never triggered, or he told a student why it was no trade. "
                               "The reason matters more than what price did next.",
     "Missed_Opportunities": "The setup was there and he did not take it, came too late or saw it only afterwards. "
                             "Most were marked after the session, so the entry looks easier than it was.",
@@ -102,6 +102,22 @@ class Library:
         for p in self.picks:
             self.place.setdefault((p["setup_id"], p["img_id"]), p)
             self.place.setdefault(p["img_id"], p)
+        odd = [f"{p['img_id']} {p['setup_id']} {p['kind']}" for p in self.picks if not (p.get("why_here") or self.fits_record(p))]
+        if odd:
+            sys.exit("these entries do not fit their trade record; correct them or explain them in why_here: " + "; ".join(odd))
+
+    def fits_record(self, p):
+        """Do the kind and the setup of an entry agree with the record of its trade? (A look-alike differs on purpose.)"""
+        if not p["trade_id"] or p["kind"] == "look_alike":
+            return True
+        t, x = self.trades[p["trade_id"]], self.examples[p["trade_id"]]
+        status, result = t["status"], (t.get("outcome") or {}).get("result")
+        good = status != "rejected" and result != "loss"
+        kind = {"clear_example": good, "second_example": good, "missed": status == "missed", "rejected": status == "rejected",
+                "failed": status in ("taken", "unclear", "student_trade") and result != "win"}[p["kind"]]
+        family = {p["setup_id"], self.setups[p["setup_id"]]["parent"]}
+        family |= {s for s, v in self.setups.items() if v["parent"] == p["setup_id"]}
+        return kind and bool(family & {*x["setup_ids"], *x["setup_ids_by_side"]})
 
     # -------------------------------------------------- names and places
 
@@ -173,6 +189,8 @@ class Library:
                  f"- **Notice:** {self.refs(stop(p['notice']), page, p['setup_id'])}",
                  f"- **Caution:** {self.refs(stop(p['caution']), page, p['setup_id'])}",
                  f"- **Record:** {self.record_line(p)}"]
+        if p.get("why_here"):
+            lines.append(f"- **Why here:** {self.refs(stop(p['why_here']), page, p['setup_id'])}")
         return "\n".join(lines) + "\n"
 
     def gallery(self, page, title, intro, picks, later=False):

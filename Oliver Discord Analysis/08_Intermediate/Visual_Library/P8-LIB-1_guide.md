@@ -16,7 +16,7 @@
 - **Not visible in the picture:** bad news, the bid and ask, the index, and whether a bigger bar is still to come.
 - **Fooled by:** a doubled bar that is followed by a bigger one (IMG-901703d6c333; CC-018), and a fast leg that turns into a base and breaks (IMG-fce3881e8ebc).
 - **Start with:** IMG-1e15ad3c93e0 (plain two-bar climax), IMG-a5b49eeb714f (a huge fall he did not buy).
-- **How sure:** medium to high on the shape, low on timing. Six picks; two show losses. See also the dip-buy pair IMG-bd927bbd5595 and CC-006.
+- **How sure:** medium to high on the shape, low on timing. Seven picks; two show losses. UPS (IMG-4a11b7c954e5) fell to a marked level in one fast leg, without a doubled volume bar. See also the dip-buy pair IMG-bd927bbd5595 and CC-006.
 
 ## SET-CAPITULATION-SHORT · Shorting the buying climax
 **In one look:** a stretched run goes vertical and then shows that it cannot continue.
@@ -82,7 +82,7 @@
 **In one look:** yesterday's mover, traded today around the high, low or key level that yesterday left.
 - **Daily chart:** day one is the event bar; note whether it closed near its high or near its low.
 - **Intraday, before the trigger:** day one's levels drawn; where the premarket sits against them; a first test after the open.
-- **At the trigger:** a weak bounce fails at the level (short), or price dips to it and reclaims it fast (long).
+- **At the trigger:** a weak bounce fails at the level (short), or price dips to it and reclaims it fast (long). A plan for the break of the day-one high can turn into this dip (IMG-195c5e350ace).
 - **Not visible in the picture:** day one's news, borrow and the plan made the night before.
 - **Fooled by:** a level that held yesterday and breaks today because price arrives sliding (IMG-d403378c0fef against IMG-2645f850466d).
 - **Start with:** IMG-a3d7ee4394ce (day-one low, weak bounce), IMG-f8f61c304f97 (day-one high turns to support).
@@ -106,7 +106,7 @@
 - **Not visible in the picture:** bids on the tape, the news, the index, and higher daily levels.
 - **Fooled by:** yesterday's level lost on a slide (IMG-d403378c0fef), and a fast leg that bases and breaks (IMG-fce3881e8ebc). The first real bounce is what separates them.
 - **Start with:** IMG-2645f850466d (rejection and retest), IMG-1af37e0fbabd (failed first try, then the better one).
-- **How sure:** medium. Seven picks. Results are mostly unknown, and whether to buy the touch or wait for the base is still open (CON-420).
+- **How sure:** medium. Six picks. Results are mostly unknown, and whether to buy the touch or wait for the base is still open (CON-420).
 
 ## Reading tips across setups
 1. Read the time axis as US Eastern. Grey areas are outside regular hours; the white area starts at 09:30.

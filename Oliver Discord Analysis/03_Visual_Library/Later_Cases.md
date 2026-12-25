@@ -46,8 +46,8 @@ The setup: [SET-BOUNCY-BALL](../02_Methodology/Setups/SET-BOUNCY-BALL.md). Chart
 ![ORBS, 10 March 2026, 2m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-68447db25377bb09.png)
 
 - **Decision point:** The right edge, about 10:24, after one large red bar towards 0.76.
-- **Visible then:** Gap down, selling from the open, a 0.76 low line, a small bounce, then one fast deep bar back towards the line.
-- **Afterwards:** Not drawn. The red zigzag is his planned path, not price.
+- **Visible then:** No real gap: the first bar crashes from 1.01 to 0.84, more selling, a 0.76 low line, a small bounce, then one fast deep bar back towards the line.
+- **Afterwards:** Not drawn; the zigzag is his plan. The next bar broke 0.76 on heavy volume, price reclaimed it, and he bought ([IMG-f01cb98e36ac](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-fc90612fe263d5a0.png)).
 - **Notice:** He would not chase the deep bar. He wanted one or two small bars at 0.76 first.
 - **Caution:** The drawn zigzag runs past the last bar and can be mistaken for what happened.
 - **Record:** TRD-20260310-ORBS-01: he passed; no result to report. EV-R-20260311-004-a, EV-R-20260311-006-a
@@ -115,6 +115,7 @@ The setup: [SET-BREAKOUT-LONG](../02_Methodology/Setups/SET-BREAKOUT-LONG.md). C
 - **Notice:** Oliver rated this low expected value: a straight run into the break with no flag, and nothing on the daily to buy.
 - **Caution:** A student's chart with the student's own notes and markers, not Oliver's trade. The daily panel already includes the day's close.
 - **Record:** TRD-20260130-UAMY-01: a student's trade or idea; result not stated. EV-S-20260131-031-a, EV-S-20260131-033-a
+- **Why here:** A student traded it. Oliver explained why he would not have.
 
 ## Opening range breakout / breakdown
 
@@ -140,11 +141,12 @@ The setup: [SET-OPENING-RANGE-BREAK](../02_Methodology/Setups/SET-OPENING-RANGE-
 ![OLMA, 9 March 2026, 2m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-7bee167555d8f875.png)
 
 - **Decision point:** The drawn short plan under ~13.4, about 09:36.
-- **Visible then:** A tight opening range under 14 with a drawn short path: break about 13.4, bounce at 13, then a second break.
+- **Visible then:** An opening range of about 13.4 to 14.05, with one wick to 13.0, and a drawn short path: break about 13.4, bounce at 13, then a second break.
 - **Afterwards:** [IMG-bfc79d425327](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-cf1a77ed889595de.png) shows a green bar instead. No break.
-- **Notice:** Both sides were planned. A level that does not break is not traded.
+- **Notice:** Both sides were planned. The short never triggered, so there was nothing to take. He bought the break of 14 instead.
 - **Caution:** The drawn path is a forecast, not price. His message says 13.50; the line sits near 13.40.
 - **Record:** TRD-20260309-OLMA-02: he only watched; no result to report. EV-R-20260310-018-a, EV-R-20260310-020-a
+- **Why here:** The short was planned and never triggered, so the record says ‘watched’.
 
 ## Trapped gap
 
@@ -183,7 +185,7 @@ The setup: [SET-TRAPPED-GAP](../02_Methodology/Setups/SET-TRAPPED-GAP.md). Chart
 ![DVLT, 19 March 2026, 2m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-fccd76db78e9251b.png)
 
 - **Decision point:** The circle on the ~0.78 line, to be broken at 09:30.
-- **Visible then:** Premarket only: six marked lower highs under a flat support line near 0.78, price resting just above it.
+- **Visible then:** Extended hours only: six marked, falling highs above a flat support line near 0.78, price resting just above it.
 - **Afterwards:** Not drawn. The status line shows 10:08 near 0.756.
 - **Notice:** With the daily trap already set, the premarket gives the trigger: falling highs onto a flat floor.
 - **Caution:** The daily trap is on other images, such as [IMG-c449bed42654](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-3c21f211a628a0d1.png). No VWAP or legend is shown.
