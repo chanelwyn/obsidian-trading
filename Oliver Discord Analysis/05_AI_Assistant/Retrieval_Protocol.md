@@ -2,7 +2,7 @@
 title: Assistant retrieval protocol
 type: assistant
 status: draft
-version: 1.1
+version: 1.2
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -24,7 +24,7 @@ All are built by [build_assistant.py](../07_Scripts/build_assistant.py). Do not 
 | [Counterexamples.jsonl](Counterexamples.jsonl) | exception, failure, pass, look-alike, compared pair, later contradiction | Why might this reading be wrong? | `CX-` |
 | [Evidence_Records.jsonl](Evidence_Records.jsonl) | evidence record, question with its answer | What do the words behind a cited ID say, who wrote them and when? | `EV-`, `QA-` |
 
-Search the first four with [kb_search.py](../07_Scripts/kb_search.py): `search`, `cases` and `show`. `show SET-…` prints a one-page card of the setup; add `--json` for all its fields. The evidence file is for lookup: `show EV-…` prints the record and lists what cites it, and `quote "…"` finds the records that hold these exact words, or else the nearest ones and the glossary entry about them. It is keyword search (BM25). It finds words, not meaning. If a search finds nothing, try his own terms before you conclude that nothing is documented.
+Search the first four with [kb_search.py](../07_Scripts/kb_search.py): `search`, `cases` and `show`. `show SET-…` prints a one-page card of the setup, with the parent's conditions if it has none of its own; add `--json` for all its fields. A line that later evidence changed ends with a note in square brackets: the note decides. The evidence file is for lookup: `show EV-…` prints the record and lists what cites it, and `quote "…"` finds the records that hold these exact words, or else the nearest ones and the glossary entry about them. It is keyword search (BM25). It finds words, not meaning. If a search finds nothing, try his own terms before you conclude that nothing is documented.
 
 `CX-` numbers follow the build order. They can move when documents change. When you cite a counterexample, cite its `TRD-`, `EV-` or rule IDs as well.
 
@@ -58,7 +58,8 @@ More records do not make a reading stronger. Ten records from one post are one s
 - Prefer a case with the same daily state, gap, news and place against levels over a case with a similar chart shape.
 - Say which points match, which differ and which are unknown.
 - A `cases` filter reads the words of the pre-decision text. A trade that says nothing on a point is left out and counted as unknown. It is not a ‘no’.
-- `--daily` needs the word ‘daily’ in the text. It does not read a chart.
+- `--daily` needs the word ‘daily’ in the text. It does not read a chart, and the words may stand in another clause: read the record.
+- `--gap` looks at the stock. What the text says about the gap of the index does not count.
 
 ## One counterexample for every supporting case
 
@@ -152,11 +153,11 @@ KR-1301 [principle · HIGH · stage S5 · added_after_holdout] A fast leg into a
   The faster and steeper the leg into a held level, the more he expects a bounce: "Speed and slope is
   most important factor to play bounce". A slow move may pass through.
   later: added_later. Written after the framework freeze; not tested out of sample.
-  evidence: EV-S-20260130-015-a, EV-S-20260130-014-a, … | counter: CX-0586, EV-R-20260319-006-a, …
+  evidence: EV-S-20260130-015-a, EV-S-20260130-014-a, … | counter: CX-0565, EV-R-20260319-006-a, …
 KR-1310 [principle · MEDIUM · …] Overrules: news, index, no way to short, stock habit …
 KR-0108 [principle · MEDIUM · …] After an index shock, trade stocks by their relation to the index …
 
-$ python3 kb_search.py show CX-0586
+$ python3 kb_search.py show CX-0565
   limits KR-1301
   what_separated: NFE (EV-R-20260319-006-a), GPUS day 2 (EV-R-20251010-002-a), PONY (…); on NU he
   waited for the short and missed the long (EV-R-20241115-046-a).
@@ -169,13 +170,13 @@ Use: name `KR-1301` as a later rule, give one counter case, and say that the fir
 ```text
 $ python3 kb_search.py cases --side short --base yes --daily downtrend --limit 3
 TRD-20250930-JOBY-01 [example · short · time unknown ET · posted_live · before_freeze · MEDIUM]
-  before · selection_rationale: Not a gap down and not a daily over-extended uptrend.
+  before · selection_rationale: Not taken: no gap down and no over-extended daily uptrend, so nobody would be afraid …
   before · thesis: None: Oliver would not look for a bouncy ball breakdown here.
 TRD-20260318-NFE-01 [example · short · 09:42 ET · told_later · after_freeze · LOW]
   before · market_context: daily downtrend; support 1.03 and 1.00
   before · thesis: Wait out the over-extended drive, then short the bouncy ball into the EMA.
 TRD-20250430-SBUX-01 [example · short · time unknown ET · told_later · before_freeze · LOW] …
--- 3 of 5 matching records shown. 217 trades say nothing about an asked point and are left out (unknown, not 'no').
+-- 3 of 5 matching records shown. 218 trades say nothing about an asked point and are left out (unknown, not 'no').
 ```
 
 Use: the first two disagree about what a daily downtrend allows. That is the contradicted condition `SET-BOUNCY-BALL-SHORT-M1`: the first case (30 September 2025) rests on it, the second (18 March 2026) goes against it. Say both.
@@ -184,11 +185,11 @@ Use: the first two disagree about what a daily downtrend allows. That is the con
 
 ```text
 $ python3 kb_search.py "跌到支持位 反彈 定 跌穿" --type counterexample --setup SET-SUPPORT-LONG --limit 3
-CX-0551 [counterexample · look_alike · recognisable before: unknown] limits SET-SUPPORT-LONG
+CX-0530 [counterexample · look_alike · recognisable before: unknown] limits SET-SUPPORT-LONG
   looked like: XYZ 2025-05-02: Failed day-low breakdown
   what separated: A small bounce that stays near the low means more downside; only a strong rejection is a long
-CX-0553 [counterexample · look_alike · …] TDOC, VTRS 2025-02-27 vs gap-down bouncy-ball shorts …
-CX-0631 [counterexample · compared_pair · recognisable before: partly] …
+CX-0532 [counterexample · look_alike · …] TDOC, VTRS 2025-02-27 vs gap-down bouncy-ball shorts …
+CX-0644 [counterexample · compared_pair · recognisable before: partly] …
   looked like: GPUS 2025-10-08, bought / GPUS 2025-10-09, short
   what separated: … Day 1: hard first bounce and repeated holds. Day 2: slid before the open and broke through at speed
 ```

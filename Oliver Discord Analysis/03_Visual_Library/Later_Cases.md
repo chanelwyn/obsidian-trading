@@ -114,7 +114,7 @@ The setup: [SET-BREAKOUT-LONG](../02_Methodology/Setups/SET-BREAKOUT-LONG.md). C
 - **Afterwards:** A top near 8.55 at about 9:50, a down-triangle near 8.37, then a slide below 7.85.
 - **Notice:** Oliver rated this low expected value: a straight run into the break with no flag, and nothing on the daily to buy.
 - **Caution:** A student's chart with the student's own notes and markers, not Oliver's trade. The daily panel already includes the day's close.
-- **Record:** TRD-20260130-UAMY-01: a student's trade; result not stated. EV-S-20260131-031-a, EV-S-20260131-033-a
+- **Record:** TRD-20260130-UAMY-01: a student's trade or idea; result not stated. EV-S-20260131-031-a, EV-S-20260131-033-a
 
 ## Opening range breakout / breakdown
 

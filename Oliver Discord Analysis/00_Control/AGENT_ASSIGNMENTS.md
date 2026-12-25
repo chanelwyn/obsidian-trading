@@ -66,9 +66,13 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | P8-ACCEPT-H | general-purpose | haiku |  | custom | 2026-12-25T00:14 | 2026-12-25T00:29 | COMPLETED |  |
 | P8-ACCEPT-H2 | general-purpose | haiku |  | custom | 2026-12-25T00:39 | 2026-12-25T01:00 | COMPLETED |  |
 | P8-ACCEPT-H3 | general-purpose | haiku |  | custom | 2026-12-25T00:58 | 2026-12-25T04:04 | COMPLETED |  |
+| P8-ACCEPT-H4 | general-purpose | haiku |  | custom | 2026-12-25T05:01 | 2026-12-25T05:04 | COMPLETED |  |
+| P8-ACCEPT-H5 | general-purpose | haiku |  | custom | 2026-12-25T05:13 | 2026-12-25T05:16 | COMPLETED |  |
 | P8-ACCEPT-S | general-purpose | sonnet |  | custom | 2026-12-25T00:14 | 2026-12-25T00:29 | COMPLETED |  |
 | P8-ACCEPT-S2 | general-purpose | sonnet |  | custom | 2026-12-25T00:39 | 2026-12-25T01:00 | COMPLETED |  |
 | P8-ACCEPT-S3 | general-purpose | sonnet |  | custom | 2026-12-25T00:58 | 2026-12-25T04:04 | COMPLETED |  |
+| P8-ACCEPT-S4 | general-purpose | sonnet |  | custom | 2026-12-25T05:01 | 2026-12-25T05:04 | COMPLETED |  |
+| P8-ACCEPT-S5 | general-purpose | sonnet |  | custom | 2026-12-25T05:13 | 2026-12-25T05:16 | COMPLETED |  |
 | P8-AI-A | knowledge-architect | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-AI-B | knowledge-architect | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-DRILL-1 | education-designer | sonnet | high | custom | 2026-12-24T23:12 | 2026-12-25T00:00 | COMPLETED | 24 charts, 21 setups; six stock-days also used in P8-DRILL-2, to be replaced |
@@ -269,6 +273,6 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 
 ## Status counts
 
-- COMPLETED: 219
+- COMPLETED: 223
 - PENDING: 1
 - VERIFIED: 2

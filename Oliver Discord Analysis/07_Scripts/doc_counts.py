@@ -217,7 +217,7 @@ def checks(c: dict) -> list[tuple[str, list[int]]]:
         (rf"all {num} extracted trades", [c["trades_total"]]),
         (rf"{num} carry a management note", [f["management_note"]]),
         (rf"\*\*{num}\*\* of them carry a recorded mistake", [f["recorded_mistake"]]),
-        (rf"{num}: {num} taken, {num} missed, {num} rejected, {num} watched, {num} hypothetical, {num} student trades, "
+        (rf"{num}: {num} taken, {num} missed, {num} rejected, {num} watched, {num} hypothetical, {num} trades or ideas of students, "
          rf"{num} unclear", [c["trades_total"], n, st["missed"], st["rejected"], st["watched"], st["hypothetical"],
                              st["student_trade"], st["unclear"]]),
         (rf"Results are documented for {num}; {num} have no stated result", [c["results_all_known"], ra["unknown"]]),

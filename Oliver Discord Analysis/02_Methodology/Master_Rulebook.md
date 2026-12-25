@@ -808,7 +808,7 @@ The rules below were frozen on evidence up to 30 November 2025 and then compared
 - **Statement:** A pass states what was missing and stands after the stock moves: PSKY had no climax ("price 沒有super big green and green ... so I didn't short any capitulation"), and the trade he took later was "this time is short the breakdown". Misses are accepted when his rule said wait, the trade needed a chase or it was outside the playbook. They are criticised when he was absent, slow or lazy ("but why I missed , because im lazy"); not being at the screen is the most common stated cause.
 - **Type:** practice (decision-quality review)
 - **Strength:** preference
-- **Classification:** EXPLICIT · **Confidence:** MEDIUM — explicit on several dates, but only 7 rejected-trade records exist, and 45 of 98 missed-trade records give no cause.
+- **Classification:** EXPLICIT · **Confidence:** MEDIUM — explicit on several dates, but only 7 rejected-trade records exist, and 45 of 95 missed-trade records give no cause.
 - **Applies when:** reviewing passes and misses; **Does not apply / limits:** passes are under-recorded compared with taken trades.
 - **Evidence:** EV-R-20250814-016-a, EV-R-20250814-029-a, EV-R-20240926-020-a, EV-R-20250131-038-a, EV-R-20250611-010-a
 - **Counterexamples / exceptions:** none recorded of a pass he regraded because of the outcome.

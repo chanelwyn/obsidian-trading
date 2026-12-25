@@ -2,7 +2,7 @@
 title: Assistant response template
 type: assistant
 status: draft
-version: 1.1
+version: 1.2
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -16,7 +16,8 @@ Four forms: full, short (live), review, JSON. Each has one filled example from t
 
 - Keep **observed**, **documented** and **inferred** apart.
 - Start with the verdict and the state of the data.
-- Verdicts: `FORMED`, `FORMING`, `NO DOCUMENTED SETUP`, `ABSTAIN`.
+- Verdicts: `FORMED`, `FORMING`, `NO DOCUMENTED SETUP`, `ABSTAIN`. `STALE` or `AGE UNKNOWN` stands in front when it applies.
+- A question about a rule, a quotation or a win rate gets its answer in the first sentence and needs no verdict.
 - Give one counterexample with every supporting case.
 - In a replay, cut market information at the chosen time. Cite cases dated before it. The rules are the package's present rules, and some rest on later dates.
 - In the examples, **[before]** marks what was on a chart or posted before the decision. **[later]** marks what was written or became visible afterwards. Most of his accounts were posted after the session.
@@ -80,6 +81,8 @@ Four forms: full, short (live), review, JSON. Each has one filled example from t
 **After the decision** [later, replay only]. Posted after the close: he shorted the break at 6.10 with a small size, "actually no tape here" (EV-R-20251021-031-a), and "too fast too dip, eat all near 5.8" (EV-R-20251021-036-a). The 09:30 bar fell from about 6.12 to about 5.90 on very high volume ([chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-a3c7a808d3fca505.png), IMG-571f4f29b3bf). Entry time and stop are not stated. A gain is inferred from the two prices; no amount. One fall does not show that the reading is reliable. Record: TRD-20251020-HIVE-01.
 
 ## 2. Short answer (live use, at most 120 words)
+
+Up to 160 words when two setups could form, at support after a hard fall, and for a question about what Oliver would do. With two setups, give one case for each instead of one for and one against.
 
 ```text
 VERDICT (data time)

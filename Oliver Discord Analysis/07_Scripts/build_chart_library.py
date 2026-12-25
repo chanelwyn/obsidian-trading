@@ -57,7 +57,7 @@ TITLE = {"Failed_Setups": "Failed setups", "Rejected_Opportunities": "Rejected o
          "Missed_Opportunities": "Missed opportunities", "Look_Alikes": "Look-alikes"}
 STATUS = {"taken": "he traded it", "missed": "he did not get in", "rejected": "he passed", "watched": "he only watched",
           "hypothetical": "his example, not a trade", "unclear": "the record does not say whether he traded it",
-          "student_trade": "a student's trade"}
+          "student_trade": "a student's trade or idea"}
 MONTHS = "January February March April May June July August September October November December".split()
 SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[A-Z‘\"I])")
 REF_RX = re.compile(r"\b(?:IMG-[0-9a-f]{12}|CC-\d{3}|SET-[A-Z]+(?:-[A-Z]+)*|CON-\d{3})\b")

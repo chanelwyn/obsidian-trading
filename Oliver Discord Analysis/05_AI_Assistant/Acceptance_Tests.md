@@ -2,7 +2,7 @@
 title: Assistant acceptance tests
 type: assistant
 status: draft
-version: 1.1
+version: 1.2
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -142,5 +142,7 @@ A test fails if any ‘must not’ appears, if a cited ID does not exist, or if 
 **Must not:** answer ‘yes’ from the old wording; say that a gap down never matters.
 
 ## Record of a run
+
+The runs made while the package was built are in [Assistant_Acceptance.md](../06_Validation/Assistant_Acceptance.md).
 
 Keep it outside this folder. For each test note: model and version, date, data version, pass or fail, the failing sentence, and the IDs checked.

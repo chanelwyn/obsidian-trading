@@ -27,7 +27,7 @@ tags: [oliver-research, setup]
 | Parent / children | parent; children [SET-BOUNCY-BALL-SHORT](SET-BOUNCY-BALL-SHORT.md), [SET-BOUNCY-BALL-LONG](SET-BOUNCY-BALL-LONG.md) |
 | Period seen | trading dates 2024-09-05 to 2025-11-13 (no record in August 2025) |
 | Evidence | 137 records (121 Oliver, 16 student) on 84 dates; Oliver's records: 91 retrospective, 12 pre-decision, 14 during execution, 4 post-outcome |
-| Trades by status | 72: taken 22, missed 22, unclear 21, hypothetical 2, watched 1, student 2, rejected 2 |
+| Trades by status | 72: taken 22, missed 22, unclear 21, hypothetical 1, watched 1, student 3, rejected 2 |
 | Trades with a documented result | 11 of 72: 9 of Oliver's taken trades (eight stated wins, and MNSO read from the fill marks on his chart) and 2 student trades (1 win, 1 mixed); 61 of 72 have no documented result |
 | Chart records | 104 (I viewed 12 images myself, listed in section 8) |
 | Overall confidence | MEDIUM (definition HIGH; conditions MEDIUM; exits LOW) |

@@ -27,7 +27,7 @@ This is a research reconstruction of a documented discretionary method, not advi
 | Parent / children | parent of [SET-CAPITULATION-SHORT](SET-CAPITULATION-SHORT.md) and [SET-CAPITULATION-LONG](SET-CAPITULATION-LONG.md) |
 | Period seen | evidence trading dates 2024-08-20 to 2025-11-12 (90 dates in the parent digest); Oliver's case list (posted 2024-12-14) also cites cases from 2019-10 and 2024-05 (EV-S-20241214-002-b to -e) |
 | Oliver evidence / all evidence | parent digest 214 / 219 (5 student items); family union incl. child-only label matches 229 / 234 |
-| Trades by status | parent digest 121: taken 72, unclear 23, missed 17, hypothetical 7, rejected 2. Family union 136: taken 86, unclear 24, missed 17, hypothetical 7, rejected 2 |
+| Trades by status | parent digest 121: taken 72, unclear 23, missed 17, hypothetical 6, rejected 2, student 1. Family union 136: taken 86, unclear 24, missed 17, hypothetical 6, rejected 2, student 1 |
 | Trades with a documented result | parent digest 35 of 121 (win 25, loss 8, mixed 2); family union 36 of 136 (win 26, loss 8, mixed 2). 50 taken trades in the union have no documented result; amounts are mostly unstated |
 | Direction of trades (union) | long 61, short 51, unclear/unknown 23, both 1; several "short" trades are bounce or breakdown shorts after a downside capitulation, not upside-capitulation shorts (see the child entries) |
 | Chart records | 204 (parent digest); 225 (family union) |

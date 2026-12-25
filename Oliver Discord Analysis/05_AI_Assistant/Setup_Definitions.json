@@ -1,5 +1,5 @@
 {
- "version": "1.1",
+ "version": "1.2",
  "source_revision": "42f680f4f13a4145918362d4f4d87f0d69590d54",
  "generated_from": [
   "00_Control/SOURCE_REVISION.json",
@@ -3030,42 +3030,22 @@
    "preferences": [
     {
      "id": null,
-     "text": "Sector weakness helps. - TIGR 13 short \"when kweb is weak / all dropping\" (R-20241008-026 to R-20241008-029). - \"considering all chinese dropping, breakdown short any chinese stock is good option\" (said in hindsight).",
+     "text": "Sector weakness helps. - TIGR 13 short \"when kweb is weak / all dropping\" (R-20241008-026 to R-20241008-029). - \"considering all chinese dropping, breakdown short any chinese stock is good option\" (said in hindsight). [EXPLICIT · MEDIUM] EV-R-20241008-026-a, EV-R-20241008-036-a",
      "from": "section 4: market environment"
     },
     {
      "id": null,
-     "text": "[EXPLICIT · MEDIUM] EV-R-20241008-026-a, EV-R-20241008-036-a",
+     "text": "A signal ticker can open the window. - In the April 2025 sell-off he waited for FXI to \"breakdown low (every low as support, e.g day low, pre market low)\" before he was \"really ready to hit chinese short\". - He then searched many Chinese names \"to find some clean support to play breakdown\". - On 2025-01-27 NVDA's day-low break played the same role (child entry). See KR-0107 in Market_Context.md. [EXPLICIT · MEDIUM] EV-R-20250405-008-a, EV-R-20250405-012-a, EV-R-20250128-016-a",
      "from": "section 4: market environment"
     },
     {
      "id": null,
-     "text": "A signal ticker can open the window. - In the April 2025 sell-off he waited for FXI to \"breakdown low (every low as support, e.g day low, pre market low)\" before he was \"really ready to hit chinese short\". - He then searched many Chinese names \"to find some clean support to play breakdown\". - On 2025-01-27 NVDA's day-low break played the same role (child entry). See KR-0107 in Market_Context.md.",
+     "text": "Index momentum can bring the entry earlier and the size up. - On 2025-05-06: \"keep watching the spy dropping huge / i short very very earily and expect to breakdown / so i got huge size\". - Also: \"who is the on99 will buy when spy panic like this?\" (\"on99\" = Cantonese slang for idiot). - See KR-0106 and CON-104 in Market_Context.md. [EXPLICIT · MEDIUM] EV-R-20250507-008-a",
      "from": "section 4: market environment"
     },
     {
      "id": null,
-     "text": "[EXPLICIT · MEDIUM] EV-R-20250405-008-a, EV-R-20250405-012-a, EV-R-20250128-016-a",
-     "from": "section 4: market environment"
-    },
-    {
-     "id": null,
-     "text": "Index momentum can bring the entry earlier and the size up. - On 2025-05-06: \"keep watching the spy dropping huge / i short very very earily and expect to breakdown / so i got huge size\". - Also: \"who is the on99 will buy when spy panic like this?\" (\"on99\" = Cantonese slang for idiot). - See KR-0106 and CON-104 in Market_Context.md.",
-     "from": "section 4: market environment"
-    },
-    {
-     "id": null,
-     "text": "[EXPLICIT · MEDIUM] EV-R-20250507-008-a",
-     "from": "section 4: market environment"
-    },
-    {
-     "id": null,
-     "text": "A strong market works against the setup. - On 2025-02-07: \"recent days the market so strong ... bouncy ball not work ... long is easier than short\". - On 2025-02-10: \"i saw so many failed bouncy ball recent day\". - In July 2025 he called the market \"the long, capi opp market\" and warned that insisting on short selling would be painful. He expected a later return to a breakdown and bounce-short market. - Breakdown labels fall to one to three Oliver records a month in June-August 2025 (section 25). - See KR-0102 in Market_Context.md.",
-     "from": "section 4: market environment"
-    },
-    {
-     "id": null,
-     "text": "[EXPLICIT · HIGH] EV-R-20250208-024-a, EV-R-20250211-006-a; [EXPLICIT · MEDIUM] EV-R-20250710-016-a, EV-R-20250710-048-a",
+     "text": "A strong market works against the setup. - On 2025-02-07: \"recent days the market so strong ... bouncy ball not work ... long is easier than short\". - On 2025-02-10: \"i saw so many failed bouncy ball recent day\". - In July 2025 he called the market \"the long, capi opp market\" and warned that insisting on short selling would be painful. He expected a later return to a breakdown and bounce-short market. - Breakdown labels fall to one to three Oliver records a month in June-August 2025 (section 25). - See KR-0102 in Market_Context.md. [EXPLICIT · HIGH] EV-R-20250208-024-a, EV-R-20250211-006-a; [EXPLICIT · MEDIUM] EV-R-20250710-016-a, EV-R-20250710-048-a",
      "from": "section 4: market environment"
     },
     {
@@ -3075,12 +3055,7 @@
     },
     {
      "id": null,
-     "text": "Mandatory premise: a weak stock with \"huge potential\". Two forms qualify: - \"over extedned daily and turn\"; - \"bad news, with bad daily chart, break down important support day 1\" (R-20250130-010 to R-20250130-012).",
-     "from": "section 5: stock selection"
-    },
-    {
-     "id": null,
-     "text": "The full selection principle is KR-0214 in Stock_Selection.md. [EXPLICIT · HIGH] EV-R-20250130-009-a, EV-R-20250130-023-a",
+     "text": "Mandatory premise: a weak stock with \"huge potential\". Two forms qualify: - \"over extedned daily and turn\"; - \"bad news, with bad daily chart, break down important support day 1\" (R-20250130-010 to R-20250130-012). The full selection principle is KR-0214 in Stock_Selection.md. [EXPLICIT · HIGH] EV-R-20250130-009-a, EV-R-20250130-023-a",
      "from": "section 5: stock selection"
     },
     {
@@ -3090,12 +3065,7 @@
     },
     {
      "id": null,
-     "text": "The APLS checklist (2024-09-20, retrospective, one date): 1. a gap up or down that breaks a daily support or resistance; 2. it follows the daily trend (\"this case daily down trend and gap down\"); 3. the premarket \"show weakness, can't make any bounce, and consolidation near day low\"; 4. \"Short the pre market support breakdown\".",
-     "from": "section 5: stock selection"
-    },
-    {
-     "id": null,
-     "text": "[EXPLICIT · MEDIUM] EV-R-20240922-001-b",
+     "text": "The APLS checklist (2024-09-20, retrospective, one date): 1. a gap up or down that breaks a daily support or resistance; 2. it follows the daily trend (\"this case daily down trend and gap down\"); 3. the premarket \"show weakness, can't make any bounce, and consolidation near day low\"; 4. \"Short the pre market support breakdown\". [EXPLICIT · MEDIUM] EV-R-20240922-001-b",
      "from": "section 5: stock selection"
     },
     {
@@ -3105,42 +3075,22 @@
     },
     {
      "id": null,
-     "text": "Liquidity and spread limit the size: - GRPN ‘dare not play big, spread and slippage is crazy’; - LUNR \"2 min vol 270k, I think it is easy to short 20k-50k share for ideal size\" (R-20240924-005); - ZI was \"so tough to fill share\"; - FIG \"can spike into 55.50 in 1 second ... so the real RR is not that good\".",
+     "text": "Liquidity and spread limit the size: - GRPN ‘dare not play big, spread and slippage is crazy’; - LUNR \"2 min vol 270k, I think it is easy to short 20k-50k share for ideal size\" (R-20240924-005); - ZI was \"so tough to fill share\"; - FIG \"can spike into 55.50 in 1 second ... so the real RR is not that good\". [EXPLICIT · MEDIUM] EV-R-20241114-040-a, EV-R-20241114-029-a, EV-R-20250905-011-a",
      "from": "section 5: stock selection"
     },
     {
      "id": null,
-     "text": "[EXPLICIT · MEDIUM] EV-R-20241114-040-a, EV-R-20241114-029-a, EV-R-20250905-011-a",
+     "text": "Exclusions he stated: - Over-extended names that gap further down (KR-0113, CON-101); - a stock that is neither a gap down nor a daily over-extended uptrend, for the bouncy-ball form (JOBY); - daily levels where he did not expect \"good bouncy ball and breakdown and down trend\" (SBUX, SNAP). See section 18. [EXPLICIT · MEDIUM] EV-R-20250312-010-a, EV-S-20251001-006-a, EV-R-20250501-008-a",
      "from": "section 5: stock selection"
     },
     {
      "id": null,
-     "text": "Exclusions he stated: - Over-extended names that gap further down (KR-0113, CON-101); - a stock that is neither a gap down nor a daily over-extended uptrend, for the bouncy-ball form (JOBY); - daily levels where he did not expect \"good bouncy ball and breakdown and down trend\" (SBUX, SNAP).",
-     "from": "section 5: stock selection"
-    },
-    {
-     "id": null,
-     "text": "See section 18. [EXPLICIT · MEDIUM] EV-R-20250312-010-a, EV-S-20251001-006-a, EV-R-20250501-008-a",
-     "from": "section 5: stock selection"
-    },
-    {
-     "id": null,
-     "text": "The daily chart sets the bias. - ‘FUBO daily decided it: short every possible setup’. - The first break of the prior daily bar low marks the back side: QBTS \"daily Turn already when it break down daily prior bar low ... this is how lance define back side\"; ARBE. - FUBO \"just little bit below the prior bar low ... i expect it still has room to go down\". - See KR-0110 and KR-0111 in Market_Context.md.",
+     "text": "The daily chart sets the bias. - ‘FUBO daily decided it: short every possible setup’. - The first break of the prior daily bar low marks the back side: QBTS \"daily Turn already when it break down daily prior bar low ... this is how lance define back side\"; ARBE. - FUBO \"just little bit below the prior bar low ... i expect it still has room to go down\". - See KR-0110 and KR-0111 in Market_Context.md. Plans were stated before the open on 2025-01-02, 2025-01-08 and 2025-01-10. [EXPLICIT · HIGH] EV-R-20250106-001-a, EV-R-20250109-005-a, EV-R-20250109-033-a, EV-R-20250111-003-a",
      "from": "section 6: higher time frame"
     },
     {
      "id": null,
-     "text": "Plans were stated before the open on 2025-01-02, 2025-01-08 and 2025-01-10. [EXPLICIT · HIGH] EV-R-20250106-001-a, EV-R-20250109-005-a, EV-R-20250109-033-a, EV-R-20250111-003-a",
-     "from": "section 6: higher time frame"
-    },
-    {
-     "id": null,
-     "text": "Daily over-extended stocks that turn: - Daily-capitulation plan 2: \"lower high lower low, then breakdown any support short (can be day low, pre market low, bouncy ball low)\" (2024-10-02). - \"the turn day, he will short every ...\" (TSLA, 2025-03-11). - \"if you spot stock over extended, and turn, you can just stupidly short every breakdown\" (PSKY, 2025-08-13).",
-     "from": "section 6: higher time frame"
-    },
-    {
-     "id": null,
-     "text": "Stated on three dates. [EXPLICIT · HIGH] EV-R-20241003-004-a, EV-R-20250312-019-a, EV-R-20250814-042-a",
+     "text": "Daily over-extended stocks that turn: - Daily-capitulation plan 2: \"lower high lower low, then breakdown any support short (can be day low, pre market low, bouncy ball low)\" (2024-10-02). - \"the turn day, he will short every ...\" (TSLA, 2025-03-11). - \"if you spot stock over extended, and turn, you can just stupidly short every breakdown\" (PSKY, 2025-08-13). Stated on three dates. [EXPLICIT · HIGH] EV-R-20241003-004-a, EV-R-20250312-019-a, EV-R-20250814-042-a",
      "from": "section 6: higher time frame"
     },
     {
@@ -3150,22 +3100,12 @@
     },
     {
      "id": null,
-     "text": "Room to the next daily level sets the expected move: - ENVX \"when i consider the daily, i think it can go down to 8.2-8.5 area\" (R-20241101-005); - LAES \"the daily gap up and hold below $5, i expect may be can come back to 4\"; - BURU \"huge room to go ->0.3\". - See KR-0115 in Market_Context.md.",
+     "text": "Room to the next daily level sets the expected move: - ENVX \"when i consider the daily, i think it can go down to 8.2-8.5 area\" (R-20241101-005); - LAES \"the daily gap up and hold below $5, i expect may be can come back to 4\"; - BURU \"huge room to go ->0.3\". - See KR-0115 in Market_Context.md. [EXPLICIT · MEDIUM] EV-R-20241101-003-a, EV-R-20250116-046-a, EV-R-20251015-003-a",
      "from": "section 6: higher time frame"
     },
     {
      "id": null,
-     "text": "[EXPLICIT · MEDIUM] EV-R-20241101-003-a, EV-R-20250116-046-a, EV-R-20251015-003-a",
-     "from": "section 6: higher time frame"
-    },
-    {
-     "id": null,
-     "text": "Day count shapes the level: - Day 2: the break of the day-1 low (IQ \"Second day Breakdown, Trend continuation\"; JBLU \"short the breakdown day1 low $6 level\"; LCID \"Day 2 bouncy ball at Day 1 low breakdown\"). - Day 3: consolidation near the day-1 and day-2 lows (CPRI). - Against chasing late: \"don't chase shorting in day 3 over extended down move ... consider the big picture\" (RR, 2025-09-25). - Which day to attack after a daily turn is unsettled; see CON-005 in Setup_Taxonomy.md.",
-     "from": "section 6: higher time frame"
-    },
-    {
-     "id": null,
-     "text": "[EXPLICIT · MEDIUM] EV-R-20240826-007-a, EV-R-20241031-004-a, EV-R-20250904-002-a, EV-R-20241030-003-a, EV-R-20250926-019-a",
+     "text": "Day count shapes the level: - Day 2: the break of the day-1 low (IQ \"Second day Breakdown, Trend continuation\"; JBLU \"short the breakdown day1 low $6 level\"; LCID \"Day 2 bouncy ball at Day 1 low breakdown\"). - Day 3: consolidation near the day-1 and day-2 lows (CPRI). - Against chasing late: \"don't chase shorting in day 3 over extended down move ... consider the big picture\" (RR, 2025-09-25). - Which day to attack after a daily turn is unsettled; see CON-005 in Setup_Taxonomy.md. [EXPLICIT · MEDIUM] EV-R-20240826-007-a, EV-R-20241031-004-a, EV-R-20250904-002-a, EV-R-20241030-003-a, EV-R-20250926-019-a",
      "from": "section 6: higher time frame"
     },
     {
@@ -3175,98 +3115,69 @@
     }
    ],
    "optional_confirmation": [
-    "Volume and momentum at the break: - CRCL: \"tape support this idea to breakdown short ... plus the vol spike when breaking out and momentum come in\"; - LYFT: \"if you break down 12 with vol, then i go for short mindset\"; - a volume spike is one of his reasons to keep holding (S-20250724-004).",
-    "Volume alone is not enough (CON-240). [EXPLICIT · MEDIUM] EV-R-20250703-005-a, EV-R-20250213-007-a, EV-S-20250724-002-a",
+    "Volume and momentum at the break: - CRCL: \"tape support this idea to breakdown short ... plus the vol spike when breaking out and momentum come in\"; - LYFT: \"if you break down 12 with vol, then i go for short mindset\"; - a volume spike is one of his reasons to keep holding (S-20250724-004). Volume alone is not enough (CON-240). [EXPLICIT · MEDIUM] EV-R-20250703-005-a, EV-R-20250213-007-a, EV-S-20250724-002-a",
     "Tape. Without tape confirmation he trades smaller: HIVE \"actually no tape here, i just short the break pre market 6.12 hoping the momentum come in / also that's why I only short 5k\". A student asked whether tape confirmation is needed before a premarket-range breakdown (EV-S-20250105-020-a). No answer appears in the archive (R-20250106-001: \"May be next time i group all the question and answer\"). Whether tape is ever required is UNKNOWN. [EXPLICIT · MEDIUM] EV-R-20251021-031-a",
-    "Coinciding levels: - premarket low = open price low = intraday support (NVDA); - premarket support = opening-range low (BURU); - daily and intraday breakdown together (QBTS).",
-    "[EXPLICIT · MEDIUM] EV-R-20250128-020-a, EV-R-20251015-006-a, EV-R-20250321-010-a",
+    "Coinciding levels: - premarket low = open price low = intraday support (NVDA); - premarket support = opening-range low (BURU); - daily and intraday breakdown together (QBTS). [EXPLICIT · MEDIUM] EV-R-20250128-020-a, EV-R-20251015-006-a, EV-R-20250321-010-a",
     "Room to the next daily level (section 6). He names a downside objective in most plans, but no rule requires one. [EXPLICIT · MEDIUM] EV-R-20250109-005-a, EV-R-20251015-003-a",
     "Sector or index weakness (section 4). [EXPLICIT · MEDIUM] EV-R-20241008-026-a, EV-R-20250507-008-a",
     "A base before the break (bouncy ball). Optional in general, but he demands it when the drop into the level was already stretched (CON-236). [EXPLICIT · MEDIUM] EV-R-20250218-006-a, EV-R-20250416-009-a"
    ],
    "entry_triggers": [
-    "The level breaks, and he shorts the break: - BEKE ‘so I short it at open ... so I short the breakdown pre market low’ (described during the trade); - SNOW \"opening range breakdown Short 120\"; - MSTR \"try to short the breakdown 520\"; - QUBT \"short breakdown 6.00\"; - UPS \"I short the turn 117 breakdown\"; - HIVE \"I just short breakdown 6.10\" under the 6.12 premarket support.",
-    "Taken trades on separate dates from 2024-08-22 to 2025-10-20. [EXPLICIT · HIGH] EV-R-20241008-018-a, EV-R-20240823-003-a, EV-R-20241122-011-a, EV-R-20241212-019-a, EV-R-20250131-014-a, EV-R-20251021-031-a",
-    "Bar-break versions (see MOD-BAR-BREAK-TRIGGER in Setup_Taxonomy.md): - \"if something capi, breakdown 1 min bar low always is my entry\" (2024-11-13); - GRPN: 1-minute bar-low entry with a 1-minute bar-high stop; - SNAP \"finally snap still breakdown that 2 bar low ... if you breakdown, ok, i short some\" (2025-04-30); - RZLV \"just learn lance short prior bar breakdown\" (2025-09-11); - WWR \"breakdown prior bar low short\" (2025-10-20).",
-    "[EXPLICIT · HIGH] EV-R-20241114-048-a, EV-R-20241114-040-a, EV-R-20250501-044-a, EV-R-20250912-025-a, EV-R-20251021-042-a",
-    "The break of a bouncy-ball base, after a stretched drop: - APLD \"set alert and wait, until it bouncy ball 4.25 breakdown / don't do stupid thing\"; - SERV \"i want it form bouncy ball, hold 2-4 min near 14 / then breakdown 14 I will short\".",
-    "[EXPLICIT · MEDIUM] EV-R-20250416-009-a, EV-R-20250218-006-a",
-    "Repeat entries. With the bias in place, every further break is a new entry: - \"short every possible break\"; - ENVX \"actually I just try to short every breakdown\"; - WOLF day 2 \"I scalp all breakdown range low\"; - case 3 \"short every break day of low\".",
-    "[EXPLICIT · HIGH] EV-R-20250108-008-a, EV-R-20241101-003-a, EV-R-20250911-006-a, EV-R-20251005-049-a",
-    "Alerts placed at the level in advance: - IQ \"so I alert 2.50 for Second day Breakdown, Trend continuation\" (before the decision); - APLD \"set alert and wait\"; - PLUG \"set alert for the long time\".",
-    "See MOD-ALERT-PLAN in Setup_Taxonomy.md. [EXPLICIT · MEDIUM] EV-R-20240826-007-a, EV-R-20250416-009-a, EV-R-20251008-057-a",
-    "At the open, when the first bars break the premarket level (the opening-drive breakdown): - BEKE \"short it at open\"; - UPS plan 3, written before the open: \"opening drive breakdown pre market low chase short fast / these are my high EV play\"; - ECX \"just fucking short the breakdown ... no point to think long if open and go down right away\"; - case 1 ‘short the breakdown as soon as it opens’.",
-    "[EXPLICIT · HIGH] EV-R-20241008-018-a, EV-R-20250131-008-a, EV-R-20250329-013-a, EV-R-20251005-061-a",
-    "Mostly in the first hour, but not only then. - \"before 10:30 I only do this breakdown and made 1k\" (OPEN). - The breaks marked on the charts I inspected sit at about 09:46 (PONY), 10:08 (KSS) and 10:28 (VIPS) ET. - Later breaks also occur: ENVX through about 12:15; TIGR at about 11:05 and about 12:16 (chart records); DJT at about 14:30.",
-    "[OBSERVED · MEDIUM] EV-R-20250714-004-a, IMG-4dea6c7085f6, IMG-e68100da775b, EV-R-20241003-015-a, EV-R-20241016-039-a",
+    "The level breaks, and he shorts the break: - BEKE ‘so I short it at open ... so I short the breakdown pre market low’ (described during the trade); - SNOW \"opening range breakdown Short 120\"; - MSTR \"try to short the breakdown 520\"; - QUBT \"short breakdown 6.00\"; - UPS \"I short the turn 117 breakdown\"; - HIVE \"I just short breakdown 6.10\" under the 6.12 premarket support. Taken trades on separate dates from 2024-08-22 to 2025-10-20. [EXPLICIT · HIGH] EV-R-20241008-018-a, EV-R-20240823-003-a, EV-R-20241122-011-a, EV-R-20241212-019-a, EV-R-20250131-014-a, EV-R-20251021-031-a",
+    "Bar-break versions (see MOD-BAR-BREAK-TRIGGER in Setup_Taxonomy.md): - \"if something capi, breakdown 1 min bar low always is my entry\" (2024-11-13); - GRPN: 1-minute bar-low entry with a 1-minute bar-high stop; - SNAP \"finally snap still breakdown that 2 bar low ... if you breakdown, ok, i short some\" (2025-04-30); - RZLV \"just learn lance short prior bar breakdown\" (2025-09-11); - WWR \"breakdown prior bar low short\" (2025-10-20). [EXPLICIT · HIGH] EV-R-20241114-048-a, EV-R-20241114-040-a, EV-R-20250501-044-a, EV-R-20250912-025-a, EV-R-20251021-042-a",
+    "The break of a bouncy-ball base, after a stretched drop: - APLD \"set alert and wait, until it bouncy ball 4.25 breakdown / don't do stupid thing\"; - SERV \"i want it form bouncy ball, hold 2-4 min near 14 / then breakdown 14 I will short\". [EXPLICIT · MEDIUM] EV-R-20250416-009-a, EV-R-20250218-006-a",
+    "Repeat entries. With the bias in place, every further break is a new entry: - \"short every possible break\"; - ENVX \"actually I just try to short every breakdown\"; - WOLF day 2 \"I scalp all breakdown range low\"; - case 3 \"short every break day of low\". [EXPLICIT · HIGH] EV-R-20250108-008-a, EV-R-20241101-003-a, EV-R-20250911-006-a, EV-R-20251005-049-a",
+    "Alerts placed at the level in advance: - IQ \"so I alert 2.50 for Second day Breakdown, Trend continuation\" (before the decision); - APLD \"set alert and wait\"; - PLUG \"set alert for the long time\". See MOD-ALERT-PLAN in Setup_Taxonomy.md. [EXPLICIT · MEDIUM] EV-R-20240826-007-a, EV-R-20250416-009-a, EV-R-20251008-057-a",
+    "At the open, when the first bars break the premarket level (the opening-drive breakdown): - BEKE \"short it at open\"; - UPS plan 3, written before the open: \"opening drive breakdown pre market low chase short fast / these are my high EV play\"; - ECX \"just fucking short the breakdown ... no point to think long if open and go down right away\"; - case 1 ‘short the breakdown as soon as it opens’. [EXPLICIT · HIGH] EV-R-20241008-018-a, EV-R-20250131-008-a, EV-R-20250329-013-a, EV-R-20251005-061-a",
+    "Mostly in the first hour, but not only then. - \"before 10:30 I only do this breakdown and made 1k\" (OPEN). - The breaks marked on the charts I inspected sit at about 09:46 (PONY), 10:08 (KSS) and 10:28 (VIPS) ET. - Later breaks also occur: ENVX through about 12:15; TIGR at about 11:05 and about 12:16 (chart records); DJT at about 14:30. [OBSERVED · MEDIUM] EV-R-20250714-004-a, IMG-4dea6c7085f6, IMG-e68100da775b, EV-R-20241003-015-a, EV-R-20241016-039-a",
     "Speed decides the fill. VKTX: \"一break就行左好遠, 我無追到 ... 唔易捉, 睇多兩眼慢左就miss左\" (‘once it broke it ran far, I didn't chase it ... not easy to catch; look twice and you are slow and it is missed’). [EXPLICIT · MEDIUM] EV-R-20241105-005-a, EV-R-20241105-006-a",
-    "He waits for a base when the move into the level is already stretched: - SERV: \"drop from 15.50, drop to 14, I consider some how over extended\"; - APLD: \"the move from 4.90 to 4.25, already super over extended for me / i need it bouncy\".",
-    "See CON-236. [EXPLICIT · MEDIUM] EV-R-20250218-006-a, EV-R-20250416-009-a",
+    "He waits for a base when the move into the level is already stretched: - SERV: \"drop from 15.50, drop to 14, I consider some how over extended\"; - APLD: \"the move from 4.90 to 4.25, already super over extended for me / i need it bouncy\". See CON-236. [EXPLICIT · MEDIUM] EV-R-20250218-006-a, EV-R-20250416-009-a",
     "Shorting before the break is a documented variant when the index is dumping (section 24, CON-239). [EXPLICIT · MEDIUM] EV-R-20250507-008-a"
    ],
    "invalidation": [
-    "No drop, no momentum. The setup \"should go right away\" (KR-0613 in Risk_Management.md): - ROKU \"for every breakdown, if no momentum I just cut it so fast\" (R-20241101-021); - IREN \"when i short, it didn't drop, i breakeven\"; - RUN \"didn't go immediately, i cut down to 3.6k\".",
-    "Three dates. [EXPLICIT · HIGH] EV-R-20241101-015-a, EV-R-20240830-006-a, EV-R-20250301-030-a",
-    "Back above the breakdown level: - \"i will hold until it come back above breakdown price\" (S-20250724-003); - QUBT \"雖然佢最後都係唔Work 彈返上6.00 above\" (‘although in the end it didn't work and bounced back above 6.00’) stopped out the small remainder; - LI \"then reclaim 25 take profit\".",
-    "[EXPLICIT · MEDIUM] EV-S-20250724-002-a, EV-R-20241212-021-a, EV-R-20241101-012-a",
-    "Breaks that cannot fall. - KSS: \"有D股票再breakdown day low幾次都換黎green print跌唔落, 好多時都見底\" (‘some stocks break the day low several times, get green prints in return and cannot fall; often that is the bottom’). The big-volume break bar \"但都跌唔落\" (‘still could not fall’). - A false breakdown is the shorts' signal to cover. - After a failed break, \"it can be bounce a little, and bouncy near day low -> expect the stock still weak and drop ... or it has very strong price rejection -> telling me that this stock is fucking strong at this area\" (XYZ).",
-    "[EXPLICIT · MEDIUM] EV-R-20241127-016-a, EV-R-20241127-022-a, EV-R-20250117-024-a, EV-R-20250504-008-a",
+    "No drop, no momentum. The setup \"should go right away\" (KR-0613 in Risk_Management.md): - ROKU \"for every breakdown, if no momentum I just cut it so fast\" (R-20241101-021); - IREN \"when i short, it didn't drop, i breakeven\"; - RUN \"didn't go immediately, i cut down to 3.6k\". Three dates. [EXPLICIT · HIGH] EV-R-20241101-015-a, EV-R-20240830-006-a, EV-R-20250301-030-a",
+    "Back above the breakdown level: - \"i will hold until it come back above breakdown price\" (S-20250724-003); - QUBT \"雖然佢最後都係唔Work 彈返上6.00 above\" (‘although in the end it didn't work and bounced back above 6.00’) stopped out the small remainder; - LI \"then reclaim 25 take profit\". [EXPLICIT · MEDIUM] EV-S-20250724-002-a, EV-R-20241212-021-a, EV-R-20241101-012-a",
+    "Breaks that cannot fall. - KSS: \"有D股票再breakdown day low幾次都換黎green print跌唔落, 好多時都見底\" (‘some stocks break the day low several times, get green prints in return and cannot fall; often that is the bottom’). The big-volume break bar \"但都跌唔落\" (‘still could not fall’). - A false breakdown is the shorts' signal to cover. - After a failed break, \"it can be bounce a little, and bouncy near day low -> expect the stock still weak and drop ... or it has very strong price rejection -> telling me that this stock is fucking strong at this area\" (XYZ). [EXPLICIT · MEDIUM] EV-R-20241127-016-a, EV-R-20241127-022-a, EV-R-20250117-024-a, EV-R-20250504-008-a",
     "The stock refuses to fall while everything else drops. FUBO on 2025-01-08: \"all dropping, and fubo just breakdown prior daily bar low, and it can't drop anymore? / this tell me : if something should go down, but not going down -> strong\". He then waited for the $5 key level: \"if really stand above $5 / this is daily false breakdown, support play\". This was reasoned during the session and checked in the original messages. [EXPLICIT · HIGH] EV-R-20250109-011-a, EV-R-20250109-014-a",
     "A held bid at the level. On RR (2025-01-16), per his own screenshot, he shorted the 2.78 breakdown many times and was stopped at 2.80 each time into a \"crazy hold bid\". The ideal trade was long 2.79, then flip short at 2.77. The screenshot is read from a chart record; a definition of \"hold bid\" is still sought (ESC-DB-S-02-01). [OBSERVED · MEDIUM] EV-R-20250117-001-b",
     "The index turns at a daily support. RGTI: all profit taken and a long opened at 9.2 when \"that moment spy turn\". [EXPLICIT · MEDIUM] EV-R-20250507-007-a"
    ],
    "stop": [
     "Capitulation-type breakdowns: \"1 min bar low break as entry and 1 min bar high for stop\" (GRPN, HTZ). See KR-0608 in Risk_Management.md. [EXPLICIT · MEDIUM] EV-R-20241114-040-a, EV-R-20241114-048-a",
-    "Just above the broken level: - RR: shorts at 2.78 were stopped at 2.80; - QUBT: the remainder was left with \"6.00打stop\" (‘stop at 6.00’, the breakdown level).",
-    "[OBSERVED · MEDIUM] EV-R-20250117-001-b, EV-R-20241212-021-a",
+    "Just above the broken level: - RR: shorts at 2.78 were stopped at 2.80; - QUBT: the remainder was left with \"6.00打stop\" (‘stop at 6.00’, the breakdown level). [OBSERVED · MEDIUM] EV-R-20250117-001-b, EV-R-20241212-021-a",
     "At the high of the turn, for a turn breakdown. UPS: \"quite bad fill so i take profit very fast / because if i risk the proper stop at high 118, that risk me more than $1\". The fill decides whether the structural stop is affordable (KR-0612 in Risk_Management.md). [EXPLICIT · MEDIUM] EV-R-20250131-014-a",
-    "A wider hold for high-conviction cases: - \"if something look very good daily + intraday, then i will hold until it come back above breakdown price\"; - when heavy (\"like 4 tier\"), \"can cut to 1 tier or 2\" instead of exiting (S-20250724-003 to S-20250724-007).",
-    "One answer to a student question. [EXPLICIT · MEDIUM] EV-S-20250724-002-a",
-    "Trailing: - APLD \"ride with 2 min bar high\" (R-20250416-016); - M took profit when the 2-minute bar high broke.",
-    "[EXPLICIT · MEDIUM] EV-R-20250416-009-a, EV-R-20241212-016-a",
-    "When no tight stop is realistic: - FIG at 55 \"can spike into 55.50 in 1 second\"; - CRML: chasing a short with a close stop \"基本上都輸9硬\" (‘basically loses for sure’) ‘unless you put the stop at 28, which is not my style’.",
-    "He treats both as poor reward-to-risk rather than widening the stop. [EXPLICIT · MEDIUM] EV-R-20250905-011-a, EV-R-20251016-017-a"
+    "A wider hold for high-conviction cases: - \"if something look very good daily + intraday, then i will hold until it come back above breakdown price\"; - when heavy (\"like 4 tier\"), \"can cut to 1 tier or 2\" instead of exiting (S-20250724-003 to S-20250724-007). One answer to a student question. [EXPLICIT · MEDIUM] EV-S-20250724-002-a",
+    "Trailing: - APLD \"ride with 2 min bar high\" (R-20250416-016); - M took profit when the 2-minute bar high broke. [EXPLICIT · MEDIUM] EV-R-20250416-009-a, EV-R-20241212-016-a",
+    "When no tight stop is realistic: - FIG at 55 \"can spike into 55.50 in 1 second\"; - CRML: chasing a short with a close stop \"基本上都輸9硬\" (‘basically loses for sure’) ‘unless you put the stop at 28, which is not my style’. He treats both as poor reward-to-risk rather than widening the stop. [EXPLICIT · MEDIUM] EV-R-20250905-011-a, EV-R-20251016-017-a"
    ],
    "profit_taking": [
-    "Into the flush: - QUBT \"我一炸落去5.85 area已經take大部分proft\" (‘when it flushed to the 5.85 area I had already taken most of the profit’); - HIVE \"too fast too dip, eat all near 5.8\" (R-20251021-037); - WWR \"i eat all near 1.94\".",
-    "[EXPLICIT · MEDIUM] EV-R-20241212-021-a, EV-R-20251021-031-a, EV-R-20251021-042-a",
-    "At the next level: - BURU \"my target really not big, around 0.32 ... which is pre market level and 15min chart level\"; - UPS covered towards the prior-day support 114.25 (TRD-20250131-UPS-01); - RGTI at the 9.2 daily support; - ZI \"take profit near 10.50\" after shorting the 10.68 bounce area.",
-    "[EXPLICIT · MEDIUM] EV-R-20251023-012-a, EV-R-20250201-003-a, EV-R-20250507-007-a, EV-R-20241114-029-a",
-    "When the trade turns against him: - LI took profit when price reclaimed 25; - M took profit when the 2-minute bar high broke; - shorts treat a false breakdown as the cover signal.",
-    "[EXPLICIT · MEDIUM] EV-R-20241101-012-a, EV-R-20241212-016-a, EV-R-20250117-024-a",
+    "Into the flush: - QUBT \"我一炸落去5.85 area已經take大部分proft\" (‘when it flushed to the 5.85 area I had already taken most of the profit’); - HIVE \"too fast too dip, eat all near 5.8\" (R-20251021-037); - WWR \"i eat all near 1.94\". [EXPLICIT · MEDIUM] EV-R-20241212-021-a, EV-R-20251021-031-a, EV-R-20251021-042-a",
+    "At the next level: - BURU \"my target really not big, around 0.32 ... which is pre market level and 15min chart level\"; - UPS covered towards the prior-day support 114.25 (TRD-20250131-UPS-01); - RGTI at the 9.2 daily support; - ZI \"take profit near 10.50\" after shorting the 10.68 bounce area. [EXPLICIT · MEDIUM] EV-R-20251023-012-a, EV-R-20250201-003-a, EV-R-20250507-007-a, EV-R-20241114-029-a",
+    "When the trade turns against him: - LI took profit when price reclaimed 25; - M took profit when the 2-minute bar high broke; - shorts treat a false breakdown as the cover signal. [EXPLICIT · MEDIUM] EV-R-20241101-012-a, EV-R-20241212-016-a, EV-R-20250117-024-a",
     "The bigger target is the moving average. On over-extended names the stage model puts the reward at the 20 EMA. In hindsight on RGTI, holding to the 10 EMA would have been \"another easy 100k\" for that trader, and \"lance level may be just short big at 10 and hold the end\". This is hindsight and describes another trader's style. [EXPLICIT · MEDIUM] EV-R-20251024-004-a, EV-R-20241220-022-a, EV-R-20241220-020-a",
-    "He regrets early exits: - SMR \"I should not close it so randomly..\" (R-20241023-006); - HIMS \"take profit so fast ... actually I didn't expect it drop so much\"; - PSKY \"if second short can hold, that would be 35k\" (TRD-20250813-PSKY-03).",
-    "No rule for when to hold longer is documented. [EXPLICIT · MEDIUM] EV-R-20241023-002-a, EV-R-20241106-021-a, EV-R-20250814-029-a",
+    "He regrets early exits: - SMR \"I should not close it so randomly..\" (R-20241023-006); - HIMS \"take profit so fast ... actually I didn't expect it drop so much\"; - PSKY \"if second short can hold, that would be 35k\" (TRD-20250813-PSKY-03). No rule for when to hold longer is documented. [EXPLICIT · MEDIUM] EV-R-20241023-002-a, EV-R-20241106-021-a, EV-R-20250814-029-a",
     "Cut or reduce at once when the break does not follow through: ROKU, IREN, RUN (section 13; KR-0613 in Risk_Management.md). [EXPLICIT · HIGH] EV-R-20241101-015-a, EV-R-20240830-006-a, EV-R-20250301-030-a",
     "Trim tiers rather than exit when the position is heavy and the daily and intraday picture is still good (S-20250724-005 to S-20250724-007). [EXPLICIT · MEDIUM] EV-S-20250724-002-a",
-    "Add on the next break or base: - M \"final add breakdown 15.90\" (R-20241212-017); - NFE \"opening range breakdown 1.68, and 1.60 bouncy ball add\".",
-    "See KR-0614 in Risk_Management.md. [EXPLICIT · MEDIUM] EV-R-20241212-016-a, EV-R-20250909-003-a",
+    "Add on the next break or base: - M \"final add breakdown 15.90\" (R-20241212-017); - NFE \"opening range breakdown 1.68, and 1.60 bouncy ball add\". See KR-0614 in Risk_Management.md. [EXPLICIT · MEDIUM] EV-R-20241212-016-a, EV-R-20250909-003-a",
     "Re-short each new break while the bias holds (ENVX, WOLF day 2, case 3). Stop re-shorting when breaks keep failing: ROKU's best trade \"may be 64 double top / because so many breakdown turn out failed\". [EXPLICIT · MEDIUM] EV-R-20241101-003-a, EV-R-20250911-006-a, EV-R-20241101-019-a",
-    "Flip when the break fails: - KSS: a bar-high-break long \"而唔係不斷9 long 博反彈\" (‘rather than blindly going long again and again to gamble on a bounce’); - UPS ‘breakdown premarket low short, at the previous day's support flip (反手)’; - SNAP: after shorting the 2-minute bar-low break he went long on the failed breakdown and buying tape (TRD-20250430-SNAP-02, \"2.5-3k\"); - RGTI: turned long at 9.2.",
-    "Four dates. [EXPLICIT · HIGH] EV-R-20241127-016-a, EV-R-20250201-003-a, EV-R-20250501-055-a, EV-R-20250507-007-a"
+    "Flip when the break fails: - KSS: a bar-high-break long \"而唔係不斷9 long 博反彈\" (‘rather than blindly going long again and again to gamble on a bounce’); - UPS ‘breakdown premarket low short, at the previous day's support flip (反手)’; - SNAP: after shorting the 2-minute bar-low break he went long on the failed breakdown and buying tape (TRD-20250430-SNAP-02, \"2.5-3k\"); - RGTI: turned long at 9.2. Four dates. [EXPLICIT · HIGH] EV-R-20241127-016-a, EV-R-20250201-003-a, EV-R-20250501-055-a, EV-R-20250507-007-a"
    ],
    "disqualifiers": [
     "A random stock with no short thesis: \"don't stupid try short every day low ... in ramdom stock\". [EXPLICIT · HIGH] EV-R-20250401-030-a",
     "Down-extended names that gap down further: \"they gap down, but i don't want to trade breakdown already\" (R-20250312-015), \"unless, they form really really bouncy ball at low\" (R-20250312-016). See KR-0113 and CON-101 in Market_Context.md. [EXPLICIT · HIGH] EV-R-20250312-010-a, EV-R-20250312-012-a, EV-R-20250926-019-a",
-    "Signs of strength: - the stock will not fall while the market drops (FUBO); - all-green tape at the level: LYFT \"lyft fucking strong... the tape are all green print almost / I long every dip pullback\" (R-20250213-010, R-20250213-011).",
-    "[EXPLICIT · HIGH] EV-R-20250109-011-a, EV-R-20250213-007-a",
+    "Signs of strength: - the stock will not fall while the market drops (FUBO); - all-green tape at the level: LYFT \"lyft fucking strong... the tape are all green print almost / I long every dip pullback\" (R-20250213-010, R-20250213-011). [EXPLICIT · HIGH] EV-R-20250109-011-a, EV-R-20250213-007-a",
     "A strong market regime (February and July 2025, section 4). [EXPLICIT · HIGH] EV-R-20250208-024-a, EV-R-20250710-048-a",
-    "The move is already spent: - NFE \"4.3 去到2.5 都無彈過一次... 一次都無\" (‘from 4.3 down to 2.5 without bouncing once... not once’), after which he did not chase the short; - day 3 of an over-extended down move.",
-    "See KR-0803 in Psychology.md and KR-0116 in Market_Context.md. [EXPLICIT · MEDIUM] EV-R-20250516-018-a, EV-R-20250926-019-a",
+    "The move is already spent: - NFE \"4.3 去到2.5 都無彈過一次... 一次都無\" (‘from 4.3 down to 2.5 without bouncing once... not once’), after which he did not chase the short; - day 3 of an over-extended down move. See KR-0803 in Psychology.md and KR-0116 in Market_Context.md. [EXPLICIT · MEDIUM] EV-R-20250516-018-a, EV-R-20250926-019-a",
     "For the bouncy-ball form only: ‘If it is not a gap down, or a daily over-extended uptrend, I won't look for a bouncy ball breakdown’ (JOBY). [EXPLICIT · MEDIUM] EV-S-20251001-006-a",
     "Spread or spike risk too large for a tight stop (GRPN, FIG, CRML; section 14). [EXPLICIT · MEDIUM] EV-R-20241114-040-a, EV-R-20250905-011-a",
     "Daily support directly below. It is documented only as an exit reason (RGTI 9.2). Whether it blocks an entry is UNKNOWN (searched: \"daily support\", \"room\", \"support below\" together with breakdown labels). [INFERRED · LOW] EV-R-20250507-007-a"
    ],
    "visual_marks": [
-    "The premarket supplies the level and confirms the weakness: - premarket consolidation near the low (APLS); - a premarket range near the prior day's low (LCID); - XRX \"pre market form little support 8.5 ... then opening range 8.5 support also ... then breakdown\"; - BURU \"breakdown 0.43 level =pre market support= opening range low\"; - HIVE \"pre market before open, give me 6.12 support\".",
-    "Levels that coincide count for more. On NVDA: \"123 area pre market low, open price low, intraday support\". [EXPLICIT · MEDIUM] EV-R-20240922-001-b, EV-R-20241030-017-a, EV-R-20251015-006-a, EV-R-20251021-031-a, EV-R-20250128-020-a",
-    "Lower highs before the break: - BEKE, LI and TAL after their turn: \"You see wait it form LH (lower high)\". - LYFT: ‘these gap-ups, then backside forming lower highs, breakdown short is a trade Lance likes to do’.",
-    "[EXPLICIT · MEDIUM] EV-R-20241001-019-a, EV-R-20241108-025-a",
+    "The premarket supplies the level and confirms the weakness: - premarket consolidation near the low (APLS); - a premarket range near the prior day's low (LCID); - XRX \"pre market form little support 8.5 ... then opening range 8.5 support also ... then breakdown\"; - BURU \"breakdown 0.43 level =pre market support= opening range low\"; - HIVE \"pre market before open, give me 6.12 support\". Levels that coincide count for more. On NVDA: \"123 area pre market low, open price low, intraday support\". [EXPLICIT · MEDIUM] EV-R-20240922-001-b, EV-R-20241030-017-a, EV-R-20251015-006-a, EV-R-20251021-031-a, EV-R-20250128-020-a",
+    "Lower highs before the break: - BEKE, LI and TAL after their turn: \"You see wait it form LH (lower high)\". - LYFT: ‘these gap-ups, then backside forming lower highs, breakdown short is a trade Lance likes to do’. [EXPLICIT · MEDIUM] EV-R-20241001-019-a, EV-R-20241108-025-a",
     "A small, weak bounce at the level before the break. IQ: \"So good 2.50 form a small bounce ... So I can play the Breakdown Short\". The tight-base version is the bouncy ball (section 22). [EXPLICIT · MEDIUM] EV-R-20240826-009-a",
-    "Staircase. Once the bias holds, each new small flat base becomes the next level: - ENVX: five circled breaks from the open to about 12:15 ET on IMG-d75ac0d09e2d, which I inspected; - FIG \"breakdown 113, 111, 110\"; - WOLF day 2 \"I scalp all breakdown range low\".",
-    "[OBSERVED · MEDIUM] EV-R-20241101-003-a, EV-R-20250805-015-a, EV-R-20250911-006-a",
-    "Opening forms in his October 2025 gap framework: - Case 1: \"gap up even higher, then pre market uptrend and form higher low, then 9:30 opening drive breakdown that higher low short\". - Case 3: \"gap up, and no run higher, then short every break day of low\" (child entry).",
-    "[EXPLICIT · MEDIUM] EV-R-20251005-043-a, EV-R-20251005-049-a",
+    "Staircase. Once the bias holds, each new small flat base becomes the next level: - ENVX: five circled breaks from the open to about 12:15 ET on IMG-d75ac0d09e2d, which I inspected; - FIG \"breakdown 113, 111, 110\"; - WOLF day 2 \"I scalp all breakdown range low\". [OBSERVED · MEDIUM] EV-R-20241101-003-a, EV-R-20250805-015-a, EV-R-20250911-006-a",
+    "Opening forms in his October 2025 gap framework: - Case 1: \"gap up even higher, then pre market uptrend and form higher low, then 9:30 opening drive breakdown that higher low short\". - Case 3: \"gap up, and no run higher, then short every break day of low\" (child entry). [EXPLICIT · MEDIUM] EV-R-20251005-043-a, EV-R-20251005-049-a",
     "Opening scenarios for a gap-down signal ticker (FXI, 2025-04-04): \"Gap down huge, bounce well all day / Bounce, and hold and breakdown intraday support turn to down trend / Opening range and breakdown and down trend / opening drive down and keep dropping\" (R-20250405-006). Three of the four scenarios end in a support breakdown. [EXPLICIT · MEDIUM] EV-R-20250405-008-a",
     "The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG-c6eda1960a33, KSS IMG-1b82df226adb, VIPS IMG-e68100da775b, PONY IMG-4dea6c7085f6) and on the chart records.",
     "Platform and timeframe. Usually a DAS 2-minute chart with VWAP, one or two EMAs and a volume pane. Of 188 chart records, 144 are DAS and 124 are 2-minute only. A daily chart is often posted beside the intraday one (20 records). [OBSERVED · HIGH] IMG-d75ac0d09e2d, IMG-e68100da775b, IMG-4dea6c7085f6",
@@ -3278,12 +3189,6 @@
     "Third-party charts he posted (AOS, CORT, GE) show a daily rollover, a gap down, a 2-minute range and the short at the range or day-low break. These rest on chart records only; I did not open these images. [OBSERVED · MEDIUM] IMG-4984c40e9360, IMG-780bb151fd0a, IMG-a7236f0e1aea"
    ],
    "look_alikes": [
-    {
-     "case": "Boundary with the bouncy ball (SET-BOUNCY-BALL, short form)",
-     "looked_like": "Boundary with the bouncy ball (SET-BOUNCY-BALL, short form)",
-     "separating_feature": "Boundary with the bouncy ball (SET-BOUNCY-BALL, short form).",
-     "evidence_ids": []
-    },
     {
      "case": "Shared trigger",
      "looked_like": "Shared trigger",
@@ -3316,7 +3221,7 @@
     {
      "case": "Division of content",
      "looked_like": "Division of content",
-     "separating_feature": "Division of content. Conditions specific to the base belong to SET-BOUNCY-BALL: - gap down or daily over-extended uptrend only (EV-S-20251001-006-a); - failures in a strong market (EV-R-20250208-024-a).",
+     "separating_feature": "Division of content. Conditions specific to the base belong to SET-BOUNCY-BALL: - gap down or daily over-extended uptrend only (EV-S-20251001-006-a); - failures in a strong market (EV-R-20250208-024-a). This entry covers the break, the stop and the management that both share.",
      "evidence_ids": [
       "EV-S-20251001-006-a",
       "EV-R-20250208-024-a"
@@ -3566,22 +3471,12 @@
     },
     {
      "id": null,
-     "text": "The right stock comes first, stated for day lows in particular: - \"just short 9 the day low breakdown / don't make it complex / but 前題 of course you need to find the Right stock\" (\"前題\" = premise, 2025-01-28); - \"don't stupid try short every day low or long every day high in ramdom stock this is stupid\" (2025-03-31).",
+     "text": "The right stock comes first, stated for day lows in particular: - \"just short 9 the day low breakdown / don't make it complex / but 前題 of course you need to find the Right stock\" (\"前題\" = premise, 2025-01-28); - \"don't stupid try short every day low or long every day high in ramdom stock this is stupid\" (2025-03-31). Both checked in the original messages. [EXPLICIT · HIGH] EV-R-20250130-023-a, EV-R-20250401-030-a",
      "from": "section 5: stock selection"
     },
     {
      "id": null,
-     "text": "Both checked in the original messages. [EXPLICIT · HIGH] EV-R-20250130-023-a, EV-R-20250401-030-a",
-     "from": "section 5: stock selection"
-    },
-    {
-     "id": null,
-     "text": "Contexts in his documented cases: - Day 2 (MNSO); - a daily capitulation (PONY); - a daily gap up that held below $5 (LAES, \"i expect may be can come back to 4\"); - a gap up with no run (BITF, NUAI, case 3); - Lance's examples of a daily rollover and gap down (AOS, CORT, GE).",
-     "from": "section 5: stock selection"
-    },
-    {
-     "id": null,
-     "text": "[EXPLICIT · MEDIUM] EV-R-20240925-002-a, EV-R-20250514-009-a, EV-R-20250116-046-a, EV-R-20251005-057-a, EV-R-20250130-017-a",
+     "text": "Contexts in his documented cases: - Day 2 (MNSO); - a daily capitulation (PONY); - a daily gap up that held below $5 (LAES, \"i expect may be can come back to 4\"); - a gap up with no run (BITF, NUAI, case 3); - Lance's examples of a daily rollover and gap down (AOS, CORT, GE). [EXPLICIT · MEDIUM] EV-R-20240925-002-a, EV-R-20250514-009-a, EV-R-20250116-046-a, EV-R-20251005-057-a, EV-R-20250130-017-a",
      "from": "section 5: stock selection"
     },
     {
@@ -3611,8 +3506,7 @@
     "A daily-chart reason (PONY daily capitulation; LAES's daily gap held below $5). [EXPLICIT · MEDIUM] EV-R-20250514-009-a, EV-R-20250116-046-a"
    ],
    "entry_triggers": [
-    "The first break of the day low: - \"Short the breakdown day low\" (LUNR, during the session); - \"just short the day low\" (ZI); - \"breakdown day low 10.80 area\" (SOUN).",
-    "[EXPLICIT · HIGH] EV-R-20240924-003-a, EV-R-20241114-026-a, EV-R-20250218-024-a",
+    "The first break of the day low: - \"Short the breakdown day low\" (LUNR, during the session); - \"just short the day low\" (ZI); - \"breakdown day low 10.80 area\" (SOUN). [EXPLICIT · HIGH] EV-R-20240924-003-a, EV-R-20241114-026-a, EV-R-20250218-024-a",
     "Every later break: JBLU \"also day low breakdown short again\" after a bounce (circle near 5.93 at about 09:54); MNSO \"Bouncy ball short again\"; case 3 \"short every break day of low\". [EXPLICIT · MEDIUM] EV-R-20241031-007-a, EV-R-20240925-002-a, EV-R-20251005-049-a",
     "Variant: into the bounce near the low. ZI \"I remember I also short so many around 10.68 bounce area / but i take profit near 10.50\" (R-20241114-032, R-20241114-033). This is closer to a bounce short. [EXPLICIT · MEDIUM] EV-R-20241114-029-a",
     "Mostly early in the session: PONY about 09:46, VIPS about 10:28, LUNR's marked leg about 10:28, and SOUN's red bars through the line at about 09:36-09:38 (chart records and my own reading). [OBSERVED · MEDIUM] IMG-4dea6c7085f6, IMG-e68100da775b, IMG-19ff05c8d856, IMG-ede3539759c1",
@@ -3621,18 +3515,15 @@
    ],
    "invalidation": [
     "As in the parent entry, plus two rules specific to the day low:",
-    "Repeated breaks that cannot fall are a bottoming sign. - \"有D股票再breakdown day low幾次都換黎green print跌唔落, 好多時都見底\" (‘some stocks break the day low several times, get green prints in return and cannot fall; often that is the bottom’). - On KSS, two breaks of 14.25 and 14.24 failed before he took the bar-high-break long idea.",
-    "[EXPLICIT · MEDIUM] EV-R-20241127-016-a, EV-R-20241127-022-a, IMG-1b82df226adb",
-    "After a failed day-low break, the response decides. \"Failed breakout not the most important to notes ... most important point is after it failed to breakdown price action\": - \"bounce a little, and bouncy near day low -> expect the stock still weak and drop\"; - \"very strong price rejection -> telling me that this stock is fucking strong at this area\" (XYZ, 2025-05-02).",
-    "[EXPLICIT · MEDIUM] EV-R-20250504-006-a, EV-R-20250504-008-a"
+    "Repeated breaks that cannot fall are a bottoming sign. - \"有D股票再breakdown day low幾次都換黎green print跌唔落, 好多時都見底\" (‘some stocks break the day low several times, get green prints in return and cannot fall; often that is the bottom’). - On KSS, two breaks of 14.25 and 14.24 failed before he took the bar-high-break long idea. [EXPLICIT · MEDIUM] EV-R-20241127-016-a, EV-R-20241127-022-a, IMG-1b82df226adb",
+    "After a failed day-low break, the response decides. \"Failed breakout not the most important to notes ... most important point is after it failed to breakdown price action\": - \"bounce a little, and bouncy near day low -> expect the stock still weak and drop\"; - \"very strong price rejection -> telling me that this stock is fucking strong at this area\" (XYZ, 2025-05-02). [EXPLICIT · MEDIUM] EV-R-20250504-006-a, EV-R-20250504-008-a"
    ],
    "stop": [
     "UNKNOWN for the day-low form specifically. No stop is stated in the child's 21 evidence records or 13 trades (searched: the stop fields of the child digest, and \"stop\" near \"day low\" in Oliver's evidence). The parent's stop practice (bar high, a reclaim of the level) is the closest documented guide. See the parent entry, section 14."
    ],
    "profit_taking": [
     "As in the parent entry, plus:",
-    "Quick, modest targets in his own day-low trades: - ZI took profit near 10.50 after shorts near 10.68; - LUNR \"not a very big move\"; - SOUN \"eat so fast\", followed by a long at the 10.42 bottom.",
-    "[EXPLICIT · MEDIUM] EV-R-20241114-029-a, EV-R-20240924-003-a, EV-R-20250218-024-a",
+    "Quick, modest targets in his own day-low trades: - ZI took profit near 10.50 after shorts near 10.68; - LUNR \"not a very big move\"; - SOUN \"eat so fast\", followed by a long at the 10.42 bottom. [EXPLICIT · MEDIUM] EV-R-20241114-029-a, EV-R-20240924-003-a, EV-R-20250218-024-a",
     "As in the parent entry, plus:",
     "Re-short each new day-low break while the back side holds (JBLU, MNSO, case 3). [EXPLICIT · MEDIUM] EV-R-20241031-007-a, EV-R-20251005-049-a",
     "Stop re-shorting, and consider the bar-high-break long, when the breaks keep failing with green prints. KSS: \"而唔係不斷9 long 博反彈\" (‘rather than blindly going long again and again to gamble on a bounce’). [EXPLICIT · MEDIUM] EV-R-20241127-016-a"
@@ -3644,8 +3535,7 @@
     "A strong rejection after a failed break. [EXPLICIT · MEDIUM] EV-R-20250504-008-a"
    ],
    "visual_marks": [
-    "First break after a failed bounce. An opening flush sets the first low. A bounce then fails below VWAP or the EMA, price returns to the low and breaks it: - VIPS: low about 12.17, bounce to about 12.6, break around 10:28-10:32 ET; - QBTS: flush to about 4.2, bounce to about 4.45, break of the 4.21 base (chart record); - PONY: break of about 18.43 around 09:46-09:48 ET.",
-    "[OBSERVED · MEDIUM] IMG-e68100da775b, IMG-2aa47aefd2e7, IMG-4dea6c7085f6",
+    "First break after a failed bounce. An opening flush sets the first low. A bounce then fails below VWAP or the EMA, price returns to the low and breaks it: - VIPS: low about 12.17, bounce to about 12.6, break around 10:28-10:32 ET; - QBTS: flush to about 4.2, bounce to about 4.45, break of the 4.21 base (chart record); - PONY: break of about 18.43 around 09:46-09:48 ET. [OBSERVED · MEDIUM] IMG-e68100da775b, IMG-2aa47aefd2e7, IMG-4dea6c7085f6",
     "A base at the day low, which is the bouncy-ball form: MNSO \"Breakdown day low, Bouncy ball short again\"; TIGR's flat base just above the day low (2024-10-14). [EXPLICIT · MEDIUM] EV-R-20240925-002-a, EV-R-20241015-007-a",
     "Case 3. Gap up, then a choppy sideways top with no further run, then successive day-low breaks. His schematic marks \"short\" at two breaks. The BITF and NUAI charts carry two red circles each at step breaks (chart records). [EXPLICIT · MEDIUM] EV-R-20251005-049-a, IMG-a8900e6e4e7b, IMG-c5d457faac00, IMG-5d875ac8b630",
     "The grind. RGTI (2024-12-19): \"this downmove 有D難.. / 因為佢呢個period不斷breakdown day low然後bounce little bit then drop\" (‘this down-move is somewhat hard, because in this period it kept breaking the day low, bouncing a little, then dropping’). [EXPLICIT · MEDIUM] EV-R-20241220-027-a",
@@ -3658,13 +3548,7 @@
     {
      "case": "Boundary with the bouncy ball (SET-BOUNCY-BALL)",
      "looked_like": "Boundary with the bouncy ball (SET-BOUNCY-BALL)",
-     "separating_feature": "Boundary with the bouncy ball (SET-BOUNCY-BALL). - A tight, weak base pinned to the day low (\"TIGR Bouncy ball at day low, breakdown short\"; MNSO) is a bouncy ball whose trigger is the day-low break. Those records sit in both entries: 4 of the 21 evidence records and 2 of the 13 trades here carry a bouncy-ball label. - Without such a base, a plain day-low break after a failed bounce (VIPS, PONY, QBTS) or a case-3 step break belongs here. - Bouncy-ball-specific selection (gap down or daily over-extended uptrend only) is documented in that entry.",
-     "evidence_ids": []
-    },
-    {
-     "case": "[EXPLICIT · MEDIUM] EV-R-20241015-007-a, EV-R-20240925-002-a, EV-R-20240821-002-a, EV-R-20251005-049",
-     "looked_like": "[EXPLICIT · MEDIUM] EV-R-20241015-007-a, EV-R-20240925-002-a, EV-R-20240821-002-a, EV-R-20251005-049",
-     "separating_feature": "[EXPLICIT · MEDIUM] EV-R-20241015-007-a, EV-R-20240925-002-a, EV-R-20240821-002-a, EV-R-20251005-049-a",
+     "separating_feature": "Boundary with the bouncy ball (SET-BOUNCY-BALL). - A tight, weak base pinned to the day low (\"TIGR Bouncy ball at day low, breakdown short\"; MNSO) is a bouncy ball whose trigger is the day-low break. Those records sit in both entries: 4 of the 21 evidence records and 2 of the 13 trades here carry a bouncy-ball label. - Without such a base, a plain day-low break after a failed bounce (VIPS, PONY, QBTS) or a case-3 step break belongs here. - Bouncy-ball-specific selection (gap down or daily over-extended uptrend only) is documented in that entry. [EXPLICIT · MEDIUM] EV-R-20241015-007-a, EV-R-20240925-002-a, EV-R-20240821-002-a, EV-R-20251005-049-a",
      "evidence_ids": [
       "EV-R-20241015-007-a",
       "EV-R-20240925-002-a",
@@ -3684,13 +3568,7 @@
     {
      "case": "Support that held",
      "looked_like": "Support that held",
-     "separating_feature": "Support that held: NU 2024-11-14. - He expected \"bouncy ball short below 14\" at a support near the low; it \"failed to breakdown\". - The right trade was long 14.01. - The separating feature was the failed break; see SET-SUPPORT-LONG.",
-     "evidence_ids": []
-    },
-    {
-     "case": "[EXPLICIT · MEDIUM] EV-R-20241115-017-a",
-     "looked_like": "[EXPLICIT · MEDIUM] EV-R-20241115-017-a",
-     "separating_feature": "[EXPLICIT · MEDIUM] EV-R-20241115-017-a",
+     "separating_feature": "Support that held: NU 2024-11-14. - He expected \"bouncy ball short below 14\" at a support near the low; it \"failed to breakdown\". - The right trade was long 14.01. - The separating feature was the failed break; see SET-SUPPORT-LONG. [EXPLICIT · MEDIUM] EV-R-20241115-017-a",
      "evidence_ids": [
       "EV-R-20241115-017-a"
      ]
@@ -3948,28 +3826,22 @@
     "The day low, for a daily-setup entry. SERV: TRD-20250919-SERV-01, stop 12.93, a hypothetical swing-style entry. [EXPLICIT · LOW] EV-R-20250920-005-a, EV-R-20250920-007-a"
    ],
    "profit_taking": [
-    "Into the first spike, or when speed fades. - RR: \"when it go up fast and slow i take all\". - RXRX: bought 10:56, sold into the 5.37-5.42 spike by 11:04:33. - PTIX: all out at 10.20 after the 10.70 spike faded. - NIO: cut into the blow-off because the bar-low stop was far behind (KR-0611).",
-    "[EXPLICIT · MEDIUM] EV-R-20250123-009-a, EV-R-20250520-014-a · Charts: IMG-f1552cd160b9, IMG-5b8c6896ea74",
+    "Into the first spike, or when speed fades. - RR: \"when it go up fast and slow i take all\". - RXRX: bought 10:56, sold into the 5.37-5.42 spike by 11:04:33. - PTIX: all out at 10.20 after the 10.70 spike faded. - NIO: cut into the blow-off because the bar-low stop was far behind (KR-0611). [EXPLICIT · MEDIUM] EV-R-20250123-009-a, EV-R-20250520-014-a · Charts: IMG-f1552cd160b9, IMG-5b8c6896ea74",
     "At the next resistance or big ask. ELF \"take profit at pre market resistance 67.50 area\". CAVA \"spike to pre market high take profit\". ATYR \"1.20 big ask there take profit\". XYZ reduced into the day high. [EXPLICIT · MEDIUM] EV-R-20250208-015-a, EV-R-20241114-019-a, EV-R-20250917-016-a",
     "Scalps for a few cents. QBTS \"eat 4.30 fast\"; ACXP \"breakout 0.72 and eat 0.74\"; CAN \"0.84 huge ask breakout, 0.849x take profit\"; LICY out at 1.06 when it kept re-offering. [EXPLICIT · MEDIUM] EV-R-20241213-010-a, EV-R-20250619-004-a, EV-R-20250925-017-a",
-    "Partial exits. - CLSK: 400 sold into strength, 200 left at breakeven (TRD-20241111-CLSK-01). - SNOW: half cut on the pullback, half held to a 2-minute bar break (TRD-20240925-SNOW-01). - FUBO: \"hold and out some, until 2min bar break, then out all\".",
-    "[OBSERVED · MEDIUM] EV-R-20250109-022-a",
+    "Partial exits. - CLSK: 400 sold into strength, 200 left at breakeven (TRD-20241111-CLSK-01). - SNOW: half cut on the pullback, half held to a 2-minute bar break (TRD-20240925-SNOW-01). - FUBO: \"hold and out some, until 2min bar break, then out all\". [OBSERVED · MEDIUM] EV-R-20250109-022-a",
     "Breaks inside capitulation bounces target the 10 EMA (ECX \"target 10 ema 1.6\"; INDO \"to EMA 4.30\"). These belong to SET-CAPITULATION-LONG. [EXPLICIT · MEDIUM] EV-R-20250329-016-a, EV-R-20250617-009-a",
     "Sit the trend with the bar low after a volume-backed break. \"use min bar low for holding position\"; \"this telling you: Hold it\" (2025-06-06, checked). See KR-0611. His own spike exits sit uneasily with this (CON-250). [EXPLICIT · HIGH] EV-R-20250607-016-a, EV-R-20250607-020-a, EV-R-20250109-022-a",
-    "Re-enter after a failed first break while the stock still holds. - FUBO: after the failed $5 break, \"important to observe how it pullback\". The pullback held only above 4.90, so he bought near its low and added on the next $5 break. - TLRY: second break at half size, add on the retest of 0.6200 as support.",
-    "[EXPLICIT · MEDIUM] EV-R-20250109-019-a, EV-R-20250109-022-a, EV-R-20250710-019-a",
+    "Re-enter after a failed first break while the stock still holds. - FUBO: after the failed $5 break, \"important to observe how it pullback\". The pullback held only above 4.90, so he bought near its low and added on the next $5 break. - TLRY: second break at half size, add on the retest of 0.6200 as support. [EXPLICIT · MEDIUM] EV-R-20250109-019-a, EV-R-20250109-022-a, EV-R-20250710-019-a",
     "Keep watching after the exit. WOLF: missed \"之後既whole move\" (‘the whole move afterwards’); ATYR: \"if I keep watching this stock, and won't miss 1.12, that area i would long 30k\". [EXPLICIT · MEDIUM] EV-S-20250708-003-b, EV-R-20250917-016-a",
     "Flip when a big seller defends the level (PONY). [EXPLICIT · MEDIUM] EV-R-20250508-020-a"
    ],
    "disqualifiers": [
     "Daily up-capitulation, then a gap up. \"if something daily go up capi, and gap up, just like Dec RGTI QBTS QUBT, or china run up in Oct ... they gap up, but i don't trade them breakout long\" (2025-03-11, checked). See CON-249. [EXPLICIT · MEDIUM] EV-R-20250312-012-a",
-    "An over-extended up-leg straight into a level. - GPUS: \"this is something i hate also ... too over extended upleg into 5 ... always tends to fail\" (2025-05-05, checked; IMG-f5b6f92d544c). - WULF: \"通常呢D 圖, 我都唔會想再追long\" (‘on charts like this I normally don't want to chase long’). - \"any over extended run into S/R level, don't chase ... 90% lose\" (said after short-side losses, phrased generally).",
-    "[EXPLICIT · MEDIUM] EV-R-20250506-027-a, EV-R-20241022-016-a, EV-R-20251016-030-a",
-    "Choppy action with no consolidation at the level. - RGTI: \"so choppy and no clear consolidation at high, no chance for me to setup breakout trade\". - TSHA (a student's trade): \"每支Bar 都上下影線 ... 會預佢D breakout 唔clean\" (‘every bar has upper and lower wicks ... I'd expect its breakouts not to be clean’).",
-    "[EXPLICIT · MEDIUM] EV-R-20250717-029-a, EV-S-20251003-001-a",
+    "An over-extended up-leg straight into a level. - GPUS: \"this is something i hate also ... too over extended upleg into 5 ... always tends to fail\" (2025-05-05, checked; IMG-f5b6f92d544c). - WULF: \"通常呢D 圖, 我都唔會想再追long\" (‘on charts like this I normally don't want to chase long’). - \"any over extended run into S/R level, don't chase ... 90% lose\" (said after short-side losses, phrased generally). [EXPLICIT · MEDIUM] EV-R-20250506-027-a, EV-R-20241022-016-a, EV-R-20251016-030-a",
+    "Choppy action with no consolidation at the level. - RGTI: \"so choppy and no clear consolidation at high, no chance for me to setup breakout trade\". - TSHA (a student's trade): \"每支Bar 都上下影線 ... 會預佢D breakout 唔clean\" (‘every bar has upper and lower wicks ... I'd expect its breakouts not to be clean’). [EXPLICIT · MEDIUM] EV-R-20250717-029-a, EV-S-20251003-001-a",
     "Huge bars at the break. DRUG $5: \"actually not easy ... every bar is crazy big\". [EXPLICIT · MEDIUM] EV-R-20241016-029-a",
-    "Tough, fast, wide-spread names. - ZETA moved \"very random and so fast\". - XYZ: \"the flat line is not clear because the stock is tough, and spread\". - SERV: \"so tricky and fast and spready ... i don't mind if i wont chase\". - BABA and PDD: \"if you chase ... if thing turn, you never can cut at 0.02 or 0.04\".",
-    "[EXPLICIT · MEDIUM] EV-R-20241115-040-a, EV-R-20250504-023-a, EV-R-20250218-012-a, EV-R-20250405-022-a",
+    "Tough, fast, wide-spread names. - ZETA moved \"very random and so fast\". - XYZ: \"the flat line is not clear because the stock is tough, and spread\". - SERV: \"so tricky and fast and spready ... i don't mind if i wont chase\". - BABA and PDD: \"if you chase ... if thing turn, you never can cut at 0.02 or 0.04\". [EXPLICIT · MEDIUM] EV-R-20241115-040-a, EV-R-20250504-023-a, EV-R-20250218-012-a, EV-R-20250405-022-a",
     "A downgrade, not a bar: a short bias at the time. NU 14.10 was only \"B-\" \"因為當時我仲係好short bias\" (‘because I was still strongly short-biased then’). The mirror case: breaking a premarket key level is ‘the signal bullish not bearish! don't even think of shorting’ (ACHR). [EXPLICIT · MEDIUM] EV-R-20241115-013-a, EV-R-20250301-022-a"
    ],
    "visual_marks": [
@@ -3982,16 +3854,15 @@
     "QUBT, 2025-05-16, 2-minute (IMG-206b1b0c6b67). A premarket step from about 9.5 to 10.5, then a 09:30 spike bar on the session's largest volume (about 6M). About 40 minutes of small bars follow at roughly 11.0-11.25, above rising EMAs, on shrinking volume. The breakout is circled near 11.4 as volume expands again, and price reaches about 12.4 by 10:24. QUBT daily (IMG-6ccbc8913bfb): a four-month base, then a breakout bar on the highest volume in months. Oliver offers QUBT as the reference: \"if you don't know how to define A+ breakout, then please save this QUBT\". [OBSERVED · MEDIUM] EV-R-20250517-010-a, EV-R-20250517-013-a",
     "RXRX, 2025-06-06, 2-minute web chart with executions (IMG-f1552cd160b9). An opening drive to a high near 5.10 and a pullback to VWAP. Higher lows then press under 5.05-5.10 on quiet volume. One buy marker sits at the 5.10 break (about 10:56) as volume expands, and sell markers cluster at 5.37-5.42 in the spike. His ideal schematic (IMG-b57afcfbe59f) shows four higher lows under a flat line and expanding volume on the break. [OBSERVED · MEDIUM] EV-R-20250607-010-a, EV-R-20250607-022-a",
     "UPST, 2024-11-08, 1-minute (IMG-0ed66f4da09d). An opening drive to about 71 and a few small bars under a flat top. An arrow marks the breakout bar, and an X just below its low marks the stop. [OBSERVED · MEDIUM] EV-R-20241111-012-a",
-    "SMR, 2024-10-16 (IMG-f1e95786874b). Four circled breakout bars on one trend day: - about 10:00, through the premarket and opening range near 15.1; - two pauses on the ramp, at about 10:06 and 10:47; - about 15:01, out of a four-hour base under the 18.6 day high, with volume rising on the break.",
-    "The mapping of circles to his three named patterns is my reading. It is not cropped, and ESC-VB-R-2024-10-b-01 remains open. [INFERRED · LOW]",
+    "SMR, 2024-10-16 (IMG-f1e95786874b). Four circled breakout bars on one trend day: - about 10:00, through the premarket and opening range near 15.1; - two pauses on the ramp, at about 10:06 and 10:47; - about 15:01, out of a four-hour base under the 18.6 day high, with volume rising on the break. The mapping of circles to his three named patterns is my reading. It is not cropped, and ESC-VB-R-2024-10-b-01 remains open. [INFERRED · LOW]",
     "What the examples share. A drawn horizontal level (premarket high, flat top or round number), small bars or higher lows beneath it, and a breakout bar that closes through it on rising volume. The breakout bar is usually circled. [OBSERVED · MEDIUM] (the four charts above and IMG-66c27c00c79f)",
     "On the tape, he expects the ask at the level to be held and then taken, \"all green print hitting huge ask, and the ask become small\". [EXPLICIT · MEDIUM] EV-R-20250708-009-a, EV-R-20250925-014-a · Charts: IMG-f11c7e42e224, IMG-312ce91f8338"
    ],
    "look_alikes": [
     {
-     "case": "What separates them",
-     "looked_like": "What separates them",
-     "separating_feature": "What separates them: the prior move is down or flushed, and the target is a mean-reversion level (EMA or VWAP), not continuation of strength. See SET-CAPITULATION-LONG, SET-DAILY-OVEREXTENDED-TURN and SET-OPENING-DRIVE-FAILED. [EXPLICIT · MEDIUM] EV-R-20241212-009-a, EV-R-20250403-005-a, EV-R-20250617-009-a, EV-R-20250329-016-a, EV-R-20250312-019-a, EV-R-20250408-018-a, EV-R-20250730-010-a, EV-R-20250828-008-a, EV-R-20241119-008-a",
+     "case": "The breakout as a trigger inside reversal setups",
+     "looked_like": "The breakout as a trigger inside reversal setups",
+     "separating_feature": "The breakout as a trigger inside reversal setups. - Capitulation long breakouts: QBTS 4.25, QSG 5, INDO 4, ECX 1.52. - The daily over-extended turn, \"buy every breakout\": TSLA, SOFI, SOUN. - Failed opening drives, \"break above 2min prior bar high long\": TLRY, KDP. - The OKLO back-side confirmation. What separates them: the prior move is down or flushed, and the target is a mean-reversion level (EMA or VWAP), not continuation of strength. See SET-CAPITULATION-LONG, SET-DAILY-OVEREXTENDED-TURN and SET-OPENING-DRIVE-FAILED. [EXPLICIT · MEDIUM] EV-R-20241212-009-a, EV-R-20250403-005-a, EV-R-20250617-009-a, EV-R-20250329-016-a, EV-R-20250312-019-a, EV-R-20250408-018-a, EV-R-20250730-010-a, EV-R-20250828-008-a, EV-R-20241119-008-a",
      "evidence_ids": [
       "EV-R-20241212-009-a",
       "EV-R-20250403-005-a",
@@ -4268,12 +4139,10 @@
    ],
    "entry_triggers": [
     "As in the parent entry, plus:",
-    "The break of the base's top. - WOLF: \"i long exactly this breakout in discord\" (0.90 flat), then \"i long again this flat breakout\" (0.98), both during the session. - XYZ: \"4 is the flat top i can use to long\". - SOUN: \"breakout day high 11.40\". - AIIO: \"hold ask breakout\".",
-    "[EXPLICIT · MEDIUM] EV-R-20250522-022-a, EV-R-20250522-025-a, EV-R-20250504-023-a, EV-R-20250219-003-a, EV-R-20250925-014-a",
+    "The break of the base's top. - WOLF: \"i long exactly this breakout in discord\" (0.90 flat), then \"i long again this flat breakout\" (0.98), both during the session. - XYZ: \"4 is the flat top i can use to long\". - SOUN: \"breakout day high 11.40\". - AIIO: \"hold ask breakout\". [EXPLICIT · MEDIUM] EV-R-20250522-022-a, EV-R-20250522-025-a, EV-R-20250504-023-a, EV-R-20250219-003-a, EV-R-20250925-014-a",
     "Inside the base before the break, with a prior-bar stop (PDD, RGTI; parent section 24). [EXPLICIT · MEDIUM] EV-R-20250528-010-a, EV-R-20250717-031-a",
     "An add on the flag break after an earlier entry (TSLA). [EXPLICIT · MEDIUM] EV-R-20250312-023-a",
-    "Mostly after 10:30. \"仲有共通點多數都唔係開市頭段form 到 ... 多數都係10:30 後\" (‘another common point: they mostly don't form early in the session ... mostly after 10:30’). The examples fit: - XPEV \"range at top after 10:30\"; - NIO found at 10:30; - NU about 14:10; - SMR about 15:01; - PSKY about 12:10.",
-    "[EXPLICIT · MEDIUM] EV-R-20250520-016-a, EV-R-20250227-002-a, EV-R-20250605-005-a, EV-R-20241115-023-a",
+    "Mostly after 10:30. \"仲有共通點多數都唔係開市頭段form 到 ... 多數都係10:30 後\" (‘another common point: they mostly don't form early in the session ... mostly after 10:30’). The examples fit: - XPEV \"range at top after 10:30\"; - NIO found at 10:30; - NU about 14:10; - SMR about 15:01; - PSKY about 12:10. [EXPLICIT · MEDIUM] EV-R-20250520-016-a, EV-R-20250227-002-a, EV-R-20250605-005-a, EV-R-20241115-023-a",
     "Alert, then wait for the base. GPUS: \"just set alert and hope gpus don't go up now, and pullback and form small range at top\". [EXPLICIT · MEDIUM] EV-R-20250506-023-a",
     "This timing conflicts with his usual stop around 10:30 and his later size-down (CON-254)."
    ],
@@ -4307,23 +4176,16 @@
     "An unclear flat line in a tough, wide stock (XYZ). He still traded it and noted the difficulty. [EXPLICIT · MEDIUM] EV-R-20250504-023-a"
    ],
    "visual_marks": [
-    "The sequence: a strong up-move (opening drive or morning ramp), then a pause at or near the high (small bars, shallow dips, higher lows), then a break of the pause's high. He stated it on separate dates: - 2024-09-11 (VCP); - 2024-10-16 (SMR); - 2025-05-16 (\"long term consolidation, then small range at top, then breakout\"); - 2025-06-06 (the workflow); - 2025-08-13 (PSKY); - 2025-09-10 (ORCL: \"Strong up leg, then smalll range at high then break again\").",
-    "[EXPLICIT · HIGH] EV-R-20240912-003-a, EV-R-20241017-015-a, EV-R-20250517-011-a, EV-R-20250607-016-a, EV-R-20250814-008-a, EV-R-20250911-008-a",
-    "Two of the parent's three paths belong here. - The run-up followed by \"花好多時間係個頂到range\" (‘a long time ranging at the top’). - The PTIX path: \"Gap up, 然後朝早頭段止賺盤出黎, 最後消化哂上返near pre market / day high top ... 再整個small range at top\" (‘gap up, early profit-taking, then digested and back near the premarket or day high, then a small range at the top’).",
-    "[EXPLICIT · MEDIUM] EV-R-20250520-020-a, EV-R-20250520-007-a",
-    "Where the base sits. - (a) Under the high, as a flat top: RLAY 7.00; WOLF 0.90, 0.98 and 1.05; XYZ 45.18; AIIO 1.95. - (b) Just above a level it has broken: RGTI (\"these 3 bar hold small range just above the breakout level\"), TIGR above the day-1 high, BITF at 1.40. - (c) Higher lows under a flat line: the RXRX schematic and PSKY.",
-    "[EXPLICIT · MEDIUM] EV-R-20240912-001-a, EV-R-20250522-022-a, EV-R-20250504-023-a, EV-R-20250717-031-a, EV-R-20250910-005-a, EV-R-20250607-022-a",
-    "Length runs from a few bars to \"consolidation whole morning\". - NU: \"Last 2min bar only 14.69 vs 14.70\". - SOUN: a whole morning. - PSKY: about two hours on the chart.",
-    "[EXPLICIT · MEDIUM] EV-R-20241115-023-a, EV-R-20250219-003-a, EV-R-20250814-008-a",
+    "The sequence: a strong up-move (opening drive or morning ramp), then a pause at or near the high (small bars, shallow dips, higher lows), then a break of the pause's high. He stated it on separate dates: - 2024-09-11 (VCP); - 2024-10-16 (SMR); - 2025-05-16 (\"long term consolidation, then small range at top, then breakout\"); - 2025-06-06 (the workflow); - 2025-08-13 (PSKY); - 2025-09-10 (ORCL: \"Strong up leg, then smalll range at high then break again\"). [EXPLICIT · HIGH] EV-R-20240912-003-a, EV-R-20241017-015-a, EV-R-20250517-011-a, EV-R-20250607-016-a, EV-R-20250814-008-a, EV-R-20250911-008-a",
+    "Two of the parent's three paths belong here. - The run-up followed by \"花好多時間係個頂到range\" (‘a long time ranging at the top’). - The PTIX path: \"Gap up, 然後朝早頭段止賺盤出黎, 最後消化哂上返near pre market / day high top ... 再整個small range at top\" (‘gap up, early profit-taking, then digested and back near the premarket or day high, then a small range at the top’). [EXPLICIT · MEDIUM] EV-R-20250520-020-a, EV-R-20250520-007-a",
+    "Where the base sits. - (a) Under the high, as a flat top: RLAY 7.00; WOLF 0.90, 0.98 and 1.05; XYZ 45.18; AIIO 1.95. - (b) Just above a level it has broken: RGTI (\"these 3 bar hold small range just above the breakout level\"), TIGR above the day-1 high, BITF at 1.40. - (c) Higher lows under a flat line: the RXRX schematic and PSKY. [EXPLICIT · MEDIUM] EV-R-20240912-001-a, EV-R-20250522-022-a, EV-R-20250504-023-a, EV-R-20250717-031-a, EV-R-20250910-005-a, EV-R-20250607-022-a",
+    "Length runs from a few bars to \"consolidation whole morning\". - NU: \"Last 2min bar only 14.69 vs 14.70\". - SOUN: a whole morning. - PSKY: about two hours on the chart. [EXPLICIT · MEDIUM] EV-R-20241115-023-a, EV-R-20250219-003-a, EV-R-20250814-008-a",
     "Midday is preferred. \"normally i willl miss this opening drive leg ... i like the midday range at top more than opening drive\" (checked). [EXPLICIT · MEDIUM] EV-R-20250506-023-a",
     "The premarket version resolves at the open. His schematic shows a premarket \"range at high ... if open, breakout, then go for it\". RCKT was an ‘opening drive long the pre market flat top breakout’. [EXPLICIT · MEDIUM] EV-R-20250530-010-a, EV-R-20250528-001-a",
     "I examined these images myself.",
-    "RLAY, 2024-09-11, 2-minute (IMG-66c27c00c79f). - Before the open: an overnight gap down from about 8.9 to 7.1 and a premarket drift to a 6.7-6.8 base. - Into the open: price rises, and the 09:30 bar carries the largest volume. - The base: three or four tiny bars hug 7.00-7.05 under a red line. - The break: a green bar breaks out and runs to about 7.7 within minutes.",
-    "The \"Strong Upmove\" in his text can only be this rise into 7.00 (my reading; see ESC-VB-R-2024-09-a-01). [OBSERVED · MEDIUM] EV-R-20240912-001-a",
-    "GPUS, 2025-05-05, the same morning in two frames. - The bad frame (IMG-f5b6f92d544c, about 10:33): a second leg from the 4.1 base to 5.0-5.3 in a few large bars. He calls it \"too over extended upleg into 5 ... always tends to fail\". - The good frame (IMG-787fb974d5da, about 10:45): after a dip, four small bars sit at 5.05-5.15 just under the 5.3 high on lighter volume, circled: \"hey!!! this is fucking good small range near top !!! can you see the difference?\" (R-20250506-027 to R-20250506-033, checked). - The difference is a pause of small bars under the high, against a vertical leg into a round number.",
-    "[OBSERVED · MEDIUM] EV-R-20250506-027-a, EV-R-20250506-032-a",
-    "PSKY, 2025-08-13, 2-minute (IMG-689360b89373). - The run: a gap and run from about 11.2 to 14.15 by 10:05 on the session's heaviest volume. - The base: about two hours sideways at 13.13-14.15 on very small volume, with two higher lows marked \"HL\". - The breaks: an inner line near 13.88 broken (circled, about 12:00), then the range top near 14.13 (circled, about 12:10), and a climb to about 15.4.",
-    "[OBSERVED · MEDIUM] EV-R-20250814-008-a, EV-R-20250814-011-a",
+    "RLAY, 2024-09-11, 2-minute (IMG-66c27c00c79f). - Before the open: an overnight gap down from about 8.9 to 7.1 and a premarket drift to a 6.7-6.8 base. - Into the open: price rises, and the 09:30 bar carries the largest volume. - The base: three or four tiny bars hug 7.00-7.05 under a red line. - The break: a green bar breaks out and runs to about 7.7 within minutes. The \"Strong Upmove\" in his text can only be this rise into 7.00 (my reading; see ESC-VB-R-2024-09-a-01). [OBSERVED · MEDIUM] EV-R-20240912-001-a",
+    "GPUS, 2025-05-05, the same morning in two frames. - The bad frame (IMG-f5b6f92d544c, about 10:33): a second leg from the 4.1 base to 5.0-5.3 in a few large bars. He calls it \"too over extended upleg into 5 ... always tends to fail\". - The good frame (IMG-787fb974d5da, about 10:45): after a dip, four small bars sit at 5.05-5.15 just under the 5.3 high on lighter volume, circled: \"hey!!! this is fucking good small range near top !!! can you see the difference?\" (R-20250506-027 to R-20250506-033, checked). - The difference is a pause of small bars under the high, against a vertical leg into a round number. [OBSERVED · MEDIUM] EV-R-20250506-027-a, EV-R-20250506-032-a",
+    "PSKY, 2025-08-13, 2-minute (IMG-689360b89373). - The run: a gap and run from about 11.2 to 14.15 by 10:05 on the session's heaviest volume. - The base: about two hours sideways at 13.13-14.15 on very small volume, with two higher lows marked \"HL\". - The breaks: an inner line near 13.88 broken (circled, about 12:00), then the range top near 14.13 (circled, about 12:10), and a climb to about 15.4. [OBSERVED · MEDIUM] EV-R-20250814-008-a, EV-R-20250814-011-a",
     "QUBT (IMG-206b1b0c6b67, parent entry) shows the same shape straight after the open.",
     "What the chart records share: small bars hugging a red horizontal line, volume shrinking in the base and expanding on the circled breakout bar. [OBSERVED · MEDIUM] (61 chart records)"
    ],
@@ -5516,8 +5378,7 @@
     "EMA as the target of an \"opening drive capitulation\" (BBAI). [EXPLICIT · LOW] EV-R-20250813-006-a",
     "After a long drive and breakout: hold while the 2-minute bars hold (OTLK, a missed trade, so hypothetical). [EXPLICIT · LOW] EV-R-20250829-008-a, TRD-20250828-OTLK-01",
     "Split exits generally: KR-0616 in Risk_Management.md.",
-    "Flip when the drive ends: - CHPT: \"I short at opening and buy the dip\"; - OKLO: opening-drive short, then \"capitulation down to 19.20 area long to 20\"; - ABSI: \"I exactly short the open, and long the exact bottom\".",
-    "[EXPLICIT · MEDIUM] EV-R-20240909-001-a, EV-R-20241116-016-a, EV-R-20250728-010-a",
+    "Flip when the drive ends: - CHPT: \"I short at opening and buy the dip\"; - OKLO: opening-drive short, then \"capitulation down to 19.20 area long to 20\"; - ABSI: \"I exactly short the open, and long the exact bottom\". [EXPLICIT · MEDIUM] EV-R-20240909-001-a, EV-R-20241116-016-a, EV-R-20250728-010-a",
     "After a drive up, wait for structure before entering or adding: \"D 股票opening drive up, then pullback form setup, either pullback support long or breakout long\". He says it was \"super effective\" in the 2021 market. [EXPLICIT · MEDIUM] EV-R-20241029-017-a, EV-R-20241111-009-a, EV-R-20241031-011-a",
     "Size must fit the stop to the day low (section 15). Time stop: KR-0613. [EXPLICIT · MEDIUM] EV-R-20241210-014-a"
    ],
@@ -5530,8 +5391,7 @@
     "An empty premarket means wait (KR-0224 in Stock_Selection.md)."
    ],
    "visual_marks": [
-    "Premarket shape: - a small range and a steady trend into the open (\"the small range before open ... and steady trend before open\", SES); - an uptrend or downtrend that ranges at its high or low (\"just range at high or range at low ... if open, breakout, then go for it\"); - consolidation near the low with no bounce (APLS); - a premarket bouncy ball (FIG); - a premarket uptrend that prints a higher low (case 1); - a flat top (RCKT, AIIO).",
-    "[EXPLICIT · HIGH] EV-R-20250107-014-a, EV-R-20250530-010-a, EV-R-20240922-001-b, EV-R-20250905-005-a, EV-R-20251005-043-a, EV-R-20250528-001-a, EV-S-20250926-009-a · Charts: IMG-395c002f8dfd, IMG-d1bc9688dad4",
+    "Premarket shape: - a small range and a steady trend into the open (\"the small range before open ... and steady trend before open\", SES); - an uptrend or downtrend that ranges at its high or low (\"just range at high or range at low ... if open, breakout, then go for it\"); - consolidation near the low with no bounce (APLS); - a premarket bouncy ball (FIG); - a premarket uptrend that prints a higher low (case 1); - a flat top (RCKT, AIIO). [EXPLICIT · HIGH] EV-R-20250107-014-a, EV-R-20250530-010-a, EV-R-20240922-001-b, EV-R-20250905-005-a, EV-R-20251005-043-a, EV-R-20250528-001-a, EV-S-20250926-009-a · Charts: IMG-395c002f8dfd, IMG-d1bc9688dad4",
     "\"pre market you need to find something good in price action / so that may have chance for opening drive / chart is key is everything\". [EXPLICIT · MEDIUM] EV-R-20250530-006-a",
     "The drive comes in the first one to three 2-minute bars. In the APLS and OGN charts the first regular-session bar spikes against the eventual direction before the break. [OBSERVED · MEDIUM] IMG-a987131049d2, IMG-2a00fb8d3a25 (viewed)",
     "After a drive up, the structures he watches next are a first pullback, a flat top, a tight consolidation and a range at the top (RDDT, UPST, GPUS 2025-10-06, OTLK). [EXPLICIT · MEDIUM] EV-R-20241031-011-a, EV-R-20241111-009-a, EV-R-20251007-024-a, EV-R-20250829-008-a",
@@ -5590,13 +5450,7 @@
     {
      "case": "Breakout long, second-day play and range at the top (SET-BREAKOUT-LONG)",
      "looked_like": "Breakout long, second-day play and range at the top (SET-BREAKOUT-LONG)",
-     "separating_feature": "Breakout long, second-day play and range at the top (SET-BREAKOUT-LONG): - Unity's premarket-high breakout at the open was labelled \"Second day play\"; - JOBY's open-bar break was a \"Multiday breakout play\"; - on GPUS he would rather wait for the midday range at the top (SET-RANGE-AT-TOP-BREAKOUT).",
-     "evidence_ids": []
-    },
-    {
-     "case": "The trigger can be identical; the label follows the context he stresses",
-     "looked_like": "The trigger can be identical; the label follows the context he stresses",
-     "separating_feature": "The trigger can be identical; the label follows the context he stresses. [EXPLICIT · MEDIUM] EV-R-20240914-004-a, EV-R-20250805-010-a, EV-R-20250506-023-a",
+     "separating_feature": "Breakout long, second-day play and range at the top (SET-BREAKOUT-LONG): - Unity's premarket-high breakout at the open was labelled \"Second day play\"; - JOBY's open-bar break was a \"Multiday breakout play\"; - on GPUS he would rather wait for the midday range at the top (SET-RANGE-AT-TOP-BREAKOUT). The trigger can be identical; the label follows the context he stresses. [EXPLICIT · MEDIUM] EV-R-20240914-004-a, EV-R-20250805-010-a, EV-R-20250506-023-a",
      "evidence_ids": [
       "EV-R-20240914-004-a",
       "EV-R-20250805-010-a",
@@ -5752,12 +5606,7 @@
     },
     {
      "id": null,
-     "text": "Typical daily pictures: - CTMX \"daily capi from 0.4 to 2.5\"; - RZLV ‘last 3 day big green bar close day high ... today still gap up and opening drive up’; - PONY \"from daily 20 to 13, 3 days\"; - TLRY, a capitulation upside, then a turn, then a downside capitulation into daily support.",
-     "from": "section 5: stock selection"
-    },
-    {
-     "id": null,
-     "text": "[EXPLICIT · MEDIUM] EV-R-20250515-003-a, EV-R-20250912-022-a, EV-R-20250605-024-a, EV-R-20250730-004-a",
+     "text": "Typical daily pictures: - CTMX \"daily capi from 0.4 to 2.5\"; - RZLV ‘last 3 day big green bar close day high ... today still gap up and opening drive up’; - PONY \"from daily 20 to 13, 3 days\"; - TLRY, a capitulation upside, then a turn, then a downside capitulation into daily support. [EXPLICIT · MEDIUM] EV-R-20250515-003-a, EV-R-20250912-022-a, EV-R-20250605-024-a, EV-R-20250730-004-a",
      "from": "section 5: stock selection"
     },
     {
@@ -5789,18 +5638,15 @@
    "entry_triggers": [
     "Short: break of the prior bar low after the failed drive up. RZLV: \"nothing special , just learn lance short prior bar breakdown\"; sold about 7.30 at 09:37. [EXPLICIT · HIGH] EV-R-20250912-025-a, EV-R-20250912-020-a, TRD-20250911-RZLV-01",
     "Short at the turn from the level: QBTS, \"lance will short this fking turn with size\". The circle on the first big red bar after the 11.12 rejection is consistent with a turn entry. [EXPLICIT · MEDIUM] EV-R-20250321-006-a · Charts: IMG-536d94e2264c",
-    "Long: break of the prior bar high after the failed drive down: - TLRY: \"just buy the break prior bar high\"; - KDP: \"break above 2min prior bar high long\"; - NIO: \"opening drive failed at 5.60 long\".",
-    "[EXPLICIT · HIGH] EV-R-20250730-010-a, EV-R-20250828-008-a, EV-R-20250911-003-a",
+    "Long: break of the prior bar high after the failed drive down: - TLRY: \"just buy the break prior bar high\"; - KDP: \"break above 2min prior bar high long\"; - NIO: \"opening drive failed at 5.60 long\". [EXPLICIT · HIGH] EV-R-20250730-010-a, EV-R-20250828-008-a, EV-R-20250911-003-a",
     "Long at support once the drive fails: ALTS, \"I long the first opening drive go down and failed in support\". [EXPLICIT · MEDIUM] EV-R-20250905-017-a",
     "The prior-bar trigger is the general bar-break trigger (MOD-BAR-BREAK-TRIGGER in Setup_Taxonomy.md).",
-    "Within roughly the first 5-15 minutes, on the first turn after the drive: - RZLV short at 09:37; - TLRY reversal bar at about 09:36-09:38; - QBTS top at about 09:46, with the circle on the next bar; - NIO drive down to about 5.60 at about 09:36 (chart record).",
-    "[OBSERVED · MEDIUM] TRD-20250911-RZLV-01 · Charts: IMG-aed284037d9d, IMG-536d94e2264c, IMG-166514c4bd65",
+    "Within roughly the first 5-15 minutes, on the first turn after the drive: - RZLV short at 09:37; - TLRY reversal bar at about 09:36-09:38; - QBTS top at about 09:46, with the circle on the next bar; - NIO drive down to about 5.60 at about 09:36 (chart record). [OBSERVED · MEDIUM] TRD-20250911-RZLV-01 · Charts: IMG-aed284037d9d, IMG-536d94e2264c, IMG-166514c4bd65",
     "Not before the failure: the 2024-09-30 front-side shorts lost. [EXPLICIT · MEDIUM] EV-R-20241001-014-a"
    ],
    "invalidation": [
     "UNKNOWN as a stated rule: no message says what cancels a failed-drive entry (searched the digest's 18 items and its 16 trades).",
-    "What the cases show: - ALTS, the long was closed \"when it failed really hard at $4\"; - NIO, he managed with the 2-minute bar-low close and left \"when 5.70 big bid drop\"; - SMCI, he \"spot 唔到一個位我想打\" (could not spot a place he wanted to hit), so no trade.",
-    "[EXPLICIT · MEDIUM] EV-R-20250905-019-a, EV-R-20250911-003-a, EV-R-20241105-002-a"
+    "What the cases show: - ALTS, the long was closed \"when it failed really hard at $4\"; - NIO, he managed with the 2-minute bar-low close and left \"when 5.70 big bid drop\"; - SMCI, he \"spot 唔到一個位我想打\" (could not spot a place he wanted to hit), so no trade. [EXPLICIT · MEDIUM] EV-R-20250905-019-a, EV-R-20250911-003-a, EV-R-20241105-002-a"
    ],
    "stop": [
     "UNKNOWN for the initial stop: none of the 16 trades records a stop price or rule (searched the stop field and text).",
@@ -5823,15 +5669,13 @@
    ],
    "visual_marks": [
     "The sequence: 1. a gap, or a premarket range, in the extension's direction; 2. an opening drive further that way into a visible level; 3. the failure: one or more bars that reverse from the level; 4. the entry on the turn.",
-    "Levels named: - premarket resistance (HIMS ~17.34); - the prior daily bar high (QBTS 11.12); - a support zone (OPAD ~4.53); - the premarket range low (TLRY 0.60); - a round level (NIO 5.60).",
-    "[EXPLICIT · MEDIUM] EV-R-20241004-002-a, EV-R-20250321-006-a, EV-R-20250830-007-a, EV-R-20250911-003-a · Charts: IMG-c0a29d385726, IMG-536d94e2264c, IMG-2712c7311167, IMG-aed284037d9d",
+    "Levels named: - premarket resistance (HIMS ~17.34); - the prior daily bar high (QBTS 11.12); - a support zone (OPAD ~4.53); - the premarket range low (TLRY 0.60); - a round level (NIO 5.60). [EXPLICIT · MEDIUM] EV-R-20241004-002-a, EV-R-20250321-006-a, EV-R-20250830-007-a, EV-R-20250911-003-a · Charts: IMG-c0a29d385726, IMG-536d94e2264c, IMG-2712c7311167, IMG-aed284037d9d",
     "\"I just look for any strong down move and failed then go long\" (ALTS). [EXPLICIT · MEDIUM] EV-R-20250905-014-a",
     "Timeframe: 2-minute charts (16 of 24 chart records are 2-minute only). The trigger bar can be 1-minute (RZLV) or 2-minute (KDP). [OBSERVED · HIGH] EV-R-20250912-025-a, EV-R-20250828-008-a",
     "Viewed for this entry: QBTS (IMG-536d94e2264c) and TLRY (IMG-aed284037d9d).",
     "QBTS 2025-03-20 (2-minute, DAS, Bollinger bands). Flat premarket at about 10.1-10.4. The open drives from about 10.2 to the black 11.12 line, his prior daily bar high, with a wick to about 11.25 at about 09:46. His red circle sits at about 10.9 on the first large red bar after the top. The stock then falls to about 9.55 by about 10:06, on bars of 2-3.5M shares. [OBSERVED · HIGH] IMG-536d94e2264c, EV-R-20250321-006-a",
     "TLRY 2025-07-29 (2-minute, web platform). Premarket range about 0.60-0.63, with the 0.60 line drawn and a \"T\" beside it. The 09:30 bar flushes to about 0.575 (wick about 0.551) on the largest volume of the chart (about 3.5M). A tall green bar from about 0.575 to about 0.62 follows at about 09:36-09:38, with a scribble at its base, and the last price is 0.6001. This matches \"buy the break prior bar high\" with the premarket range as target. [OBSERVED · MEDIUM] IMG-aed284037d9d, EV-R-20250730-010-a, EV-R-20250730-013-a",
-    "From the chart records (not viewed by me): - HIMS: the opening bar spikes just above about 17.34 and closes red; - RZLV: a sell diamond near the about 7.30 spike high and buys near 7.08 and 6.74; - OPAD: a drop from about 5.0 to about 4.6 into the drawn support zone, then two large green bars to about 5.4.",
-    "[OBSERVED · MEDIUM] IMG-c0a29d385726, IMG-e09d3889706d, IMG-2712c7311167",
+    "From the chart records (not viewed by me): - HIMS: the opening bar spikes just above about 17.34 and closes red; - RZLV: a sell diamond near the about 7.30 spike high and buys near 7.08 and 6.74; - OPAD: a drop from about 5.0 to about 4.6 into the drawn support zone, then two large green bars to about 5.4. [OBSERVED · MEDIUM] IMG-c0a29d385726, IMG-e09d3889706d, IMG-2712c7311167",
     "Common features: an opening move with heavy volume into a level drawn before the open, then a large bar the other way. Oliver states no volume rule for this setup. [INFERRED · MEDIUM]"
    ],
    "look_alikes": [
@@ -5978,12 +5822,7 @@
     },
     {
      "id": null,
-     "text": "Short side: a weak daily with nothing below. - NFE: \"Weak daily, down trend, gap down below dailyl support, now no any support in the daily ... then you just need\" to short every possible setup. - OGN gapped below daily support. - BURU 2025-10-14 broke recent support with \"huge room\".",
-     "from": "section 5: stock selection"
-    },
-    {
-     "id": null,
-     "text": "[EXPLICIT · MEDIUM] EV-R-20250909-009-a, EV-R-20250502-009-a, EV-R-20251015-006-a; see KR-0114 in Market_Context.md",
+     "text": "Short side: a weak daily with nothing below. - NFE: \"Weak daily, down trend, gap down below dailyl support, now no any support in the daily ... then you just need\" to short every possible setup. - OGN gapped below daily support. - BURU 2025-10-14 broke recent support with \"huge room\". [EXPLICIT · MEDIUM] EV-R-20250909-009-a, EV-R-20250502-009-a, EV-R-20251015-006-a; see KR-0114 in Market_Context.md",
      "from": "section 5: stock selection"
     },
     {
@@ -6024,11 +5863,9 @@
    ],
    "entry_triggers": [
     "Short: the break of the opening-range low: SNOW \"Short 120\", TGT \"126 short\", NFE \"opening range breakdown 1.68\", BURU \"breakdown 0.43\", OGN. [EXPLICIT · HIGH] EV-R-20240823-003-a, EV-R-20241122-001-a, EV-R-20250909-003-a, EV-R-20251015-006-a, EV-R-20250502-025-a",
-    "Long: the break of the opening-range high: - TSLA \"just on9 long opening range high\" (on9, slang for daft); - UNCY \"i long the opening range breakout\"; - BURU \"play the breakout and target 0.4\"; - PONY \"pre market resistance breakout + opening range breakout\" (7.62).",
-    "[EXPLICIT · HIGH] EV-R-20250312-023-a, EV-R-20250611-007-a, EV-R-20251016-043-a, EV-R-20250429-013-a",
+    "Long: the break of the opening-range high: - TSLA \"just on9 long opening range high\" (on9, slang for daft); - UNCY \"i long the opening range breakout\"; - BURU \"play the breakout and target 0.4\"; - PONY \"pre market resistance breakout + opening range breakout\" (7.62). [EXPLICIT · HIGH] EV-R-20250312-023-a, EV-R-20250611-007-a, EV-R-20251016-043-a, EV-R-20250429-013-a",
     "Two-sided reading of a 30-minute range (hindsight): ATYR, ‘if seller win 1.06, then short ... if buyer win 1.11 1.10, long’. [EXPLICIT · MEDIUM] EV-R-20250917-007-a",
-    "From the first few bars up to about 30 minutes after the open: - TGT and OGN about 09:36; - SNOW about 09:46; - NFE: a third-party room alerted ‘trigger 1.68 stop 1.76 at 9:34’; - ATYR: after a 30-minute range.",
-    "[OBSERVED · MEDIUM] IMG-8e038f4dbadb, IMG-2a00fb8d3a25, IMG-4c5db26629be, EV-R-20250909-016-a, EV-R-20250917-007-a",
+    "From the first few bars up to about 30 minutes after the open: - TGT and OGN about 09:36; - SNOW about 09:46; - NFE: a third-party room alerted ‘trigger 1.68 stop 1.76 at 9:34’; - ATYR: after a 30-minute range. [OBSERVED · MEDIUM] IMG-8e038f4dbadb, IMG-2a00fb8d3a25, IMG-4c5db26629be, EV-R-20250909-016-a, EV-R-20250917-007-a",
     "The first-part-of-session window: KR-0123 in Market_Context.md."
    ],
    "invalidation": [
@@ -6052,8 +5889,7 @@
     "A market leader breaking its opening-range high argues against shorts (SPY, 2025-01-27). [EXPLICIT · MEDIUM] EV-R-20250128-005-a"
    ],
    "visual_marks": [
-    "Oliver never defines the opening range's length. What the cases show: - SNOW: a base at 120 after an opening spike, broken at about 09:46 (viewed). - TGT: a 126-131 range from premarket into the open, broken at about 09:36; the premarket and opening ranges merged. - BURU 2025-10-14: \"breakdown 0.43 level =pre market support= opening range low\". - BURU 2025-10-15: \"that high 0.38 so flat at pre market and open\". - FUBO 2025-01-08: a range of about 4.6-4.97. - ATYR: \"form 30min opening range\".",
-    "[OBSERVED · MEDIUM] IMG-4c5db26629be, IMG-8e038f4dbadb, EV-R-20251015-006-a, EV-R-20251016-043-a, IMG-51ce659ecd45, EV-R-20250917-007-a",
+    "Oliver never defines the opening range's length. What the cases show: - SNOW: a base at 120 after an opening spike, broken at about 09:46 (viewed). - TGT: a 126-131 range from premarket into the open, broken at about 09:36; the premarket and opening ranges merged. - BURU 2025-10-14: \"breakdown 0.43 level =pre market support= opening range low\". - BURU 2025-10-15: \"that high 0.38 so flat at pre market and open\". - FUBO 2025-01-08: a range of about 4.6-4.97. - ATYR: \"form 30min opening range\". [OBSERVED · MEDIUM] IMG-4c5db26629be, IMG-8e038f4dbadb, EV-R-20251015-006-a, EV-R-20251016-043-a, IMG-51ce659ecd45, EV-R-20250917-007-a",
     "UNKNOWN: a fixed duration (5, 15 or 30 minutes) is not stated (searched the digest and the open-related evidence).",
     "The opening-range edge can matter late in the day: DJT \"finally end up breakout the range low\" (the opening-flush low line) at about 14:30, \"lance like to short this one\". [EXPLICIT · MEDIUM] EV-R-20241016-039-a",
     "Timeframe: 2-minute (22 of 27 chart records). [OBSERVED · HIGH] charts digest count",
@@ -6516,8 +6352,7 @@
     "UNKNOWN as stated rules. By implication, a stock in a clear trend (where he looks for breakouts, breakdowns or pullbacks instead) is not a range scalp. [INFERRED · LOW]"
    ],
    "visual_marks": [
-    "The range forms after the opening move: - BBY: a collapse from about 83 to 74 at the open, then about 74.3-76.0 for over an hour; - RGTI: after the open break below 9.92, about 9.1-9.7 in the first 12 minutes; - PDD: after a drive from about 122 to 129.3, a range of about 1.7 points; - OPEN: an afternoon low range, about 12:05-15:05.",
-    "[OBSERVED · MEDIUM] IMG-fd4f2fbd1f6c, IMG-d0b140e5faae, IMG-59e28a93364a, IMG-e50aa301c90e",
+    "The range forms after the opening move: - BBY: a collapse from about 83 to 74 at the open, then about 74.3-76.0 for over an hour; - RGTI: after the open break below 9.92, about 9.1-9.7 in the first 12 minutes; - PDD: after a drive from about 122 to 129.3, a range of about 1.7 points; - OPEN: an afternoon low range, about 12:05-15:05. [OBSERVED · MEDIUM] IMG-fd4f2fbd1f6c, IMG-d0b140e5faae, IMG-59e28a93364a, IMG-e50aa301c90e",
     "TVGN: a tight range of about 2.31-2.50 above the $2 breakout. [OBSERVED · MEDIUM] IMG-e2425d99b0e9, EV-R-20241024-021-a",
     "Timeframe: 2-minute (9 of 11 chart records). [OBSERVED · HIGH] charts digest count",
     "Viewed for this entry: BBY (IMG-fd4f2fbd1f6c) and RGTI (IMG-d0b140e5faae).",

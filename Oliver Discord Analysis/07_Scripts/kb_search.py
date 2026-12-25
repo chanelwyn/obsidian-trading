@@ -16,6 +16,7 @@ from __future__ import annotations
 import argparse
 import json
 import math
+import os
 import re
 import sys
 import unicodedata
@@ -39,7 +40,7 @@ GAP = {"down": r"gap(s|ped|ping)?[ -]?(it )?down|裂口低開", "up": r"gap(s|pe
        "any": r"\bgap|缺口|裂口", "none": r"no gap|without (a )?gap"}
 STATUS = {"taken": "he traded it", "missed": "he wanted it or called it a miss, no trade", "rejected": "he looked at it and passed",
           "watched": "on his list, no trade recorded", "hypothetical": "his example, no trade",
-          "unclear": "the record does not say whether he traded it", "student_trade": "a student's trade"}
+          "unclear": "the record does not say whether he traded it", "student_trade": "a student's trade or idea"}
 TIMES = {"premarket": (0, 569), "open": (570, 599), "morning": (600, 719), "midday": (720, 839), "afternoon": (840, 1439)}
 
 
@@ -173,17 +174,25 @@ def wanted(d, a, parent):
     return True
 
 
-def before_text(e):
+def before_text(e, market=True):
+    """What was known before the decision. market=False leaves out the state of the market, which may speak of the index."""
     k = e["known_before"]
     plan = k["plan"] if isinstance(k["plan"], dict) else {}
-    return " ".join(str(x) for x in (k["market_context"], k["selection_rationale"], k["thesis"], *plan.values(),
-                                     *e["setup_labels_raw"], e["text_for_search"]) if x).lower()
+    parts = [k["selection_rationale"], k["thesis"], *plan.values(), *e["setup_labels_raw"]]
+    return " | ".join(str(x) for x in ([k["market_context"], e["text_for_search"]] if market else []) + parts if x).lower()
+
+
+def own_gap(e):
+    """The part of the text that speaks of the stock's gap: clauses about the index or the market are dropped."""
+    market = str(e["known_before"]["market_context"] or "").lower()
+    clauses = [c for c in re.split(r"[;.|]\s", market) if not re.search(r"\b(spy|qqq|iwm|index|indices|futures|market|stocks|names)\b", c)]
+    return " | ".join([before_text(e, market=False), *clauses])
 
 
 def context(e, a):
     """True, False, or None when the record says nothing about one of the asked points."""
     text = before_text(e)
-    has = lambda rx: re.search(rx, text) is not None
+    has = lambda rx, where=None: re.search(rx, text if where is None else where) is not None
     results = []
     if a.time:
         m = re.search(r"(\d{1,2}):(\d{2})", str(e["time_et"] or ""))
@@ -202,8 +211,9 @@ def context(e, a):
             said = "no" if has(no) else "yes" if has(yes) else None
             results.append(None if said is None else said == value)
     if a.gap:
-        results.append(True if has(GAP[a.gap]) and (a.gap == "none" or not has(GAP["none"])) else
-                       False if has(GAP["any"]) else None)
+        own = own_gap(e)
+        results.append(True if has(GAP[a.gap], own) and (a.gap == "none" or not has(GAP["none"], own)) else
+                       False if has(GAP["any"], own) else None)
     if a.daily:
         squash = re.sub(r"[- ]", "", text)
         results.append(None if "daily" not in text else all(w in squash for w in a.daily.lower().replace("-", "").split()))
@@ -225,8 +235,15 @@ def public(d, with_outcome):
 
 
 def short(s, n=300):
+    """About n characters. A note on later evidence is kept: without it the line would show the old wording as valid."""
     s = re.sub(r"\s+", " ", s if isinstance(s, str) else json.dumps(s, ensure_ascii=False))
-    return s if len(s) <= n else s[:n - 1] + "…"
+    if len(s) <= n:
+        return s
+    m = re.search(r"\[(?:Later evidence|State by June 2026):", s)
+    if m and m.start() > n // 2:
+        note = s[m.start():]
+        return f"{s[:n // 2]}… {note if len(note) <= n // 2 + 20 else note[:n // 2 + 20] + '…]'}"
+    return s[:n - 1] + "…"
 
 
 def seen(verdict, strength):
@@ -234,11 +251,17 @@ def seen(verdict, strength):
     return verdict + {"strong": ", three or more dates", "some": ", two dates", "thin": ", one date only"}.get(strength, "")
 
 
-def card(r):
+def card(r, parent=None):
     """One setup on one page: what an answer needs. Everything else is in the --json form."""
+    def condition(c):
+        return f"  {c['id']} (later evidence: {seen(c['later_verdict'], c['later_strength'])}): {short(c['text'], 260)}"
+
+    rows = [condition(c) for c in r["mandatory_conditions"]]
+    if not rows and parent:
+        rows = [f"  none of its own. Those of the parent {parent['setup_id']} apply:"] + [condition(c) for c in parent["mandatory_conditions"]]
     lines = [f"{r['setup_id']} [setup · {r['direction']} · confidence {r['confidence']} · parent {r['parent'] or '-'}] {r['name']}",
              f"  {short(r['definition'], 420)}", f"  why it should work: {short(r['thesis'], 420)}", "conditions:"]
-    lines += [f"  {c['id']} (later evidence: {seen(c['later_verdict'], c['later_strength'])}): {short(c['text'], 260)}" for c in r["mandatory_conditions"]] or ["  none"]
+    lines += rows or ["  none"]
     if r["preferences"]:
         lines += ["preferences, they never fail the setup:"] + [f"  {short(c['id'] + ': ' if c.get('id') else '', 40)}{short(c['text'], 260)}" for c in r["preferences"][:6]]
     for head, key, n in (("trigger", "entry_triggers", 4), ("cancelled by", "invalidation", 4), ("stop", "stop", 3),
@@ -248,7 +271,8 @@ def card(r):
                                              for x in r["look_alikes"][:4]]
     if r["open_conflicts"]:
         lines += ["open conflicts:"] + [f"  - {c['id']} ({c['status']}): {short(c['conflict'], 160)}" for c in r["open_conflicts"]]
-    lines += ["cases: " + "; ".join(f"{k} {', '.join(v[:4])}" for k, v in r["examples"].items() if v),
+    names = {"success": "worked", "failure": "failed (the setup or the trade; the money result may be unknown)", "missed": "missed"}
+    lines += ["cases: " + "; ".join(f"{names[k]}: {', '.join(v[:4])}" for k, v in r["examples"].items() if v),
               f"counts: {short(r['counts'])}", f"page: {r['document']}. All fields: --json"]
     return "\n".join(lines)
 
@@ -333,7 +357,8 @@ def main():
                 print(f"Cited by: {', '.join(cite[:40])}")
             return 0 if found or cite else 1
         if hits[0]["type"] == "setup" and not a.json:
-            print(card(hits[0]["rec"]))
+            up = [d["rec"] for d in docs if d["type"] == "setup" and d["id"] == hits[0]["rec"]["parent"]]
+            print(card(hits[0]["rec"], up[0] if up else None))
         elif a.json or a.words[0].upper().startswith(("SET-", "KR-", "CON-", "CX-", "TERM-")):
             for d in hits:
                 print(json.dumps(public(d, a.with_outcome), ensure_ascii=False, indent=1))
@@ -372,4 +397,10 @@ def main():
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        code = main()
+        sys.stdout.flush()
+    except BrokenPipeError:  # the reader, for example `head`, has closed the pipe
+        os.dup2(os.open(os.devnull, os.O_WRONLY), sys.stdout.fileno())
+        code = 0
+    sys.exit(code)

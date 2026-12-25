@@ -177,7 +177,7 @@ The few links he treats as binary are listed in KR-0909 of [Decision_Hierarchy.m
 
 - **Mostly hindsight.** Of Oliver's 2,310 evidence records, 1,597 are retrospective, 278 post-outcome, 267 during execution and 168 pre-decision (all 2,574 records: 1,725, 286, 343 and 220). The reasoning chains are mostly his own reconstruction after the close, which can tidy the reasoning.
 - **Results are sparse and selective.** 503 of 656 trade records have no documented result. Of the 153 with one, 110 are wins, 34 losses, 7 mixed and 2 scratch. Reporting is selective, so no win rate or expectancy can be computed, and the precedence order cannot be tested against outcomes.
-- **Passes are under-recorded.** Only 7 trade records are rejections and 98 are misses, against 288 taken trades.
+- **Passes are under-recorded.** Only 7 trade records are rejections and 95 are misses, against 288 taken trades.
 - **Case selection.** The comparative pairs were chosen where Oliver explained a difference. Pairs separated by luck are under-represented, and no pair was judged unrecognisable beforehand.
 - **Units.** Sizes appear as "5k" or "9600 share"; P&L amounts are occasional; no fixed risk unit is defined.
 - **Charts.** Many charts were posted after the session, and some carry status lines later than the decision (HIVE, chain 2). This task viewed four images itself (OGN and ARVN daily, HIVE premarket, the max-stop post); other chart readings come from the chart records and the comparative cases.

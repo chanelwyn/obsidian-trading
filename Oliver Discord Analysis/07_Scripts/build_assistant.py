@@ -28,7 +28,7 @@ from extract_principles import EV_RX, IMG_RX, STATUS_RX, blocks, fields, sources
 from integrate_later_evidence import CON_WORD, LATER_LINE, changes, details
 
 AI = ASSISTANT
-VERSION = "1.1"
+VERSION = "1.2"
 TRD_RX = re.compile(r"\bTRD-\d{8}-[A-Z0-9.]+-\d{2}\b")
 MSG_RX = re.compile(r"\b[RS]-\d{8}-\d{3}\b")
 KR_RX = re.compile(r"\bKR-\d{4}\b")
@@ -44,6 +44,7 @@ HINDSIGHT_RX = re.compile(
     r"\bthen (?:dropped|ran|fell|rallied|collapsed|squeezed)\b|馬後炮", re.I)
 # review verdict of a contradiction -> its status today
 NOW = {"STILL_OPEN": "OPEN", "NO_NEW_EVIDENCE": "OPEN", "CORRECTED": "EXPLAINED"}
+STATE = {"OPEN": "open", "LEANS": "leans to one side", "SETTLED": "settled later", "EXPLAINED": "explained", "RESOLVED": "explained"}
 # word in the history of changes (P7-EVO) -> verdict
 HISTORY = {"held": "supported", "held, thin": "supported", "held in part": "extended", "moved": "extended",
            "moved, thin": "extended", "not seen": "not_seen"}
@@ -189,8 +190,8 @@ def items_of(body):
             para.append(re.sub(r"^(- |\d+\. )", "", line))
             bullet = True
         elif not s:
-            flush()
-            bullet = False
+            if not bullet:  # an indented paragraph after an empty line still belongs to its bullet
+                flush()
         elif bullet and not line.startswith(" "):
             flush()
             para.append(s)
@@ -370,6 +371,8 @@ def build_setups(data, tax, match, frozen, rows):
                 sep = m[1] if m else t
             if re.match(r"UNKNOWN\b", t) or (not isinstance(x, dict) and (t.endswith(":") or not (EV_RX.search(t) or "SET-" in t))):
                 continue
+            if not isinstance(x, dict) and head and len(t) - len(head[0]) < 5 and not EV_RX.search(t):
+                continue  # a heading in bold, its bullets follow as items of their own
             looks.append({"case": case, "looked_like": liked, "separating_feature": sep, "evidence_ids": uniq(EV_RX.findall(t))})
         examples = {}
         for kind, n in (("success", 20), ("failure", 21), ("missed", 23)):
@@ -473,6 +476,14 @@ def bears_on():
         for cid in uniq(CON_RX.findall(page.read_text(encoding="utf-8"))):
             out[cid] = uniq([*out.get(cid, []), page.stem])
     return out
+
+
+def with_state(text, present):
+    """The documents keep the state of a conflict at the freeze, ‘CON-021 (OPEN)’. Where that changed, add the state of today."""
+    ids = uniq(CON_RX.findall(text))
+    if re.search(r"\((?:all |both )?open\b", text, re.I) and any(present.get(i, "OPEN") != "OPEN" for i in ids):
+        return f"{text} [State by June 2026: {', '.join(f'{i} {STATE[present[i]]}' for i in ids if i in present)}.]"
+    return text
 
 
 def doc_records(data, frozen, rows, terms, revision, checked_on):
@@ -742,13 +753,22 @@ def counterexamples(data, kb, setups, pages, match, rows):
         r["text_for_search"] = clean(" | ".join([r["looked_like"], r["what_separated"], " ".join(r["limits"])]))
         found.append((int(bool(later_source)), KINDS.index(kind), key, r))
 
+    by_id = {k["id"]: k for k in kb if k["record_type"] in ("contradiction", "principle")}
+    empty = re.compile(r"(none\b|no (documented |stated |clear )?(counterexample|exception)|unknown\b|not (documented|stated|applicable)|"
+                       r"searched\b|see ‘Does not apply’|within-family variants)", re.I)
     for k in kb:
         if k["record_type"] == "principle":
             for text in k["exceptions"]:
-                if re.match(r"(none\b|no (documented |stated |clear )?(counterexample|exception)|unknown\b|not (documented|stated))", text, re.I):
+                if empty.match(text):
                     continue
+                ids = EV_RX.findall(text)
+                named = [by_id[i] for i in uniq(CON_RX.findall(text) + KR_RX.findall(text)) if i in by_id]
+                if named and not ids and not TRD_RX.search(text):  # only the number of a conflict or a rule: say what it is and cite its evidence
+                    said, mark, state = text.partition(" [State by June")
+                    text = f"{said.rstrip('. ')}. {'; '.join(c['id'] + ': ' + c['title'] for c in named)}.{mark}{state}"
+                    ids = [i for c in named for i in c["supporting_evidence_ids"][:3]]
                 add("rule_exception", k["id"], k["holdout_status"] != "pre_freeze", [k["id"]], k["title"], text,
-                    k["source_document"], trade_ids=TRD_RX.findall(text), evidence=EV_RX.findall(text), charts=IMG_RX.findall(text))
+                    k["source_document"], trade_ids=TRD_RX.findall(text), evidence=ids, charts=IMG_RX.findall(text))
 
     covered = set()
     for s in setups:
@@ -884,6 +904,10 @@ def build():
     conds = condition_records(data, setups, pages, terms, revision, checked_on, rows)
     kb = sorted([k for k in docs if k["record_type"] == "principle"], key=lambda k: k["id"]) + conds \
         + sorted([k for k in docs if k["record_type"] == "contradiction"], key=lambda k: k["id"]) + term_records(data, revision)
+    present = {k["id"]: k["status"] for k in kb if k["record_type"] == "contradiction"}
+    for k in kb:
+        if k["record_type"] == "principle":
+            k["exceptions"] = [with_state(x, present) for x in k["exceptions"]]
     for s in setups:
         s["open_conflicts"] = [
             {"id": k["id"], "status": k["status"], "conflict": k["title"], "via": None if s["setup_id"] in k["related_setups"] else s["parent"]}

@@ -1637,6 +1637,62 @@
       ]
     },
     {
+      "task_id": "P8-ACCEPT-H4",
+      "kind": "acceptance",
+      "role": "general-purpose",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Acceptance run 4: all 15 tests on package 1.1, Haiku, five tests per agent",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T05:04:56+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "general-purpose",
+          "model": "haiku",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T05:01:35+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T05:04:56+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P8-ACCEPT-H5",
+      "kind": "acceptance",
+      "role": "general-purpose",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Acceptance run 5: the five tests with a miss in run 4 (2, 3, 6, 8, 13), package 1.2, Haiku",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T05:16:55+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "general-purpose",
+          "model": "haiku",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T05:13:01+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T05:16:55+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
       "task_id": "P8-ACCEPT-S",
       "kind": "validation",
       "role": "general-purpose",
@@ -1718,6 +1774,62 @@
           "started": "2026-12-25T00:58:27+00:00",
           "status": "COMPLETED",
           "finished": "2026-12-25T04:04:44+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P8-ACCEPT-S4",
+      "kind": "acceptance",
+      "role": "general-purpose",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Acceptance run 4: all 15 tests on package 1.1, Sonnet, five tests per agent",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T05:04:56+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "general-purpose",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T05:01:35+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T05:04:56+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P8-ACCEPT-S5",
+      "kind": "acceptance",
+      "role": "general-purpose",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Acceptance run 5: the five tests with a miss in run 4 (2, 3, 6, 8, 13), package 1.2, Sonnet",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T05:16:55+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "general-purpose",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T05:13:01+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T05:16:55+00:00",
           "note": ""
         }
       ]
@@ -7299,5 +7411,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-25T04:34:51+00:00"
+  "updated_at": "2026-12-25T05:16:55+00:00"
 }

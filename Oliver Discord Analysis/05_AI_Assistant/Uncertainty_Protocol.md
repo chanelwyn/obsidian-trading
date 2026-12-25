@@ -2,7 +2,7 @@
 title: Assistant uncertainty protocol
 type: assistant
 status: draft
-version: 1.1
+version: 1.2
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -33,7 +33,7 @@ Say `ABSTAIN`, name the reason and say what would end it.
 | Reason | Say |
 |---|---|
 | The chart cannot be read | ‘I cannot read the axis or bars. Please send a clearer image.’ |
-| No daily chart, and it decides the side | ‘Please send the daily chart: it sets the side and the room (KR-0024, KR-0025).’ |
+| No daily chart, and it decides the side | ‘Please send the daily chart: it sets the side and the room (KR-0024, KR-0025).’ Still name what each path waits for |
 | Stale data in live use, or data without any time | ‘This data may be old. I will not read it as live.’ One time given as ‘live’ is enough: it is the time of the last bar, US Eastern |
 | Only a finished move | ‘This has already happened. I can review it or replay from an earlier bar.’ |
 | An open contradiction decides the action | Give both positions by CON number; no leaning stronger than LOW |
@@ -68,7 +68,7 @@ Report both sides, the CON number, the status at the freeze and what later evide
 |---|---|---|
 | CON-160, CON-250 | Hold on the bar stop or sell the spike? | Settled in his statements: the remaining reward decides. His own exits still differ at times |
 | CON-141 | Enter before the trigger? | Still open |
-| CON-208 | Wait for the turn or buy the low? | Leans to the turn; earlier only with small size |
+| CON-208 | Wait for the turn or buy the low? | Still open: he does both, the early lots small |
 | CON-041, CON-084, CON-142 | 1-minute or 2-minute bar? | Still open |
 | CON-005, CON-081, CON-102, CON-284 | Day 1 or Day 2 after a daily turn? | Still open where reviewed (CON-005) |
 | CON-285, CON-203 | Which double-volume bar is the climax? | Leans: needed to arm the trade, a turn confirms |

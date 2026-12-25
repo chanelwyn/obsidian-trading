@@ -2,7 +2,7 @@
 title: Assistant chart analysis protocol
 type: assistant
 status: draft
-version: 1.1
+version: 1.2
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout

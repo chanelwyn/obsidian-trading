@@ -55,7 +55,8 @@
     "unclear": 23,
     "taken": 72,
     "missed": 17,
-    "hypothetical": 7,
+    "hypothetical": 6,
+    "student_trade": 1,
     "rejected": 2
    },
    "trade_direction": {
@@ -671,10 +672,10 @@
     "taken": 22,
     "unclear": 21,
     "missed": 22,
-    "hypothetical": 2,
+    "student_trade": 3,
     "watched": 1,
-    "student_trade": 2,
-    "rejected": 2
+    "rejected": 2,
+    "hypothetical": 1
    },
    "trade_direction": {
     "short": 42,
