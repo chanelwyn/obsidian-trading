@@ -381,6 +381,20 @@
    ],
    "check": "blind_score.py --check",
    "frozen": true
+  },
+  {
+   "output": "09_External_Audit/*.csv",
+   "kind": "generated",
+   "script": "build_audit_pack.py",
+   "inputs": [
+    "00_Control/SOURCE_MANIFEST.json",
+    "00_Control/batches/",
+    "01_Data/",
+    "05_AI_Assistant/Knowledge_Base.jsonl",
+    "06_Validation/",
+    "08_Intermediate/Agent_Reports/"
+   ],
+   "check": "build_audit_pack.py --check"
   }
  ],
  "steps": [
@@ -659,6 +673,14 @@
    ],
    "script": "build_assistant.py",
    "command": "python3 build_assistant.py"
+  },
+  {
+   "id": "audit-pack",
+   "when": [
+    "any"
+   ],
+   "script": "build_audit_pack.py",
+   "command": "python3 build_audit_pack.py"
   },
   {
    "id": "counts",

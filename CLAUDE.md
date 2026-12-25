@@ -17,7 +17,7 @@ This repository is Chan's Obsidian trading vault. It also holds a research proje
 - Every finding cites message IDs (`R-YYYYMMDD-NNN`, `S-YYYYMMDD-NNN`) and image IDs (`IMG-<sha12>`), with classification (EXPLICIT / OBSERVED / INFERRED / CONTEXT_DEPENDENT / CONTRADICTED / UNVERIFIED) and confidence (HIGH / MEDIUM / LOW) plus a reason.
 - Discord timestamps are HKT; markets are US Eastern. Keep posting date, trading date and chart date separate. Separate pre-decision, during, post-outcome and retrospective information.
 - Students appear only as `STU-###` pseudonyms. No personal details in outputs. No financial advice or performance promises.
-- Holdout (ET date >= 2025-12-01) stays sealed until the framework freeze recorded in `06_Validation/Holdout_Evaluation.md`. `07_Scripts/show.py` refuses holdout IDs by default.
+- The method was frozen on posts up to 2025-11-30 (`06_Validation/Holdout_Evaluation.md`). Posts from 2025-12-01 on were the blind-test holdout and are open now, but stay in separate `_Holdout` files. In the method documents they appear only in marked places ("Later evidence"). `show.py` and `query.py` need `--allow-holdout` for them.
 - Existing summaries (`Master_Trading_System_Rulebook.md`, `oliver_monthly_kb.json`, `Oliver_Monthly_MD/`) are not independent evidence.
 
 ### Directory conventions
@@ -28,6 +28,9 @@ This repository is Chan's Obsidian trading vault. It also holds a research proje
 ### Pipeline (Python 3.11+, standard library; Pillow optional)
 ```bash
 cd "Oliver Discord Analysis/07_Scripts"
+python3 run_all.py build       # rebuild all generated files (--from-source reads the archive again)
+python3 run_all.py check       # all checks below; run after every change
+
 python3 build_manifest.py      # SOURCE inventory + revision record
 python3 parse_messages.py      # Messages.jsonl, Attachments.csv
 python3 build_sessions.py      # review blocks + session skeleton (applies session_overrides.json)
@@ -52,5 +55,5 @@ python3 privacy_scan.py --strict        # no student handle in any output
 ### Incremental updates (new archive exports)
 1. Commit the new or changed files into `Oliver Discord Achive/`.
 2. Run `python3 07_Scripts/incremental_update.py` to compare against `00_Control/SOURCE_MANIFEST.json`: it lists new, modified, renamed and deleted sources and the records that depend on them.
-3. Re-run the pipeline scripts above; new messages get new IDs (existing IDs are stable because they are date + order based).
+3. Re-run the pipeline scripts above. Message IDs and `STU-###` are kept from the committed `Messages.jsonl` and never reused. A number does not imply order: use file order or `posted_hkt`.
 4. Process only new or affected batches; re-validate dependent methodology records, update confidence, log new contradictions, rebuild indexes, and add a `CHANGELOG.md` entry with the source revision.

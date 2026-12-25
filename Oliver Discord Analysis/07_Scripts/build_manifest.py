@@ -16,7 +16,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
     CONTROL, EXCLUDE_DIRS, EXCLUDE_FILES, REPO_ROOT, SOURCE_DIR, SOURCE_DIRNAME,
-    attachment_id, git, image_id, log_event, now_iso, rel, sha1_text, sha256_file, write_json,
+    attachment_id, git, image_id, keep_stamps, log_event, now_iso, rel, sha1_text, sha256_file, write_json,
 )
 
 try:
@@ -226,7 +226,8 @@ def main() -> None:
         "counts": counts,
         "files": files,
     }
-    write_json(CONTROL / "SOURCE_MANIFEST.json", manifest)
+    path = CONTROL / "SOURCE_MANIFEST.json"
+    write_json(path, keep_stamps(path, manifest, "generated_at", "git_head"))
 
     revision_path = CONTROL / "SOURCE_REVISION.json"
     status = git("status", "--porcelain", "--", SOURCE_DIRNAME)

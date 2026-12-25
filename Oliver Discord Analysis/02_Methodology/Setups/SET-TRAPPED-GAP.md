@@ -6,8 +6,8 @@ direction: short
 family: opening
 task_id: P7-NEW
 generated_by: methodology-researcher
-status: draft
-version: 0.1
+status: final
+version: 1.0
 phase: 7
 holdout_status: includes_holdout
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54

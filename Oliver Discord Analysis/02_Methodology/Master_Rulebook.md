@@ -1,8 +1,8 @@
 ---
 title: Master Rulebook
 type: methodology
-status: draft
-version: 0.2
+status: final
+version: 1.0
 phase: 5
 task_id: P5-MASTER
 generated_by: methodology-researcher
@@ -33,7 +33,7 @@ tags: [oliver-research, methodology, master-rulebook, decision-framework]
 - **Classification and confidence** follow [RESEARCH_SCHEMA.md](../00_Control/RESEARCH_SCHEMA.md). Classification is one of EXPLICIT (Oliver states it), OBSERVED (his documented behaviour), INFERRED (researcher reading), CONTEXT_DEPENDENT, CONTRADICTED or UNVERIFIED. Confidence is HIGH, MEDIUM or LOW, with a one-line reason. Both rate the master rule as worded here; the detailed principles may rate their narrower claims differently. HIGH needs a direct statement on two or more dates or several consistent examples, plus contemporaneous support or documented behaviour. A rule seen only in reviews is at most MEDIUM.
 - **Evidence** lists the two to five strongest evidence records for the master rule, preferring decision-time and EXPLICIT ones. Every ID was checked against `01_Data/Evidence.jsonl`, and every quote against the original message with `07_Scripts/show.py`. The full evidence sits with the detailed principles named under **Detail**.
 - **Support timing** counts only the evidence records cited in the block, by the temporal class coded at extraction. *Decision-time accounts* (`PRE_DECISION`, `DURING_EXECUTION`) describe what he knew or did at the time, but most were written after the session. *After the fact* means `RETROSPECTIVE` or `POST_OUTCOME`. *Posted live* means the message itself went out in the premarket or regular session of the trading day: only 43 of the 435 decision-time accounts in the whole archive did. **Period** runs from the first to the last US trading date of those records, or the HKT posting date where a record has no trading date.
-- **Other conventions.** Quotes keep Oliver's spelling, and Cantonese is glossed in brackets. CON- numbers point to the contradiction register in [Exceptions_and_Contradictions.md](Exceptions_and_Contradictions.md) and the documents that log each entry. CC- numbers point to the [comparative cases](../03_Visual_Library/Comparative_Cases/README.md).
+- **Other conventions.** Quotes keep Oliver's spelling, and Cantonese is glossed in brackets. CON- numbers point to the contradiction register in [Exceptions_and_Contradictions.md](Exceptions_and_Contradictions.md) and the documents that log each entry. A state in brackets after such a number, for example (OPEN), is the one at the framework freeze; the present state of every entry is in the [contradiction report](../06_Validation/Contradiction_Report.md). CC- numbers point to the [comparative cases](../03_Visual_Library/Comparative_Cases/README.md).
 
 ## The method on one page
 

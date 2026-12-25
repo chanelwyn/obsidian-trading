@@ -1,8 +1,8 @@
 ---
 title: Support after a fall (buy the bounce, short the break, or wait)
 type: methodology
-status: draft
-version: 0.1
+status: final
+version: 1.0
 phase: 7
 task_id: P7-SUP
 generated_by: contrastive-analyst

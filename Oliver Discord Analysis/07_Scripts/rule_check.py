@@ -42,9 +42,11 @@ TIMING = {"PRE_DECISION": "before", "DURING_EXECUTION": "during", "DURING": "dur
 INTRO = """---
 title: Holdout Rule Check
 type: validation
-status: complete
+status: final
+version: 1.0
 phase: 6
 date: 2026-12-24
+holdout_status: includes_holdout
 tags: [oliver-research, validation, holdout]
 ---
 # Holdout Rule Check

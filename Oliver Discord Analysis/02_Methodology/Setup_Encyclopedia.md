@@ -1,8 +1,8 @@
 ---
 title: Setup Encyclopedia
 type: methodology
-status: draft
-version: 0.2
+status: final
+version: 1.0
 phase: 5
 generated_by: 07_Scripts/build_encyclopedia_index.py (index); methodology-researcher (entries)
 holdout_status: later_evidence_marked

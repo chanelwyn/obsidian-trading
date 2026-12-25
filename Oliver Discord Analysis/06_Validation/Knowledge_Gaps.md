@@ -27,9 +27,20 @@ What this research does not know, why, and what could close each gap. Questions 
 |---|---|---|
 | A voice message of 91 seconds from January 2025 (attachment `ATT-da12e19ae371f56d`) | It may hold teaching content. It could not be transcribed here. | **Yes.** Listen to it and write down what he says (OQ-002). |
 | Videos, Patreon posts, YouTube and Evernote links that he mentions | Some reviews, and his swing-trading journal, are only there. The swing method is probably under-documented. | Only with access to them (OQ-005). |
+| His classes and course notes | Students quote them in the room, for example a stop one or two ticks beyond the level (EV-S-20260131-044-a). Only such second-hand remarks are in the archive. | Only with the notes. |
 | Days without a review | In the first 15 months, 217 of 322 US sessions have one. He says that he stops writing when he is losing. Bad days are under-represented. | No. |
 | Reviews after 24 April 2026 | The student room continues until 21 June 2026, and 62 of its last 142 messages are his, but none is a daily review. Later changes may be missing. | With a new export: `07_Scripts/incremental_update.py`. |
 | Author and sources of the older rulebook in the archive | It was compared, not used as evidence. | Only if Chan knows (OQ-003). |
+
+**If you have access to his Patreon,** these posts promise the most, judging by their titles:
+
+| Post | Could answer |
+|---|---|
+| "Second Day Playbook 教學" and "Second day play vs Daily capitulation Mindset" (R-20241005-007, R-20241005-008) | attack on day 1 or on day 2 after a daily turn |
+| "Daily Capitulation Playbook: XPEV, TAL", 7 April 2025 (R-20250408-001) | buying after a hard fall |
+| "Volume Overview成交量概述" (R-20250715-026) | when the doubled volume bar is needed (CON-421) |
+| "如何有效地控制Bad Day" (R-20241009-001) | how to control a bad day (CON-042, CON-301) |
+| "3-April-2025 UAA Anti Opening drive" (R-20250404-001) | what "Anti" means in his titles (CON-215) |
 
 ## Setups with thin evidence
 

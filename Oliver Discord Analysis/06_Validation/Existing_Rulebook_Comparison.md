@@ -1,7 +1,7 @@
 ---
 title: Comparison with the older rulebook and Chan's notes
 type: comparison
-status: draft
+status: final
 version: 1.0
 phase: 7
 generated_by: coordinator (from CMP-1 and CMP-2)

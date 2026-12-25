@@ -1,7 +1,7 @@
 ---
 title: Assistant system prompt
 type: assistant
-status: draft
+status: final
 version: 1.2
 phase: 8
 generated_by: knowledge-architect

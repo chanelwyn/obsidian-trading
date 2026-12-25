@@ -111,3 +111,50 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 
 ## D-025 Privacy (2026-12-24)
 - `07_Scripts/privacy_scan.py` reads student handles from the source at run time, never prints or stores them, and searches every tracked output. One room member's nickname (three chart records) was replaced, and two @mentions in `Messages.jsonl` are now pseudonyms (`mentions_masked`).
+
+## D-026 Freeze and test rules (2026-12-24)
+- The rules of the blind test were written before the holdout was opened (`06_Validation/Holdout_Protocol.md`). The framework was frozen at commit `5efd851` and the freeze recorded in `05e5b31`; the first holdout image was read after that. `freeze_framework.py --verify` recomputes the hashes from Git at any time.
+- The frozen files are not kept as a second copy. `--export` restores them, so the working documents could move on.
+
+## D-027 Blind test: design and later doubts (2026-12-24, 2026-12-25)
+- 34 decisions were drawn by seed from a list coded by hand before the draw. Three readers answered: Opus with the framework, Sonnet with it, Sonnet without it. Two judges marked without knowing the reader. Charts, key and answers were committed before the next step began.
+- Reading: the framework helps with acting or waiting and with shorts; the gain on the side alone is not proven. No claim beyond agreement with his posted decisions is made.
+- The final audit found doubtful points in 17 cases. Answers, key and scores stay as recorded. The effect is shown separately (`Blind_Test/Found_Later.json`).
+
+## D-028 A rule for support after a fall, written after the test (2026-12-24)
+- The test showed the gap, so 231 of his decisions at such places were compared and `02_Methodology/Support_After_a_Fall.md` was written. It used the same archive and has no blind test. Every page that uses it has to say so.
+
+## D-029 How later evidence is shown (2026-12-24)
+- Posts from December 2025 on never change a frozen rule without a trace. They stand in lines that start with "Later evidence", between `later-evidence` markers, or in documents marked `includes_holdout`. `check_methodology.py --all` enforces this. New principles from these posts have their own numbers (KR-1320 on).
+- The conflict states carry both readings: at the freeze (in the method documents) and today (`06_Validation/Contradiction_Report.md`, knowledge base).
+
+## D-030 Older rulebook, summaries and vault notes (2026-12-24)
+- They were opened only after the test. 432 statements were compared (`06_Validation/Existing_Rulebook_Comparison.md`). None was taken over as evidence. Chan's own notes were not edited; suggested corrections are listed there.
+
+## D-031 Learning charts and replays are cut-outs (2026-12-24)
+- "Avoid duplicating large original images" is kept: pages link to the archive. Exceptions are the 48 drill charts and the blind-test packet, because an exercise must end at the moment of decision. They are cut and masked by script from a spec file and can be rebuilt.
+- For three screenshots the chart library links to cropped copies, because their edge shows a private detail (D-005).
+
+## D-032 Stable IDs and updates (2026-12-24)
+- `parse_messages.py` keeps the message IDs and `STU-###` pseudonyms of the committed `Messages.jsonl`. A message that turns up later gets the next free number of its day, so a number does not say where a message stands: use file order or `posted_hkt`. Numbers of deleted messages are never used again (`Retired_IDs.json`).
+- `incremental_update.py` reads the build graph in `DEPENDENCIES.json`, shows what a new export changes and what depends on it, and changes nothing itself.
+
+## D-033 Final audit and re-reading of all trades (2026-12-25)
+- 225 claims written after the freeze were audited (P9-AUD-D1, -D2, -E, -F). Faults were corrected everywhere they occurred, not only in the sample.
+- The auditors found hindsight in ‘known before the decision’ fields, so all 792 trade records were read again: 340 fields in 272 trades changed.
+
+## D-034 Assistant acceptance test (2026-12-25)
+- Fifteen fixed prompts, two models, five rounds. After each round the package was repaired. Tuning stopped at version 1.2 because the same prompts had been used often enough to be learned.
+- Known limits: marked by the coordinator, no model of another vendor tested.
+
+## D-035 Ideas of students filed as Oliver's (2026-12-25)
+- The status `student_trade` applies when every account of a trade comes from a student. Eight records were changed after a check of the authors of all evidence. Records with accounts from both stay Oliver's when his own message confirms the trade.
+
+## D-036 Release state (2026-12-25)
+- All documents carry `status: final` and `version: 1.0`; the assistant package has its own version. Generated pages take the number from `RELEASE` in `common.py`.
+- The brief names `Trading_Sessions.jsonl`. The file is `01_Data/Sessions.jsonl`, and later months are in `Sessions_Holdout.jsonl`. The name was kept because scripts, records and documents refer to it.
+- Data of the later months stays in separate `_Holdout` files after the test, so that anyone can repeat the split.
+- `run_all.py` rebuilds everything or runs all checks. Time stamps are kept when nothing else changes, so a rebuild leaves `git status` clean.
+
+## D-037 Repository visibility (2026-12-25)
+- Chan was asked whether the repository should be private (D-005 covers only the research outputs, not the archive itself). Nothing is changed without an answer.

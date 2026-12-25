@@ -1,8 +1,8 @@
 ---
 title: Setup Taxonomy
 type: methodology
-status: draft
-version: 0.2
+status: final
+version: 1.0
 phase: 5
 task_id: P5-TAX
 generated_by: methodology-researcher (content); 07_Scripts/build_taxonomy.py (rendering)

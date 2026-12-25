@@ -9,7 +9,7 @@ import json
 import re
 from collections import defaultdict
 
-from common import DATA, METHOD
+from common import DATA, METHOD, RELEASE
 
 SRC_REV = "42f680f4f13a4145918362d4f4d87f0d69590d54"
 FIELDS = ["Setup name", "Alternative terminology", "Underlying trading thesis", "Suitable market environment",
@@ -83,7 +83,7 @@ def main():
         fam[s["family"]].append(s)
     added = [s["setup_id"] for s in tax["setups"] if s.get("added_in")]
     n_unknown = sum(len(e["unknown"]) for e in entries.values())
-    L = ["---", "title: Setup Encyclopedia", "type: methodology", "status: draft", "version: 0.2", "phase: 5",
+    L = ["---", "title: Setup Encyclopedia", "type: methodology", "status: final", f"version: {RELEASE}", "phase: 5",
          "generated_by: 07_Scripts/build_encyclopedia_index.py (index); methodology-researcher (entries)",
          "holdout_status: later_evidence_marked", f"source_revision: {SRC_REV}", "tags: [oliver-research, methodology, setups]",
          "---", "# Setup Encyclopedia", "",

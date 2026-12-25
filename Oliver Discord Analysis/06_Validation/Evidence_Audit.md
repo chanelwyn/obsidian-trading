@@ -1,7 +1,8 @@
 ---
 title: Evidence Audit
 type: validation
-status: complete
+status: final
+version: 1.0
 phase: 6
 task_ids: [P6-AUD-A, P6-AUD-B, P6-AUD-C, P5-ACR02]
 date: 2026-12-24

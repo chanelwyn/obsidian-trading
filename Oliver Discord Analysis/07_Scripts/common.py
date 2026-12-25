@@ -42,6 +42,8 @@ CHANNEL_NAMES = {"S": "my-students", "R": "oliver-review"}
 
 OLIVER_HANDLE = "oliverhk"
 
+RELEASE = "1.0"  # version in the front matter of the generated pages (the assistant package has its own)
+
 HKT = ZoneInfo("Asia/Hong_Kong")  # Discord export time zone (see DECISIONS.md D-003)
 ET = ZoneInfo("America/New_York")  # US market time, DST-aware
 UTC = timezone.utc
@@ -98,6 +100,16 @@ def read_json(path: Path):
         return json.load(f)
 
 
+def keep_stamps(path: Path, obj: dict, *stamps: str) -> dict:
+    """Return obj with the time stamps of the existing file if nothing else differs, so a rebuild changes no tracked file."""
+    if not path.exists():
+        return obj
+    old, new = read_json(path), json.loads(json.dumps(obj))
+    if {k: v for k, v in old.items() if k not in stamps} != {k: v for k, v in new.items() if k not in stamps}:
+        return obj
+    return {**obj, **{k: old[k] for k in stamps if k in old}}
+
+
 def write_jsonl(path: Path, records) -> int:
     path.parent.mkdir(parents=True, exist_ok=True)
     n = 0
@@ -138,7 +150,9 @@ def git(*args: str) -> str:
 
 
 def log_event(event: str, **fields) -> None:
-    """Append one line to 00_Control/PROCESSING_LOG.jsonl."""
+    """Append one line to 00_Control/PROCESSING_LOG.jsonl (not when OLIVER_NO_LOG is set, as run_all.py does)."""
+    if os.environ.get("OLIVER_NO_LOG"):
+        return
     append_jsonl(CONTROL / "PROCESSING_LOG.jsonl", {"ts": now_iso(), "event": event, **fields})
 
 

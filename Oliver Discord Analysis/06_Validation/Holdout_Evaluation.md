@@ -5,6 +5,7 @@ status: blind test and rule check recorded on 24 December 2026; the frozen frame
 phase: 6
 date: 2026-12-24
 corrections_added: 2026-12-25
+holdout_status: includes_holdout
 tags: [oliver-research, validation, holdout]
 ---
 # Holdout Evaluation

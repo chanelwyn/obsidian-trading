@@ -30,7 +30,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import DATA, OUTPUT_DIR, read_jsonl  # noqa: E402
 
-DIRS = ["02_Methodology", "03_Visual_Library", "04_Manual_Mastery", "05_AI_Assistant", "06_Validation"]
+DIRS = ["02_Methodology", "03_Visual_Library", "04_Manual_Mastery", "05_AI_Assistant", "06_Validation", "09_External_Audit"]
 # an opening mark is not preceded by a word character and is followed by text; a closing mark is the reverse
 QUOTE_RE = re.compile(r'(?<![\w"])"(?=[^\s"])([^"\n]*?[^\s"])"(?![\w"])|“([^”\n]{2,600}?)”')
 SPLIT_RE = re.compile(r"\.\.\.+|…|\[[^\]]*\]|\s/\s")
@@ -115,7 +115,7 @@ def main() -> int:
     if a.paths:
         paths = [q for p in map(Path, a.paths) for q in (sorted(p.rglob("*.md")) if p.is_dir() else [p])]
     else:
-        paths = [q for d in DIRS for q in sorted((OUTPUT_DIR / d).rglob("*.md"))] + [OUTPUT_DIR / "README.md"]
+        paths = [q for d in DIRS for q in sorted((OUTPUT_DIR / d).rglob("*.md"))] + sorted(OUTPUT_DIR.glob("*.md"))
     units, big = corpus()
     n_ok = 0
     rows = []

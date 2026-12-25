@@ -111,9 +111,8 @@ def put(text, key, body, before=None):
 
 
 def front(text):
-    """Version and status in the front matter."""
+    """Mark the page in its front matter."""
     head, sep, rest = text.partition("\n---\n")
-    head = re.sub(r"(?m)^version: 0\.1$", "version: 0.2", head)
     head = re.sub(r"(?m)^holdout_status: pre_freeze$", f"holdout_status: {MARKED}", head)
     return head + sep + rest
 

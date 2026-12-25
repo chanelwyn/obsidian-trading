@@ -1,8 +1,8 @@
 ---
 title: Later evidence (December 2025 to June 2026)
 type: methodology
-status: draft
-version: 0.1
+status: final
+version: 1.0
 phase: 7
 task_id: P7-NEW
 generated_by: methodology-researcher

@@ -15,7 +15,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from check_quotes import honest_marks
-from common import DATA, INTERMEDIATE, METHOD, REPO_ROOT, VISUAL
+from common import DATA, INTERMEDIATE, METHOD, RELEASE, REPO_ROOT, VISUAL
 from integrate_later_evidence import MARKED, with_contradiction_lines
 
 SRC_REV = "42f680f4f13a4145918362d4f4d87f0d69590d54"
@@ -134,7 +134,7 @@ def parse_pairs(f):
 
 
 def front(title, status="pre_freeze"):
-    return "\n".join(["---", f'title: "{title}"', "type: visual_library", "status: draft", "version: 0.1", "phase: 5",
+    return "\n".join(["---", f'title: "{title}"', "type: visual_library", "status: final", f"version: {RELEASE}", "phase: 5",
                       "task_id: P5-CONTRAST",
                       "generated_by: contrastive-analyst (content); 07_Scripts/build_comparative_cases.py (links, index tables)",
                       f"holdout_status: {status}", f"source_revision: {SRC_REV}",

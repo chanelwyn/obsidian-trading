@@ -1,9 +1,10 @@
 """Recompute the counts that the methodology documents quote, and check that the documents still agree.
 
-  python doc_counts.py            # write 01_Data/Document_Counts.json and print the main numbers
-  python doc_counts.py --check    # also compare the numbers quoted in 02_Methodology, README.md and 06_Validation
+  python doc_counts.py            # write 01_Data/Document_Counts.json and the count tables, print the main numbers
+  python doc_counts.py --check    # compare the numbers quoted in 02_Methodology and README.md, and the count tables
 
-Training period only. Counts describe what the archive documents, not Oliver's performance: results are
+The numbers in the text of the documents cover posts up to 30 November 2025. The count table between
+<!-- counts:start --> and <!-- counts:end --> on the pages in TABLE_PAGES covers the whole archive. Counts describe what the archive documents, not Oliver's performance: results are
 reported for a minority of trades and he chooses which ones to report, so no win rate may be derived.
 
 "decision-time account" = evidence whose temporal_class is PRE_DECISION or DURING_EXECUTION (it describes what
@@ -19,7 +20,9 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import DATA, METHOD, OUTPUT_DIR, read_json, read_jsonl, write_json  # noqa: E402
+from common import ASSISTANT, CONTROL, DATA, METHOD, OUTPUT_DIR, read_json, read_jsonl, write_json  # noqa: E402
+
+TABLE_PAGES = ("README.md", "EXECUTIVE_SUMMARY.md", "06_Validation/Quality_Report.md", "09_External_Audit/AUDIT_HANDOFF.md")
 
 LIVE = ("PRE", "RTH")
 RESULTS = ("win", "loss", "mixed", "scratch")
@@ -324,6 +327,60 @@ def check_docs(c: dict) -> int:
     return bad + stale
 
 
+def count_table() -> str:
+    """What the whole archive holds and what was made from it."""
+    both = lambda name: read_jsonl(DATA / f"{name}.jsonl") + read_jsonl(DATA / f"{name}_Holdout.jsonl")  # noqa: E731
+    files = read_json(CONTROL / "SOURCE_MANIFEST.json")["files"]
+    messages = read_jsonl(DATA / "Messages.jsonl")
+    trades, evidence, escalations = both("Trades"), both("Evidence"), Counter(e["status"] for e in both("Escalations"))
+    charts = {c["img_id"] for c in both("Chart_Records") if c.get("inspected") is True}
+    images = {f["image_id"] for f in files if f.get("image_id")}
+    documents = read_jsonl(DATA / "Documents.jsonl")
+    status = Counter(t["status"] for t in trades)
+    known = Counter(result(t) for t in trades if t["status"] == "taken")
+    kb = read_jsonl(ASSISTANT / "Knowledge_Base.jsonl")
+    kinds = Counter(r["record_type"] for r in kb)
+    states = Counter(r["status"] for r in kb if r["record_type"] == "contradiction")
+    setups = read_json(ASSISTANT / "Setup_Definitions.json")["setups"]
+    lines = lambda name: sum(1 for _ in read_jsonl(ASSISTANT / name))  # noqa: E731
+    contents = len({f["sha256"] for f in files})
+    rows = [
+        ("Files in the archive", f"{len(files):,}: {contents:,} different contents, {len(files) - contents} exact duplicates"),
+        ("Messages read", f"{len(messages):,} of {len(messages):,}, by Oliver and {len({m['author'] for m in messages if m['author'].startswith('STU-')})} students"),
+        ("Images looked at", f"{len(charts & images):,} of {len(images):,}"),
+        ("Documents and recordings read", f"{sum(1 for d in documents if d.get('inspected'))} of {len(documents)}; one voice message of 91 seconds could not be transcribed"),
+        ("Evidence records", f"{len(evidence):,}"),
+        ("Trading sessions with a record", f"{len({x['session_id'] for x in both('Sessions')}):,}"),
+        ("Trades and ideas", f"{len(trades):,}: {status['taken']} taken, {status['missed']} missed, {status['rejected']} rejected, {status['watched']} watched, "
+                             f"{status['hypothetical']} hypothetical, {status['student_trade']} of students, {status['unclear']} unclear"),
+        ("Trades he took with a stated result", f"{sum(known[k] for k in RESULTS)} of {status['taken']}. He chooses what he reports, so this gives no win rate"),
+        ("Setups", f"{len(setups)}, with {kinds['setup_condition']} conditions"),
+        ("Principles", f"{kinds['principle']}"),
+        ("Contradictions", f"{kinds['contradiction']}: {states['EXPLAINED']} explained or corrected, {states['SETTLED']} settled, {states['LEANS']} lean to one side, {states['OPEN']} open"),
+        ("Glossary terms", f"{kinds['term']}"),
+        ("Examples and counterexamples for the assistant", f"{lines('Historical_Examples.jsonl')} and {lines('Counterexamples.jsonl')}"),
+        ("Difficult points passed on for a second look", f"{sum(escalations.values())}: {escalations['RESOLVED']} resolved, {escalations['UNRESOLVED']} unresolved"),
+    ]
+    return "\n".join(["| Item | Count |", "|---|---|"] + [f"| {a} | {b} |" for a, b in rows])
+
+
+def tables(check: bool) -> int:
+    """Write the count table into its pages, or say which pages differ from it."""
+    bad, table = 0, count_table()
+    for name in TABLE_PAGES:
+        path = OUTPUT_DIR / name
+        if not path.exists():
+            continue
+        text = path.read_text(encoding="utf-8")
+        new, n = re.subn(r"(?s)(<!-- counts:start -->\n).*?(<!-- counts:end -->)", lambda m: f"{m[1]}\n{table}\n\n{m[2]}", text)
+        if n != 1 or (check and new != text):
+            print(f"STALE count table in {name}")
+            bad += 1
+        elif new != text:
+            path.write_text(new, encoding="utf-8", newline="\n")
+    return bad
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--check", action="store_true")
@@ -331,7 +388,8 @@ def main() -> int:
     c = build()
     write_json(DATA / "Document_Counts.json", c)
     if a.check:
-        return 1 if check_docs(c) else 0
+        return 1 if check_docs(c) + tables(check=True) else 0
+    tables(check=False)
     for k, v in c.items():
         if k != "months":
             print(k, v)

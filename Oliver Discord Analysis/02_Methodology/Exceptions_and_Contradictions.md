@@ -1,8 +1,8 @@
 ---
 title: Exceptions and Contradictions
 type: methodology
-status: draft
-version: 0.2
+status: final
+version: 1.0
 phase: 5
 task_id: P5-EXC
 generated_by: methodology-researcher
@@ -25,6 +25,8 @@ This document audits the contradictions logged during Phase 5 and the exceptions
 Training material only (US Eastern trading date before 2025-12-01). The contradiction blocks stay where they are; this document links to them and records verdicts without editing other documents. Every escalation verdict and every new contradiction was checked in the original messages (`show.py`); one screenshot was viewed directly (IMG-5d1f064ec92f), and the other images named below are cited through their chart records. This is research into a documented method, not advice.
 
 ## Summary
+
+**Which state this page shows.** Statuses and counts here are those of the Phase 5 review, before the audit, the unseen months and the later corrections. The present state of every contradiction, with the open questions that remain, is in the [contradiction report](../06_Validation/Contradiction_Report.md).
 
 - The register holds 106 entries: the 103 logged blocks and three new ones. 59 are EXPLAINED and 47 OPEN. The new ones are CON-300 (premarket selection, EXPLAINED), CON-301 (size on dull days, OPEN) and CON-302 (fatigue, OPEN).
 - 40 entries restate 15 tensions logged in more than one document. The Day 1 versus Day 2 question appears five times, holding versus selling the first spike four times, and the 1- versus 2-minute bar three times. The register therefore holds about 81 distinct tensions.

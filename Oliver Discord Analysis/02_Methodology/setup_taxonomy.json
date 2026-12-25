@@ -1,5 +1,5 @@
 {
- "version": "0.2",
+ "version": "1.0",
  "task_id": "P5-TAX",
  "source_revision": "42f680f4f13a4145918362d4f4d87f0d69590d54",
  "generated_by": "07_Scripts/build_taxonomy.py from 08_Intermediate/Synthesis/P5-TAX (methodology-researcher)",

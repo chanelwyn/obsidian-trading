@@ -1,8 +1,8 @@
 ---
 title: "High versus low conviction"
 type: visual_library
-status: draft
-version: 0.1
+status: final
+version: 1.0
 phase: 5
 task_id: P5-CONTRAST
 generated_by: contrastive-analyst (content); 07_Scripts/build_comparative_cases.py (links, index tables)

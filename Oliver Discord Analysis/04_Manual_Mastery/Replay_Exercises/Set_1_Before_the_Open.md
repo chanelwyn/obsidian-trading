@@ -1,8 +1,8 @@
 ---
 title: "Set 1: before the open"
 type: exercise
-status: draft
-version: 0.1
+status: final
+version: 1.0
 phase: 8
 generated_by: 07_Scripts/build_replays.py
 holdout_status: includes_holdout

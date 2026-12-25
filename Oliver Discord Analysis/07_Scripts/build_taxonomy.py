@@ -18,7 +18,7 @@ import json
 import re
 from collections import Counter, defaultdict
 
-from common import DATA, METHOD, INTERMEDIATE, read_json
+from common import DATA, INTERMEDIATE, METHOD, RELEASE, read_json
 from check_quotes import honest_marks
 from integrate_later_evidence import with_contradiction_lines
 
@@ -120,7 +120,7 @@ def main():
         "labels_ge3_unmapped": sum(1 for u in unmapped if u["count"] >= 3),
         "unmapped_without_reason": sum(1 for u in unmapped if not u["reason"]),
     }
-    out = {"version": "0.2", "task_id": "P5-TAX", "source_revision": SRC_REV,
+    out = {"version": RELEASE, "task_id": "P5-TAX", "source_revision": SRC_REV,
            "generated_by": "07_Scripts/build_taxonomy.py from 08_Intermediate/Synthesis/P5-TAX (methodology-researcher)",
            "label_matching": "Python re.search with re.IGNORECASE on each raw label; chart records matched on the "
                              "JSON dump of interpretation.setup_candidates; a label can match several setups and modifiers",
@@ -149,7 +149,7 @@ def contradictions_from_notes():
 def render_md(t):
     S = t["setups"]
     cov = t["coverage"]
-    L = ["---", "title: Setup Taxonomy", "type: methodology", "status: draft", "version: 0.2", "phase: 5",
+    L = ["---", "title: Setup Taxonomy", "type: methodology", "status: final", f"version: {RELEASE}", "phase: 5",
          "task_id: P5-TAX", "generated_by: methodology-researcher (content); 07_Scripts/build_taxonomy.py (rendering)",
          "holdout_status: later_evidence_marked", f"source_revision: {SRC_REV}",
          "tags: [oliver-research, methodology, setups, taxonomy]", "---", "# Setup Taxonomy", "",

@@ -1,8 +1,8 @@
 ---
 title: Pre-Market Checklist
 type: guide
-status: draft
-version: 0.1
+status: final
+version: 1.0
 phase: 8
 generated_by: education-designer
 holdout_status: includes_holdout

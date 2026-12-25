@@ -6,8 +6,8 @@ direction: long
 family: reversal
 task_id: P5-ENC-A
 generated_by: methodology-researcher
-status: draft
-version: 0.2
+status: final
+version: 1.0
 phase: 5
 holdout_status: later_evidence_marked
 source_revision: 42f680f4f13a4145918362d4f4d87f0d69590d54

@@ -3,10 +3,10 @@
 
 Usage:
   python3 check_methodology.py "Oliver Discord Analysis/02_Methodology/Risk_Management.md" --kr 600-699 --con 40-59
-  python3 check_methodology.py --all          # every .md in 02_, 03_, 04_ and 05_ (no range checks)
+  python3 check_methodology.py --all          # every .md in 02_ to 06_ and 09_, and those beside them (no range checks)
 
 Checks: front matter present; KR/CON headings unique (and inside the given ranges); every EV-, IMG-,
-TRD-, SES- and message ID cited exists in the data; each KR block carries Classification, Confidence and
+TRD-, SES- and message ID cited exists in the data; every KR-, CON-, CC-, CX- and SET- ID cited is defined; each KR block carries Classification, Confidence and
 Evidence lines. IDs of the holdout (trading dates from 2025-12-01) are allowed only
   - in documents with `holdout_status: includes_holdout`,
   - in lines that start with "- **Later evidence:**",
@@ -20,7 +20,7 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from common import ASSISTANT, DATA, MASTERY, METHOD, OUTPUT_DIR, VISUAL
+from common import ASSISTANT, DATA, MASTERY, METHOD, OUTPUT_DIR, VALIDATION, VISUAL
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8")
@@ -32,6 +32,8 @@ SES_RX = re.compile(r"\bSES-\d{8}\b")
 MSG_RX = re.compile(r"(?<![A-Z]-)(?<!EV-)\b[RS]-\d{8}-\d{3}\b(?!-[a-z])")
 KR_HEAD = re.compile(r"^#{2,4}\s+(KR-\d{4})\b", re.M)
 CON_HEAD = re.compile(r"^#{2,4}\s+(CON-\d{3})\b", re.M)
+DEFINED_RX = {"KR": re.compile(r"\bKR-\d{4}\b"), "CON": re.compile(r"\bCON-\d{3}\b"), "CC": re.compile(r"\bCC-\d{3}\b"),
+              "CX": re.compile(r"\bCX-\d{4}\b"), "SET": re.compile(r"\bSET-[A-Z]+(?:-[A-Z]+)*(?:-M\d+)?\b")}
 LATER = re.compile(r"<!-- later-evidence:start ([\w-]+) -->.*?<!-- later-evidence:end \1 -->|^- \*\*Later evidence:\*\*[^\n]*$", re.S | re.M)
 STATUS = re.compile(r"^holdout_status: (\S+)", re.M)
 
@@ -56,6 +58,13 @@ def load_reference():
     ref["hold_img"] |= set(hm.get("holdout_image_ids") or [])
     ref["hold_ses"] |= set(hm.get("holdout_all_session_ids") or [])
     ref["hold_ev"] |= ref["hold_ev_superseded"]
+    pages = [p.read_text(encoding="utf-8") for d in (METHOD, VISUAL / "Comparative_Cases") for p in d.rglob("*.md")]
+    lines = lambda name: [json.loads(x) for x in (ASSISTANT / name).open(encoding="utf-8") if x.strip()]  # noqa: E731
+    setups = {p.stem for p in (METHOD / "Setups").glob("SET-*.md")}
+    ref["defined"] = {"KR": {k for t in pages for k in KR_HEAD.findall(t)}, "CON": {k for t in pages for k in CON_HEAD.findall(t)},
+                      "CC": {c for p in (VISUAL / "Comparative_Cases").glob("*.md") for c in re.findall(r"(?m)^#{2,4} (CC-\d{3})\b", p.read_text(encoding="utf-8"))},
+                      "CX": {r["id"] for r in lines("Counterexamples.jsonl")},
+                      "SET": setups | {r["id"] for r in lines("Knowledge_Base.jsonl") if r["record_type"] == "setup_condition"}}
     return ref
 
 
@@ -108,6 +117,10 @@ def check(path, ref, kr_range=None, con_range=None):
         unknown = sorted(found - ref[kind] - ref["hold_" + kind])
         if unknown:
             (warnings if label in ("TRD", "SES") else errors).append(f"{len(unknown)} {label} IDs not found: {unknown[:10]}")
+    for label, rx in DEFINED_RX.items():
+        unknown = sorted(set(rx.findall(text)) - ref["defined"][label])
+        if unknown:
+            errors.append(f"{len(unknown)} {label} IDs not defined: {unknown[:10]}")
     print(f"{path.name}: KR {len(krs)}, CON {len(cons)}, EV {len(ev)}, IMG {len(img)}, TRD {len(trd)}, "
           f"SES {len(ses)}, msg {len(msg)}, {len(text):,} chars")
     for e in errors:
@@ -129,7 +142,8 @@ def main():
     ref = load_reference()
     files = [Path(f) for f in a.files]
     if a.all:
-        files += sorted(p for d in (METHOD, VISUAL, MASTERY, ASSISTANT) for p in d.rglob("*.md"))
+        files += sorted(p for d in (METHOD, VISUAL, MASTERY, ASSISTANT, VALIDATION, OUTPUT_DIR / "09_External_Audit") for p in d.rglob("*.md"))
+        files += sorted(OUTPUT_DIR.glob("*.md"))
     ok = all([check(f, ref, rng(a.kr), rng(a.con)) for f in files])
     sys.exit(0 if ok else 1)
 

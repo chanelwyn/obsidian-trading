@@ -29,7 +29,7 @@ from urllib.parse import quote
 
 from check_links import slug
 from check_quotes import honest_marks
-from common import ASSISTANT, DATA, INTERMEDIATE, METHOD, OUTPUT_DIR, REPO_ROOT, VALIDATION, VISUAL
+from common import ASSISTANT, DATA, INTERMEDIATE, METHOD, OUTPUT_DIR, RELEASE, REPO_ROOT, VALIDATION, VISUAL
 from build_replays import cap, compared_links, day, jsonl, stop, tidy
 
 LIB = INTERMEDIATE / "Visual_Library"
@@ -69,7 +69,7 @@ def rel(target, page):
 
 
 def front(title, later=False, kind="visual_library"):
-    return (f"---\ntitle: \"{title}\"\ntype: {kind}\nstatus: draft\nversion: 0.1\nphase: 8\n"
+    return (f"---\ntitle: \"{title}\"\ntype: {kind}\nstatus: final\nversion: {RELEASE}\nphase: 8\n"
             f"generated_by: education-designer (notes); 07_Scripts/build_chart_library.py (pages)\n"
             f"holdout_status: {'includes_holdout' if later else 'pre_freeze'}\n"
             f"tags: [oliver-research, visual-library]\n---\n# {title}\n\n")

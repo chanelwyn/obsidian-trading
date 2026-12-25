@@ -1,8 +1,8 @@
 ---
 title: Psychology and Discipline
 type: methodology
-status: draft
-version: 0.2
+status: final
+version: 1.0
 phase: 5
 task_id: P5-PSY
 generated_by: risk-psychology-analyst

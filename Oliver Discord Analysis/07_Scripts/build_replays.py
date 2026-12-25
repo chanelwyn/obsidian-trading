@@ -22,7 +22,7 @@ from urllib.parse import quote
 
 from check_links import slug
 from check_quotes import honest_marks
-from common import ASSISTANT, DATA, INTERMEDIATE, MASTERY, METHOD, OUTPUT_DIR
+from common import ASSISTANT, DATA, INTERMEDIATE, MASTERY, METHOD, OUTPUT_DIR, RELEASE
 
 BLIND = OUTPUT_DIR / "06_Validation" / "Blind_Test"
 DRILLS = INTERMEDIATE / "Drills"
@@ -142,7 +142,7 @@ class Reference:
 
 
 def front(title, extra=""):
-    return (f"---\ntitle: \"{title}\"\ntype: exercise\nstatus: draft\nversion: 0.1\nphase: 8\n"
+    return (f"---\ntitle: \"{title}\"\ntype: exercise\nstatus: final\nversion: {RELEASE}\nphase: 8\n"
             f"generated_by: 07_Scripts/build_replays.py\nholdout_status: includes_holdout\n{extra}"
             f"tags: [oliver-research, mastery]\n---\n# {title}\n\n")
 

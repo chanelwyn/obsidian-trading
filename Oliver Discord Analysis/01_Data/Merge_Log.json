@@ -678,7 +678,7 @@
   "batches_merged": 33,
   "chart_records": 284,
   "capture_timing_downgraded": 0,
-  "evidence": 483,
+  "evidence": 484,
   "evidence_superseded": 0,
   "trades": 137,
   "sessions": 61,
@@ -694,16 +694,16 @@
    "INFERRED": 3,
    "OBSERVED": 16,
    "CONTEXT_DEPENDENT": 22,
-   "UNVERIFIED": 17
+   "UNVERIFIED": 18
   },
   "evidence_by_confidence": {
    "MEDIUM": 448,
-   "LOW": 27,
+   "LOW": 28,
    "HIGH": 8
   },
   "evidence_by_author_role": {
    "oliver": 470,
-   "student": 13
+   "student": 14
   }
  }
 }

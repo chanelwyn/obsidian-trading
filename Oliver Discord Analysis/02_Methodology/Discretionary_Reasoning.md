@@ -1,8 +1,8 @@
 ---
 title: Discretionary Reasoning
 type: methodology
-status: draft
-version: 0.2
+status: final
+version: 1.0
 phase: 5
 task_id: P5-DH
 generated_by: methodology-researcher

@@ -14,7 +14,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import CONTROL, DATA, VALIDATION, log_event, now_iso, read_json, read_jsonl, sha1_text, write_json  # noqa: E402
+from common import CONTROL, DATA, VALIDATION, keep_stamps, log_event, now_iso, read_json, read_jsonl, sha1_text, write_json  # noqa: E402
 
 HOLDOUT_START = "2025-12-01"
 
@@ -122,7 +122,8 @@ def main() -> None:
         ],
     }
     out["split_fingerprint"] = sha1_text(",".join(holdout_msgs["R"] + holdout_msgs["S"]))
-    write_json(VALIDATION / "Holdout_Manifest.json", out)
+    path = VALIDATION / "Holdout_Manifest.json"
+    write_json(path, keep_stamps(path, out, "generated_at"))
     log_event("holdout", start=HOLDOUT_START, sessions=len(held), fraction=out["holdout_fraction"])
     print({k: out[k] for k in ("holdout_review_sessions", "eligible_review_sessions", "holdout_fraction")}, out["counts"],
           "crossing:", crossing)

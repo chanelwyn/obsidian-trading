@@ -2,56 +2,51 @@
 title: Project State
 type: control
 status: active
-updated: 2026-12-24T09:15Z
+updated: 2026-12-25T09:00Z
 ---
 # Project State
 
-Single source of truth for resuming work. Update after every completed wave or phase step. Brief requirements for the remaining phases: `BRIEF_REQUIREMENTS.md`.
+Where the project stands and how to go on. The brief's requirements are in [BRIEF_REQUIREMENTS.md](BRIEF_REQUIREMENTS.md), choices in [DECISIONS.md](DECISIONS.md), changes to the method in [CHANGELOG.md](../CHANGELOG.md).
 
-## Current phase
-- Phase 6 is under way. Chan wrote "Continue" on 2026-12-24 08:08Z; pace is full speed (D-020).
-- 6a (independent audit and follow-up) is COMPLETE: `06_Validation/Evidence_Audit.md`. Next: 6b framework freeze, 6c holdout extraction and blind evaluation.
-- Usage limits (D-015): a 5-hour cap (about 1.1-1.4M opus subagent tokens, or about 2.3M sonnet) and a weekly cap of about 5-6 such windows (reset 2026-12-24 04:00Z; next expected 2026-12-31 04:00Z).
+## Status
 
-## Completed
-- Phases 1-4: discovery, infrastructure (14 agents, schema, scripts), pilot (January 2025) and full training extraction: 72/72 visual, 38/38 text, 5/5 document batches, all `validate.py` PASS. Merged into `01_Data` by `merge_extraction.py`; `Knowledge_Index.sqlite` by `build_index.py` (git-ignored, rebuildable); `COVERAGE_REPORT.md` by `validate.py --coverage`.
-- Merged training data: 2,574 evidence records (+5 superseded), 1,166 chart records (all visually inspected), 655 trades, 227 sessions, 57 Q&A pairs, 17 documents, 73 escalations (63 open: 42 interpretive, 20 chart, 1 chronology).
-- Phase 5 done (all pass `check_methodology.py`): `Risk_Management.md` (P5-RISK, KR-0600..0630, CON-040..044), `Psychology.md` (P5-PSY, KR-0800..0829, CON-060..063), `Market_Context.md` (P5-CTX, KR-0100.., CON-100..), `Stock_Selection.md` (P5-SEL, KR-0200.., CON-120..), `Setup_Taxonomy.md` + `setup_taxonomy.json` (P5-TAX: 22 setups, 61 modifiers, 98.3% of label uses mapped; built by `07_Scripts/build_taxonomy.py` from the agent's files in `08_Intermediate/Synthesis/P5-TAX/`).
-- Setup encyclopedia: all 22 entries in `02_Methodology/Setups/` (P5-ENC-A..F, CON-200..277), index `Setup_Encyclopedia.md` rendered by `07_Scripts/build_encyclopedia_index.py`. `No_Trade_Conditions.md` (P5-NOTRADE, KR-0700..0720, CON-180..182). Escalations: synthesis verdicts merged (`merge_extraction.py` reads `Synthesis/*/escalations.md`). Links: `07_Scripts/check_links.py --pending-ok` (0 broken).
-- Wave D: `Entry_Logic.md` (P5-ENTRY, KR-0300..0325, CON-140..142), `Exit_Logic.md` + `Trade_Management.md` (P5-EXIT, KR-0400..0416 and KR-0500..0514, CON-160..164), `Strategy_Evolution.md` (P5-EVO, KR-1100..1126, CON-080..087), `03_Visual_Library/Comparative_Cases/` (P5-CONTRAST: 28 pairs CC-001..028 in 8 categories, CON-284..287; assembled by `07_Scripts/build_comparative_cases.py` from the agent's drafts, D-018). Totals: 236 principles, 103 contradiction blocks (61 explained, 42 open). Working digests: `07_Scripts/extract_principles.py` writes `08_Intermediate/Synthesis/principles_index.md`, `principles_digest.md`, `contradictions_digest.md` (git-ignored).
-- Wave E: `Decision_Hierarchy.md` + `Discretionary_Reasoning.md` (P5-DH, KR-0900..0909 and KR-1000..1006, CON-020..024; nine stages S0-S8 replace the candidate twelve), `Exceptions_and_Contradictions.md` (P5-EXC, KR-1200..1201, CON-300..302; 106-row register, grading scale, five high-impact open questions; P5-ESC folded in), `Trading_Glossary.md` (P5-GLOSS, 151 terms, 42 Cantonese/Chinese, CON-320..326).
-- `Master_Rulebook.md` (P5-MASTER): method on one page, 60 master rules KR-0001..0089 grouped by stage (chain KR-0001..0006; S0 0010-; S1 0015-; S2 0021-; S3 0035-; S4 0040-; S5 0045-; S6 0055-; S7 0070-; S8 0085-), setup map, stable-versus-changed table, 15 open questions, CON-330..331, cross-reference map, limitations. Master rules link down to the detailed KR IDs.
-- Phase 6a (2026-12-24): 245 claims audited by three independent auditors plus a second chart review (ACR-02); 222 text and 141 data corrections applied; strength labels, support timing, quotation marks and counts fixed across all documents (D-021 to D-025). New checks: `check_quotes.py`, `doc_counts.py`, `fill_support_timing.py --check`, `privacy_scan.py`. Totals now: 287 taken trades (99 wins, 26 losses, 154 without a result), 120 contradictions (67 explained, 53 open), 73 escalations (60 resolved, 13 unresolved).
-- Phase 5 totals: 16 methodology documents, 22 setup entries, 28 comparative pairs; 255 detailed principles + 60 master rules; 120 contradiction blocks (70 explained, 50 open); escalations 42 resolved, 20 unresolved, 11 open. All documents pass `check_methodology.py --all`; `check_links.py --pending-ok` 0 broken.
-- Output README: `Oliver Discord Analysis/README.md` (status, reading order, counts, caveats, folder map).
-- Coordinator corrections: `08_Intermediate/Agent_Reports/P5-COORD_corrections.jsonl` (17 field corrections checked in the original messages, incl. BURU 2025-10-14: breakdown short taken/win inferred, capitulation long missed); `P5-ENC-C1_corrections.jsonl` (3 trade directions); chart record IMG-e9103aeee7b4 via `08_Intermediate/Chart_Analysis/corrections_P5-COORD.jsonl`. Translated phrases presented as quotes were marked as translations (Risk_Management CON-040, Strategy_Evolution).
+**Version 1.0 is complete.** All nine phases of the brief are done. The pull request waits for Chan; nothing is merged without their go-ahead.
 
-## Key counts (from scripts, 2026-12-12)
-| Item | Count |
-|---|---|
-| Source files | 1,493 (1,490 unique contents; 3 duplicate image files) |
-| Messages | 7,234 (review 6,032; student room 1,202) |
-| Attachment references | 1,470 (all present; 0 LFS pointers) |
-| Image files / unique images | 1,453 / 1,450 (7 with missing or misleading extension, rendered to cache) |
-| PDFs / pages | 13 / 174 |
-| Other media | 1 DOCX, 1 voice message (91 s, not transcribable here, OQ-002), 1 video (9.6 s), 1 HEIC photo |
-| Review blocks | 279 (244 dated, 35 headerless) |
-| Sessions | 284 (244 with a dated review, 40 student-room only) |
-| Dated review sessions training / holdout | 198 / 46 (holdout = ET date >= 2025-12-01, 18.85%) |
-| Training / holdout messages | 5,684 / 1,550 |
-| Training / holdout unique images | 1,166 / 284 |
+| Phase | Result | Record |
+|---|---|---|
+| 1 to 3. Discovery, set-up, pilot | inventory, message data, 14 agent roles, pilot month January 2025 | `SOURCE_MANIFEST.json`, `RESEARCH_SCHEMA.md` |
+| 4. Reading | 91 picture batches, 52 text batches and 5 document batches, all valid | [COVERAGE_REPORT.md](COVERAGE_REPORT.md) |
+| 5. Method | 16 documents, 22 setups, 28 comparative pairs | `../02_Methodology/` |
+| 6. Audit, freeze, blind test | 245 claims audited; frozen at `5efd851`; 34 blind cases; rules checked against the later posts | [Evidence_Audit.md](../06_Validation/Evidence_Audit.md), [Holdout_Evaluation.md](../06_Validation/Holdout_Evaluation.md) |
+| 7. Integration | 35 new principles, one new setup, contradictions reviewed, older rulebook and vault notes compared | [Contradiction_Report.md](../06_Validation/Contradiction_Report.md), [Existing_Rulebook_Comparison.md](../06_Validation/Existing_Rulebook_Comparison.md) |
+| 8. Production | learning system, chart library, assistant package 1.2 | `../03_Visual_Library/`, `../04_Manual_Mastery/`, `../05_AI_Assistant/` |
+| 9. Finish | final audit of 225 claims, handoff pack, quality report | [Quality_Report.md](../06_Validation/Quality_Report.md), [AUDIT_HANDOFF.md](../09_External_Audit/AUDIT_HANDOFF.md) |
 
-## Next steps
-- Phase 6b: `06_Validation/Framework_Freeze.json` (Git revision and SHA-256 of every framework file) and the freeze entry in `06_Validation/Holdout_Evaluation.md`.
-- Phase 6c: blind evaluation packets, holdout extraction (19 VBH + 14 TBH batches, `merge_extraction.py --include-holdout`), scoring.
-- Phase 7: holdout integration; comparison with the existing rulebook, monthly KB and Chan's vault notes (`06_Validation/Existing_Rulebook_Comparison.md`).
-- Phase 8: `04_Manual_Mastery/`, the rest of `03_Visual_Library/`, `05_AI_Assistant/` (Knowledge_Base.jsonl can start from `principles.jsonl`).
-- Phase 9: `incremental_update.py`, `Sessions.jsonl` vs the brief's `Trading_Sessions.jsonl`, `09_External_Audit/`, `EXECUTIVE_SUMMARY.md`, `CHANGELOG.md`, final PR update and the 12-section report. OQ-002: mention the 91 s voice message Chan could listen to.
+## Waiting for Chan
 
-## How to resume after interruption
-1. `git log --oneline -5` and `git status` on branch `claude/project-thread-et2igl`.
-2. Read this file, then `DECISIONS.md` and `RESEARCH_SCHEMA.md`.
-3. `python3 "Oliver Discord Analysis/07_Scripts/task.py" summary` shows statuses. Tasks marked IN_PROGRESS with no output files were interrupted: reset them to PENDING and rerun.
-4. A batch is complete only if its output files exist, parse, and cover every item in the batch file (`python3 07_Scripts/validate.py --batch <id>`).
-5. Never re-run VERIFIED or COMPLETED batches unless their source hashes changed (`07_Scripts/incremental_update.py`).
-6. Never run commands with the working directory inside `Oliver Discord Achive/` (a stray `pip download` once wrote files there; see `ERROR_LOG.jsonl`).
+- Review and merge of the [pull request](https://github.com/chanelwyn/obsidian-trading/pull/1).
+- Whether the repository should be private (D-037).
+- The voice message of 91 seconds, if they want to listen to it (OQ-002).
+- Suggested corrections to their own vault notes, listed in [Existing_Rulebook_Comparison.md](../06_Validation/Existing_Rulebook_Comparison.md). The notes were not touched.
+
+## How to go on
+
+**Any session.** Work on a branch, never on `main`. Read this page, then `DECISIONS.md` and `RESEARCH_SCHEMA.md`.
+
+**After a change to a document or a record.**
+
+```bash
+cd "Oliver Discord Analysis/07_Scripts"
+python3 run_all.py build
+python3 run_all.py check
+```
+
+**After a new Discord export.** Commit it into `Oliver Discord Achive/`, run `python3 incremental_update.py`, follow its steps, and add an entry to `CHANGELOG.md`. Before the new posts are read, test the untested parts on them: the support guide (KR-1300 to KR-1311), the later principles (KR-1320 to KR-1342) and the trapped gap.
+
+**After an interruption.** `python3 task.py summary` shows the tasks. A task IN_PROGRESS without complete outputs was interrupted: set it back to PENDING and run it again. A batch counts as done only when `validate.py --batch <id>` passes.
+
+## Things that went wrong once
+
+- Never run a command with the working directory inside `Oliver Discord Achive/`. A package download once wrote files there (`ERROR_LOG.jsonl`).
+- Usage limits stop agents in the middle of their work. Outputs are written step by step, so a second start goes on where the first one stopped (D-015).
+- Agents of some types cannot write `.md` files; the coordinator then stored their text unchanged (D-013).
