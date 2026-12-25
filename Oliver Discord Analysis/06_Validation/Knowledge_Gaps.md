@@ -17,9 +17,9 @@ What this research does not know, why, and what could close each gap. Questions 
 ## The four gaps that matter most
 
 1. **How he chooses at support after a hard fall.** The framework names both answers, the bounce and the next leg down. The blind readers failed here most often. The [guide written afterwards](../02_Methodology/Support_After_a_Fall.md) has never been tested on unseen cases.
-2. **How often anything works.** 177 of his 329 recorded trades have no stated result, and he chooses what he posts. No win rate or expected value can be calculated.
+2. **How often anything works.** 177 of the 330 trades that he took have no stated result, and he chooses what he posts. No win rate or expected value can be calculated.
 3. **What he sees live.** Order book, tape, news feed and fills are not in the archive. Nearly all posts were written after the close.
-4. **What he passes on.** Only 9 rejected trades are on record, against 329 taken ones.
+4. **What he passes on.** Only 9 rejected trades are on record, against 330 taken ones.
 
 ## Sources that are missing
 
@@ -28,7 +28,7 @@ What this research does not know, why, and what could close each gap. Questions 
 | A voice message of 91 seconds from January 2025 (attachment `ATT-da12e19ae371f56d`) | It may hold teaching content. It could not be transcribed here. | **Yes.** Listen to it and write down what he says (OQ-002). |
 | Videos, Patreon posts, YouTube and Evernote links that he mentions | Some reviews, and his swing-trading journal, are only there. The swing method is probably under-documented. | Only with access to them (OQ-005). |
 | Days without a review | In the first 15 months, 217 of 322 US sessions have one. He says that he stops writing when he is losing. Bad days are under-represented. | No. |
-| Reviews after 24 April 2026 | The room continues until 21 June 2026, with little from him. Any later change is unknown. | With a new export: `07_Scripts/incremental_update.py`. |
+| Reviews after 24 April 2026 | The student room continues until 21 June 2026, and 62 of its last 142 messages are his, but none is a daily review. Later changes may be missing. | With a new export: `07_Scripts/incremental_update.py`. |
 | Author and sources of the older rulebook in the archive | It was compared, not used as evidence. | Only if Chan knows (OQ-003). |
 
 ## Setups with thin evidence
@@ -48,7 +48,7 @@ For all setups, **exits and stops are weaker than entries**. He states them less
 ## What was never tested
 
 - **Everything written after the freeze:** the 12 principles of the support guide, the 23 later principles and the trapped gap. They were made from the same posts that would test them.
-- **Rules that never came up again:** KR-0011 and ten setup conditions (capitulation short M3 and M4, Anti M2 to M4, reversal pattern M1 to M3, range scalp M1 and M2). Not seen is not refuted.
+- **Rules that never came up again:** KR-0011 and thirteen setup conditions (capitulation short M2 to M4, Anti M2 to M5, bounce short M1, reversal pattern M1 to M3, range scalp M1 and M2). Not seen is not refuted.
 - **Quiet moments.** The 34 blind cases come from trades that he posted. Nobody has tested whether the framework says ‘nothing here’ when there is nothing.
 - **Live use.** The assistant was tested with written cases, not on a running market.
 
@@ -57,7 +57,7 @@ For all setups, **exits and stops are weaker than entries**. He states them less
 - Whether the method makes money, for him or for anyone else.
 - What size to trade. He gives share counts for single trades, not a rule tied to an account.
 - How the method does in other years. The posts cover August 2024 to June 2026.
-- How to read the tape. He describes it in words, and two students' screen captures are no substitute for watching it.
+- How to read the tape. He describes it in words, and a few still pictures of an order book are no substitute for watching it.
 
 ## Open questions about single cases
 

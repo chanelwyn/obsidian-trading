@@ -1,0 +1,324 @@
+{
+ "note": "Added after the test. Answers, key and Scores.json are unchanged.",
+ "without": {
+  "the last bar shown already holds part of his move": {
+   "left_out": [
+    "C03",
+    "C05",
+    "C06",
+    "C11",
+    "C16"
+   ],
+   "cases": 29,
+   "E1": {
+    "side": {
+     "agree": 24,
+     "answered": 29,
+     "of": 29,
+     "share": 0.828,
+     "wilson95": [
+      0.655,
+      0.924
+     ]
+    },
+    "action": {
+     "agree": 25,
+     "answered": 29,
+     "of": 29,
+     "share": 0.862,
+     "wilson95": [
+      0.694,
+      0.945
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 24,
+     "answered": 29,
+     "of": 29,
+     "share": 0.828,
+     "wilson95": [
+      0.655,
+      0.924
+     ]
+    },
+    "action": {
+     "agree": 23,
+     "answered": 29,
+     "of": 29,
+     "share": 0.793,
+     "wilson95": [
+      0.616,
+      0.902
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 19,
+     "answered": 29,
+     "of": 29,
+     "share": 0.655,
+     "wilson95": [
+      0.473,
+      0.801
+     ]
+    },
+    "action": {
+     "agree": 16,
+     "answered": 29,
+     "of": 29,
+     "share": 0.552,
+     "wilson95": [
+      0.375,
+      0.716
+     ]
+    }
+   }
+  },
+  "a statement in the packet or the key is in doubt": {
+   "left_out": [
+    "C24",
+    "C26",
+    "C27",
+    "C34"
+   ],
+   "cases": 30,
+   "E1": {
+    "side": {
+     "agree": 24,
+     "answered": 30,
+     "of": 30,
+     "share": 0.8,
+     "wilson95": [
+      0.627,
+      0.905
+     ]
+    },
+    "action": {
+     "agree": 26,
+     "answered": 30,
+     "of": 30,
+     "share": 0.867,
+     "wilson95": [
+      0.703,
+      0.947
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 23,
+     "answered": 30,
+     "of": 30,
+     "share": 0.767,
+     "wilson95": [
+      0.591,
+      0.882
+     ]
+    },
+    "action": {
+     "agree": 22,
+     "answered": 30,
+     "of": 30,
+     "share": 0.733,
+     "wilson95": [
+      0.556,
+      0.858
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 19,
+     "answered": 30,
+     "of": 30,
+     "share": 0.633,
+     "wilson95": [
+      0.455,
+      0.781
+     ]
+    },
+    "action": {
+     "agree": 17,
+     "answered": 30,
+     "of": 30,
+     "share": 0.567,
+     "wilson95": [
+      0.392,
+      0.726
+     ]
+    }
+   }
+  },
+  "the facts shown or his own words support the key only weakly": {
+   "left_out": [
+    "C01",
+    "C14",
+    "C15",
+    "C16",
+    "C19",
+    "C20",
+    "C25",
+    "C28",
+    "C31"
+   ],
+   "cases": 25,
+   "E1": {
+    "side": {
+     "agree": 24,
+     "answered": 25,
+     "of": 25,
+     "share": 0.96,
+     "wilson95": [
+      0.805,
+      0.993
+     ]
+    },
+    "action": {
+     "agree": 22,
+     "answered": 25,
+     "of": 25,
+     "share": 0.88,
+     "wilson95": [
+      0.7,
+      0.958
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 24,
+     "answered": 25,
+     "of": 25,
+     "share": 0.96,
+     "wilson95": [
+      0.805,
+      0.993
+     ]
+    },
+    "action": {
+     "agree": 21,
+     "answered": 25,
+     "of": 25,
+     "share": 0.84,
+     "wilson95": [
+      0.653,
+      0.936
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 19,
+     "answered": 25,
+     "of": 25,
+     "share": 0.76,
+     "wilson95": [
+      0.566,
+      0.885
+     ]
+    },
+    "action": {
+     "agree": 17,
+     "answered": 25,
+     "of": 25,
+     "share": 0.68,
+     "wilson95": [
+      0.484,
+      0.828
+     ]
+    }
+   }
+  },
+  "all of these": {
+   "left_out": [
+    "C01",
+    "C03",
+    "C05",
+    "C06",
+    "C11",
+    "C14",
+    "C15",
+    "C16",
+    "C19",
+    "C20",
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C31",
+    "C34"
+   ],
+   "cases": 17,
+   "E1": {
+    "side": {
+     "agree": 16,
+     "answered": 17,
+     "of": 17,
+     "share": 0.941,
+     "wilson95": [
+      0.73,
+      0.99
+     ]
+    },
+    "action": {
+     "agree": 14,
+     "answered": 17,
+     "of": 17,
+     "share": 0.824,
+     "wilson95": [
+      0.59,
+      0.938
+     ]
+    }
+   },
+   "E2": {
+    "side": {
+     "agree": 17,
+     "answered": 17,
+     "of": 17,
+     "share": 1.0,
+     "wilson95": [
+      0.816,
+      1.0
+     ]
+    },
+    "action": {
+     "agree": 14,
+     "answered": 17,
+     "of": 17,
+     "share": 0.824,
+     "wilson95": [
+      0.59,
+      0.938
+     ]
+    }
+   },
+   "E3": {
+    "side": {
+     "agree": 11,
+     "answered": 17,
+     "of": 17,
+     "share": 0.647,
+     "wilson95": [
+      0.413,
+      0.827
+     ]
+    },
+    "action": {
+     "agree": 12,
+     "answered": 17,
+     "of": 17,
+     "share": 0.706,
+     "wilson95": [
+      0.469,
+      0.867
+     ]
+    }
+   }
+  }
+ }
+}

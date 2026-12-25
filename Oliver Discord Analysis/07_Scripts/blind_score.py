@@ -3,7 +3,8 @@
 
   blind_score.py --judge-sheet DIR   write the anonymised sheet for the judges (reader labels shuffled per case)
   blind_score.py                     compute all measures and write 06_Validation/Blind_Test/Scores.json
-  blind_score.py --check             recompute and compare with the committed Scores.json
+                                     and Found_Later.json (the same marks without the cases doubted after the test)
+  blind_score.py --check             recompute and compare with the committed files
 
 Side and action are scored by rule from Answer_Key.json. Trigger, stop, reasoning and the family of
 setups named in free words come from the judges' files (Judge_1.jsonl, Judge_2.jsonl).
@@ -25,6 +26,11 @@ FAMILIES = ("reversal", "continuation_break", "multi_day", "continuation_pullbac
 EDGE = {"C09", "C10", "C15"}
 CROSS = {"C16", "C25", "C29"}
 RECOGNISED = {"C12", "C14", "C22", "C32"}
+# Faults found after the scores were recorded, while the learning sets were built and audited (Holdout_Evaluation.md).
+FOUND_LATER = {"the last bar shown already holds part of his move": {"C03", "C05", "C06", "C11", "C16"},
+               "a statement in the packet or the key is in doubt": {"C24", "C26", "C27", "C34"},
+               "the facts shown or his own words support the key only weakly":
+                   {"C01", "C14", "C15", "C16", "C19", "C20", "C25", "C28", "C31"}}
 
 
 def load():
@@ -256,6 +262,18 @@ def compute():
     return res
 
 
+def found_later():
+    """Side and action again without the cases in FOUND_LATER. Scores.json, the record of the test, stays as it was."""
+    key, ans, _ = load()
+    mk, cases = {r: marks(key, ans, r) for r in READERS}, sorted(key)
+    out = {"note": "Added after the test. Answers, key and Scores.json are unchanged.", "without": {}}
+    for name, drop in {**FOUND_LATER, "all of these": set().union(*FOUND_LATER.values())}.items():
+        idx = [i for i, c in enumerate(cases) if c not in drop]
+        out["without"][name] = {"left_out": sorted(drop), "cases": len(idx),
+                                **{r: {m: rate([mk[r][m][i] for i in idx]) for m in ("side", "action")} for r in READERS}}
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--judge-sheet")
@@ -264,13 +282,15 @@ def main():
     if a.judge_sheet:
         return judge_sheet(a.judge_sheet)
     res = compute()
-    p = BT / "Scores.json"
-    text = json.dumps(res, ensure_ascii=False, indent=1) + "\n"
+    files = {BT / name: json.dumps(data, ensure_ascii=False, indent=1) + "\n"
+             for name, data in (("Scores.json", res), ("Found_Later.json", found_later()))}
     if a.check:
-        same = p.exists() and p.read_text(encoding="utf-8") == text
-        print("Scores.json", "matches a fresh calculation" if same else "DIFFERS from a fresh calculation")
-        return 0 if same else 1
-    p.write_text(text, encoding="utf-8", newline="\n")
+        same = {p.name: p.exists() and p.read_text(encoding="utf-8") == text for p, text in files.items()}
+        for name, ok in same.items():
+            print(name, "matches a fresh calculation" if ok else "DIFFERS from a fresh calculation")
+        return 0 if all(same.values()) else 1
+    for p, text in files.items():
+        p.write_text(text, encoding="utf-8", newline="\n")
     for r in READERS:
         print(r, {m: (v["agree"], v["answered"], v["wilson95"]) for m, v in res["readers"][r].items()})
     print({k: (v.get("agree"), v.get("answered")) if "agree" in v else (v["strict"]["agree"], v["wide"]["agree"]) for k, v in res["baselines"].items()})

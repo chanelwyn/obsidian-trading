@@ -4,6 +4,7 @@ type: validation
 status: blind test and rule check recorded on 24 December 2026; the frozen framework was not changed before this record
 phase: 6
 date: 2026-12-24
+corrections_added: 2026-12-25
 tags: [oliver-research, validation, holdout]
 ---
 # Holdout Evaluation
@@ -29,6 +30,7 @@ The holdout (US trading dates from 2025-12-01) stayed sealed until this record w
 - They agreed on acting now or waiting in 30 and 26 of 34 cases. Without the framework it was 19, and ‘always act’ is right in 23.
 - **Main weakness:** a stock that has fallen hard and sits at a support. Six of the eight cases in which a framework reader got the side wrong are of this kind. The framework describes both answers, the bounce and the next leg down, but not how he chooses between them.
 - Out of sample, 52 of 133 rules and conditions are supported, 67 are extended by something new, 3 are contradicted and 11 are not seen ([Holdout_Rule_Check.md](Holdout_Rule_Check.md)).
+- **Corrections of 25 December 2026** stand in [Found after the test](#found-after-the-test). The recorded numbers above and below were not changed. With the corrections the picture stays the same.
 
 This is agreement with one trader's posted decisions. It says nothing about profit.
 
@@ -142,6 +144,50 @@ Not blind: four agents compared every master rule and every mandatory setup cond
 - **Contradicted.** Two conditions say that a bouncy-ball short needs a gap down or a daily over-extended uptrend. His NFE trade of 18 March 2026, "A+ Trade", had neither. The third says that the opening-range side follows the daily gap; he plans both sides and trades the one that breaks (GUTS, OLMA, TPET).
 - **Not seen** is not refuted. The Anti, the range scalp, the reversal patterns and most capitulation shorts hardly occur in these months.
 - **Error rate of this check.** The auditor changed the verdict in 4 of 40 items and corrected details in 6 more. In the randomly drawn part it was 1 and 5 of 23. The 93 items without a second look will hold some errors of the same kind.
+
+## Found after the test
+
+Added on 25 December 2026. The cases became the learning sets, and the final audit read them again. Answers, key and scores stay as they were recorded on 24 December.
+
+### Faults in single cases
+
+| Case | Fault | What it means |
+|---|---|---|
+| C06 RERE | He bought at 5.50. The last bar shown closes at 5.70, close to his exit. | ‘Act’ at the price shown was not his trade. Waiting for a return to 5.50 is a fair answer, but it scored zero. |
+| C03, C05, C11, C16 | His entry and part of the move after it lie inside the last bar shown (in C03 probably). | ‘Act’ means at the break, not at the close of the bar. |
+| C26 IRBT | The daily chart leaves out the bar of 4 December, the pause day. | The readers could not see the whole setup. |
+| C27 SMPL | The packet gives a held ask at 10.80 as a fact. He wrote it from memory (R-20260410-003). | The fact is less certain than it looked. |
+| C24 KITT | The key says ‘act’. He did not trade, because it was too late in the day (R-20251205-002). | ‘Act’ is what he teaches with the chart, not what he did. |
+| C34 OLMA | The key says ‘wait’ at 09:36. He bought the break of 14 two minutes later (TRD-20260309-OLMA-01). | Wait and act were close together. |
+| C09 UAVS | The key names the 1.49 high as the trigger. His mark on the chart is at about 1.44. | The trigger marks for this case are soft. |
+| C29 IRBT | The stop of 2.09 does not match the day low on his own chart, 2.12. | The stop marks for this case are soft. |
+| C01 JOBY | The key cuts his sentence before "and failed long" (R-20260130-018). | He missed the short at the open, as the key says. The sentence goes on to a later long. |
+| C02 WVE | He does not use the name bouncy ball. | The setup name is our reading. |
+| C17 TME, C30 DVLT | The setup that fits best, the trapped gap, was named only after the test. | No reader could have named it. |
+
+### The marks without the doubtful cases
+
+| Cases left out | Cases left | Side E1 / E2 / E3 | Action E1 / E2 / E3 |
+|---|---|---|---|
+| None | 34 | 28 / 27 / 23 | 30 / 26 / 19 |
+| The last bar already holds part of his move (C03, C05, C06, C11, C16) | 29 | 24 / 24 / 19 | 25 / 23 / 16 |
+| A statement in the packet or the key is in doubt (C24, C26, C27, C34) | 30 | 24 / 23 / 19 | 26 / 22 / 17 |
+| The facts shown or his own words support the key only weakly (C01, C14, C15, C16, C19, C20, C25, C28, C31) | 25 | 24 / 24 / 19 | 22 / 21 / 17 |
+| All of these | 17 | 16 / 17 / 11 | 14 / 14 / 12 |
+
+The reader without the framework comes last in every row. The groups are small, so read this as a check of the picture and not as a new result. The numbers come from [Found_Later.json](Blind_Test/Found_Later.json), calculated by the same script.
+
+### The rule check after the final audit
+
+The final audit read 30 more verdicts against the original messages. Three conditions moved from supported to not seen, because the later posts touch them only from the side: SET-ANTI-M5, SET-BOUNCE-SHORT-M1 and SET-CAPITULATION-SHORT-M2. The current count is:
+
+| | Items | Supported | Extended | Contradicted | Not seen |
+|---|---|---|---|---|---|
+| Master rules | 60 | 20 | 39 | 0 | 1 |
+| Mandatory conditions of the setups | 73 | 29 | 28 | 3 | 13 |
+| Together | 133 | 49 | 67 | 3 | 14 |
+
+In both audits together, 66 of the 133 items were read a second time. The final verdict differs from the first one in 5 of them.
 
 ## What follows for the framework
 
