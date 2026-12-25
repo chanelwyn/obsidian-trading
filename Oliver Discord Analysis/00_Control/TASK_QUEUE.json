@@ -1551,6 +1551,62 @@
       ]
     },
     {
+      "task_id": "P8-ACCEPT-H",
+      "kind": "validation",
+      "role": "general-purpose",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "15 acceptance tests answered from the package alone, one Haiku agent",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T00:29:41+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "general-purpose",
+          "model": "haiku",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T00:14:05+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T00:29:41+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
+      "task_id": "P8-ACCEPT-S",
+      "kind": "validation",
+      "role": "general-purpose",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "15 acceptance tests answered from the package alone, three Sonnet agents",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T00:29:41+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "general-purpose",
+          "model": "sonnet",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T00:14:05+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T00:29:41+00:00",
+          "note": ""
+        }
+      ]
+    },
+    {
       "task_id": "P8-AI-A",
       "kind": "production",
       "role": "knowledge-architect",
@@ -1634,6 +1690,37 @@
           "status": "COMPLETED",
           "finished": "2026-12-25T00:00:08+00:00",
           "note": "24 charts, 21 setups; six stock-days also used in P8-DRILL-2, to be replaced"
+        }
+      ]
+    },
+    {
+      "task_id": "P8-DRILL-1R",
+      "kind": "production",
+      "role": "education-designer",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P8-DRILL-1",
+        "P8-DRILL-2"
+      ],
+      "description": "Repair drill 1: six stock-days shared with drill 2, too many wait answers",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T00:29:41+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "education-designer",
+          "model": "sonnet",
+          "effort": "high",
+          "via": "custom",
+          "started": "2026-12-25T00:14:05+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T00:29:41+00:00",
+          "note": ""
         }
       ]
     },
@@ -1805,6 +1892,36 @@
           "status": "COMPLETED",
           "finished": "2026-12-25T00:00:09+00:00",
           "note": "49 of 49 charts reproduced pixel by pixel"
+        }
+      ]
+    },
+    {
+      "task_id": "P9-IDS",
+      "kind": "engineering",
+      "role": "data-engineer",
+      "status": "COMPLETED",
+      "depends_on": [
+        "P9-INC"
+      ],
+      "description": "Message IDs and pseudonyms that survive a new export",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T00:29:41+00:00",
+          "status": "COMPLETED",
+          "note": ""
+        }
+      ],
+      "runs": [
+        {
+          "agent": "data-engineer",
+          "model": "sonnet",
+          "effort": "medium",
+          "via": "custom",
+          "started": "2026-12-25T00:14:05+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T00:29:41+00:00",
+          "note": ""
         }
       ]
     },
@@ -6832,5 +6949,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-25T00:00:09+00:00"
+  "updated_at": "2026-12-25T00:29:41+00:00"
 }

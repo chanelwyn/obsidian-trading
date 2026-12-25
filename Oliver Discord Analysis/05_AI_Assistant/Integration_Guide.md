@@ -29,7 +29,7 @@ Measured on 24 December 2026. Tokens are a rough estimate (four characters per t
 | 3 | [Support_After_a_Fall.md](../02_Methodology/Support_After_a_Fall.md), [Holdout_Evaluation.md](../06_Validation/Holdout_Evaluation.md) | 39 KB | 9,600 | the weakest area and the known limits |
 | 4 | [Retrieval_Protocol.md](Retrieval_Protocol.md) | 12 KB | 3,000 | how to search |
 | 5 | [Master_Rulebook.md](../02_Methodology/Master_Rulebook.md) | 125 KB | 31,000 | the master rules with evidence |
-| 6 | Pages in [Setups/](../02_Methodology/Setups/) for the setups you study | 22 pages | 4,400 to 17,000 each; 195,000 all | one setup in full |
+| 6 | Pages in [Setups/](../02_Methodology/Setups/) for the setups you study | 23 pages | 4,400 to 17,000 each; 195,000 all | one setup in full |
 | 7 | [Setup_Definitions.json](Setup_Definitions.json) | 497 KB | 124,000 | all setups, structured |
 | 8 | [Counterexamples.jsonl](Counterexamples.jsonl) | 563 KB | 141,000 | why a reading may be wrong |
 | 9 | [Historical_Examples.jsonl](Historical_Examples.jsonl) | 1.7 MB | 420,000 | past cases |
@@ -98,7 +98,7 @@ For the Anthropic API, the OpenAI API or any model with tool (function) calling.
       "setup": {"type": "string", "description": "A SET- ID. A parent setup includes its children."},
       "side": {"type": "string", "enum": ["long", "short"]},
       "stage": {"type": "string", "enum": ["S0", "S1", "S2", "S3", "S4", "S5", "S6", "S7", "S8", "ALL", "UNKNOWN"]},
-      "status": {"type": "string", "description": "Trade status (taken, missed, rejected, unclear) or contradiction status (OPEN, EXPLAINED)."},
+      "status": {"type": "string", "description": "Trade status (taken, missed, rejected, unclear) or contradiction status (OPEN, LEANS, SETTLED, EXPLAINED, RESOLVED)."},
       "period": {"type": "string", "enum": ["before_freeze", "after_freeze"]},
       "confidence": {"type": "string", "enum": ["HIGH", "MEDIUM", "LOW"]},
       "time": {"type": "string", "description": "cases only: premarket, open, morning, midday, afternoon or HH:MM-HH:MM, US Eastern."},

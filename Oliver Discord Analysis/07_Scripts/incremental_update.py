@@ -3,10 +3,11 @@
 
   python incremental_update.py                      # compare Oliver Discord Achive/ with the recorded state
   python incremental_update.py --archive DIR        # compare another copy of the archive folder
-  python incremental_update.py --json FILE          # also write the full report (ID maps, every dependant)
-  python incremental_update.py --strict             # exit code 1 if anything changed
+  python incremental_update.py --json FILE          # also write the full report (every ID and dependant)
+  python incremental_update.py --strict             # exit code 1 if anything changed (the check after a rebuild)
 
-The recorded state is 00_Control/SOURCE_MANIFEST.json and 01_Data/Messages.jsonl. Run this BEFORE
+Messages are matched exactly as parse_messages.py matches them, so the IDs and STU-### shown here are the ones
+it will write: nothing shifts or is renumbered. The recorded state is 00_Control/SOURCE_MANIFEST.json and 01_Data/Messages.jsonl. Run this BEFORE
 build_manifest.py and parse_messages.py: both overwrite that state. Message text and student names are never
 printed. The build graph and the next steps come from 00_Control/DEPENDENCIES.json. Standard library only.
 Exit code 2 when the comparison cannot be made.
@@ -14,7 +15,6 @@ Exit code 2 when the comparison cannot be made.
 from __future__ import annotations
 
 import argparse
-import difflib
 import json
 import os
 import re
@@ -29,6 +29,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_manifest  # noqa: E402
 import parse_messages  # noqa: E402
 from build_sessions import GAP_HOURS, parse_header  # noqa: E402
+from parse_messages import plain  # noqa: E402
 from common import (  # noqa: E402
     CHANNELS, CONTROL, DATA, EXCLUDE_DIRS, EXCLUDE_FILES, OUTPUT_DIR, SCRIPTS_DIR, SOURCE_DIR,
     SOURCE_DIRNAME, VALIDATION, attachment_id, image_id, read_json, read_jsonl, sha256_file,
@@ -38,10 +39,9 @@ from extract_principles import blocks as kr_blocks, sources as kr_sources  # noq
 TOKEN_RX = re.compile(
     r"EV-[RS]-\d{8}-\d{3}-[a-z]{1,2}|QA-[RS]-\d{8}-\d{3}|TRD-\d{8}-[A-Z0-9.]+-\d\d|IMG-[0-9a-f]{12}|"
     r"ATT-[0-9a-f]{16}|(?<![A-Za-z0-9-])[RS]-\d{8}-\d{3}(?!\d)")
-MENTION_RX = re.compile(r"@[A-Za-z0-9_.\-]+")
 ID_KEYS = ("evidence_id", "trade_id", "qa_id", "escalation_id", "cc_id", "pair", "id", "img_id", "block_id",
            "session_id", "attachment_id", "batch_id", "setup_id", "case")
-SKIP_DATA = {"Messages.jsonl", "Attachments.csv", "Authors.json", "Merge_Log.json"}
+SKIP_DATA = {"Messages.jsonl", "Attachments.csv", "Authors.json", "Retired_IDs.json", "Merge_Log.json"}
 SHOW = 6  # IDs shown per line of the printed report
 
 
@@ -92,113 +92,54 @@ def compare_files(old: dict, new: dict) -> dict:
 
 # ------------------------------------------------------------------ messages
 
-def parse_archive(root: Path, inventory: dict) -> list[dict]:
-    """Parse both logs of the archive copy with the project's own parser."""
+def parse_archive(root: Path, inventory: dict, old: list) -> list[dict]:
+    """Parse both logs of the archive copy with the project's own parser and ID matching."""
     # the parser names its source relative to the repository; a copy elsewhere must be named the same way
     parse_messages.rel = lambda p: f"{SOURCE_DIRNAME}/{Path(p).name}"
-    pseudonyms, first_seen, out = {}, [], []
-    for code in ("S", "R"):
-        log = root / CHANNELS[code].name
+    logs = {code: root / path.name for code, path in CHANNELS.items()}
+    for log in logs.values():
         if not log.is_file():
             raise ValueError(f"log missing: {log.name}")
-        msgs, _ = parse_messages.parse_channel(code, log, inventory, pseudonyms, first_seen)
-        out += msgs
-    return out
-
-
-def plain(text: str) -> str:
-    """Text with @mentions blanked, so that masked and unmasked versions compare equal."""
-    return MENTION_RX.sub("@", text)
-
-
-def key_of(m: dict) -> tuple:
-    return m["posted_hkt"], m["author_role"], plain(m["text"]), tuple(m["attachments"])
-
-
-def pair_replaced(old: list, new: list) -> list[tuple]:
-    """Within a replaced stretch, pair edited messages: same minute and role, closest text first."""
-    scored = []
-    for i, a in enumerate(old):
-        for j, b in enumerate(new):
-            if (a["posted_hkt"], a["author_role"]) == (b["posted_hkt"], b["author_role"]):
-                ratio = difflib.SequenceMatcher(None, plain(a["text"]), plain(b["text"]), autojunk=False).ratio()
-                if ratio >= 0.4 or set(a["attachments"]) & set(b["attachments"]):
-                    scored.append((-ratio, abs(i - j), i, j))
-    used_i, used_j, out = set(), set(), []
-    for _, _, i, j in sorted(scored):
-        if i not in used_i and j not in used_j:
-            used_i.add(i)
-            used_j.add(j)
-            out.append((old[i], new[j]))
-    return out
-
-
-def align_day(old: list, new: list) -> tuple[list, list, list]:
-    """Return (pairs, removed, added) for one channel and posting day."""
-    sm = difflib.SequenceMatcher(None, [key_of(m) for m in old], [key_of(m) for m in new], autojunk=False)
-    pairs, removed, added = [], [], []
-    for tag, i1, i2, j1, j2 in sm.get_opcodes():
-        if tag == "equal":
-            pairs += list(zip(old[i1:i2], new[j1:j2]))
-            continue
-        found = pair_replaced(old[i1:i2], new[j1:j2])
-        pairs += found
-        paired_old = {a["message_id"] for a, _ in found}
-        paired_new = {b["message_id"] for _, b in found}
-        removed += [m for m in old[i1:i2] if m["message_id"] not in paired_old]
-        added += [m for m in new[j1:j2] if m["message_id"] not in paired_new]
-    return pairs, removed, added
+    retired = read_json(parse_messages.RETIRED) if parse_messages.RETIRED.exists() else []
+    return parse_messages.parse_archive(logs, inventory, old, retired)[0]
 
 
 def compare_messages(old: list, new: list) -> dict:
-    """Added, edited, removed and shifted messages, and pseudonym changes."""
-    days = defaultdict(lambda: ([], []))
-    for side, msgs in enumerate((old, new)):
-        for m in msgs:
-            days[m["message_id"][:10]][side].append(m)
-    out = {"added": [], "removed": [], "edited": [], "cosmetic": [], "id_map": {}, "lines_moved": [],
-           "pseudonyms": {}, "pairs": []}
-    removed_msgs, added_msgs = [], []
-    for day in sorted(days):
-        pairs, removed, added = align_day(*days[day])
-        removed_msgs += removed
-        added_msgs += added
-        for a, b in pairs:
-            out["pairs"].append((a, b))
-            old_id, new_id = a["message_id"], b["message_id"]
-            if old_id != new_id:
-                out["id_map"][old_id] = new_id
-            what = []
-            if plain(a["text"]) != plain(b["text"]):
-                what.append("text")
-            if a["attachments"] != b["attachments"]:
-                what.append("attachments")
-            elif a["image_ids"] != b["image_ids"]:
-                what.append("image")
-            if what:
-                out["edited"].append({"message_id": old_id, "new_id": new_id, "what": what})
-            elif a["content_sha1"] != b["content_sha1"]:
-                out["cosmetic"].append(old_id)
-            if (a["line_start"], a["line_end"]) != (b["line_start"], b["line_end"]):
-                out["lines_moved"].append(old_id)
-            if a["author"] != b["author"]:
-                out["pseudonyms"][a["author"]] = b["author"]
-    out["removed"] = [m["message_id"] for m in removed_msgs]
-    out["added"] = added_msgs
-    lost = Counter(m["content_sha1"] for m in removed_msgs)
-    out["same_text_other_time"] = sum((Counter(m["content_sha1"] for m in added_msgs) & lost).values())
+    """Added, edited and removed messages; new already carries the IDs the parser will give."""
+    before = {m["message_id"]: m for m in old}
+    after = {m["message_id"] for m in new}
+    out = {"added": [m for m in new if m["message_id"] not in before],
+           "removed": [i for i in before if i not in after],
+           "edited": [], "cosmetic": [], "lines_moved": [],
+           "pairs": [(before[m["message_id"]], m) for m in new if m["message_id"] in before]}
+    for a, b in out["pairs"]:
+        mid = a["message_id"]
+        what = []
+        if plain(a["text"]) != plain(b["text"]):
+            what.append("text")
+        if a["attachments"] != b["attachments"]:
+            what.append("attachments")
+        elif a["image_ids"] != b["image_ids"]:
+            what.append("image")
+        if a["author"] != b["author"]:
+            what.append("author")
+        if what:
+            out["edited"].append({"message_id": mid, "what": what})
+        elif a["content_sha1"] != b["content_sha1"]:
+            out["cosmetic"].append(mid)
+        if (a["line_start"], a["line_end"]) != (b["line_start"], b["line_end"]):
+            out["lines_moved"].append(mid)
+    lost = Counter(before[i]["content_sha1"] for i in out["removed"])
+    out["same_text_other_time"] = sum((Counter(m["content_sha1"] for m in out["added"]) & lost).values())
     return out
 
 
-def describe_added(diff: dict, old: list) -> dict:
+def describe_added(diff: dict, old: list, new: list) -> dict:
     """Where the added messages go: dates, months, split, batches and new authors."""
     hold_from = read_json(VALIDATION / "Holdout_Manifest.json")["holdout_start_et_date"]
     added_ids = {m["message_id"] for m in diff["added"]}
     dates, header, prev = {}, None, None
-    new_review = sorted([b for _, b in diff["pairs"] if b["channel_code"] == "R"]
-                        + [m for m in diff["added"] if m["channel_code"] == "R"],
-                        key=lambda m: (m["posted_hkt"], m["message_id"]))
-    for m in new_review:  # estimate of the review block's trading date (preambles and overrides not applied)
+    for m in (m for m in new if m["channel_code"] == "R"):  # estimate of the review block's trading date (preambles and overrides not applied)
         t = datetime.fromisoformat(m["posted_hkt"])
         found = parse_header(m["text"], t.date()) if m["author_role"] == "oliver" else None
         if found:
@@ -220,9 +161,7 @@ def describe_added(diff: dict, old: list) -> dict:
         months.append({"channel": code, "month": month, "split": split, "messages": len(rows),
                        "trading_dates": sorted({d for d, _ in rows}), "first": rows[0][1],
                        "existing_text_batches": have})
-    known = {a["author"] for a in old} | set(diff["pseudonyms"].values())
-    for a, b in diff["pairs"]:
-        known.add(b["author"])
+    known = {m["author"] for m in old}
     authors = {}
     for m in diff["added"]:
         if m["author"] not in known:
@@ -332,25 +271,6 @@ def find_dependants(corpus: list, messages: set, others: set, paths: list) -> tu
     return {c: sorted(v) for c, v in sorted(found.items())}, sorted(derived)
 
 
-def risk_by_day(corpus: list, at_risk: list, diff: dict) -> list[dict]:
-    """Days on which an existing ID now means another message or none, with the references to them."""
-    refs = Counter()
-    for _, _, text in corpus:
-        for t in TOKEN_RX.findall(text):
-            mid = anchor(t) if not t.startswith(("IMG-", "ATT-", "TRD-")) else None
-            if mid:
-                refs[mid] += 1
-    days = defaultdict(list)
-    for mid in at_risk:
-        days[mid[:10]].append(mid)
-    out = []
-    for day, ids in sorted(days.items()):
-        out.append({"day": day, "ids": len(ids), "first": min(ids), "references": sum(refs[i] for i in ids),
-                    "shifted": sum(i in diff["id_map"] for i in ids),
-                    "removed": sum(i in diff["removed"] for i in ids)})
-    return out
-
-
 # ------------------------------------------------------------------ report
 
 def next_steps(triggers: set) -> list[dict]:
@@ -378,10 +298,12 @@ def analyse(root: Path) -> dict:
         if old_files.get(path, {}).get("sha256") != sha:
             warnings.append(f"Messages.jsonl and the manifest disagree on {path.rsplit('/', 1)[-1]}: "
                             "one of them was rebuilt already. Restore both from git before trusting this report.")
-    diff = compare_messages(old_msgs, parse_archive(root, new_files))
+    new_msgs = parse_archive(root, new_files, old_msgs)
+    diff = compare_messages(old_msgs, new_msgs)
     if diff["same_text_other_time"] >= 10:
         warnings.append(f"{diff['same_text_other_time']} messages have the same text at another time. "
-                        "Check the export's time zone (HKT expected, DECISIONS.md D-003) before anything else.")
+                        "Check the export's time zone (HKT expected, DECISIONS.md D-003) before anything else: "
+                        "parse_messages.py would retire their IDs.")
 
     old_img = {f["image_id"] for f in old_files.values() if f.get("image_id")}
     new_img = {f["image_id"] for f in new_files.values() if f.get("image_id")}
@@ -390,8 +312,7 @@ def analyse(root: Path) -> dict:
     stale_paths = [r["from"] for r in files["renamed"]]
 
     edited = {e["message_id"] for e in diff["edited"]}
-    at_risk = sorted(set(diff["id_map"]) | set(diff["removed"]))
-    affected = edited | set(at_risk)
+    affected = edited | set(diff["removed"])
     corpus = load_corpus() + method_blocks()
     dependants, derived = find_dependants(corpus, affected, gone_img | old_att, stale_paths)
 
@@ -406,11 +327,11 @@ def analyse(root: Path) -> dict:
     broken = sum(len(b["image_ids"]) < len(a["image_ids"]) for a, b in diff["pairs"])
 
     changed = bool(files["new"] or files["modified"] or files["renamed"] or files["deleted"]
-                   or diff["added"] or diff["removed"] or diff["edited"] or diff["id_map"])
-    added = describe_added(diff, old_msgs)
+                   or diff["added"] or diff["removed"] or diff["edited"])
+    added = describe_added(diff, old_msgs, new_msgs)
     triggers = {name for name, on in {
-        "any": changed, "messages": diff["added"] or affected, "added": diff["added"], "shifted": diff["id_map"],
-        "removed": diff["removed"], "edited": edited, "lines": diff["lines_moved"], "pseudonyms": diff["pseudonyms"],
+        "any": changed, "messages": diff["added"] or affected, "added": diff["added"],
+        "removed": diff["removed"], "edited": edited, "lines": diff["lines_moved"],
         "new_authors": added["new_authors"], "images_new": fresh_img, "images_gone": gone_img,
         "renamed": stale_paths, "documents": new_docs, "dependants": dependants,
         "method": {"KR blocks", "CON blocks", "setup pages", "compared pairs", "other documents"} & set(dependants),
@@ -420,9 +341,8 @@ def analyse(root: Path) -> dict:
     return {
         "changed": changed, "warnings": warnings, "files": files,
         "messages": {
-            "added": added, "removed": diff["removed"], "edited": diff["edited"], "id_map": diff["id_map"],
+            "added": added, "removed": diff["removed"], "edited": diff["edited"],
             "reaction_or_layout_only": diff["cosmetic"], "line_numbers_moved": diff["lines_moved"],
-            "pseudonym_changes": diff["pseudonyms"], "days_at_risk": risk_by_day(corpus, at_risk, diff),
         },
         "images": {"new": {i: new_msg_images.get(i, []) for i in sorted(fresh_img)}, "gone": sorted(gone_img),
                    "attachments_with_no_file": broken},
@@ -437,19 +357,6 @@ def some(items: list) -> str:
     return ", ".join(items[:SHOW]) + (f" (+{len(items) - SHOW} more)" if len(items) > SHOW else "")
 
 
-def print_risk(msg: dict) -> None:
-    days = msg["days_at_risk"]
-    if not days:
-        return
-    total = sum(d["references"] for d in days)
-    print(f"\n!!! MESSAGE IDS NO LONGER MEAN WHAT THEY MEANT: {len(days)} day(s), "
-          f"{sum(d['ids'] for d in days)} ID(s), {total} reference(s) at risk")
-    print("!!! Do not run parse_messages.py until these references have been remapped (--json gives id_map).")
-    for d in days:
-        print(f"!!!   {d['day']}: from {d['first']}, shifted {d['shifted']}, removed {d['removed']}, "
-              f"references {d['references']}")
-
-
 def print_report(r: dict) -> None:
     for w in r["warnings"]:
         print("WARNING:", w)
@@ -457,7 +364,6 @@ def print_report(r: dict) -> None:
         print(f"No change. {r['files']['unchanged']} files unchanged; messages match 01_Data/Messages.jsonl.")
         return
     msg, files, img = r["messages"], r["files"], r["images"]
-    print_risk(msg)
     print("\nFiles:", ", ".join(f"{k} {len(files[k])}" for k in ("new", "modified", "renamed", "deleted")),
           f"unchanged {files['unchanged']}")
     for k in ("new", "modified", "renamed", "deleted"):
@@ -469,26 +375,22 @@ def print_report(r: dict) -> None:
 
     added = msg["added"]
     print(f"\nMessages: added {len(added['ids'])}, text/attachment changed {len(msg['edited'])}, "
-          f"removed {len(msg['removed'])}, ID shifted {len(msg['id_map'])}")
+          f"removed {len(msg['removed'])}")
     print(f"  reactions or layout only: {len(msg['reaction_or_layout_only'])}; "
           f"line numbers moved: {len(msg['line_numbers_moved'])} (stored line_range values go stale)")
     if added["ids"]:
-        print("  added (new-export IDs):", some(added["ids"]))
+        print("  added:", some(added["ids"]))
     if msg["edited"]:
         print("  changed:", some([f"{e['message_id']} [{'+'.join(e['what'])}]" for e in msg["edited"]]))
     if msg["removed"]:
-        print("  removed:", some(msg["removed"]))
+        print("  removed (their IDs stay retired):", some(msg["removed"]))
     for m in added["months"]:
         batch = (f"batches exist ({some(m['existing_text_batches'])}): reset the changed one"
                  if m["existing_text_batches"] else "needs a new batch")
         print(f"  {m['channel']} {m['month']} {m['split']}: {m['messages']} message(s), trading date(s) "
               f"{some(m['trading_dates'])}; {batch}")
     if added["new_authors"]:
-        print(f"  new authors without a pseudonym: {len(added['new_authors'])}, first at "
-              f"{some(sorted(added['new_authors'].values()))}")
-    if msg["pseudonym_changes"]:
-        print(f"  !!! {len(msg['pseudonym_changes'])} pseudonym(s) would be renumbered (STU-### follows first "
-              "appearance); see pseudonym_changes in --json")
+        print(f"  new authors: {some([f'{a} at {i}' for a, i in added['new_authors'].items()])}")
 
     if img["new"] or img["gone"] or img["attachments_with_no_file"]:
         unlinked = sum(1 for v in img["new"].values() if not v)
@@ -502,7 +404,7 @@ def print_report(r: dict) -> None:
     if r["documents_new_or_changed"]:
         print(f"Documents or media new or changed: {len(r['documents_new_or_changed'])}")
 
-    print("\nDepends on the changed, shifted or deleted items:")
+    print("\nDepends on the changed, removed or deleted items:")
     for cat, ids in r["dependants"].items():
         print(f"  {cat}: {len(ids)}: {some(ids)}")
     if not r["dependants"]:

@@ -63,15 +63,19 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | P7-EVO | chronology-analyst | sonnet | high | custom | 2026-12-24T23:12 | 2026-12-25T00:00 | COMPLETED | 27 evolution rules rated; 13 word rows; IDs and quotes checked |
 | P7-NEW | methodology-researcher | opus | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | both documents complete; stopped by the usage limit at 19:32Z before the taxonomy entry, which the coordinator wrote |
 | P7-SUP | contrastive-analyst | opus |  | custom | 2026-12-24T18:03 | 2026-12-24T18:42 | COMPLETED | first run stopped by the usage limit at 14:34Z; Support_After_a_Fall.md; registered afterwards on 24 December; times fro |
+| P8-ACCEPT-H | general-purpose | haiku |  | custom | 2026-12-25T00:14 | 2026-12-25T00:29 | COMPLETED |  |
+| P8-ACCEPT-S | general-purpose | sonnet |  | custom | 2026-12-25T00:14 | 2026-12-25T00:29 | COMPLETED |  |
 | P8-AI-A | knowledge-architect | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-AI-B | knowledge-architect | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-DRILL-1 | education-designer | sonnet | high | custom | 2026-12-24T23:12 | 2026-12-25T00:00 | COMPLETED | 24 charts, 21 setups; six stock-days also used in P8-DRILL-2, to be replaced |
+| P8-DRILL-1R | education-designer | sonnet | high | custom | 2026-12-25T00:14 | 2026-12-25T00:29 | COMPLETED |  |
 | P8-DRILL-2 | education-designer | sonnet | high | custom | 2026-12-24T23:12 | 2026-12-25T00:00 | COMPLETED | 12 pairs, 24 charts, all opened |
 | P8-EDU-A | education-designer | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-EDU-B | education-designer | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-LIB-1 | visual-chart-analyst | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-LIB-2 | visual-chart-analyst | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-PACK | data-engineer | sonnet | medium | custom | 2026-12-24T23:12 | 2026-12-25T00:00 | COMPLETED | 49 of 49 charts reproduced pixel by pixel |
+| P9-IDS | data-engineer | sonnet | medium | custom | 2026-12-25T00:14 | 2026-12-25T00:29 | COMPLETED |  |
 | P9-INC | data-engineer | sonnet | medium | custom | 2026-12-24T23:12 | 2026-12-25T00:00 | COMPLETED | tests on mutated copies passed; no script yet applies an ID remap |
 | TB-R-2024-08-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:31 | 2026-12-12T20:42 | COMPLETED | validate PASS (wave 2) |
 | TB-R-2024-09-a | journal-analyst | sonnet | high | general-purpose+def | 2026-12-12T20:42 | 2026-12-12T20:56 | COMPLETED | validate PASS (wave 3) |
@@ -253,5 +257,5 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 
 ## Status counts
 
-- COMPLETED: 203
+- COMPLETED: 207
 - VERIFIED: 2

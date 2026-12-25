@@ -83,8 +83,8 @@ For each case or rule you use for a reading, name one counterexample. Look for i
 ## Conflicting rules
 
 1. Search for the contradiction: `--type contradiction`, or the `CON-` numbers in `related_principle_ids`.
-2. If its status is `EXPLAINED` or `RESOLVED`, apply the condition that separates the two sides, and name it.
-3. If it is open, give both positions. Do not pick one because it fits the chart.
+2. If its `status` is `EXPLAINED`, `RESOLVED` or `SETTLED`, apply the condition that separates the two sides, and name it. `SETTLED` means that later evidence decided it; the condition is in the note of `later_evidence`.
+3. If it is `OPEN`, give both positions. Do not pick one because it fits the chart. If it `LEANS`, give both and say which side the later months favour.
 4. If the open conflict decides the action, abstain or say what observation would decide.
 5. Across layers, `KR-0003` gives the order: tradability, the daily, level and trigger. Live price at the level can veto. The order is partly the researchers' inference.
 
@@ -105,7 +105,7 @@ The framework was frozen on evidence to 24 November 2025. Each record has `later
 | `not_checked` | the rule check did not cover it | use, say ‘not tested later’ |
 | `added_later` | written after the freeze | say ‘later rule, not tested out of sample’ |
 
-The check was not blind and can hold errors. For contradictions, `extended` and `not_seen` come from the later review; the note starts with `SETTLED`, `LEANS`, `STILL_OPEN` or `NO_NEW_EVIDENCE`.
+The check was not blind and can hold errors. For contradictions, read the field `status` first: it holds the state of June 2026 (`OPEN`, `LEANS`, `SETTLED`, `EXPLAINED`, `RESOLVED`). `limitations` keeps the state at the freeze.
 
 Three conditions are contradicted: `SET-BOUNCY-BALL-M5`, `SET-BOUNCY-BALL-SHORT-M1` and `SET-OPENING-RANGE-BREAK-M2`. In `Setup_Definitions.json` they sit under `preferences`.
 

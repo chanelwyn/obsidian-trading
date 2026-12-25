@@ -1,5 +1,5 @@
 {
-  "note": "Student handles are replaced by STU-### pseudonyms assigned in order of first appearance in My_Students_CLEAN.txt. Re-running this script reproduces the same mapping.",
+  "note": "Student handles are replaced by STU-### pseudonyms. A student keeps the pseudonym in later exports (learnt from the messages already in Messages.jsonl) and a new student gets the next free number. A first build (--fresh) numbers in order of first appearance, My_Students_CLEAN.txt first.",
   "messages_total": 7234,
   "messages_by_channel": {
     "my-students": 1202,

@@ -11,9 +11,7 @@
   "added",
   "edited",
   "removed",
-  "shifted",
   "lines",
-  "pseudonyms",
   "new_authors",
   "images_new",
   "images_gone",
@@ -35,12 +33,13 @@
    "check": null
   },
   {
-   "output": "01_Data/Messages.jsonl, Attachments.csv, Authors.json",
+   "output": "01_Data/Messages.jsonl, Attachments.csv, Authors.json, Retired_IDs.json",
    "kind": "generated",
    "script": "parse_messages.py",
    "inputs": [
     "Oliver Discord Achive/",
     "00_Control/SOURCE_MANIFEST.json",
+    "01_Data/Messages.jsonl (the previous one: registry of IDs and pseudonyms)",
     "00_Control/author_overrides.json"
    ],
    "check": "incremental_update.py --strict"
@@ -395,16 +394,6 @@
    "note": "first: the rebuild overwrites the recorded state; commands run from 07_Scripts"
   },
   {
-   "id": "remap",
-   "when": [
-    "shifted",
-    "removed",
-    "pseudonyms"
-   ],
-   "role": "data-engineer",
-   "task": "Apply id_map and pseudonym_changes from the saved report to agent outputs, overrides and documents, all at once (no script exists); settle references to removed messages by hand"
-  },
-  {
    "id": "manifest",
    "when": [
     "any"
@@ -600,8 +589,7 @@
    "id": "support",
    "when": [
     "method",
-    "added",
-    "shifted"
+    "added"
    ],
    "script": "fill_support_timing.py",
    "command": "python3 fill_support_timing.py"
@@ -667,8 +655,7 @@
     "method",
     "added",
     "edited",
-    "removed",
-    "shifted"
+    "removed"
    ],
    "script": "build_assistant.py",
    "command": "python3 build_assistant.py"

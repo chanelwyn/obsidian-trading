@@ -40,6 +40,8 @@ HINDSIGHT_RX = re.compile(
     r"\bstopped out\b|\btook (?:a |the )?profit\b|\bwon\b|\blost (?:money|big)\b|\bwinning\b|\blosing trade\b|"
     r"\bwas (?:wrong|right)\b|\bafterwards\b|\blater (?:ran|dropped|fell|rallied|broke)\b|"
     r"\bthen (?:dropped|ran|fell|rallied|collapsed|squeezed)\b|馬後炮", re.I)
+# review verdict of a contradiction -> its status today
+NOW = {"STILL_OPEN": "OPEN", "NO_NEW_EVIDENCE": "OPEN"}
 # default decision stage by document, used only where neither Master_Rulebook heading nor its Detail links give one
 DOC_STAGE = {"Psychology": "S0", "Market_Context": "S1", "Stock_Selection": "S2", "Entry_Logic": "S6",
              "Risk_Management": "S6", "Exit_Logic": "S7", "Trade_Management": "S7", "Decision_Hierarchy": "ALL",
@@ -376,7 +378,7 @@ def record(**kw):
             "counterexample_ids": [], "chart_ids": [], "related_principle_ids": [], "date_range": {},
             "evidence_classification": [], "confidence": "UNKNOWN", "confidence_reason": "", "limitations": [],
             "retrieval_keywords": [], "decision_stage": "UNKNOWN", "holdout_status": "pre_freeze",
-            "source_revision": None, "last_verified": None, "source_document": None, "later_evidence": None,
+            "source_revision": None, "last_verified": None, "source_document": None, "status": None, "later_evidence": None,
             "text_for_search": ""}
     base.update(kw)
     base["text_for_search"] = clean(" | ".join(uniq(
@@ -451,8 +453,8 @@ def doc_records(data, frozen, rows, terms, revision, checked_on):
                 why = clean(" ".join(v for k, v in f.items() if "explanation" in k)) or None
                 ids = uniq(EV_RX.findall(LATER_LINE.sub("", body)))
                 lv = con_later(bid, new)
-                state = f"Status: {status}" if bid not in updates else (
-                    f"Status at the freeze: {status}; by June 2026: {CON_WORD[updates[bid]['verdict']]}")
+                now = updates[bid]["verdict"] if bid in updates else status
+                state = f"Status: {status}" + (f" at the freeze, {CON_WORD[now]} by June 2026" if bid in updates else "")
                 conf = re.search(r"\((LOW|MEDIUM|HIGH)\b", f.get("status", ""))
                 out.append(record(
                     **common, record_type="contradiction", category="contradiction",
@@ -461,7 +463,7 @@ def doc_records(data, frozen, rows, terms, revision, checked_on):
                     counterexample_ids=uniq(TRD_RX.findall(body)), date_range=evidence_dates(data, ids),
                     evidence_classification=["CONTRADICTED"], confidence=conf[1] if conf else "UNKNOWN",
                     confidence_reason="Level stated in the status line." if conf else "No level stated for this conflict.",
-                    limitations=[state], retrieval_keywords=keywords(data, terms, body, ids), later_evidence=lv))
+                    limitations=[state], status=NOW.get(now, now), retrieval_keywords=keywords(data, terms, body, ids), later_evidence=lv))
     return out
 
 

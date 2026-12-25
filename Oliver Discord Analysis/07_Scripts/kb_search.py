@@ -71,9 +71,8 @@ def load(folder):
                      "setups": [re.sub(r"-M\d+$", "", i) for i in setup_ids]})
 
     for k in jl("Knowledge_Base.jsonl"):
-        status = next((x[8:] for x in k["limitations"] if x.startswith("Status: ")), None)
         add(k, k["id"], k["record_type"], k["text_for_search"], k["related_setups"], sides(k["related_setups"]),
-            k["decision_stage"], status, "after_freeze" if k["holdout_status"] != "pre_freeze" else "before_freeze", k["confidence"])
+            k["decision_stage"], k["status"], "after_freeze" if k["holdout_status"] != "pre_freeze" else "before_freeze", k["confidence"])
     for s in setups:
         text = " ".join([s["name"], *s["aliases"], s["definition"], s["thesis"], *(c["text"] for c in s["mandatory_conditions"]),
                          *s["entry_triggers"], *s["disqualifiers"]])
@@ -200,7 +199,8 @@ def render(d, with_outcome):
         lines += [f"  {c['id']} ({c['later_verdict']}): {short(c['text'], 200)}" for c in r["mandatory_conditions"]]
         lines.append(f"  {r['document']}")
     else:
-        lines = [f"{d['id']} [{d['type']} · {r['confidence']} · stage {r['decision_stage']} · {r['holdout_status']}] {r['title']}",
+        grade = r["status"] or r["confidence"]
+        lines = [f"{d['id']} [{d['type']} · {grade} · stage {r['decision_stage']} · {r['holdout_status']}] {r['title']}",
                  f"  {short(r['principle'], 420)}",
                  f"  later: {r['later_evidence']['verdict']}. {short(r['later_evidence']['note'], 220)}",
                  f"  evidence: {', '.join(r['supporting_evidence_ids'][:8]) or 'none cited'} | counter: {', '.join(r['counterexample_ids'][:5]) or '-'}"]
@@ -218,7 +218,7 @@ def main():
     ap.add_argument("--setup")
     ap.add_argument("--side", choices=("long", "short"))
     ap.add_argument("--stage", help="S0 to S8, ALL or UNKNOWN")
-    ap.add_argument("--status", help="trade status, or contradiction status")
+    ap.add_argument("--status", help="trade status, or for contradictions OPEN, LEANS, SETTLED, EXPLAINED, RESOLVED")
     ap.add_argument("--period", choices=("before_freeze", "after_freeze"))
     ap.add_argument("--confidence", choices=("HIGH", "MEDIUM", "LOW"))
     ap.add_argument("--time")
