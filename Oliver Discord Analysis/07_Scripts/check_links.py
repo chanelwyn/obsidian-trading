@@ -14,13 +14,11 @@ import re
 import subprocess
 import sys
 import unicodedata
+from functools import cache
 from pathlib import Path
 from urllib.parse import unquote
 
 from common import OUTPUT_DIR
-
-if hasattr(sys.stdout, "reconfigure"):
-    sys.stdout.reconfigure(encoding="utf-8")
 
 REPO = OUTPUT_DIR.parent
 LINK = re.compile(r"(?<!!)\[[^\]]*\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)|!\[[^\]]*\]\(([^)\s]+)\)")
@@ -45,6 +43,11 @@ def anchors(path, cache={}):
     return cache[path]
 
 
+@cache
+def names_in(folder):
+    return {c.name for c in folder.iterdir()} if folder.is_dir() else set()
+
+
 def exists_case_sensitive(p):
     try:
         rel = p.resolve().relative_to(REPO.resolve())
@@ -52,7 +55,7 @@ def exists_case_sensitive(p):
         return p.exists()
     cur = REPO
     for part in rel.parts:
-        if not cur.is_dir() or part not in {c.name for c in cur.iterdir()}:
+        if part not in names_in(cur):
             return False
         cur = cur / part
     return True
@@ -67,9 +70,9 @@ def main():
         files = [Path(p).resolve() for p in a.paths]
     else:
         cand = [f for f in sorted(OUTPUT_DIR.rglob("*.md")) if not SKIP & set(f.parts)]
-        ignored = set(subprocess.run(["git", "-C", str(REPO), "check-ignore", "--stdin"], input="\n".join(
-            str(f.relative_to(REPO)) for f in cand), capture_output=True, text=True).stdout.splitlines())
-        files = [f for f in cand if str(f.relative_to(REPO)) not in ignored] + [REPO / "CLAUDE.md"]
+        ignored = set(subprocess.run(["git", "-C", str(REPO), "check-ignore", "-z", "--stdin"], input="\0".join(
+            f.relative_to(REPO).as_posix() for f in cand), capture_output=True, encoding="utf-8").stdout.split("\0"))
+        files = [f for f in cand if f.relative_to(REPO).as_posix() not in ignored] + [REPO / "CLAUDE.md"]
     broken, pending, checked = [], [], 0
     for f in files:
         text = f.read_text(encoding="utf-8", errors="replace")

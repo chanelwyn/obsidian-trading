@@ -22,9 +22,6 @@ from pathlib import Path
 
 from common import ASSISTANT, DATA, MASTERY, METHOD, OUTPUT_DIR, VALIDATION, VISUAL
 
-if hasattr(sys.stdout, "reconfigure"):
-    sys.stdout.reconfigure(encoding="utf-8")
-
 EV_RX = re.compile(r"\bEV-[RS]-\d{8}-\d{3}-[a-z]{1,2}\b")
 IMG_RX = re.compile(r"\bIMG-[0-9a-f]{12}\b")
 TRD_RX = re.compile(r"\bTRD-\d{8}-[A-Z0-9.]+-\d{2}\b")

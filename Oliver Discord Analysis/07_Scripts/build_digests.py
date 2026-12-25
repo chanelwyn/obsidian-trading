@@ -92,7 +92,7 @@ CH_HEAD = "img_id\tchart_date\tticker\tplatform\tcategory\ttimeframe\tshows_outc
 
 
 def write(name, head, lines):
-    (OUT / name).write_text(head + "\n" + "\n".join(lines) + "\n", encoding="utf-8")
+    (OUT / name).write_text(head + "\n" + "\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
 def main():
@@ -137,7 +137,7 @@ def main():
             c_l = [ch_line(c) for c in ch if hit([json.dumps((c.get("interpretation") or {}).get("setup_candidates"), ensure_ascii=False)])]
             body = (EV_HEAD + "\n" + "\n".join(e_l) + "\n\n# TRADES\n" + TR_HEAD + "\n" + "\n".join(t_l) +
                     "\n\n# CHARTS\n" + CH_HEAD + "\n" + "\n".join(c_l) + "\n")
-            (OUT / f"setup_{s['setup_id'].replace('SET-', '')}.tsv").write_text(body, encoding="utf-8")
+            (OUT / f"setup_{s['setup_id'].replace('SET-', '')}.tsv").write_text(body, encoding="utf-8", newline="\n")
             print(s["setup_id"], len(e_l), len(t_l), len(c_l))
     print({p.name: p.stat().st_size for p in sorted(OUT.glob("*.tsv"))})
 

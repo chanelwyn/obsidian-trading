@@ -182,9 +182,9 @@ def main():
               "uncited_messages": uncited_s},
         "CHARTS": {"method": "round-robin over batch months, records without earlier corrections", "images": sorted(charts)},
     }
-    (VALIDATION / "Audit_Sample.json").write_text(json.dumps(sample, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (VALIDATION / "Audit_Sample.json").write_text(json.dumps(sample, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
 
-    (PACK_DIR / "pack_A.md").write_text("# Audit pack A\n\n" + "\n\n".join(principle_block(p, src) for p in pa) + "\n", encoding="utf-8")
+    (PACK_DIR / "pack_A.md").write_text("# Audit pack A\n\n" + "\n\n".join(principle_block(p, src) for p in pa) + "\n", encoding="utf-8", newline="\n")
     parts = []
     for c in cb:
         ids = list(dict.fromkeys(EV_RE.findall(c["text"])))
@@ -195,7 +195,7 @@ def main():
         for i in dict.fromkeys(IMG_RE.findall(c["text"])):
             lines.append(f"Image {i}: {src.img.get(i, {}).get('path', 'NOT FOUND')}")
         parts.append("\n".join(lines))
-    (PACK_DIR / "pack_B.md").write_text("# Audit pack B\n\n" + "\n\n".join(parts) + "\n", encoding="utf-8")
+    (PACK_DIR / "pack_B.md").write_text("# Audit pack B\n\n" + "\n\n".join(parts) + "\n", encoding="utf-8", newline="\n")
     cons = {c["con_id"]: c for c in jl(SYNTH / "contradictions.jsonl")} if (SYNTH / "contradictions.jsonl").exists() else {}
     out = ["# Audit pack C", "", "# Part 1: high-impact principles", ""]
     out += [principle_block(p, src) + "\n" for p in hard]
@@ -204,12 +204,12 @@ def main():
     out += ["", "# Part 4: contradiction verdicts to re-judge", ""]
     out += [json.dumps(cons.get(c, {"con_id": c, "note": "see the document"}), ensure_ascii=False)[:2500] + "\n" for c in WEAK_CONS]
     out += ["# Part 5: Oliver messages no evidence record cites", ""] + [src.message(m).strip() for m in uncited_s]
-    (PACK_DIR / "pack_C.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+    (PACK_DIR / "pack_C.md").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
     out = ["# Audit pack CHARTS", "", "Open each image before you read its record.", ""]
     for i in sorted(charts):
         c = src.img[i]
         out += [f"## {i}", f"Path: {c['path']}"] + [src.message(m) for m in (c.get("message_ids") or [])[:4]] + [""]
-    (PACK_DIR / "pack_CHARTS.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+    (PACK_DIR / "pack_CHARTS.md").write_text("\n".join(out) + "\n", encoding="utf-8", newline="\n")
     print({"A": len(pa), "B": len(cb), "C_high": len(hard), "C_random": len(drawn), "C_numeric": len(numeric),
            "C_uncited": f"{len(uncited_s)} of {len(uncited)}", "charts": len(charts)})
     print({p.name: p.stat().st_size for p in sorted(PACK_DIR.glob("*.md"))})

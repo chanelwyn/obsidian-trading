@@ -7,13 +7,20 @@ Standard library only (Pillow is optional and only used for image sizes).
 from __future__ import annotations
 
 import hashlib
+import io
 import json
 import os
 import re
+import struct
 import subprocess
+import sys
 from datetime import datetime, timezone
 from pathlib import Path
-from zoneinfo import ZoneInfo
+from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
+
+for _stream in (sys.stdout, sys.stderr):  # on Windows, output to a file or a pipe would use an old code page
+    if hasattr(_stream, "reconfigure"):
+        _stream.reconfigure(encoding="utf-8")
 
 SCRIPTS_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = SCRIPTS_DIR.parent
@@ -44,8 +51,19 @@ OLIVER_HANDLE = "oliverhk"
 
 RELEASE = "1.0"  # version in the front matter of the generated pages (the assistant package has its own)
 
-HKT = ZoneInfo("Asia/Hong_Kong")  # Discord export time zone (see DECISIONS.md D-003)
-ET = ZoneInfo("America/New_York")  # US market time, DST-aware
+
+def time_zone(name: str, rule: str) -> ZoneInfo:
+    """The named time zone. Windows has no time zone data for Python unless the tzdata package is installed:
+    there it is built from its present rule, written as in the last line of a time zone file."""
+    try:
+        return ZoneInfo(name)
+    except ZoneInfoNotFoundError:
+        empty = struct.pack(">4sc15x6l", b"TZif", b"2", 0, 0, 0, 0, 1, 4) + struct.pack(">lbb", 0, 0, 0) + b"UTC\0"
+        return ZoneInfo.from_file(io.BytesIO(empty * 2 + f"\n{rule}\n".encode()), key=name)
+
+
+HKT = time_zone("Asia/Hong_Kong", "HKT-8")  # Discord export time zone (see DECISIONS.md D-003)
+ET = time_zone("America/New_York", "EST5EDT,M3.2.0,M11.1.0")  # US market time with summer time (rule since 2007)
 UTC = timezone.utc
 
 EXCLUDE_DIRS = {".git", "__pycache__", "node_modules", ".trash", ".obsidian", OUTPUT_DIRNAME}
@@ -63,12 +81,14 @@ def from_rel(relpath: str) -> Path:
     return REPO_ROOT / Path(*relpath.split("/"))
 
 
-def sha256_file(path: os.PathLike | str) -> str:
-    h = hashlib.sha256()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 20), b""):
-            h.update(chunk)
-    return h.hexdigest()
+def stored_bytes(path: os.PathLike | str, mime: str) -> bytes:
+    """The file as the repository holds it: Git for Windows may check text files out with CRLF line ends."""
+    data = Path(path).read_bytes()
+    return data.replace(b"\r\n", b"\n") if mime == "text/plain" else data
+
+
+def sha256_bytes(data: bytes) -> str:
+    return hashlib.sha256(data).hexdigest()
 
 
 def sha1_text(text: str) -> str:
@@ -143,7 +163,7 @@ def append_jsonl(path: Path, record: dict) -> None:
 def git(*args: str) -> str:
     try:
         return subprocess.run(
-            ["git", *args], cwd=REPO_ROOT, capture_output=True, text=True, check=True
+            ["git", *args], cwd=REPO_ROOT, capture_output=True, encoding="utf-8", check=True
         ).stdout.strip()
     except (subprocess.CalledProcessError, FileNotFoundError):
         return ""

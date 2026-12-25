@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import BATCH_DIR, DATA, INTERMEDIATE, OUTPUT_DIR, VALIDATION, read_json, read_jsonl  # noqa: E402
+from common import BATCH_DIR, DATA, INTERMEDIATE, VALIDATION, read_json, read_jsonl  # noqa: E402
 
 FIELDS_SHORT = 220
 
@@ -132,6 +132,10 @@ def main() -> None:
                     if x["channel_code"] == m["channel_code"]:
                         print("   " + fmt(x, None).replace("\n", "\n   "))
         return
+
+    unknown = [mid for mid in [*(a.ids or []), *(a.msg or [])] if mid not in order]
+    if unknown:
+        sys.exit("No such message: " + ", ".join(unknown))
 
     if a.ids:
         i, j = order[a.ids[0]], order[a.ids[1]]

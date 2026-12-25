@@ -125,9 +125,9 @@ def main():
            "label_matching": "Python re.search with re.IGNORECASE on each raw label; chart records matched on the "
                              "JSON dump of interpretation.setup_candidates; a label can match several setups and modifiers",
            "setups": setups, "modifiers": modifiers, "unmapped_labels": unmapped, "coverage": coverage}
-    (METHOD / "setup_taxonomy.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (METHOD / "setup_taxonomy.json").write_text(json.dumps(out, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
     (METHOD / "Setup_Taxonomy.md").write_text(
-        with_contradiction_lines(honest_marks(render_md(out))), encoding="utf-8")
+        with_contradiction_lines(honest_marks(render_md(out))), encoding="utf-8", newline="\n")
     print(json.dumps(coverage), len(setups), "setups", len(modifiers), "modifiers")
 
 
@@ -210,7 +210,7 @@ def render_md(t):
               f"- **Working definition:** {s['working_definition']}",
               "- **How to tell it apart:**"] + [f"  - {x}" for x in s["distinguishing_features"]] + [
               "- **Aliases:** " + ", ".join(f"\"{a}\"" for a in s["aliases"]),
-              f"- **Related setups:** " + (", ".join(f"`{r}`" for r in s["related_setups"]) or "none"),
+              "- **Related setups:** " + (", ".join(f"`{r}`" for r in s["related_setups"]) or "none"),
               f"- **Usage:** {s['evidence_count']} evidence records ({s['oliver_evidence_count']} Oliver), "
               f"{s['trade_count']} trades, {s['chart_count']} chart records, {s['distinct_dates']} dates "
               f"({s['first_seen'] or '-'} to {s['last_seen'] or '-'}). Typical chart timeframes: "

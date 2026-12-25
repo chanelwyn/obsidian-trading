@@ -784,9 +784,10 @@ def counterexamples(data, kb, setups, pages, match, rows):
                 t = flat(x)
                 trades = TRD_RX.findall(t)
                 covered.update(trades)
+                own_words = x.get("oliver's own assessment", "UNKNOWN")
                 add("failed_trade", f"{sid}-21-{n:03d}", not old, [sid],
                     f"{x.get('trading date', '')} {x.get('ticker', '')}: {x.get('what was known before the decision', '')}",
-                    f"What happened: {x.get('what happened', 'UNKNOWN')}. Assessment: {x.get("oliver's own assessment", 'UNKNOWN')}",
+                    f"What happened: {x.get('what happened', 'UNKNOWN')}. Assessment: {own_words}",
                     doc, trade_ids=trades, evidence=EV_RX.findall(t), charts=IMG_RX.findall(t) or pre_charts(trades))
         for n, a in enumerate(s["look_alikes"]):
             t = a["case"] + " " + a["looked_like"] + " " + a["separating_feature"]
@@ -842,7 +843,7 @@ def counterexamples(data, kb, setups, pages, match, rows):
             said = x.get("recognisable beforehand?", "").lower()
             recog = "partly" if said.startswith("partly") or (";" in said and "yes" in said) else (
                 "yes" if said.startswith("yes") else "no" if said.startswith("no") else "unknown")
-            new = frozen_new = not (path.name != "Support_After_a_Fall.md" and front(path.read_text(encoding="utf-8")).get("holdout_status") == "pre_freeze")
+            new = not (path.name != "Support_After_a_Fall.md" and front(path.read_text(encoding="utf-8")).get("holdout_status") == "pre_freeze")
             add("compared_pair", f"{path.stem}-{n:03d}", new, [s for i in trades for s in setups_of(data.trades[i].get("setup_labels_raw"), match)],
                 pair, f"Same at first sight: {x.get('same at first sight', 'UNKNOWN')}. What differed: {x.get('what differed', 'UNKNOWN')}",
                 rel(path), recognisable=recog, trade_ids=trades, evidence=EV_RX.findall(t), charts=IMG_RX.findall(t))
@@ -871,13 +872,13 @@ def numbered(rows):
     path = ASSISTANT / "Counterexamples.jsonl"
     old = read_jsonl(path) if path.exists() else []
     free, todo = {r["id"]: r for r in old}, list(rows)
-    for fields in (("kind", "limits", "looked_like", "what_separated", "source_document"), ("kind", "limits", "source_document", "trade_ids", "evidence_ids"),
-                   ("kind", "limits", "source_document", "looked_like"), ("kind", "limits", "source_document")):
+    for keys in (("kind", "limits", "looked_like", "what_separated", "source_document"), ("kind", "limits", "source_document", "trade_ids", "evidence_ids"),
+                 ("kind", "limits", "source_document", "looked_like"), ("kind", "limits", "source_document")):
         waiting = {}
         for i, r in free.items():
-            waiting.setdefault(json.dumps([r[f] for f in fields]), []).append(i)
+            waiting.setdefault(json.dumps([r[k] for k in keys]), []).append(i)
         for r in todo:
-            ids = waiting.get(json.dumps([r[f] for f in fields]))
+            ids = waiting.get(json.dumps([r[k] for k in keys]))
             if ids:
                 r["id"] = ids.pop(0)
                 del free[r["id"]]
@@ -1006,7 +1007,7 @@ def size_table():
             text = p.read_text(encoding="utf-8")
             cjk = sum(map(len, CJK_RUN.findall(text)))
             tokens.append(cjk + (len(text) - cjk) / 4)
-            size += p.stat().st_size
+            size += len(text.encode("utf-8"))
         total += sum(tokens)
         size = f"{rounded(size / 1000):,} KB" if size < 1e6 else f"{size / 1e6:.1f} MB"
         count = f"{rounded(sum(tokens)):,}"
@@ -1040,7 +1041,7 @@ def main():
         else:
             print(k, v)
     if a.check:
-        differ = [n for n, t in files.items() if not (AI / n).exists() or (AI / n).read_bytes() != t.encode("utf-8")]
+        differ = [n for n, t in files.items() if not (AI / n).exists() or (AI / n).read_text(encoding="utf-8") != t]
         path, now, fresh = guide()
         differ += [f"{path.name} (size table)"] * (now != fresh) + [f"{n} (version {v})" for n, v in other_versions().items()]
         print("matches a fresh build" if not differ else "DIFFERS from a fresh build: " + ", ".join(differ))

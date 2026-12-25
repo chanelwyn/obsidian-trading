@@ -19,7 +19,6 @@ scripts, which call `with_contradiction_lines` from here. Standard library only.
 from __future__ import annotations
 
 import argparse
-import json
 import re
 import sys
 from collections import Counter
@@ -399,7 +398,7 @@ def main():
         if path.read_text(encoding="utf-8") != text:
             changed.append(path.relative_to(OUTPUT_DIR).as_posix())
             if not a.check:
-                path.write_text(text, encoding="utf-8")
+                path.write_text(text, encoding="utf-8", newline="\n")
     print(f"{len(changed)} documents {'differ from a fresh run' if a.check else 'rewritten'}" + (": " + ", ".join(changed) if a.check and changed else ""))
     return 1 if a.check and changed else 0
 

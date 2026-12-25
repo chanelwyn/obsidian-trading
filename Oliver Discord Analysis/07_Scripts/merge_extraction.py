@@ -400,7 +400,7 @@ def main() -> None:
             "evidence_by_author_role": dict(Counter(e.get("author_role") for e in ev_main)),
         }
 
-    (DATA / "Merge_Log.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8")
+    (DATA / "Merge_Log.json").write_text(json.dumps(log, ensure_ascii=False, indent=1), encoding="utf-8", newline="\n")
     log_event("merge_extraction", splits=splits, **{k: v for k, v in log.items() if k.startswith("counts")})
     for k, v in log.items():
         if k.startswith("counts"):

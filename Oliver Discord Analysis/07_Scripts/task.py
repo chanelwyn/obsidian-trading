@@ -44,7 +44,7 @@ def render(tq):
                          f"{r.get('status','')} | {(r.get('note') or '').replace('|','/')[:120]} |")
     c = Counter(t["status"] for t in tq["tasks"])
     lines += ["", "## Status counts", ""] + [f"- {k}: {v}" for k, v in sorted(c.items())]
-    (CONTROL / "AGENT_ASSIGNMENTS.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (CONTROL / "AGENT_ASSIGNMENTS.md").write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
 
 
 def main():

@@ -14,7 +14,7 @@ def main(log,stop,skip,roots):
         for d,ds,_ in os.walk(r):
             ds[:]=[x for x in ds if os.path.join(d,x) not in skip and x!='.git']
             add(d)
-    f=open(log,'a',buffering=1); f.write(f"# start {time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())} watching {len(wd)} folders\n")
+    f=open(log,'a',buffering=1, newline="\n"); f.write(f"# start {time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())} watching {len(wd)} folders\n")
     while not os.path.exists(stop):
         r,_,_=select.select([fd],[],[],0.5)
         if not r: continue

@@ -64,6 +64,7 @@ What we know to be weak, so that an auditor need not find it first. Gaps in the 
 
 ## Technical
 
+- The scripts ran on Linux and with the Windows builds of Python and Git under Wine, not on a real Windows PC or on macOS.
 - `blind_monitor.py`, which watched file access during the blind test, runs on Linux only. Nothing else needs it.
 - The blind-test charts match pixel for pixel only with the library versions named in the [reproduction guide](REPRODUCTION_GUIDE.md).
 - The search index is an SQLite file built locally. It is not tracked.

@@ -19,7 +19,7 @@ from collections import Counter
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import BATCH_DIR, CONTROL, DATA, OUTPUT_DIR, VALIDATION, from_rel, now_iso, read_json, read_jsonl  # noqa: E402
+from common import BATCH_DIR, CONTROL, DATA, VALIDATION, from_rel, read_json, read_jsonl  # noqa: E402
 
 CATEGORIES = {"intraday_chart", "daily_chart", "multi_timeframe", "weekly_or_longer", "level2_or_tape", "time_and_sales",
               "scanner_or_watchlist", "news_or_catalyst", "pnl_or_execution_log", "platform_settings", "slide_or_document",
@@ -95,7 +95,6 @@ def check_text(b, ctx, errs, warn, stats, document=False):
     own = set(b.get("message_ids", []))
     if document:
         own = {x["message_id"] for x in b["documents"]}
-    allowed = own | set(b.get("context_only_message_ids", []))
     files = {p.name: p for p in d.iterdir()}
     for need in ["evidence.jsonl", "analysis.md"]:
         if need not in files:

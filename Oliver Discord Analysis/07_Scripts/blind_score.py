@@ -131,7 +131,7 @@ def judge_sheet(out):
         rows.append(row)
     out = Path(out)
     out.mkdir(parents=True, exist_ok=True)
-    (out / "SHEET.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+    (out / "SHEET.jsonl").write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8", newline="\n")
     print("judge sheet:", len(rows), "cases,", 3 * len(rows), "answers ->", out / "SHEET.jsonl")
 
 

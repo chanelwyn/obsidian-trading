@@ -1,11 +1,14 @@
 """Inventory every file under SOURCE and write 00_Control/SOURCE_MANIFEST.json
 plus 00_Control/SOURCE_REVISION.json.
 
-Deterministic: same source tree -> same manifest (apart from generated_at).
+Deterministic: same source tree -> same manifest (apart from generated_at), also with the line ends Git for
+Windows writes. Picture sizes, PDF pages and playing times need Pillow, pillow-heif, pdfinfo and ffprobe; where
+one is missing, the values recorded for the same contents are kept.
 Usage: python build_manifest.py
 """
 from __future__ import annotations
 
+import codecs
 import os
 import re
 import subprocess
@@ -15,14 +18,17 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (  # noqa: E402
-    CONTROL, EXCLUDE_DIRS, EXCLUDE_FILES, REPO_ROOT, SOURCE_DIR, SOURCE_DIRNAME,
-    attachment_id, git, image_id, keep_stamps, log_event, now_iso, rel, sha1_text, sha256_file, write_json,
+    CONTROL, EXCLUDE_DIRS, EXCLUDE_FILES, SOURCE_DIR, SOURCE_DIRNAME,
+    attachment_id, git, image_id, keep_stamps, log_event, now_iso, read_json, rel, sha1_text, sha256_bytes, stored_bytes, write_json,
 )
 
 try:
     from PIL import Image  # optional
 except Exception:  # pragma: no cover
     Image = None
+
+MANIFEST = CONTROL / "SOURCE_MANIFEST.json"
+MEASURED = ("width", "height", "pdf_pages", "media_ok", "duration_s", "streams")  # needs a tool that may be missing
 
 
 def sniff(path: Path) -> str:
@@ -57,7 +63,7 @@ def sniff(path: Path) -> str:
             return "image/avif" if brand == b"avif" else "image/heic"
         return "video/quicktime" if b"qt" in brand else "video/mp4"
     try:
-        head.decode("utf-8")
+        codecs.getincrementaldecoder("utf-8")().decode(head)  # the 64 bytes may end inside a character
         return "text/plain"
     except UnicodeDecodeError:
         return "application/octet-stream"
@@ -96,7 +102,8 @@ def classify(relpath: str, mime: str) -> tuple[str, str, str | None]:
 
 def pdf_pages(path: Path) -> int | None:
     try:
-        out = subprocess.run(["pdfinfo", str(path)], capture_output=True, text=True, timeout=30).stdout
+        out = subprocess.run(["pdfinfo", str(path)], capture_output=True, encoding="utf-8", errors="replace",
+                             timeout=30).stdout
         m = re.search(r"^Pages:\s+(\d+)", out, re.M)
         return int(m.group(1)) if m else None
     except Exception:
@@ -106,7 +113,7 @@ def pdf_pages(path: Path) -> int | None:
 def media_probe(path: Path) -> dict:
     try:
         r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration:stream=codec_type",
-                            "-of", "json", str(path)], capture_output=True, text=True, timeout=60)
+                            "-of", "json", str(path)], capture_output=True, encoding="utf-8", errors="replace", timeout=60)
         if r.returncode != 0 or not r.stdout.strip():
             return {"media_ok": False, "error": (r.stderr.strip().splitlines() or ["ffprobe failed"])[-1][:200]}
         import json as _json
@@ -127,6 +134,7 @@ def main() -> None:
             continue
         meta, path = entry.split("\t", 1)
         tracked[path] = meta.split()[1]
+    recorded = {r["sha256"]: r for r in read_json(MANIFEST)["files"]} if MANIFEST.exists() else {}
 
     files = []
     for dirpath, dirnames, filenames in os.walk(SOURCE_DIR, followlinks=False):
@@ -137,6 +145,7 @@ def main() -> None:
             p = Path(dirpath) / fn
             rp = rel(p)
             mime = sniff(p)
+            data = stored_bytes(p, mime)
             ext = p.suffix.lower()
             role, lineage, channel = classify(rp, mime)
             rec = {
@@ -144,8 +153,8 @@ def main() -> None:
                 "path": rp,
                 "name": fn,
                 "extension": ext or None,
-                "size_bytes": p.stat().st_size,
-                "sha256": sha256_file(p),
+                "size_bytes": len(data),
+                "sha256": sha256_bytes(data),
                 "content_type": mime,
                 "extension_matches_content": (EXT_EXPECT.get(ext) == mime) if ext in EXT_EXPECT else None,
                 "role": role,
@@ -154,7 +163,7 @@ def main() -> None:
                 "git_tracked": rp in tracked,
                 "git_blob": tracked.get(rp),
                 "lfs_pointer": mime == "git-lfs-pointer",
-                "readable": p.stat().st_size > 0 and mime != "git-lfs-pointer",
+                "readable": bool(data) and mime != "git-lfs-pointer",
             }
             if role == "attachment":
                 rec["attachment_id"] = attachment_id(fn)
@@ -181,6 +190,10 @@ def main() -> None:
                 rec.update(media_probe(p))
                 if rec.get("media_ok") is False:
                     rec["readable"] = False
+            before = recorded.get(rec["sha256"], {})
+            if any(rec.get(k) is None and before.get(k) is not None for k in MEASURED):  # a tool is missing here
+                rec.update({k: before[k] for k in MEASURED if k in before}, readable=before["readable"])
+                rec.pop("error", None)
             files.append(rec)
 
     by_hash = defaultdict(list)
@@ -226,8 +239,7 @@ def main() -> None:
         "counts": counts,
         "files": files,
     }
-    path = CONTROL / "SOURCE_MANIFEST.json"
-    write_json(path, keep_stamps(path, manifest, "generated_at", "git_head"))
+    write_json(MANIFEST, keep_stamps(MANIFEST, manifest, "generated_at", "git_head"))
 
     revision_path = CONTROL / "SOURCE_REVISION.json"
     status = git("status", "--porcelain", "--", SOURCE_DIRNAME)

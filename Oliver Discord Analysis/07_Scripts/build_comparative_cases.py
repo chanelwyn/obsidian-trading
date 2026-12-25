@@ -11,7 +11,6 @@ Output: one Markdown file per category plus README.md in 03_Visual_Library/Compa
 import json
 import re
 from collections import Counter
-from pathlib import Path
 from urllib.parse import quote
 
 from check_quotes import honest_marks
@@ -153,7 +152,7 @@ def main():
     conf = Counter(p["confidence"] for p in pairs)
     counts = (f"{len(pairs)} pairs in {len(cats)} categories. Recognisable beforehand (decision-time information "
               f"only): " + ", ".join(f"{k} {v}" for k, v in rec.most_common()) + ". Confidence that the named "
-              f"variable separates the pair: " + ", ".join(f"{k} {v}" for k, v in conf.most_common()) + ".")
+              "variable separates the pair: " + ", ".join(f"{k} {v}" for k, v in conf.most_common()) + ".")
     idx = ["| Category | Pairs | IDs |", "|---|---|---|"]
     for f in cats:
         ids = [p["cc_id"] for p in pairs if p["category_file"] == f["name"]]
@@ -178,8 +177,8 @@ def main():
             problems.append(f"{f['name']}: unfilled {sorted(set(left))[:5]}")
         text = with_contradiction_lines(honest_marks(text))
         status = MARKED if "- **Later evidence:**" in text else "pre_freeze"
-        (DEST / f["name"]).write_text(front(f["title"], status) + text, encoding="utf-8")
-    with (TASK / "comparative_cases.jsonl").open("w", encoding="utf-8") as fh:
+        (DEST / f["name"]).write_text(front(f["title"], status) + text, encoding="utf-8", newline="\n")
+    with (TASK / "comparative_cases.jsonl").open("w", encoding="utf-8", newline="\n") as fh:
         for p in pairs:
             fh.write(json.dumps(p, ensure_ascii=False) + "\n")
     print(f"{len(files)} files, {len(pairs)} pairs; recognisable {dict(rec)}; confidence {dict(conf)}")

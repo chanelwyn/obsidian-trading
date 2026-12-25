@@ -196,7 +196,7 @@ def prepare(folder):
     folder = Path(folder)
     folder.mkdir(parents=True, exist_ok=True)
     text = evidence_page()
-    (folder / "EVIDENCE.md").write_text(text, encoding="utf-8")
+    (folder / "EVIDENCE.md").write_text(text, encoding="utf-8", newline="\n")
     print("EVIDENCE.md:", text.count("\n") + 1, "lines,", len(text), "characters")
     for g, blk in groups().items():
         out = [f"# Items for {g}", ""]
@@ -207,7 +207,7 @@ def prepare(folder):
             out += [f"- **{c['item']}**: {c['text']}" for c in s["conditions"]] or ["(no mandatory condition is listed for this setup)"]
             out.append("")
         n = len(blk["rules"]) + sum(len(s["conditions"]) for s in blk["setups"])
-        (folder / f"RULES_{g}.md").write_text("\n".join(out), encoding="utf-8")
+        (folder / f"RULES_{g}.md").write_text("\n".join(out), encoding="utf-8", newline="\n")
         print(f"RULES_{g}.md:", len(blk["rules"]), "master rules,", len(blk["setups"]), "setups,", n, "items")
 
 

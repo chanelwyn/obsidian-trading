@@ -177,3 +177,8 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 
 ## D-041 Words for the state of an escalation (2026-12-25)
 - A sentence that names an escalation and calls it open, unresolved or resolved must agree with `01_Data/Escalations*.jsonl`. `check_methodology.py` checks it. About 18 sentences were out of date.
+
+## D-042 Same results on Windows (2026-12-25)
+- A first run with the Windows builds of Python and Git failed 3 of 18 checks, and a rebuild changed six files. Reasons: Git for Windows writes CRLF line ends, Python there has no time zone data, and the tools that measure PDFs and recordings were missing.
+- Text files of the archive are now measured and hashed with LF line ends. Without time zone data `common.py` uses the rules of Hong Kong and New York themselves (compared with the real data for every half hour from 2008 to 2036: no difference). Without a measuring tool the recorded value is kept.
+- After that, a rebuild gives the same files and all 18 checks pass, also with Python 3.11.

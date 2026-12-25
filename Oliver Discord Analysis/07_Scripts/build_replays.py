@@ -17,7 +17,6 @@ import json
 import re
 import sys
 from datetime import date
-from pathlib import Path
 from urllib.parse import quote
 
 from check_links import slug

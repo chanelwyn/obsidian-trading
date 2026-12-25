@@ -23,7 +23,7 @@ def main():
                re.finditer(r"^## (\d{1,2})\. [^\n]*\n.*?(?=^## |\Z)", body, re.M | re.S) if int(m.group(1)) in want]
         if got:
             parts.append(f"# {f.stem}\n\n" + "\n\n".join(t for _, t in sorted(got)))
-    with open(a.out, "w", encoding="utf-8") as fh:
+    with open(a.out, "w", encoding="utf-8", newline="\n") as fh:
         fh.write("\n\n".join(parts) + "\n")
     print(a.out, sum(len(p) for p in parts), "chars from", len(parts), "entries")
 

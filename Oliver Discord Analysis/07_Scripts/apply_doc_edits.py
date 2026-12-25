@@ -63,8 +63,8 @@ def main():
     if a.dry_run:
         return 0
     for doc, text in texts.items():
-        doc.write_text(text, encoding="utf-8")
-    with LOG.open("a", encoding="utf-8") as fh:
+        doc.write_text(text, encoding="utf-8", newline="\n")
+    with LOG.open("a", encoding="utf-8", newline="\n") as fh:
         for r in log:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
     return 1 if bad else 0

@@ -127,7 +127,7 @@ def main() -> int:
         if a.fix and new != text:
             p.write_text(new, encoding="utf-8", newline="\n")
     if a.out:
-        Path(a.out).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+        Path(a.out).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8", newline="\n")
     elif not a.fix:
         for r in rows:
             print(f"{r['doc']}:{r['line']}: \"{r['quote'][:160]}\"")

@@ -91,7 +91,7 @@ All of these were done by AI agents that had not written what they checked, with
 |---|---|
 | Form of all records, 148 batches | pass |
 | IDs in 136 documents exist, later evidence only in marked places | pass |
-| Words in double quotation marks occur in the archive | 6,210 found, 0 missing |
+| Words in double quotation marks occur in the archive | about 6,300 found, 0 missing |
 | Counts and timing lines quoted in the text | current |
 | Links | no broken link |
 | Generated pages, assistant data, audit tables | equal to a fresh build |
@@ -100,7 +100,7 @@ All of these were done by AI agents that had not written what they checked, with
 | Student names in the outputs | none |
 | Archive | unchanged since the start |
 
-A rebuild from the archive in a fresh copy of the repository gave the same files.
+A rebuild from the archive in a fresh copy of the repository gave the same files, on Linux and with the Windows builds of Python and Git.
 
 ## Faults found late
 
@@ -130,7 +130,7 @@ These slipped through several checks. They show where others may still hide.
 | Educational material usable | met; not yet tried by a learner | [Learning_Roadmap.md](../04_Manual_Mastery/Learning_Roadmap.md) |
 | Knowledge base searchable | met | `05_AI_Assistant/`, `07_Scripts/kb_search.py` |
 | Assistant prompt ready for testing | met | [Assistant_Acceptance.md](Assistant_Acceptance.md) |
-| Portability verified | in part | tested on Linux; written for Windows and macOS, not run there |
+| Portability verified | in part | same files and all checks pass on Linux and with the Windows builds of Python and Git; a real Windows PC and macOS not tried |
 | Audit materials available | met | [AUDIT_HANDOFF.md](../09_External_Audit/AUDIT_HANDOFF.md) |
 | Limitations reported | met | [KNOWN_LIMITATIONS.md](../09_External_Audit/KNOWN_LIMITATIONS.md) |
 

@@ -21,14 +21,9 @@ Matching is case-insensitive Python regex. Output is compact text for agents; us
 import argparse
 import json
 import re
-import sys
 from collections import Counter
 
 from common import DATA
-
-if hasattr(sys.stdout, "reconfigure"):
-    sys.stdout.reconfigure(encoding="utf-8")
-
 
 WITH_HOLDOUT = False
 

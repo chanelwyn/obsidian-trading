@@ -99,10 +99,10 @@ def main():
                              "later_evidence": f.get("later evidence", ""),
                              "text": " ".join(body.split())[:1200]})
     OUT.mkdir(parents=True, exist_ok=True)
-    with (OUT / "principles.jsonl").open("w", encoding="utf-8") as fh:
+    with (OUT / "principles.jsonl").open("w", encoding="utf-8", newline="\n") as fh:
         for p in principles:
             fh.write(json.dumps(p, ensure_ascii=False) + "\n")
-    with (OUT / "contradictions.jsonl").open("w", encoding="utf-8") as fh:
+    with (OUT / "contradictions.jsonl").open("w", encoding="utf-8", newline="\n") as fh:
         for c in cons:
             fh.write(json.dumps(c, ensure_ascii=False) + "\n")
     by_doc = defaultdict(list)
@@ -118,7 +118,7 @@ def main():
             L.append(f"- **{p['kr_id']}** · {p['title']} — {p['statement']} [{p['type']} · "
                      f"{p['classification']}/{p['confidence']} · {len(p['evidence_ids'])} EV · {per}]")
         L.append("")
-    (OUT / "principles_digest.md").write_text("\n".join(L), encoding="utf-8")
+    (OUT / "principles_digest.md").write_text("\n".join(L), encoding="utf-8", newline="\n")
     I = ["# Principles index (working file): ID · title [type · classification/confidence · EV count · period]", "",
          "Full statements: principles_digest.md (grep by ID) or principles.jsonl.", ""]
     for doc, items in by_doc.items():
@@ -128,7 +128,7 @@ def main():
             I.append(f"- {p['kr_id']} · {p['title']} [{p['type'][:40]} · {p['classification']}/{p['confidence']} · "
                      f"{len(p['evidence_ids'])} · {per}]")
         I.append("")
-    (OUT / "principles_index.md").write_text("\n".join(I), encoding="utf-8")
+    (OUT / "principles_index.md").write_text("\n".join(I), encoding="utf-8", newline="\n")
     C = ["# Contradictions digest (working file; cite the source documents and EV IDs)", "",
          f"{len(cons)} contradiction blocks. Status counts: "
          + ", ".join(f"{k} {v}" for k, v in Counter(c["status"] for c in cons).most_common()) + ".", "",
@@ -138,7 +138,7 @@ def main():
     C += ["", "## Texts", ""]
     for c in sorted(cons, key=lambda x: x["con_id"]):
         C += [f"### {c['con_id']} · {c['title']} ({c['doc']}, {c['status']})", "", c["text"], ""]
-    (OUT / "contradictions_digest.md").write_text("\n".join(C), encoding="utf-8")
+    (OUT / "contradictions_digest.md").write_text("\n".join(C), encoding="utf-8", newline="\n")
     dup = [k for k, v in Counter(p["kr_id"] for p in principles).items() if v > 1]
     dupc = [k for k, v in Counter(c["con_id"] for c in cons).items() if v > 1]
     print(f"principles {len(principles)}; contradictions {len(cons)} "

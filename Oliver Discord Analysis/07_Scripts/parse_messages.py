@@ -281,7 +281,7 @@ def main() -> None:
     DATA.mkdir(parents=True, exist_ok=True)
     # written before the registry is replaced, so an interrupted run loses no retired ID
     if retired:
-        RETIRED.write_text(json.dumps(retired, indent=1) + "\n", encoding="utf-8")
+        RETIRED.write_text(json.dumps(retired, indent=1) + "\n", encoding="utf-8", newline="\n")
     elif fresh:
         RETIRED.unlink(missing_ok=True)
     with open(DATA / "Messages.jsonl", "w", encoding="utf-8", newline="\n") as f:
@@ -317,7 +317,7 @@ def main() -> None:
         "attachment_refs": len(all_atts),
         "attachment_refs_missing": sum(1 for a in all_atts if not a["exists"]),
     }
-    (DATA / "Authors.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (DATA / "Authors.json").write_text(json.dumps(summary, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     log_event("parse_messages", messages=len(all_msgs), attachments=len(all_atts), students=summary["students_distinct"])
     print({k: v for k, v in summary.items() if k != "messages_per_author"})
 

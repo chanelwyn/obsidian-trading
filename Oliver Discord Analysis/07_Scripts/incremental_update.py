@@ -32,7 +32,7 @@ from build_sessions import GAP_HOURS, parse_header  # noqa: E402
 from parse_messages import plain  # noqa: E402
 from common import (  # noqa: E402
     CHANNELS, CONTROL, DATA, EXCLUDE_DIRS, EXCLUDE_FILES, OUTPUT_DIR, SCRIPTS_DIR, SOURCE_DIR,
-    SOURCE_DIRNAME, VALIDATION, attachment_id, image_id, read_json, read_jsonl, sha256_file,
+    SOURCE_DIRNAME, VALIDATION, attachment_id, image_id, read_json, read_jsonl, sha256_bytes, stored_bytes,
 )
 from extract_principles import blocks as kr_blocks, sources as kr_sources  # noqa: E402
 
@@ -58,7 +58,7 @@ def scan_archive(root: Path) -> dict:
             p = Path(dirpath) / fn
             key = f"{SOURCE_DIRNAME}/{p.relative_to(root).as_posix()}"
             mime = build_manifest.sniff(p)
-            entry = {"path": key, "sha256": sha256_file(p), "content_type": mime}
+            entry = {"path": key, "sha256": sha256_bytes(stored_bytes(p, mime)), "content_type": mime}
             if mime.startswith("image/"):
                 entry["image_id"] = image_id(entry["sha256"])
             out[key] = entry
@@ -438,7 +438,7 @@ def main() -> int:
     print_report(report)
     if a.json:
         a.json.parent.mkdir(parents=True, exist_ok=True)
-        a.json.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        a.json.write_text(json.dumps(report, ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
         print(f"\nfull report: {a.json}")
     return 1 if a.strict and report["changed"] else 0
 

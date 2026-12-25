@@ -6,8 +6,8 @@
   python run_all.py check                # all checks, several at a time; exit code 1 if one fails
   python run_all.py check --quick        # leaves out the four checks that open many images or the whole archive
 
-A build after an unchanged checkout must leave `git status` clean. Pillow is needed for the chart checks
-(drill_charts.py, blind_packet.py); everything else runs on the standard library (Python 3.11 or newer).
+A build after an unchanged checkout must leave `git status` clean. The chart checks need Pillow (drill_charts.py)
+and numpy (blind_packet.py); everything else runs on the standard library (Python 3.11 or newer).
 Full output of each step: 08_Intermediate/_cache/run_all/ (not tracked).
 """
 from __future__ import annotations

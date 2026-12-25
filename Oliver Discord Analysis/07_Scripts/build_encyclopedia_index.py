@@ -169,7 +169,7 @@ def main():
           "- [Market_Context.md](Market_Context.md), [Stock_Selection.md](Stock_Selection.md), "
           "[Risk_Management.md](Risk_Management.md), [Psychology.md](Psychology.md), "
           "[No_Trade_Conditions.md](No_Trade_Conditions.md).", ""]
-    (METHOD / "Setup_Encyclopedia.md").write_text("\n".join(L), encoding="utf-8")
+    (METHOD / "Setup_Encyclopedia.md").write_text("\n".join(L), encoding="utf-8", newline="\n")
     print(len(entries), "entries;", n_unknown, "UNKNOWN fields")
 
 

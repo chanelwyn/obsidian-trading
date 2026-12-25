@@ -70,7 +70,7 @@ def main() -> None:
                 text = "\n".join(p.text for p in docx.Document(str(src)).paragraphs)
             except Exception as e:  # pragma: no cover
                 text = f"[python-docx failed: {e}]"
-            (d / "text.txt").write_text(text, encoding="utf-8")
+            (d / "text.txt").write_text(text, encoding="utf-8", newline="\n")
             with zipfile.ZipFile(src) as z:
                 for name in z.namelist():
                     if name.startswith("word/media/"):

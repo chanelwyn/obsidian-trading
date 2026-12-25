@@ -101,7 +101,7 @@ Coverage by period and batch: [COVERAGE_REPORT.md](00_Control/COVERAGE_REPORT.md
 | `04_Manual_Mastery/` | Learning path, checklists, replays, drills, answer keys |
 | `05_AI_Assistant/` | System prompt, knowledge base, protocols, tests |
 | `06_Validation/` | Audits, blind test, rule check, contradictions, gaps |
-| `07_Scripts/` | Pipeline and checks (Python 3.11 or newer; Pillow only for chart checks) |
+| `07_Scripts/` | Pipeline and checks (Python 3.11 or newer; Pillow and numpy only for chart checks) |
 | `08_Intermediate/` | Outputs of the agents, batch by batch |
 | `09_External_Audit/` | Handoff for an independent auditor |
 
