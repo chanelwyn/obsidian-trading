@@ -252,8 +252,7 @@
     "08_Intermediate/Visual_Library/",
     "01_Data/"
    ],
-   "check": "check_links.py",
-   "planned": true
+   "check": "build_chart_library.py --check"
   },
   {
    "output": "04_Manual_Mastery/*.md",
@@ -293,8 +292,7 @@
     "06_Validation/Blind_Test/",
     "08_Intermediate/Drills/"
    ],
-   "check": "check_links.py",
-   "planned": true
+   "check": "build_replays.py --check"
   },
   {
    "output": "05_AI_Assistant/*.jsonl, Setup_Definitions.json",

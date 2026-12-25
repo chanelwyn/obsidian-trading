@@ -44,8 +44,9 @@ Learn only what the method needs.
 
 1. **Do not peek.** The four replay sets use sessions from December 2025 on. Some research pages describe those sessions and give the answers. Finish all four sets before you open:
    - `Support_After_a_Fall.md`, `Later_Evidence.md` and `SET-TRAPPED-GAP.md` in `02_Methodology/`;
-   - `Holdout_Evaluation.md` and `Holdout_Rule_Check.md` in `06_Validation/`;
-   - the CMP-2 comparison in `08_Intermediate/`;
+   - `Holdout_Evaluation.md`, `Holdout_Rule_Check.md` and `Existing_Rulebook_Comparison.md` in `06_Validation/`;
+   - `Later_Cases.md`, `By_Stock.md` and the months from December 2025 on in `03_Visual_Library/`;
+   - anything in `08_Intermediate/`;
    - any answer key, and any section marked as evidence from December 2025 on.
    The [decision trees](Decision_Trees.md) and checklists also draw on some later sessions. So after you study them, a set score shows what you have learned. It is not a fresh test.
 2. **Measure the decision, not the money.** You move on when your decisions are complete, your waits are named and your reviews are honest (KR-0086). The gates below are teaching design, not Oliver’s method. So are all the numbers in them.
