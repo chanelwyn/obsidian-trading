@@ -250,7 +250,7 @@ flowchart TD
   H3 -->|"first target"| E4["Part off, rest trails the bar. KR-0072. high"]
   H3 -->|"volume holds, bars hold, room left"| E5["Lean to hold. KR-0073. low, unresolved"]
   H3 -->|"new trigger your way"| E6["May add. KR-0063. high"]
-  H3 -->|"level answers hard against you"| E7["Out, flip only if the level answers. KR-0075. medium"]
+  H3 -->|"level answers hard against you"| E7["Out. A flip needs this answer, not only a failed signal. KR-0075. high"]
   H3 -->|"halt near or news"| E8["Plan the reopen or leave. KR-0076, KR-1324. medium"]
 ```
 
@@ -265,7 +265,7 @@ flowchart TD
 | First target | Part off, rest on the prior bar or next level | high as his habit | KR-0072 |
 | Volume and bars hold, room left | Lean to hold | low: he teaches it and often does not do it | KR-0073, KR-0406 |
 | Fresh trigger your way | May add | high | KR-0063 |
-| Decisive level against you | Leave; flip only if the level answers | medium | KR-0075 |
+| A level holds hard against you | Leave. A flip needs this answer from the level; a failed signal alone is not enough | high | KR-0075 |
 | Halt or news | Plan the reopen or leave | medium | KR-0076, KR-1324 |
 
 After an exit, a new entry needs a new trigger (KR-0074). Do not trim on every small leg (KR-0502).

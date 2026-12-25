@@ -13,6 +13,7 @@ tags: [oliver-research, mastery]
 12 pairs. The two charts of a pair look alike, but Oliver treated them differently. For each chart write side and action. Then write **one** sentence: what separates the two?
 
 - The sentence is the point of this drill. A right action with a wrong reason counts as wrong.
+- The time given is the start of the last bar shown. That bar is complete.
 - Names and later bars are hidden. The key is [here](../Answer_Keys/Drill_Look_Alikes_Key.md).
 
 ## P01: Two fast falls after the open
@@ -137,7 +138,7 @@ tags: [oliver-research, mastery]
 
 **P08b**
 
-- **Time now:** 11:56
+- **Time now:** 11:54
 - News: none today.
 
 ![P08b: Two-minute chart: a steep morning run, then almost two hours of range under the high with rising lows.](charts/P08b.png)

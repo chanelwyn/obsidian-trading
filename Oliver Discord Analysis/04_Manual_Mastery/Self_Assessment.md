@@ -53,6 +53,8 @@ Mistake number from Common mistakes:
 
 If your side is opposite to the key, give trigger 0 and reasons at most 1.
 
+If ‘What spoke against it’ or the caution calls your answer fair, give yourself the side and action marks too, and note it. Some cases stop a bar after his entry. The blind readers did not get this allowance, so leave it out when you compare your total with theirs.
+
 **Families** for the setup mark: reversal; continuation break; multi-day; continuation pullback (includes buying a support that holds); opening; range.
 
 **Grade.** You may write A, B or C. Do not score it. His grades have no stated criteria and the blind readers did not reproduce them (KR-0005).

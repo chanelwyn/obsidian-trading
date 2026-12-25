@@ -80,7 +80,7 @@ tags: [oliver-research, mastery]
 
 ### D09
 
-- **Time now:** the evening before; you see the daily chart only
+- **Time now:** just before the open; you see the daily chart only
 - Today is day 3: day 1 was very strong, day 2 pulled back.
 - Today gaps up just above the day-2 high of 0.93. The day-1 high is 0.99.
 
@@ -180,7 +180,7 @@ tags: [oliver-research, mastery]
 ### D20
 
 - **Time now:** 10:10
-- News: earnings below estimates, next year's outlook cut and the dividend cut.
+- News: revenue far below estimates, this year's outlook cut and the dividend cut.
 - The daily chart is in a long downtrend. This is the first day gap down.
 
 ![D20: Two-minute chart with premarket shaded, moving averages and volume, forty minutes after the open. Time now 10:10.](charts/D20.png)

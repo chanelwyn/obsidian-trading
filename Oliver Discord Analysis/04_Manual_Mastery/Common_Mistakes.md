@@ -85,7 +85,7 @@ A diagnostic page. Use it after a session or a drill, not before one: the cases 
 - **In a journal or chart:** a fast second trade just after the one you missed.
 - **His case:** ALLY 2025-04-04, taken after missing HOOD (EV-R-20250405-026-a).
 - **Should have been seen:** the reason for the trade was the miss, not the chart.
-- **Check:** write the miss down first; then the new name needs its own setup (KR-0048, KR-0720).
+- **Check:** write the miss down first; then the new name needs its own setup (KR-0804, KR-0055).
 - **Trains it:** journal line before every entry: ‘why this one, why now’.
 
 ### 9. Entering before the move has ended
@@ -163,7 +163,7 @@ A diagnostic page. Use it after a session or a drill, not before one: the cases 
 - **In a journal or chart:** exit reason ‘it stalled’; the next leg starts soon after.
 - **His case:** PONY 2025-04-25, cut too fast with no reason from the daily or intraday view (TRD-20250425-PONY-01, EV-R-20250426-003-a).
 - **Should have been seen:** a stall alone is not a reason once the trade works (KR-0412).
-- **Check:** ‘Before it worked, or after?’ Before: time is a signal. After: use the bar and the level (KR-0070, KR-0071).
+- **Check:** ‘Before it worked, or after?’ Before: time is a signal. After: use the bar and the level (KR-0412, KR-0071).
 - **Trains it:** [Set 4](Replay_Exercises/Set_4_Later_in_the_Day.md) and your own management replays.
 
 ### 19. Repeating a stale idea
@@ -179,7 +179,7 @@ A diagnostic page. Use it after a session or a drill, not before one: the cases 
 - **In a journal or chart:** ‘missed’ with no reason; the same miss next week.
 - **His cases:** computer off or too slow on easy setups (EV-R-20240926-020-a, EV-R-20250131-038-a); "but why I missed , because im lazy".
 - **Should have been seen:** an alert at the level would have kept the name in view.
-- **Check:** tag every miss: rules said wait, would have chased, outside playbook, or absent. Only the last needs a fix (KR-0087, KR-0719).
+- **Check:** tag every miss: rules said wait, would have chased, outside playbook, or absent, slow or distracted. Only the last group needs a fix (KR-0087, KR-0719, KR-0819).
 - **Trains it:** [post-market review](PostMarket_Review.md).
 
 ### 21. Relying on reminders instead of a habit

@@ -2,7 +2,7 @@
 title: Assistant retrieval protocol
 type: assistant
 status: draft
-version: 1.0
+version: 1.1
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -111,6 +111,8 @@ The framework was frozen on posts up to 30 November 2025; the last trading day t
 | `via_master` | a detail rule: not checked itself, but the master rule it belongs to was. The note gives that verdict | use with the note; the evidence is listed under the master rule |
 | `not_checked` | neither checked itself nor through a master rule; or a contradiction that was explained before the freeze; or a glossary entry | use, say ‘not tested later’ |
 | `added_later` | written after the freeze | say ‘later rule, not tested out of sample’ |
+
+`strength` counts the trading dates behind the verdict: `strong` three or more, `some` two, `thin` one, empty where only the verdict is known. With `thin`, say ‘seen again on one date’. In `Setup_Definitions.json` the two fields are `later_verdict` and `later_strength`.
 
 The check was not blind and can hold errors. For contradictions, read the field `status` first: it holds the state of June 2026 (`OPEN`, `LEANS`, `SETTLED`, `EXPLAINED`, `RESOLVED`). `limitations` keeps the state at the freeze.
 

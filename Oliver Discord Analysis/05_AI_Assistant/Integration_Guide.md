@@ -2,7 +2,7 @@
 title: Assistant integration guide
 type: assistant
 status: draft
-version: 1.0
+version: 1.1
 phase: 8
 generated_by: knowledge-architect
 holdout_status: includes_holdout
@@ -25,16 +25,16 @@ The build measures these sizes. Tokens are a rough estimate (four characters per
 <!-- sizes:start -->
 | Order | Load | Size | Rough tokens | What it adds |
 |---|---|---|---|---|
-| 1 | The block in [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) (file size shown) | 15 KB | 3,700 | the role, the short method, the refusals. Works alone, cites little |
+| 1 | The block in [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) (file size shown) | 15 KB | 3,800 | the role, the short method, the refusals. Works alone, cites little |
 | 2 | [Context_Requirements.md](Context_Requirements.md), [Chart_Analysis_Protocol.md](Chart_Analysis_Protocol.md), [Uncertainty_Protocol.md](Uncertainty_Protocol.md), [Response_Template.md](Response_Template.md), [Decision_Framework.md](Decision_Framework.md) | 45 KB | 11,000 | how to read, ask, answer and abstain |
-| 3 | [Support_After_a_Fall.md](../02_Methodology/Support_After_a_Fall.md), [Holdout_Evaluation.md](../06_Validation/Holdout_Evaluation.md) | 39 KB | 9,700 | the weakest area and the known limits |
+| 3 | [Support_After_a_Fall.md](../02_Methodology/Support_After_a_Fall.md), [Holdout_Evaluation.md](../06_Validation/Holdout_Evaluation.md) | 40 KB | 9,900 | the weakest area and the known limits |
 | 4 | [Retrieval_Protocol.md](Retrieval_Protocol.md) | 15 KB | 3,700 | how to search |
 | 5 | [Master_Rulebook.md](../02_Methodology/Master_Rulebook.md) | 150 KB | 37,000 | the master rules with evidence |
 | 6 | Pages in [Setups/](../02_Methodology/Setups/) for the setups you study | 23 pages, 880 KB | 4,800 to 18,000 each; 220,000 all | one setup in full |
 | 7 | [Setup_Definitions.json](Setup_Definitions.json) | 530 KB | 130,000 | all setups, structured |
-| 8 | [Counterexamples.jsonl](Counterexamples.jsonl) | 590 KB | 150,000 | why a reading may be wrong |
+| 8 | [Counterexamples.jsonl](Counterexamples.jsonl) | 580 KB | 140,000 | why a reading may be wrong |
 | 9 | [Historical_Examples.jsonl](Historical_Examples.jsonl) | 1.7 MB | 430,000 | past cases |
-| 10 | [Knowledge_Base.jsonl](Knowledge_Base.jsonl) and [Evidence_Records.jsonl](Evidence_Records.jsonl) | 4.7 MB | 1,200,000 | all rules, conditions and contradictions, and the words behind each cited ID |
+| 10 | [Knowledge_Base.jsonl](Knowledge_Base.jsonl) and [Evidence_Records.jsonl](Evidence_Records.jsonl) | 4.8 MB | 1,200,000 | all rules, conditions and contradictions, and the words behind each cited ID |
 
 All ten together are about 2.2 million tokens.
 <!-- sizes:end -->

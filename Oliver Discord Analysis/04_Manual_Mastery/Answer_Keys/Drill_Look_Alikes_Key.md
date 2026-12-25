@@ -48,11 +48,11 @@ Some charts stop before the open and the key says ‘act at the open’. There, 
 - **The difference:** a arrives at its level at the end of a long steep leg with no base, so there is no near stop. b has paused in a tight range that gives a level and a stop.
 - **Where to see it:** The last ten bars of each chart.
 - **Rule:** [KR-0048](../../02_Methodology/Master_Rulebook.md#kr-0048--do-not-chase-a-move-that-has-already-happened-is-not-entered) Do not chase: a move that has already happened is not entered; [KR-0803](../../02_Methodology/Psychology.md#kr-0803--do-not-chase-an-over-extended-move-wait-for-the-bounce-or-the-next-structure) Do not chase an over-extended move; wait for the bounce or the next structure; [KR-1115](../../02_Methodology/Strategy_Evolution.md#kr-1115--range-at-top-and-the-1030-scan-become-a-named-playbook-2025-02-13) Range-at-top and the 10:30 scan become a named playbook (2025-02-13)
-- **His words:** "too over extended upleg into 5 ... always tends to fail" (R-20250506-028, R-20250506-030)
-- **What happened:** a: not traded; he set an alert to wait for a range near the top; b: he bought and states that it made most of his profit.
+- **His words:** "just set alert and hope gpus don't go up now, and pullback and form small range at top" (R-20250506-025)
+- **What happened:** a: a study case without a fill; at this point he would only set an alert and wait for a range near the top; b: he bought and states that it made most of his profit.
 - **Stocks and charts:** a: GPUS, 5 May 2025, [IMG-f5b6f92d544c](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-2fac65a03cb5c30f.png); b: CYPH, 13 November 2025, [IMG-b64b3e6df950](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-af1b77c913eeb79d.png)
-- **Caution:** ‘Always tends to fail’ is his wording, not a count. The two charts come from different months and names.
-- **Evidence:** TRD-20250505-GPUS-01, TRD-20251113-CYPH-01; EV-R-20250506-027-a, EV-R-20250506-032-a, EV-R-20251114-011-a, EV-R-20251114-014-a, EV-R-20251114-014-b
+- **Caution:** In a, he wrote "too over extended upleg into 5" and "always tends to fail" about the next runs into 5, after 10:20. In b, the last bar closes on 1.73, so ‘wait for the break of 1.73’ is right too. The two charts come from different months and names.
+- **Evidence:** TRD-20250505-GPUS-01, TRD-20251113-CYPH-01; EV-R-20250506-023-a, EV-R-20250506-032-a, EV-R-20251114-011-a, EV-R-20251114-014-a, EV-R-20251114-014-b
 
 ## P04: A very strong daily run, first minutes of the next open
 
@@ -65,7 +65,7 @@ Some charts stop before the open and the key says ‘act at the open’. There, 
 - **What happened:** a: he chased the short and was stopped, although the day closed much lower; b: he shorted and states a win.
 - **Stocks and charts:** a: CRML, 15 October 2025, [IMG-e305b7a1a0bc](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-570fa763e3c74329.png); b: RZLV, 11 September 2025, [IMG-09ae66e0658c](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-7aa86d04dcd8c15e.png)
 - **Full comparison:** [CC-007](../../03_Visual_Library/Comparative_Cases/Valid_vs_Invalid_Entries.md#cc-007--rzlv-versus-crml-the-first-turn-short-of-a-daily-over-extended-runner)
-- **Caution:** The charts use different bar sizes (two minutes and one minute).
+- **Caution:** The charts use different bar sizes (two minutes and one minute). In b his mark is at about 7.27, inside the last bar. At the close shown, about 7.09, the stop above the top is already further away.
 - **Evidence:** TRD-20251015-CRML-01, TRD-20250911-RZLV-01; EV-R-20251016-003-a, EV-R-20251016-014-a, EV-R-20251016-030-a, EV-R-20250912-020-a, EV-R-20250912-022-a, EV-R-20250912-025-a
 
 ## P05: Two dips to a level
@@ -79,7 +79,7 @@ Some charts stop before the open and the key says ‘act at the open’. There, 
 - **What happened:** a: he bought large and states a win; b: he bought at 1.45, the next bar fell much further, and he states a loss.
 - **Stocks and charts:** a: CAN, 15 July 2025, [IMG-305bf9ed6109](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-7bbac0bb6ac25b93.png); b: NAK, 17 July 2025, [IMG-bd927bbd5595](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-a39aeca396b02481.png)
 - **Full comparison:** [CC-006](../../03_Visual_Library/Comparative_Cases/Valid_vs_Invalid_Entries.md#cc-006--can-versus-nak-dip-buys-into-support-two-days-apart)
-- **Caution:** The two cuts are at different times of the morning.
+- **Caution:** The two cuts are at different times of the morning. In a he bought during the dip, before the last bar had closed back above the line; no fill price is stated.
 - **Evidence:** TRD-20250715-CAN-01, TRD-20250717-NAK-01; EV-R-20250716-015-a, EV-R-20250716-018-a, EV-R-20250718-014-a, EV-R-20250718-016-a, EV-R-20250718-028-a
 
 ## P06: Gap down, then a climb into premarket resistance

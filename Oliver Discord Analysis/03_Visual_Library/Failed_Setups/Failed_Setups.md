@@ -227,7 +227,7 @@ The setup: [SET-RANGE-AT-TOP-BREAKOUT](../../02_Methodology/Setups/SET-RANGE-AT-
 - **Afterwards:** Not drawn past about 11:05; the status line shows 2.775 at 11:38. Oliver says it could not go.
 - **Notice:** A neat high range can simply not break. Here the box is loose, with wicks on both sides.
 - **Caution:** Looks like a textbook case. Only Oliver's words say it failed.
-- **Record:** TRD-20250331-WOLF-01: he traded it; result: mixed, stated by him. EV-R-20250401-052-a, EV-R-20250401-054-a
+- **Record:** TRD-20250331-WOLF-02: he traded it; result: mixed, stated by him. EV-R-20250401-052-a, EV-R-20250401-054-a
 
 ## Pullback long / dip buy
 

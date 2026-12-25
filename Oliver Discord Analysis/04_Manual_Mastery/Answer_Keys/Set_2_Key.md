@@ -212,7 +212,7 @@ Answers to [Set 2, first minutes](../Replay_Exercises/Set_2_First_Minutes.md). O
 ### What happened (C11)
 
 - **Stock and date:** TTD, 26 February 2026
-- **What he did:** He bought, in what he called huge size, as the seller at 21.60 gave way, at about 09:32 (time read from his chart; fill price not stated). He put his stop at the 1-minute bar low and was stopped out of the whole position within a few minutes. He wrote that a 2-minute bar stop would have kept him in the trend.
+- **What he did:** He bought, in what he called huge size, as the seller at 21.60 gave way, at about 09:32 (time read from his chart). He gives the position as "10k 20.6"; no bar after the open traded there, so 20.6 is probably a slip for 21.60. He put his stop at the 1-minute bar low and was stopped out of the whole position within a few minutes. He wrote that a 2-minute bar stop would have kept him in the trend.
 - **What followed:** [IMG-9fa032fa1d2d](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-bbc2c4d66a021a2b.png) shows a short pause near 21.90, then a steady climb to about 23.60 by about 09:50.
 - **His words:** "21.60 hold ask seller holding there", R-20260227-004
 - **His words:** "if use 2min bar ... what a trend..", R-20260227-012
@@ -448,7 +448,7 @@ Answers to [Set 2, first minutes](../Replay_Exercises/Set_2_First_Minutes.md). O
 
 - Daily: after a long drift down from about 35, price closed near 21.55. Today it gaps down by more than a third, far below that range.
 - Context: premarket rose from about 12 to 14 with higher lows. The news is not given.
-- Level: about 14.00 to 14.08 above (premarket and opening high) and about 13.40 to 13.50 below (opening lows).
+- Level: about 14.00 to 14.08 above (premarket and opening high) and two candidates below: about 13.40 to 13.50, where the last three bars stopped, and about 13.00, the low of the first bar.
 - Structure: four bars inside that opening range (the high and low of the first minutes), above both moving averages.
 - Volume and trigger: the first bar was very heavy and later bars much lighter. Neither side of the range has broken.
 
@@ -478,7 +478,7 @@ Answers to [Set 2, first minutes](../Replay_Exercises/Set_2_First_Minutes.md). O
 - **His words:** "but we should plan for both side", R-20260310-010
 - **His words:** "at this moment, i think if breakout 14, then i will long", R-20260310-021
 - **Blind readers:** 1, with the method: long ✓, wait ✓, [Breakout long](../../02_Methodology/Setups/SET-BREAKOUT-LONG.md); 2, with the method: long ✓, wait ✓, [Opening range breakout / breakdown](../../02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md); 3, without it: long ✓, act ✗, ‘gap-down reversal, opening range breakout’
-- **Caution:** The set lists this as ‘not taken’ because the short at this moment did not trigger; he did buy the long two minutes later. His account was written after the session. The lower edge is loose: opening wicks already reached about 13.40. Two thin premarket wicks reach 14.50.
+- **Caution:** The set lists this as ‘not taken’ because the short at this moment did not trigger; he did buy the long two minutes later. His account was written after the session. The lower edge is loose: the first bar already traded down to about 12.98 and the next ones to about 13.40. A short planned below 13.00 is also a fair answer. He named the 13 break as the place to add. Two thin premarket wicks reach 14.50.
 - **Charts:** [IMG-d1df3fb4179e](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-7bee167555d8f875.png), [IMG-bfc79d425327](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-cf1a77ed889595de.png), [IMG-3cf6df056062](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-f8b83cb0a8997ff6.png), [IMG-76019b778150](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-809a5bce89191394.png)
 - **Evidence:** TRD-20260309-OLMA-02; TRD-20260309-OLMA-02, TRD-20260309-OLMA-01, EV-R-20260310-010-a, EV-R-20260310-018-a, EV-R-20260310-020-a, EV-R-20260310-023-a, R-20260310-010, R-20260310-015, R-20260310-018, R-20260310-020, R-20260310-021, R-20260310-023
 

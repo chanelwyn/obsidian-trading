@@ -127,7 +127,7 @@ Answers to the [identification drill](../Replay_Exercises/Drill_Setup_Identifica
 ### D09
 
 - **Answer:** [Multi-day (daily) breakout or breakdown, day-3 play](../../02_Methodology/Setups/SET-MULTIDAY-BREAKOUT.md) (multi-day); also [Second day play](../../02_Methodology/Setups/SET-SECOND-DAY-PLAY.md), [Breakout long](../../02_Methodology/Setups/SET-BREAKOUT-LONG.md). Long, wait.
-- **What must happen:** Price holds above 0.93 after the open, then pushes towards the day-1 high.
+- **What must happen:** Price holds above 0.93 after the open, then breaks the premarket and opening high, which he puts at 0.95 (R-20250717-011). His target is the day-1 high, 0.99.
 - **Look for:** A very strong breakout day on heavy volume; A quieter pullback day after it; Two levels: the day-2 high to hold and the day-1 high to reach.
 - **Why:** Day 3 after a very strong day and a pullback. If the gap holds above the day-2 high, he sees a very high chance of a run into the day-1 high.
 - **Not this one:** [Daily over-extended turn](../../02_Methodology/Setups/SET-DAILY-OVEREXTENDED-TURN.md): there has been one strong day and a pullback, not a long run that has turned.
@@ -174,14 +174,14 @@ Answers to the [identification drill](../Replay_Exercises/Drill_Setup_Identifica
 
 ### D15
 
-- **Answer:** [Range scalp](../../02_Methodology/Setups/SET-RANGE-SCALP.md) (range). Long, act.
+- **Answer:** [Range scalp](../../02_Methodology/Setups/SET-RANGE-SCALP.md) (range); also [Range-at-top breakout](../../02_Methodology/Setups/SET-RANGE-AT-TOP-BREAKOUT.md). Long, act.
 - **What must happen:** Nothing more for a resting order. Wrong if price leaves the range against the position. He states no stop.
 - **Look for:** A very big opening drive that has stopped; Repeated turns at the same top and bottom; Price now back near the bottom of the recent range.
 - **Why:** After the drive the stock went sideways between two levels. He simply bid at the bottom and offered at the top. He says the gain was small, so this is a minor setup.
 - **Not this one:** [Breakdown short](../../02_Methodology/Setups/SET-BREAKDOWN-SHORT.md): the bottom of the range has held each time and there is no tight pause under pressure there.
 - **His words:** "just put bid on bottom and ask on top of the range" (R-20250321-030)
 - **What happened:** He made money on the range play and says it was not meaningful. (PDD, 20 March 2025, [IMG-59e28a93364a](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-4791214ad782683d.png))
-- **Caution:** His order prices and times are not stated. Selling the top of the range is the other half of this play.
+- **Caution:** A second answer is just as good here: long, wait for the break of the top near 129, as a range-at-top breakout. That is his 10:30 playbook (KR-1115), and pair P08 shows it. His order prices and times are not stated, so ‘act’ at this bar is our reading. Selling the top of the range is the other half of this play.
 - **Evidence:** TRD-20250320-PDD-01; EV-R-20250321-028-a
 
 ### D16
@@ -255,7 +255,7 @@ Answers to the [identification drill](../Replay_Exercises/Drill_Setup_Identifica
 - **Not this one:** [Capitulation long](../../02_Methodology/Setups/SET-CAPITULATION-LONG.md): the news is very bad, and there is no burst of selling that has already failed.
 - **His words:** "i don't mind if i wont chase and the stock keep going" (R-20250218-013)
 - **What happened:** He records it as missed and did not chase. His chart shows price still falling on the next bar. (SERV, 14 February 2025, [IMG-cbfb928559c8](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-5a0a82c7a82f9a42.png))
-- **Caution:** He also calls this stock tricky, fast and wide in the spread. None of that shows on the picture.
+- **Caution:** It was a close call: he also writes "actully this 14 look great to short" (R-20250218-007). The side is right; the missing hold makes it a pass. He also calls this stock tricky, fast and wide in the spread. None of that shows on the picture.
 - **Evidence:** TRD-20250214-SERV-01; EV-R-20250218-002-a, EV-R-20250218-006-a
 
 ### D07

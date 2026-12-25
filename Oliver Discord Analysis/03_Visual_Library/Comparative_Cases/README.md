@@ -126,7 +126,7 @@ What this suggests for the decision framework (INFERRED from the pattern of pair
 - **Position B:** on GPUS (2025-10-09) he went long after the first volume-doubling bar ("我留意到vol x2 ... 開始打反彈"), and a second x2 flush hit him: "仆街 vol 再x2 ... 一秒輸1k". EV-R-20251010-017-a, EV-R-20251010-020-a, EV-R-20251010-025-a
 - **Possible explanation:** x2 is necessary but not sufficient. He names the right side of the V as the missing piece on the same evening (EV-R-20251010-025-a) and as an explicit condition on 2025-10-30 (EV-R-20251031-006-a); the winning GPUS trade four days later also had a daily support under the flush (CC-018).
 - **Status:** OPEN.
-- **Later evidence:** leans to one side (x2 is needed but not enough). On RERE and IBRX doubled volume is followed by a turn or break trigger and a level for the stop. A stated day-low stop sits under the x2 bar. EV-R-20260312-009-a, EV-R-20260325-031-a, EV-R-20260325-030-a
+- **Later evidence:** leans to one side (x2 is needed but not enough). On RERE and the later IBRX lots doubled volume is followed by a turn or break trigger and a level for the stop; the first two IBRX lots came before the doubled bar. A stated day-low stop sits under the x2 bar. EV-R-20260312-009-a, EV-R-20260325-031-a, EV-R-20260325-030-a
 
 ### CON-286 · ‘Short every setup’ versus "don't chase shorting in day 3"
 - **Position A:** once the daily has turned, short every setup: "FUBO daily 決定了Short every possible setup" (2025-01-10); "if you spot stock over extended, and turn , you can just stupidly short every breakdown" (PSKY, 2025-08-13); "for every bouncy ball , I just try short it" (ENVX, 2024-10-31). EV-R-20250111-003-a, EV-R-20250814-042-a, EV-R-20241101-003-a

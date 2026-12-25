@@ -1,5 +1,5 @@
 {
- "version": "1.0",
+ "version": "1.1",
  "source_revision": "42f680f4f13a4145918362d4f4d87f0d69590d54",
  "generated_from": [
   "00_Control/SOURCE_REVISION.json",
@@ -130,30 +130,35 @@
      "id": "SET-CAPITULATION-M1",
      "text": "A real price capitulation, not just distance. \"you have to make sure the stock really panic and capitulate\" (2025-04-01); over-extension alone is not enough (2025-10-21, 2025-10-30). Stated on four dates, all in reviews. [EXPLICIT · HIGH] EV-R-20250402-026-a, EV-R-20250725-005-a, EV-R-20251022-005-a, EV-R-20251031-006-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "RERE, LITE, NFE and IBRX show real price capitulation. But on IBM (23 April) he wrote \"over extended enough\", and JOBY (29 January) was a bounce scalp although there was no capitulation. New: Over-extension without a true capitulation can justify a small bounce trade, in a very large company (IBM) or a scalp after a fall with no bounce (JOBY)."
     },
     {
      "id": "SET-CAPITULATION-M2",
      "text": "A volume capitulation (about x2-x3), for a full-size or A-grade trade. \"Capitulation must look at Vol !! ... now i only wait the vol spike x2 x3 , then i play the turn ... no vol, no turn\" (2025-09-02); \"now i trade capitualtion , always look for the 2x vol as a signal\" (2025-07-14); PSKY rejected for lack of it. Live support: on 2025-09-24, posted in the room during the session, \"now im waiting asst nrgv to capi ... waiting vol bar x2 ... then i will find spot to long\". Strictness varies with liquidity and size (CON-202). [EXPLICIT · HIGH] EV-R-20250903-004-a, EV-R-20250715-016-a, EV-R-20250814-017-a, EV-S-20250924-011-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "He waits for volume: \"i must wait for vol capi to signal me to entry\" (RERE, 11 March); \"vol x2 , price x2\" (LITE, 13 April); after learning the IBRX news he waited for a 2x volume bar. New: The doubled-volume bar's low then anchors the stop. On IBRX (24 March) two small starter lots went in before that bar, without a stop."
     },
     {
      "id": "SET-CAPITULATION-M3",
      "text": "No stock-specific news, or at least known news that does not drive the trend. A must in the 2025-07-24 list and a lesson from 2024-09-16 onward; HUMA, a news gap with daily support, is the documented exception (CON-204). [EXPLICIT · HIGH] EV-R-20250725-005-a, EV-R-20240918-005-a, EV-R-20251029-038-a",
      "later_verdict": "extended",
+     "later_strength": "some",
      "note": "He keeps the preference: no news is \"easy mode\", news is hard unless its impact can be judged (24 March). Yet he bought IBRX knowing the FDA warning, and the 4 February sheet waits for a U long after news. New: News is a difficulty grade rather than a bar: he waits for a doubled-volume bar instead of buying a fast drop, and needs confidence in the news impact."
     },
     {
      "id": "SET-CAPITULATION-M4",
      "text": "A daily level at the extreme (resistance for upside, support for downside), stated as a must for a \"good\" capitulation. \"一個好既capitulation 我發現一定一定要哂呢4點\" (a good capitulation, I find, must have all these 4 points). In practice several taken trades name no daily level (ABR, CORT, HUMA's intraday entry, KULR), so this works as a grade condition rather than a gate. [CONTEXT_DEPENDENT · MEDIUM] EV-R-20250725-005-a, EV-R-20250711-033-a; practice EV-R-20250226-004-a, EV-R-20250402-018-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Daily support is named for IBM, DCH and NFE; LITE and RERE name none, fitting grade not gate. On IBRX, below broken 7.79 support, he used the two legs to estimate about 6.6. New: A measured move (second leg about equal to the first) can mark the extreme when the daily level has already broken (IBRX)."
     },
     {
      "id": "SET-CAPITULATION-M5",
      "text": "A turn signal before entry. \"even want to take capi, still have to wait for the V turn ... right side of the V concept !!!\" (2024-11-12), restated after the GPUS loss (2025-10-09) and for FMC (2025-10-30). The signal may be the tape at the extreme for a tape reader or a bar break for everyone else (section 11; CON-206 in the short entry). [EXPLICIT · HIGH] EV-R-20241113-012-a, EV-R-20251010-025-a, EV-R-20251031-006-a, EV-R-20241114-036-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Turn signals precede RERE, GPUS, IBM and ORBS entries. IBRX's first two lots had no turn or stop (24 March), and DVLT was bought \"最低點\" (at the lowest point, 12 January). New: A small starter may go in before any turn, sized to survive further fall without a stop; larger adds wait for bar or big-ask breaks."
     }
    ],
@@ -506,24 +511,28 @@
      "id": "SET-CAPITULATION-SHORT-M1",
      "text": "As in the parent entry, plus the following. Parent conditions: SET-CAPITULATION-M1, SET-CAPITULATION-M2, SET-CAPITULATION-M3, SET-CAPITULATION-M4, SET-CAPITULATION-M5.",
      "later_verdict": "supported",
+     "later_strength": "thin",
      "note": "Only the turn-wait part is visible: on WVE's \"daily capitulation backside short\" (11 December) he waits until the daily bar breaks the prior low. No intraday capitulation short appears in the holdout."
     },
     {
      "id": "SET-CAPITULATION-SHORT-M2",
      "text": "For an A-grade or full-size short of the top, the stock must actually have capitulated. RXRX and ABSI were shorted on 2025-01-22 without enough capitulation (see ‘Grade, not gate’ below). \"My lesson is that last day I keep shorting front side lost a lot ... because the stock did't capitulate\"; TAL: shorting while it was rising (translated) lost big. [EXPLICIT · HIGH] EV-R-20241001-014-a, EV-R-20241001-024-a, EV-R-20241113-005-a, EV-R-20250123-015-a, EV-R-20250123-024-a",
-     "later_verdict": "supported",
-     "note": "WVE (11 December), labelled \"daily capitulation backside short\": after a huge run he waits until the daily bar breaks the prior daily low, then shorts breakdowns. No fill stated. The IRBT \"A+ short\" (17 December) names over-extension, not capitulation."
+     "later_verdict": "not_seen",
+     "later_strength": null,
+     "note": "No short of a top is documented. WVE (11 December), labelled \"daily capitulation backside short\", is a different trade: after a huge run he waits until the daily bar breaks the prior daily low, then shorts breakdowns. The IRBT \"A+ short\" (17 December) names over-extension, not capitulation."
     },
     {
      "id": "SET-CAPITULATION-SHORT-M3",
      "text": "Above VWAP, no short without a real capitulation: \"as lance said, if above vwap, don't short it unless it really capitulate\". [EXPLICIT · MEDIUM] EV-R-20250722-006-a",
      "later_verdict": "not_seen",
+     "later_strength": null,
      "note": "Nothing states or tests the above-VWAP ban on shorting without a capitulation."
     },
     {
      "id": "SET-CAPITULATION-SHORT-M4",
      "text": "Grade, not gate: \"this also not my A setup ... because capitulation not enough\"; he still scalped RXRX and ABSI for small amounts that day. Insufficient capitulation lowers size and grade rather than banning the trade. [EXPLICIT · HIGH] EV-R-20250123-015-a, EV-R-20250123-017-a, EV-R-20250123-024-a",
      "later_verdict": "not_seen",
+     "later_strength": null,
      "note": "No holdout case of an insufficient upside capitulation being graded down or scalped short."
     }
    ],
@@ -813,18 +822,21 @@
      "id": "SET-CAPITULATION-LONG-M1",
      "text": "As in the parent entry (real price capitulation; volume x2 for full size; known news that does not drive the trend; a turn signal), with these long-side specifics. Parent conditions: SET-CAPITULATION-M1, SET-CAPITULATION-M2, SET-CAPITULATION-M3, SET-CAPITULATION-M4, SET-CAPITULATION-M5.",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Price and volume capitulation then a turn or reclaim appear on RERE, ORBS and DVLT. IBRX was bought on news-driven selling; he wrote that news makes capitulation hard. New: The news condition does not hold as a gate (IBRX), and a no-bounce fall can be scalped without a capitulation (JOBY)."
     },
     {
      "id": "SET-CAPITULATION-LONG-M2",
      "text": "A floor beneath: daily support is a ‘common point’ of the good cases and its absence makes the EV \"so low\"; a long-term downtrend with fresh bad news is a no. Practice varies (ABR and CORT name no daily level), so this works as a grade condition. [CONTEXT_DEPENDENT · MEDIUM] EV-R-20250711-033-a, EV-R-20250212-011-a, EV-R-20251031-004-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Daily support is named under IBM (221-223.5), DCH, DVLT (23 December) and the first IBRX try. Cases without it (RERE, LITE) fit the grade reading. No statement about downtrends with fresh bad news."
     },
     {
      "id": "SET-CAPITULATION-LONG-M3",
      "text": "Do not buy before the turn shows: \"the breakdown 2 min prior bar low, can't push lower alert me to long and buy the turn\"; \"No reason to play long until it make right side of V, higher low , higher high, then risk low of the day\". This is his default, not a gate: he took at least six exact-low entries (CON-208, open). [CONTEXT_DEPENDENT · MEDIUM] EV-R-20250402-018-a, EV-R-20251031-006-a, EV-R-20241113-012-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "He usually waits for the turn (GPUS, RERE, IBM). DVLT (12 January) and IBRX (24 March) were bought early, as the rule's own default-not-gate wording allows; on IBRX two 400-share starters had no stop until the doubled-volume bar. New: Buying before the turn is tied to a small starter size that can sit through a further 1-2 dollars; the day-low stop comes only after the doubled-volume bar."
     }
    ],
@@ -1012,6 +1024,8 @@
      "TRD-20250620-NCNA-01",
      "TRD-20250709-BTCS-01",
      "TRD-20250717-NAK-02",
+     "TRD-20250917-QBTS-01",
+     "TRD-20251014-BURU-02",
      "TRD-20251014-ELBM-01"
     ]
    },
@@ -1064,7 +1078,7 @@
     },
     {
      "id": "CON-208",
-     "status": "LEANS",
+     "status": "OPEN",
      "conflict": "Buy the exact bottom versus wait for the right side of the V",
      "via": null
     },
@@ -1117,24 +1131,28 @@
      "id": "SET-DAILY-OVEREXTENDED-TURN-M1",
      "text": "(1) The daily chart is over-extended (a vertical run; \"daily over extended\" or \"daily capi\"). [EXPLICIT · HIGH] EV-R-20240914-007-a, EV-R-20250101-002-a, EV-R-20250107-030-a, EV-R-20250925-025-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "The labelled cases start from a vertical daily run: WVE (11 December), DVLT \"daily over extended\" (6 January), TPET up over 100% in two days (4 March). New: His daily capitulation scanner screens for a five-day change of at least +10% or -10%, with float and price floors."
     },
     {
      "id": "SET-DAILY-OVEREXTENDED-TURN-M2",
-     "text": "(2) The turn is confirmed: for the short side, the first break of the prior daily bar low (Lance's back side); a big red day that holds the prior bar low is \"still not back side\". On a gap-up day, intraday lower highs and lower lows can stand in (CON-103). [EXPLICIT · HIGH] EV-R-20241220-010-a, EV-R-20250106-001-a, EV-R-20250108-005-a, EV-R-20250429-004-a",
+     "text": "(2) The turn is confirmed: for the short side, the first break of the prior daily bar low (Lance's back side); a big red day that holds the prior bar low is \"still not back side\". On a gap-up day a failed opening drive has stood in (RZLV 2025-09-11); intraday lower highs alone were not enough on PONY (CON-103). [EXPLICIT · HIGH] EV-R-20241220-010-a, EV-R-20250106-001-a, EV-R-20250108-005-a, EV-R-20250429-004-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "He repeats the test: \"wait daily bar really break prior daily bar low = backside\" (11 December), DVLT \"still not a backside\" (6 January), TPET prior bar low as key level (4 March). New: He also says backside for an intraday turn before a long (GPUS, DCH). On TPET the first marked short, a premarket support break, sat just above the prior daily low."
     },
     {
      "id": "SET-DAILY-OVEREXTENDED-TURN-M3",
      "text": "(3) An intraday entry in the new direction: failed opening drive, lower high and support breakdown, or opening-range breakdown. Stated as plans on 2024-10-02, 2025-04-07 and 2025-05-14. [EXPLICIT · HIGH] EV-R-20241003-004-a, EV-R-20250408-018-a, EV-R-20250515-005-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Entries wait for an intraday trigger in the new direction: breakdown short with prior bar high stop (WVE), every bounce or breakdown (TPET), higher low (GPUS), level break (DCH)."
     },
     {
      "id": "SET-DAILY-OVEREXTENDED-TURN-M4",
      "text": "Long mirror: over-extended down on the daily, then a gap down and an opening drive up, or an opening-drive capitulation that fails. [EXPLICIT · MEDIUM] EV-R-20250305-008-a, EV-R-20250605-026-a",
      "later_verdict": "extended",
+     "later_strength": "some",
      "note": "DCH (13 February): \"very over extended\", so he waited for the turn and bought the 6.65 break about 10:42. NTSK opening capitulation at a daily level, without a stated daily over-extension. New: The long can come later than the open: an intraday backside turn and level break after a gap down into daily support (DCH)."
     }
    ],
@@ -1191,7 +1209,7 @@
     },
     {
      "id": null,
-     "text": "On a gap-up day the turn can be read from the intraday chart instead: \"this is classic daily turn if intraday show lower high lower low, -> back side\" (SMMT; CON-103 in Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250426-007-a",
+     "text": "On a gap-up day he once read the turn from the intraday chart: \"this is classic daily turn if intraday show lower high lower low, -> back side\" (PONY, 25 April 2025). At the next session he took it back, because the prior daily bar low had not broken (CON-103 in Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250426-007-a, EV-R-20250429-004-a",
      "from": "section 6: higher time frame"
     },
     {
@@ -1247,7 +1265,7 @@
     "PONY: \"every run down i cut size, finally eat all near 8.00 ... i management so badly\". [EXPLICIT · MEDIUM] EV-R-20250426-013-a, EV-R-20250426-015-a"
    ],
    "disqualifiers": [
-    "The prior daily bar low has not broken (\"still not back side\"; Lance's definition, as he relays it). Exception: on gap-up days a failed drive or intraday turn can stand in (RZLV 2025-09-11; CON-103). [EXPLICIT · MEDIUM] EV-R-20250429-004-a, EV-R-20250912-020-a",
+    "The prior daily bar low has not broken (\"still not back side\"; Lance's definition, as he relays it). Exception: on a gap-up day a failed opening drive can stand in (RZLV 2025-09-11; CON-103). [EXPLICIT · MEDIUM] EV-R-20250429-004-a, EV-R-20250912-020-a",
     "Not yet capitulated, still front side: OPEN \"even at this point, OPEN still not capitulate\"; \"wait for the backside !!!!\". [EXPLICIT · MEDIUM] EV-R-20250722-007-a, EV-R-20250722-004-a",
     "Already fallen too far: \"they all drop too much for me\"; Day 3 of the down move. [EXPLICIT · MEDIUM] EV-R-20250109-002-a, EV-R-20250926-019-a",
     "Gap-down names already over-extended down: no breakdown shorts \"unless, they form really really bouncy ball at low\" (CON-101 in Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20250312-012-a",
@@ -1443,31 +1461,36 @@
      "id": "SET-ANTI-M1",
      "text": "(1) \"stock need capitulation, make over extended so that the stock have room to turn\". [EXPLICIT · HIGH] EV-R-20250122-027-a, EV-R-20251008-046-a",
      "later_verdict": "supported",
+     "later_strength": "thin",
      "note": "The one Anti label, DVLT (6 January), names \"daily over extended\" but no capitulation; he adds it was \"still not a backside\" and that the tape trapped him without a good chart setup."
     },
     {
      "id": "SET-ANTI-M2",
      "text": "(2) \"made a big pullback to stop the momentum\" (in August: the big red bar that breaks the prior bar low; in October: the first big red bar). [EXPLICIT · HIGH] EV-R-20250122-027-a, EV-R-20250814-022-a, EV-R-20251008-046-a",
      "later_verdict": "not_seen",
+     "later_strength": null,
      "note": "No Anti-labelled trade names or shows a momentum-stopping pullback."
     },
     {
      "id": "SET-ANTI-M3",
      "text": "(3) \"bounce back to near high and form lower high\". [EXPLICIT · HIGH] EV-R-20250122-027-a, EV-R-20250814-025-a, EV-R-20251008-046-a",
      "later_verdict": "not_seen",
+     "later_strength": null,
      "note": "No Anti-labelled trade names a bounce to near the high forming a lower high. GPUS and IRBT higher-low longs are not labelled Anti."
     },
     {
      "id": "SET-ANTI-M4",
      "text": "(4) \"low vol bounce\". [EXPLICIT · MEDIUM] EV-R-20250122-027-a",
      "later_verdict": "not_seen",
+     "later_strength": null,
      "note": "No Anti-labelled trade mentions a low-volume bounce."
     },
     {
      "id": "SET-ANTI-M5",
      "text": "No documented trade shows all four checked before entry; the conditions come from teaching posts written after the session. [INFERRED · MEDIUM] EV-R-20250122-036-a",
-     "later_verdict": "supported",
-     "note": "The only Anti session (DVLT, 6 January) shows no four-condition check; he wrote \"don't watch the tape before I find the setup in the chart\". No other holdout trade documents the checklist."
+     "later_verdict": "not_seen",
+     "later_strength": null,
+     "note": "The only Anti session (DVLT, 6 January) shows no four-condition check, and the review does not say what Anti means there. No other later trade documents the checklist."
     }
    ],
    "preferences": [
@@ -1629,7 +1652,7 @@
    "open_conflicts": [
     {
      "id": "CON-215",
-     "status": "LEANS",
+     "status": "OPEN",
      "conflict": "\"Anti\" as a setup name versus \"Anti\" as a title on losing trades",
      "via": null
     }
@@ -1656,19 +1679,22 @@
     {
      "id": "SET-BOUNCE-SHORT-M1",
      "text": "(1) A big up-move before, and (2) at least one crash after it: \"只要呢兩個情況無發生, 都唔好撚試bounce short\" (as long as these two things have not happened, don't f---ing try a bounce short); \"呢個係steven dux 教\" (Steven Dux teaches this). The January 2025 wording is the same pair (\"when something capi upside, and pullback huge\"). Stated on two dates, both in reviews; earlier practice differs (CON-218). [EXPLICIT · MEDIUM] EV-R-20250917-021-a, EV-R-20250107-002-a, EV-R-20250107-005-a",
-     "later_verdict": "supported",
-     "note": "TPET (4 March) has both: a run over 100% in two days, then the \"first red day\" with a gap down, and he planned to short every bounce pop or breakdown."
+     "later_verdict": "not_seen",
+     "later_strength": null,
+     "note": "TPET (4 March) had the run (\"daily run over 100%\"), but no crash is named: he cites the \"first red day\" and a gap down, and his first marked short comes right after the open. The pair of conditions is not mentioned."
     },
     {
      "id": "SET-BOUNCE-SHORT-M2",
      "text": "(3) A resistance to short into (level, area or lower high), with the stop at the high. [EXPLICIT · MEDIUM] EV-R-20250926-018-a, EV-R-20251021-023-a",
      "later_verdict": "supported",
-     "note": "Shorts into resistance, though not labelled bounce short: a seller at 98.2 near the premarket high (NFLX, 17 April) and a 20 EMA pullback (FFAI, 22 April). No stop at the high is stated. New: The resistance can be a refreshing tape seller (NFLX) or the 20 EMA on a pullback (FFAI)."
+     "later_strength": "thin",
+     "note": "Shorts into resistance: a seller at 98.2 near the premarket high (NFLX, 17 April) and a 20 EMA pullback (FFAI, 22 April), neither labelled bounce short. TPET (4 March) was a plan to \"short every pop up bounce short\". A stop at the high is not seen in any later case, so only the first half of the condition is supported. New: The resistance can be a refreshing tape seller (NFLX) or the 20 EMA on a pullback (FFAI)."
     },
     {
      "id": "SET-BOUNCE-SHORT-M3",
      "text": "Daily over-extension is a strong preference from October 2025, stated once; not part of the September 2025 keys. [EXPLICIT · MEDIUM] EV-R-20251008-053-a",
      "later_verdict": "supported",
+     "later_strength": "thin",
      "note": "TPET's \"daily run over 100%\" preceded his short-every-bounce plan (4 March). He does not state daily over-extension as a general bounce-short preference."
     }
    ],
@@ -1888,18 +1914,21 @@
      "id": "SET-REVERSAL-PATTERN-M1",
      "text": "123 low: a first breakdown and a second breakdown that both fail immediately at the bottom. Stated once. [EXPLICIT · MEDIUM] EV-R-20251022-013-a, EV-R-20251022-020-a",
      "later_verdict": "not_seen",
+     "later_strength": null,
      "note": "No 123 low. The IRBT \"123 breakout long\" (5 December) is a daily breakout pattern, not two failed breakdowns."
     },
     {
      "id": "SET-REVERSAL-PATTERN-M2",
      "text": "Double top: a defined resistance level tested twice (BILI 28, KULR equal highs). Drawn from two examples, not stated as a rule. [INFERRED · LOW] EV-R-20241004-010-a, EV-R-20250123-019-a",
      "later_verdict": "not_seen",
+     "later_strength": null,
      "note": "No double-top short. His UAVS premarket plan (13 January) gave \"40% top here go back to 1.7\" at a twice-tested 1.9, but he does not call it a double top and planned the long."
     },
     {
      "id": "SET-REVERSAL-PATTERN-M3",
      "text": "Head and shoulders, double or triple bottom: UNKNOWN — no conditions stated (searched as in section 4).",
      "later_verdict": "not_seen",
+     "later_strength": null,
      "note": "No conditions given for head and shoulders or double or triple bottoms. A multiple bottom is mentioned only for an options strike, which does not count."
     }
    ],
@@ -1965,7 +1994,7 @@
     {
      "case": "ROKU, 2024-10-31",
      "looked_like": "ROKU, 2024-10-31",
-     "separating_feature": "ROKU, 2024-10-31: he traded \"short every breakdown\" and many breakdowns failed; only afterwards did he call the 64 double top the best trade. The separating feature was failed breakdowns, which favour the top over the break. [EXPLICIT · MEDIUM] EV-R-20241101-019-a, TRD-20241031-ROKU-01",
+     "separating_feature": "ROKU, 2024-10-31: he wrote \"I try so many breakdown\", and many of them failed; only afterwards did he call the 64 double top the best trade. The separating feature was failed breakdowns, which favour the top over the break. [EXPLICIT · MEDIUM] EV-R-20241101-019-a, TRD-20241031-ROKU-01",
      "evidence_ids": [
       "EV-R-20241101-019-a"
      ]
@@ -2045,24 +2074,28 @@
      "id": "SET-BOUNCY-BALL-M1",
      "text": "A prior move in the trade's direction: intraday weakness or a downtrend for the short (the Chinese-name losses were \"outside my playbook, because all chinese name didn't show weakness in intraday, no down trend\"; \"之前果D 都無down trend\" — ‘the earlier ones had no downtrend’), a strong move up for the long (\"Strong Upmove\"; \"up move, bouncy ball at high\"). [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a, EV-R-20240912-001-a, EV-R-20250925-019-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Labelled cases follow a move in the trade's direction: drives or lower highs before the short (COTY, UPWK, NFE, ALLO, LCID) and a fast run before the KITT long."
     },
     {
      "id": "SET-BOUNCY-BALL-M2",
      "text": "The counter-move must be weak: \"can't bounce\" (short) or \"can't pullback\" (long). This is the defining feature rather than an extra confirmation. [EXPLICIT · HIGH] EV-S-20241226-003-a, EV-R-20250722-025-a, EV-R-20240912-001-a, EV-R-20250724-007-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Weakness of the counter-move stays central: \"better don't bounce so strong\" (NFE); a stock that could not bounce at 0.4500 is less likely to bounce after breaking it (DVLT). New: The ideal base drifts into the EMA over time while volume becomes very small (NFE)."
     },
     {
      "id": "SET-BOUNCY-BALL-M3",
      "text": "A level whose break is the trigger (day low, premarket low, prior-day low, flat line, flat top, range high or low). [EXPLICIT · HIGH] EV-R-20241015-007-a, EV-R-20241022-005-a, EV-R-20250128-016-a, EV-R-20250416-009-a, EV-S-20250924-015-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Each case breaks a level: day low (COTY, FFAI), opening-bar low (INFY), 0.76 support (ORBS plan), opening low (LCID), yesterday's level and morning high (KITT)."
     },
     {
      "id": "SET-BOUNCY-BALL-M4",
      "text": "The stock is in play (rule 1 he broke on 2024-10-08/09; WRD graded C for not being in play). [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20250429-018-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Cases are active names: NFE ranked first on his Bouncy Ball scanner, LCID was a Day 2 play, LAES had offering news. He does not restate in-play as a rule."
     }
    ],
@@ -2071,6 +2104,7 @@
      "id": "SET-BOUNCY-BALL-M5",
      "text": "No longer a condition, a preference since the later evidence (section 28). For the short form, a gap down or a daily over-extended uptrend (stated once, 2025-09-30; see the short entry). [EXPLICIT · MEDIUM] EV-S-20251001-006-a",
      "later_verdict": "contradicted",
+     "later_strength": "some",
      "note": "His \"A+ Trade\" NFE (18 March) was in a daily downtrend and its daily chart opens above the prior close; DVLT (9 January) faded a gap-up. INFY gapped down, but the condition is not required. New: Short bouncy balls are praised in daily downtrends (NFE) and after a gap-up fade (DVLT).",
      "from": "section 9 at the freeze; demoted by later evidence"
     },
@@ -2208,7 +2242,7 @@
     "Add on a fresh bouncy ball in the trade's direction (NFE 1.60 add; QBTS add \"expect to breakdown\"). See KR-0614. [EXPLICIT · MEDIUM] EV-R-20250909-003-a, EV-S-20241226-003-a",
     "Once the daily bias is set, repeat the entry on every bouncy ball (ENVX; Lance). See KR-0112 in Market_Context.md. [EXPLICIT · MEDIUM] EV-R-20241101-005-a, EV-R-20250111-007-a",
     "Hold both sides when the read is unclear (SNAP, 50/50). [EXPLICIT · LOW] EV-R-20250501-034-a",
-    "UNKNOWN — scaling-out rules specific to this setup beyond the items above (searched: exit and management fields of all 71 trades; topic_exit digest for \"bouncy\")."
+    "UNKNOWN — scaling-out rules specific to this setup beyond the items above (searched: exit and management fields of all 72 trades; topic_exit digest for \"bouncy\")."
    ],
    "disqualifiers": [
     "No intraday weakness or downtrend (short): the Chinese names of 2024-10-08/09. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a",
@@ -2317,6 +2351,7 @@
    ],
    "examples": {
     "success": [
+     "TRD-20240924-MNSO-01",
      "TRD-20241004-ZIM-01",
      "TRD-20241021-LUMN-01",
      "TRD-20241023-SMR-01",
@@ -2366,11 +2401,11 @@
     "area: Mandatory conditions; confidence: MEDIUM; reason: Downtrend/in-play conditions stated after losses on one occasion each; the gap-down/daily rule stated once (2025-09-30)",
     "area: Entries; confidence: MEDIUM; reason: Break entry stated on many dates and shown live once (AIIO); anticipation variants exist",
     "area: Stops and exits; confidence: LOW; reason: Trailing 2-minute bar stated twice; no initial stop prices for short trades; exits are mostly anecdotes",
-    "area: Examples; confidence: MEDIUM; reason: Eight documented results, all wins chosen by him; failures are aggregate or inferred",
+    "area: Examples; confidence: MEDIUM; reason: Nine documented results, all wins chosen by him; failures are aggregate or inferred",
     "91 of Oliver's 121 records are retrospective review posts; only 14 are during execution and 12 pre-decision. Reviews describe plans after the outcome was known.",
-    "61 of 71 trades have no documented result. The 8 documented results are all wins posted as teaching examples: selection bias is strong, and no frequency or win-rate claim can be made.",
+    "61 of 72 trades have no documented result. The 9 documented results on his own trades are all wins posted as teaching examples: selection bias is strong, and no frequency or win-rate claim can be made.",
     "Labels are loose by his own account (\"i don't care the name\"). The label digest includes records where \"bouncy\" is a passing word (for example DJT \"also the bouncy\"), and it misses related records without the word (MBOT 2025-02-10, AIIO review of 2025-09-28).",
-    "Several extracted trade directions conflict with the text or chart (CON-228), so the 23 \"long\" trade records overstate the long form.",
+    "Four extracted trade directions that conflicted with the text or chart were corrected (CON-228). The 20 \"long\" trade records still overstate the long form: at least five are support, gap-down or capitulation longs (NU 2024-11-14, ARBE, TDOC, VTRS, ASAN).",
     "Visual thresholds (base length, bar size, volume ratio) are not documented; section 8 rests on my reading of twelve images and the chart records.",
     "<!-- later-evidence:start setup -->"
    ],
@@ -2380,12 +2415,6 @@
      "id": "CON-225",
      "status": "LEANS",
      "conflict": "\"Bouncy ball\" at a low on a long versus ‘not bouncy ball, price rejection’",
-     "via": null
-    },
-    {
-     "id": "CON-228",
-     "status": "OPEN",
-     "conflict": "Extracted trade directions that conflict with the original text or chart",
      "via": null
     },
     {
@@ -2416,18 +2445,21 @@
      "id": "SET-BOUNCY-BALL-SHORT-M2",
      "text": "Intraday weakness or downtrend before the base. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20241010-004-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Intraday weakness precedes the base in every labelled short: NFE drive down, COTY and UPWK lower highs, LAES range breaking down, ALLO and LCID under VWAP."
     },
     {
      "id": "SET-BOUNCY-BALL-SHORT-M3",
      "text": "A weak bounce or base that \"can't bounce\" at a support level. [EXPLICIT · HIGH] EV-S-20241226-003-a, EV-R-20250722-025-a, EV-R-20241015-007-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "He wants a weak base at support: \"time consoilidation into ema\" (NFE), \"bouncy ball more 1-2 bar\" (ORBS plan), and no bounce at 0.4500 (DVLT). New: Time consolidation into the EMA with drying volume; one or two more bars of base at support before the break."
     },
     {
      "id": "SET-BOUNCY-BALL-SHORT-M4",
      "text": "The stock is in play and can be shorted. [EXPLICIT · MEDIUM] EV-R-20241010-001-d, EV-R-20250429-018-a, EV-R-20250903-009-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Shortability matters: LAES was \"good bouncy ball, but CS no share to short\" (16 March). NFE and LCID were in play (scanner rank, Day 2)."
     }
    ],
@@ -2436,6 +2468,7 @@
      "id": "SET-BOUNCY-BALL-SHORT-M1",
      "text": "No longer a condition, a preference since the later evidence (section 28). Gap down or daily over-extended uptrend. Stated once (2025-09-30); HE 2024-09-24 was taken from an intraday run-up rather than a gap down (section 24). [EXPLICIT · MEDIUM] EV-S-20251001-006-a, EV-R-20240925-006-a",
      "later_verdict": "contradicted",
+     "later_strength": "some",
      "note": "NFE, graded A+, was a daily downtrend with no gap down (chart) and no over-extended uptrend; DVLT (9 January) faded a gap-up. INFY (gap down) and UPWK (intraday run-up, the listed exception) fit. New: A daily downtrend with intraday weakness into support is enough (NFE).",
      "from": "section 9 at the freeze; demoted by later evidence"
     },
@@ -2520,7 +2553,7 @@
    "stop": [
     "Trail with the 2-minute bar high (\"ride with 2 min bar high\", APLD). [EXPLICIT · MEDIUM] EV-R-20250416-016-a",
     "Lance's split on ASTS: half at breakeven, half with a stop at the 2-minute bar high; Oliver could not hold that stock because of its spread. [EXPLICIT · LOW] EV-R-20240906-002-b, EV-R-20240906-002-c",
-    "UNKNOWN — initial stop price or distance for any bouncy-ball short (searched: stop fields of the 40 short trade records; topic_risk digest for \"bouncy\"). The base high or lower high is the natural reference for anticipation entries (SES), but Oliver does not say so."
+    "UNKNOWN — initial stop price or distance for any bouncy-ball short (searched: stop fields of the 42 short trade records; topic_risk digest for \"bouncy\"). The base high or lower high is the natural reference for anticipation entries (SES), but Oliver does not say so."
    ],
    "profit_taking": [
     "As in the parent entry (section 16), plus:",
@@ -2612,6 +2645,7 @@
    ],
    "examples": {
     "success": [
+     "TRD-20240924-MNSO-01",
      "TRD-20241004-ZIM-01",
      "TRD-20241021-LUMN-01",
      "TRD-20241023-SMR-01",
@@ -2647,7 +2681,7 @@
     "area: Entries; confidence: MEDIUM; reason: Break entry stated often; anticipation entries on two dates",
     "area: Stops and exits; confidence: LOW; reason: Only the 2-minute bar trail; no initial stop prices",
     "area: Examples; confidence: MEDIUM; reason: Six documented wins, all chosen by him; failures aggregate or inferred",
-    "11 of the 15 label-matched Oliver records are retrospective; the 40 short trade records under the parent label have 33 without a result.",
+    "11 of the 15 label-matched Oliver records are retrospective; of the 42 short trade records under the parent label, 34 have no result.",
     "The child's label filter misses most short bouncy balls; read the parent for the full set.",
     "The JOBY selection rule is from a single after-hours answer; its scope (does \"gap down\" include gap-downs into support?) is resolved only by combining it with other dates (CON-229).",
     "<!-- later-evidence:start setup -->"
@@ -2658,12 +2692,6 @@
      "id": "CON-225",
      "status": "LEANS",
      "conflict": "\"Bouncy ball\" at a low on a long versus ‘not bouncy ball, price rejection’",
-     "via": "SET-BOUNCY-BALL"
-    },
-    {
-     "id": "CON-228",
-     "status": "OPEN",
-     "conflict": "Extracted trade directions that conflict with the original text or chart",
      "via": "SET-BOUNCY-BALL"
     },
     {
@@ -2719,18 +2747,21 @@
      "id": "SET-BOUNCY-BALL-LONG-M1",
      "text": "A strong prior move up (\"Strong Upmove\"; \"up move, bouncy ball at high\"; \"Strong intraday\"). [EXPLICIT · MEDIUM] EV-R-20240912-001-a, EV-R-20250925-019-a, EV-R-20250709-007-a",
      "later_verdict": "supported",
+     "later_strength": "some",
      "note": "KITT's \"bouncy ball breakout long\" (9 December) followed a fast opening run. WVE's marked longs (8 December) were \"Up a lot, but can't pullback\", though he does not call them bouncy ball."
     },
     {
      "id": "SET-BOUNCY-BALL-LONG-M2",
      "text": "A clear consolidation at the high; without it there is no trade (\"so choppy and no clear consolidation at high, no chance for me to setup breakout trade (i need bouncy ball breakout long ideally)\"). [EXPLICIT · MEDIUM] EV-R-20250717-029-a",
      "later_verdict": "extended",
+     "later_strength": "some",
      "note": "He still wants a pause at the high, but on KITT (9 December) \"this small candle is key for setting up long\". New: A single small pause bar just under the level, after a short pullback, can be the set-up."
     },
     {
      "id": "SET-BOUNCY-BALL-LONG-M3",
      "text": "A level to break (flat top, day high, premarket high, daily resistance). [EXPLICIT · MEDIUM] EV-R-20250715-005-a, EV-R-20250724-018-a, EV-S-20250924-015-a",
      "later_verdict": "supported",
+     "later_strength": "thin",
      "note": "KITT, his only labelled long bouncy ball (9 December), broke 0.96-0.97: \"0.96 area is yesterday key level, also morning high\". WVE (8 December) broke a flat top but carries another label."
     }
    ],
@@ -2929,7 +2960,7 @@
     "area: Stops and exits; confidence: LOW; reason: Few cents under the trigger on two trades; exits mostly self-criticism",
     "area: Examples; confidence: LOW; reason: Four stated outcomes (two outside the label set), all positive and chosen by him; no failures documented",
     "14 of 17 label-matched records are retrospective; the long form is mostly discussed as a missed trade.",
-    "Parent long-direction records include several that are not this setup (CON-228 in the parent); counts here use the label-matched set.",
+    "Parent long-direction records include several that are not this setup (support, gap-down and capitulation longs); counts here use the label-matched set.",
     "No documented failure exists, so nothing can be said about how often it fails or how failures look.",
     "Two documented outcomes (QBTS, CAN) sit in text the trade records did not score; counts of ‘documented results’ from the trade records understate what the text says.",
     "<!-- later-evidence:start setup -->"
@@ -2943,14 +2974,8 @@
      "via": null
     },
     {
-     "id": "CON-228",
-     "status": "OPEN",
-     "conflict": "Extracted trade directions that conflict with the original text or chart",
-     "via": null
-    },
-    {
      "id": "CON-249",
-     "status": "LEANS",
+     "status": "OPEN",
      "conflict": "No breakout long on gap-up daily runners vs QBTS 2024-12-10",
      "via": null
     },
@@ -2984,18 +3009,21 @@
      "id": "SET-BREAKDOWN-SHORT-M1",
      "text": "A short bias formed before the break, from the daily chart, news or the premarket: - \"when you form the short bias / then the breakdown support is easy to spot / just as lance, short every possible break\" (2025-01-07); - \"if you spot a weak stock, with a huge potential\" (2025-01-28); - HIVE \"that make me think Short bias, i will short any look like short opp\" (R-20251021-030); - in the APLS checklist, steps 1-3 come before step 4. [EXPLICIT · HIGH] EV-R-20250108-008-a, EV-R-20250130-009-a, EV-R-20240922-001-b",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Bias is formed first from the daily chart and gap, then he trades breaks: \"short every possible setup\" (TPET, 4 March, credited to Lance). New: Bias can also come from modelling trapped breakout buyers' stops (TME, DVLT) or from SPY breaking down intraday and daily together."
     },
     {
      "id": "SET-BREAKDOWN-SHORT-M2",
      "text": "The right stock (section 5; KR-0214 in Stock_Selection.md). Stated on 2025-01-28 and 2025-03-31. [EXPLICIT · HIGH] EV-R-20250130-023-a, EV-R-20250401-030-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Name choice matters: IRBT was A+ because bankrupt, TPET had failed repeatedly, and after SPY breaks he looks for stocks to chase down."
     },
     {
      "id": "SET-BREAKDOWN-SHORT-M3",
      "text": "A defined support level and an actual break of it. The entry comes on the break, unlike the bounce short, which enters into the bounce: - \"breakdown any support short (can be day low, pre market low, bouncy ball low, 總之down trend breakdown support)\"; - \"every low as support, e.g day low, pre market low\"; - \"short every intraday support breakdown\". [EXPLICIT · HIGH] EV-R-20241003-004-a, EV-R-20250405-008-a, EV-R-20250320-007-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Breaks of defined levels: GUTS premarket range, SIDU 4.8 premarket low, DVLT 0.78 flat support, IRBT premarket low, MVIS 0.68 range low, SIDU day low."
     }
    ],
@@ -3414,6 +3442,7 @@
      "TRD-20240822-SNOW-01",
      "TRD-20240906-APLD-01",
      "TRD-20240923-LUNR-01",
+     "TRD-20240924-MNSO-01",
      "TRD-20241031-ENVX-01",
      "TRD-20241031-LI-01",
      "TRD-20241115-OKLO-01",
@@ -3425,6 +3454,7 @@
      "TRD-20250711-OPEN-01",
      "TRD-20250813-PSKY-03",
      "TRD-20250911-RZLV-01",
+     "TRD-20251014-BURU-01",
      "TRD-20251020-HIVE-01",
      "TRD-20260129-GUTS-01",
      "TRD-20260319-DVLT-01"
@@ -3472,7 +3502,7 @@
     "area: Entry trigger and timing; confidence: HIGH; reason: Many taken trades with decision-time descriptions (BEKE, MSTR, UPS, HIVE, SNAP)",
     "area: Invalidation and stops; confidence: MEDIUM; reason: Consistent ‘cut if no momentum’ across three dates; stop placement varies by form (CON-238)",
     "area: Profit-taking and management; confidence: MEDIUM; reason: Examples are consistent but few; no rule for when to hold longer",
-    "area: Examples and outcomes; confidence: LOW; reason: 24 of 107 trades have a documented result; reviews select memorable cases; no P&L statistics",
+    "area: Examples and outcomes; confidence: LOW; reason: 26 of 108 trades have a documented result; reviews select memorable cases; no P&L statistics",
     "Limitations:",
     "93 of 127 Oliver records are after the fact.",
     "Many records are hindsight lists of \"easy money\", which overweight successes.",
@@ -3677,7 +3707,8 @@
    ],
    "examples": {
     "success": [
-     "TRD-20240923-LUNR-01"
+     "TRD-20240923-LUNR-01",
+     "TRD-20240924-MNSO-01"
     ],
     "failure": [],
     "missed": [
@@ -3703,7 +3734,7 @@
     "area: Entries; confidence: MEDIUM; reason: First break and repeat breaks are both documented; timing rests on a few charts",
     "area: Stops; confidence: UNKNOWN; reason: Nothing stated for this form",
     "area: Exits; confidence: LOW; reason: Three short remarks (ZI, LUNR, SOUN)",
-    "area: Examples and outcomes; confidence: LOW; reason: 1 of 13 trades has a documented result; failures are pattern observations, not trades",
+    "area: Examples and outcomes; confidence: LOW; reason: 2 of 13 trades have a documented result; failures are pattern observations, not trades",
     "Limitations:",
     "13 of 18 Oliver records are retrospective.",
     "Three of the 21 records are student material; the VIPS reasons are not Oliver's.",
@@ -3755,30 +3786,35 @@
      "id": "SET-BREAKOUT-LONG-M1",
      "text": "A strong stock. The intraday move should be strong, and ideally the daily too. Stated on 2024-10-16, 2025-05-16, 2025-05-19 and 2025-07-23 (\"confirm daily is strong intraday is strong\"). [EXPLICIT · HIGH] EV-R-20241017-006-a, EV-R-20250517-011-a, EV-R-20250520-015-a, EV-R-20250724-041-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Intraday strength is still required (OLMA's higher lows, TPET holding at the open), but both daily charts were badly weak. He would not long UAMY with nothing on its daily. New: Daily weakness can be the fuel: after a large gap or fall, a stock holding and breaking out forces shorts to cover (TPET, OLMA)."
     },
     {
      "id": "SET-BREAKOUT-LONG-M2",
      "text": "A defined level, and entry only once it breaks. - Asked live at 10:26 ET which print is the entry on a level held as the ask many times, he answered \"after the breakout\". - For a 1.50 breakout: \"1.51 long\". - Other examples: \"long the real break 170\"; \"long above 115 stop below 115\". - R-20250924 and R-20250927 Q&A were checked. - Entering inside a tight base before the break is a stated variation (section 24). [EXPLICIT · HIGH] EV-S-20250924-015-a, EV-S-20250927-014-a, EV-R-20241114-019-a, EV-R-20240926-013-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Entries are tied to levels breaking: \"if breakout 14, then i will long\" (OLMA), held-ask breaks on SMPL and TTD. TPET's 0.9999 bid is the listed enter-just-before variation."
     },
     {
      "id": "SET-BREAKOUT-LONG-M3",
      "text": "Momentum must follow at once, or he cuts (section 13). This is a management rule after entry, stated for a multi-day breakout. [EXPLICIT · MEDIUM] EV-R-20250507-039-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "He cuts at once if entry does not go his way (31 January) and on a failed breakout (\"cut all\"), but does not cut just because price gives back a tick or two (11 February). New: A one or two tick pullback is not failure; judge by news, daily and intraday charts and volume. A failed breakout means exit all."
     },
     {
      "id": "SET-BREAKOUT-LONG-M4",
      "text": "A tight stop at the trigger structure (section 14). [EXPLICIT · HIGH] EV-R-20241111-028-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "He planned a very tight stop under 1.00 on TPET. But he called his TTD 1-minute-low stop a mistake (26 February) and regretted being shaken out of SMPL (9 April). New: Stop width depends on the name: a 1-minute bar low proved too tight on TTD; a choppy stock needs buffer."
     },
     {
      "id": "SET-BREAKOUT-LONG-M5",
      "text": "What I treat as grade, not gate. News, a strong sector, daily alignment, a volume spike and a tight base at the high are the A+ checklist. They are not conditions for every breakout, because he takes and grades lower ones. NU was ‘a good momentum play (But not A+, may be only B-)’. WOLF was \"i don't this is A+, but this is easy trade for me\". [INFERRED · MEDIUM] EV-R-20241115-013-a, EV-R-20250401-044-a, EV-R-20250517-011-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "He grades breakouts: later OLMA breakouts were \"lower EV setup\" yet traded as scalps; a UAMY breakout without flag was low EV; a strong daily plus intraday case merits \"A+ size\"."
     }
    ],
@@ -4037,6 +4073,7 @@
      "TRD-20250122-RR-01",
      "TRD-20250123-ASTS-01",
      "TRD-20250331-ICCT-01",
+     "TRD-20250331-WOLF-01",
      "TRD-20250610-UNCY-01",
      "TRD-20250618-ACXP-01",
      "TRD-20250707-WOLF-01",
@@ -4054,7 +4091,6 @@
      "TRD-20250108-FUBO-03",
      "TRD-20250402-QSG-01",
      "TRD-20250709-TLRY-01",
-     "TRD-20250331-WOLF-01",
      "TRD-20260320-HUMA-01"
     ],
     "missed": [
@@ -4094,9 +4130,9 @@
     "area: Conditions vs grade; confidence: MEDIUM; reason: Separating base conditions from A+ requirements (section 9) is my inference from his grading",
     "area: Entries and stops; confidence: HIGH / MEDIUM; reason: 1-minute breakout-bar stop and one-tick entries are explicit. Variants come from single examples",
     "area: Exits and management; confidence: MEDIUM; reason: The stated holding rule conflicts with frequent spike exits (CON-250)",
-    "area: Examples; confidence: MEDIUM; reason: 26 of 58 taken trades have a result, 23 of them wins; amounts are rare",
+    "area: Examples; confidence: MEDIUM; reason: 27 of 59 taken trades have a result, 24 of them wins; amounts are rare",
     "Retrospective share. 171 of 222 Oliver records are retrospective reviews. Decision-time accounts are 32 during-execution and 11 pre-decision records.",
-    "Missing outcomes. 117 of 149 trades have no documented result, and wins are reported far more often than losses. Win counts here say nothing about expectancy.",
+    "Missing outcomes. 118 of 150 trades have no documented result, and wins are reported far more often than losses. Win counts here say nothing about expectancy.",
     "Label noise. The label patterns catch every \"breakout\" word, including breakout triggers inside reversal setups (section 22) and third-party examples (Lance, SMB). Those were separated by reading, not by rule.",
     "Extraction uncertainties. \"min bar low\" has no stated timeframe (ESC-TB-R-2025-05-b-01). The NIO/XPEV 8k breakout of 2024-12-09 is ambiguous (ESC-TB-R-2024-12-a-01). Whether SOUN 2025-02-18 was taken is unclear (ESC-TB-R-2025-02-a-02). The SMR circle mapping is unconfirmed (ESC-VB-R-2024-10-b-01).",
     "Open questions. - Does the bouncy-ball exception explain QBTS 2024-12-10 (CON-249)? - When does he hold with the bar low, and when does he sell the spike (CON-250)? - What volume, size or time limits applied to non-low-float breakouts? - No stop distance or loss figures exist beyond single cases.",
@@ -4106,7 +4142,7 @@
    "open_conflicts": [
     {
      "id": "CON-249",
-     "status": "LEANS",
+     "status": "OPEN",
      "conflict": "No breakout long on gap-up daily runners vs QBTS 2024-12-10",
      "via": null
     },
@@ -4141,24 +4177,28 @@
      "id": "SET-RANGE-AT-TOP-BREAKOUT-M1",
      "text": "A strong up-move before the base. [EXPLICIT · HIGH] EV-R-20240912-003-a, EV-R-20250517-011-a, EV-R-20250607-016-a, EV-R-20250814-008-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Base breakouts follow large moves: SERV after a big day 1, WVE \"Up a lot\", KITT after the opening run."
     },
     {
      "id": "SET-RANGE-AT-TOP-BREAKOUT-M2",
      "text": "A shallow base at or near the high. \"can't pullback at all\"; \"form very tigh range just near at high\" (R-20250520-015, checked). [EXPLICIT · HIGH] EV-R-20240912-001-a, EV-R-20250520-015-a, EV-R-20250522-017-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "He wants shallow or no pullback (SERV, WVE; KITT and IRBT acceptable \"只要今轉pullback 唔係深\", as long as it is not deep). A breakout without any flag or pullback is low EV."
     },
     {
      "id": "SET-RANGE-AT-TOP-BREAKOUT-M3",
      "text": "An identifiable top to the base (flat top, last bar high, day high) that serves as the trigger. [EXPLICIT · MEDIUM] EV-R-20250504-023-a, EV-R-20241115-023-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Triggers are identifiable tops: SERV opening-range high, KITT 0.97 morning high, UAVS equal day-2 and day-3 highs."
     },
     {
      "id": "SET-RANGE-AT-TOP-BREAKOUT-M4",
      "text": "Depth is graded, not fixed (CON-255). Length is a matter of judgement (section 7).",
      "later_verdict": "extended",
+     "later_strength": "some",
      "note": "Depth and length remain graded: consolidation is judged on time and tightness (8 February), and a pullback that is not deep is acceptable. New: Length has a yardstick: better once it has lasted long enough for price to come back to the 10/20 EMA; tighter is better."
     }
    ],
@@ -4351,7 +4391,7 @@
      "TRD-20250606-RXRX-01"
     ],
     "failure": [
-     "TRD-20250331-WOLF-01"
+     "TRD-20250331-WOLF-02"
     ],
     "missed": [
      "TRD-20241004-TIGR-01",
@@ -4387,7 +4427,7 @@
     "area: Base quality (depth, length, volume); confidence: MEDIUM; reason: Graded statements; no thresholds beyond single examples (CON-255)",
     "area: Timing; confidence: MEDIUM; reason: ‘Mostly after 10:30’ is stated once and fits the examples; it conflicts with his trading hours (CON-254)",
     "area: Entries and stops; confidence: MEDIUM; reason: Explicit examples on several dates, few executed",
-    "area: Examples; confidence: LOW / MEDIUM; reason: 11 taken trades, 5 with a result; 31 missed, unclear, hypothetical or watched",
+    "area: Examples; confidence: LOW / MEDIUM; reason: 11 taken trades, 5 with a result; 31 missed, unclear or hypothetical",
     "Retrospective share. 45 of 51 records are retrospective reviews, and 37 of 42 trades have no documented result.",
     "Shared label. The bouncy-ball long covers the same price action, so the counts split one practice across two setups.",
     "Undefined third-party terms. \"DRC\" is not defined in the training material. Lance's \"long consolidation\" principle reaches Oliver second-hand.",
@@ -4399,7 +4439,7 @@
    "open_conflicts": [
     {
      "id": "CON-249",
-     "status": "LEANS",
+     "status": "OPEN",
      "conflict": "No breakout long on gap-up daily runners vs QBTS 2024-12-10",
      "via": "SET-BREAKOUT-LONG"
     },
@@ -4432,18 +4472,21 @@
      "id": "SET-MULTIDAY-BREAKOUT-M1",
      "text": "A defined daily level or multi-day range, named in advance. Every documented case names one: 25 (Unity), 115 (SNOW), 0.93 and 0.98 (CAN), 214.46 (CRCL), 18.47 (JOBY), 21 (CPRI), $14 (NU), 9.50 (QBTS). [OBSERVED · HIGH] EV-R-20241205-014-a, EV-R-20240926-013-a, EV-R-20250717-005-a, EV-R-20250717-035-a, EV-R-20250805-010-a, EV-R-20241030-003-a, EV-R-20241119-024-a, EV-R-20250321-010-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Levels are named: IRBT 3.25 and 3.5 marked ahead, IRBT 2.51, UAVS equal day-2 and day-3 highs, FFAI 1.00 daily breakdown, BIAF day-2 high."
     },
     {
      "id": "SET-MULTIDAY-BREAKOUT-M2",
      "text": "For the day-3 form, a strong high-volume Day 1 and a quiet Day 2 (small range, or a low-volume pullback or range) that keeps most of the move. Stated on three dates. [EXPLICIT · HIGH] EV-R-20250507-027-a, EV-R-20250926-022-a, EV-R-20251003-003-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "He restates it: IRBT huge-volume day 1 then pullback (5 December), UAVS \"Strong Day1 move\" (8 January), BIAF \"day 2 , no vol\" (17 March). New: The pullback may run into day 3. Equal day-2 and day-3 highs give an early entry below the day-1 high."
     },
     {
      "id": "SET-MULTIDAY-BREAKOUT-M3",
      "text": "An intraday break that agrees with the daily one. He calls this \"align with intraday\". The intraday trigger can be a different nearby level (RXRX 5.10 against a daily line at 5.06). [INFERRED · MEDIUM] EV-R-20250607-010-a, EV-R-20250715-002-a, EV-R-20250717-035-a, EV-R-20241111-025-a",
      "later_verdict": "extended",
+     "later_strength": "some",
      "note": "Plans ask for an intraday break agreeing with the daily (IRBT, UAVS, BIAF). The IRBT fills on 5 December were instead a 3.50 reclaim and a first EMA pullback. New: Entry can also be a dip that breaks a level and reclaims it, or the first pullback into the EMA (IRBT)."
     }
    ],
@@ -4558,7 +4601,7 @@
     "No volume and a drop below the 1-minute bar. [EXPLICIT · MEDIUM] EV-R-20250507-043-a",
     "Price back below the level (SNOW: \"long above 115 stop below 115\"). [EXPLICIT · MEDIUM] EV-R-20240926-013-a",
     "A hidden seller at the next whole number. On PONY Day 2 he bought the break, the level broke, yet price would not extend while the seller held, so he flipped short. [EXPLICIT · MEDIUM] EV-R-20250508-020-a, EV-R-20250508-027-a",
-    "A Day-3 gap after two run-up days, on news, that prints lower highs and lower lows intraday is \"classic daily turn ... -> back side\", not a breakout (PONY 2025-04-25). [EXPLICIT · MEDIUM] EV-R-20250426-005-a, EV-R-20250426-007-a"
+    "A Day-3 gap after two run-up days, on news, that prints lower highs and lower lows intraday is \"classic daily turn ... -> back side\", not a breakout (PONY 2025-04-25). At the next session he no longer counted it as back side, because the prior daily bar low had held. [EXPLICIT · MEDIUM] EV-R-20250426-005-a, EV-R-20250426-007-a, EV-R-20250429-004-a"
    ],
    "stop": [
     "Below the daily level: SNOW 115. [EXPLICIT · MEDIUM] EV-R-20240926-013-a",
@@ -4680,7 +4723,7 @@
     "Definition (day-1/day-2/day-3 and daily-level breaks): HIGH. Stated on three dates and checked in the originals: R-20250507-019 to -044, R-20250926-019 to -030, R-20251003-001 to -018.",
     "Conditions: MEDIUM to HIGH. The quiet Day 2 is clear. How quiet it must be, and how much of Day 1 it may give back, is not quantified.",
     "Entries: MEDIUM. Several trigger forms, mostly one example each. Exits: MEDIUM. Stops: LOW-MEDIUM.",
-    "Examples: LOW. 5 of 24 trades have a documented result. Of Oliver's own day-3 or multi-day breakout trades, only RXRX has a documented result, and there are six documented misses.",
+    "Examples: LOW. 4 of 24 trades have a documented result. Of Oliver's own day-3 or multi-day breakout trades, only RXRX has a documented result, and there are six documented misses.",
     "Timing of the evidence. 31 of 39 items are retrospective. The PRE_DECISION items are watchlist screenshots, an alert, and one in-session forecast (CAN, 2025-09-25).",
     "Open questions: - how the short mirror is managed: no executed short with a documented result follows the CPRI rule; - whether the day count starts from a gap or from the volume day; - how the swing portion is handled.",
     "<!-- later-evidence:start setup -->"
@@ -4718,18 +4761,21 @@
      "id": "SET-PULLBACK-LONG-M1",
      "text": "An up-trending, strong stock. He states this on three dates in different words: - \"1 bullish trend (Must be)\" and \"don't do that pullback trade in back side (weak stock or bearish stock)\" (2025-01-16); - \"接飛刀前, 你要知道本身隻野係強\" (before catching a falling knife you must know the stock itself is strong; 2025-07-15); - \"confirm daily is strong intraday is strong\" (2025-07-23). - [EXPLICIT · HIGH] EV-R-20250117-005-a, EV-R-20250117-014-a, EV-R-20250716-025-a, EV-R-20250724-041-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "He cites \"uptrend, strong upmove\" (IRBT, 17 December) and \"daily uptrend\" (SPCE); his course slide lists a strong leg first (posted 8 February)."
     },
     {
      "id": "SET-PULLBACK-LONG-M2",
      "text": "A clear support area that the pullback reaches. He states it as \"form intraday support area\" and \"intraday support\" (2025-01-16, 2025-01-17), and as \"你要知道咩位係明確support\" (you must know which level is clear support; 2025-07-15). [EXPLICIT · HIGH] EV-R-20250117-005-a, EV-R-20250120-008-a, EV-R-20250716-025-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "IRBT and SPCE used named intraday or daily support. The slide lists no separate support condition, and the EMA area is a bonus, not a requirement. New: Course slide: retracement no more than 50%, two to three pullback bars on lower volume, entry over the last red bar; reaching the 10/20 EMA area only adds points."
     },
     {
      "id": "SET-PULLBACK-LONG-M3",
      "text": "Speed for the at-support entry. The pullback into the area should be fast: \"fast pullback is important\", \"2 fast drop\", and on CAN \"the speed and slope is everything\" (R-20250716-014). The weak-pullback breakout variant does not need this (CON-262). [EXPLICIT · MEDIUM] EV-R-20250117-022-a, EV-R-20250120-008-a, EV-R-20250716-015-a",
      "later_verdict": "supported",
+     "later_strength": "some",
      "note": "He wrote \"Speed and slope is most important factor to play bounce\" (29 January), and bought DVLT after a fast drive into daily support (23 December); neither is labelled a pullback long."
     }
    ],
@@ -5016,18 +5062,21 @@
      "id": "SET-SUPPORT-LONG-M1",
      "text": "A defined level known in advance. Every documented case names it: $5, 14, 12, 9.2, 0.95, 0.55, 0.32, premarket support, the day-1 range. [OBSERVED · HIGH] EV-R-20250109-014-a, EV-R-20241115-017-a, EV-R-20250213-007-a, EV-R-20250507-007-a, EV-R-20250522-028-a, EV-R-20251009-027-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Levels are named beforehand or as the reason: SPCE 3.71, DVLT daily support, DCH, IBM 221-223.5, SIDU offering price, ABTC 2."
     },
     {
      "id": "SET-SUPPORT-LONG-M2",
      "text": "The level holds, or is reclaimed and held. \"if really stand above $5\" (2025-01-08); \"if you fucking hold above 12, then i long mindset\" (2025-02-12). [EXPLICIT · HIGH] EV-R-20250109-014-a, EV-R-20250213-007-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Reclaim or hold triggers ORBS and IRBT longs and the ABTC and UAVS plans. But SPCE's \"first dip into this daily support\" and DVLT at 0.8701 did not wait. New: A first dip into daily support, or a fast flush into it, may be bought before the level has shown it holds."
     },
     {
      "id": "SET-SUPPORT-LONG-M3",
      "text": "After a failed breakdown, a strong rejection rather than a weak bounce near the low. He states this as a rule (2025-05-02) and applies it on 2025-10-08 (\"price rejection\", not \"bouncy ball\"). [EXPLICIT · HIGH] EV-R-20250504-008-a, EV-R-20251009-029-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Strong reclaim is bought (ORBS \"super fast\", IRBT false breakdown then range-high break, MIST); SIDU sitting on the low with \"no price rejection\" was shorted."
     }
    ],
@@ -5312,18 +5361,21 @@
      "id": "SET-OPENING-DRIVE-M1",
      "text": "A gap, and agreement between the daily and the premarket. For his opening-drive plays, a gap through a daily level in the daily trend's direction plus a premarket pointing the same way; KR-0120 rates this a mandatory condition. He wrote \"Normally\", so it is his usual pattern, not an exhaustive rule. Exception taken and won: EA 2025-01-23, long against a weak premarket and a daily breakdown gap (section 24). [EXPLICIT · MEDIUM] EV-R-20240922-001-b, EV-R-20250124-014-a, EV-R-20250905-005-a, EV-R-20251101-019-a, EV-R-20250124-021-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Aligned cases: LUNR opened below daily support, DVLT gapped under breakout buyers' stops, NFLX large gap down. DVLT (12 January) was shorted against its gap up. New: A no-news gap up in a daily downtrend name that faded before is shorted at the open. A massive gap down can instead give an upward drive."
     },
     {
      "id": "SET-OPENING-DRIVE-M2",
      "text": "A premarket level for the break to act on: premarket support or low, a premarket higher low, a premarket high or flat top. ARVN shows the condition is binding: \"for oepning drive breakdown pre market support / ARVN if breakdown 6, then is ok\". [EXPLICIT · HIGH] EV-R-20250502-017-a, EV-R-20250530-002-a, EV-R-20241116-016-a, EV-R-20251005-043-a, EV-R-20250528-001-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Premarket levels appear for RZLT, UAVS, SIDU and NFLX. But DVLT was \"easy opening drive as usual ... target pre market low\", and LUNR was shorted at the open off a daily level. New: He also enters on the opening bar on an expected drive, with the premarket low as target rather than break level (DVLT, 20 March)."
     },
     {
      "id": "SET-OPENING-DRIVE-M3",
      "text": "No other mandatory condition is documented. Volume, float, price and time limits are not stated for this setup (searched OD digest and open-related evidence).",
      "later_verdict": "extended",
+     "later_strength": "some",
      "note": "No volume, float or time limit is made general. He does state conditions for one variant (RZLT, 11 December) and a price condition for one stock habit (DVLT, 15 January). New: Massive gap-down variant: premarket range into the open, no selling at the open, price rising; day-low stop. A DVLT-only habit applies while it is under 1."
     }
    ],
@@ -5659,18 +5711,21 @@
      "id": "SET-OPENING-DRIVE-FAILED-M1",
      "text": "An opening drive that fails. The entry comes after the failure, not into the drive (\"Short into the failed opening drive\"). Variant: a short into the drive at a premarket or daily resistance (HIMS 2024-10-03; ZONE 2025-11-10, lost). [EXPLICIT · MEDIUM] EV-R-20240914-010-a, EV-R-20241003-004-a, EV-R-20250730-010-a, EV-R-20241004-002-a, EV-R-20251111-003-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "After-failure entries: JOBY \"opening drive go down and failed long\" (29 January), IBM on the prior 1-minute bar high (23 April). PSTG (3 December) and DVLT (23 December) were bought into the drive. New: The into-the-drive variant also occurs long, with a bid or buy at daily support while the drive is still falling (PSTG, DVLT)."
     },
     {
      "id": "SET-OPENING-DRIVE-FAILED-M2",
      "text": "A level where the failure happens: premarket resistance or support, the prior daily bar high, a support zone. Every example names or draws one. [OBSERVED · MEDIUM] EV-R-20241004-002-a, EV-R-20250321-006-a, EV-R-20250830-007-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Each fade has a level: PSTG daily support near 69, DVLT daily support area, IBM 221-223.5, a seller at 98.2 on NFLX, UAVS 1.9."
     },
     {
      "id": "SET-OPENING-DRIVE-FAILED-M3",
      "text": "Daily over-extension is how he plans most cases, but the HIMS and ZONE gap fades show it is not required for the short fade; it stays a strong preference (section 24). [INFERRED · MEDIUM]",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Fades occur without daily over-extension being named: JOBY offering dip, PSTG and IBM into daily support, NFLX short at a returning seller. Little tests the short-side claim directly. New: Holdout fades often rest on offering news or intraday over-extension into daily support, without a stated multi-day daily run. Most of these are longs."
     }
    ],
@@ -5893,6 +5948,7 @@
      "id": "SET-OPENING-RANGE-BREAK-M1",
      "text": "An opening range with a clear edge, and a break of that edge. [EXPLICIT · HIGH] EV-R-20240823-003-a, EV-R-20250515-005-a, EV-R-20251016-043-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "He trades a marked range edge: SERV day-2 opening range high, ASST 0.99, OLMA \"clean opening range\" through 14, SMPL opening range breakout."
     }
    ],
@@ -5901,6 +5957,7 @@
      "id": "SET-OPENING-RANGE-BREAK-M2",
      "text": "No longer a condition, a preference since the later evidence (section 28). A daily bias that the break agrees with. When the range contradicted the daily (FUBO 2025-01-08), he did not short. One documented trade does not follow the daily trend: BURU 2025-10-15, long after the daily \"drop a lot\" (section 24). [EXPLICIT · MEDIUM] EV-R-20250111-003-a, EV-R-20250109-011-a, EV-R-20251016-043-a",
      "later_verdict": "contradicted",
+     "later_strength": "strong",
      "note": "GUTS (29 January): \"long above the range or short below the range ... thats it\". OLMA (9 March): \"we should plan for both side\", then bought despite \"OLMA daily gap down huge\". TPET (5 March): long break planned after a one-day collapse. New: Both sides can be planned and the side that breaks is traded. After a collapse, a stable premarket and an opening-range break is a long because shorts must cover.",
      "from": "section 9 at the freeze; demoted by later evidence"
     },
@@ -6027,7 +6084,7 @@
     {
      "case": "FUBO, same stock two days apart",
      "looked_like": "FUBO, same stock two days apart",
-     "separating_feature": "FUBO, same stock two days apart: on 2025-01-08 the opening range would not fall (\"so strong\"), so no short; on 2025-01-10 the daily had turned to the backside and the opening-range support breakdown was one of three short areas. The separating feature was the open's response to the daily level. [EXPLICIT · HIGH] EV-R-20250109-011-a, EV-R-20250111-003-a, EV-R-20250111-005-a",
+     "separating_feature": "FUBO, same stock two days apart: on 2025-01-08 the opening range would not fall (\"so strong\"), so no short; on 2025-01-10 the daily had turned to the backside and the opening-range support breakdown was one of three short areas. Our reading (INFERRED): the separating feature was the open's response to the daily level. [EXPLICIT · HIGH] EV-R-20250109-011-a, EV-R-20250111-003-a, EV-R-20250111-005-a",
      "evidence_ids": [
       "EV-R-20250109-011-a",
       "EV-R-20250111-003-a",
@@ -6129,18 +6186,21 @@
      "id": "SET-SECOND-DAY-PLAY-M1",
      "text": "A Day-1 event the stock is known for: a news gap, big volume, a daily break, a large drop or a turn. Stated or shown on several dates (2024-08-23, 2024-09-13, 2024-10-17, 2025-05-22, 2025-09-25). [EXPLICIT · HIGH] EV-R-20240826-004-a, EV-R-20240914-004-a, EV-R-20241018-005-a, EV-R-20250523-013-a, EV-R-20250925-031-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Day-2 names carry a known day-1 event: SERV large rise, IRBT bankruptcy news, FFAI daily breakdown, NVO guidance news."
     },
     {
      "id": "SET-SECOND-DAY-PLAY-M2",
      "text": "Day-1 reference levels mapped before the open. Examples: the Day-1 low (IQ 2.53, alert at 2.50), Day-1 support and resistance (CAN), the Day-1 traded level (GPUS 0.55, alert at 0.56), the prior-day high (PONY 14.4) and the Day-1 close (OKLO). [OBSERVED · HIGH] EV-R-20240826-006-a, EV-R-20240826-007-a, EV-R-20250716-007-a, EV-R-20251010-002-a, EV-R-20250508-004-a, EV-R-20241119-004-a",
      "later_verdict": "supported",
+     "later_strength": "strong",
      "note": "Day-1 references are used: IRBT and KITT highs marked ahead, IRBT premarket against the day-1 low, SERV day-1 close, PYPL \"alert day 1 low\"."
     },
     {
      "id": "SET-SECOND-DAY-PLAY-M3",
      "text": "Direction is set by Day 1's character and the Day-2 price action at the Day-1 level, not fixed in advance. When Day 2 does not follow the plan, the planned trigger is dropped (CAN, WOLF). [INFERRED · MEDIUM] EV-R-20250716-009-a, EV-R-20250401-042-a",
      "later_verdict": "extended",
+     "later_strength": "strong",
      "note": "Direction waits for price: \"price action need to prove me\" (IRBT, KITT), three scenarios for IRBT, a short-cover long only if the open holds. His 4 February sheet plans \"day 2 short\". New: He may write an intended day-2 direction before the session; price action at the level still has to trigger it."
     }
    ],
@@ -6307,6 +6367,7 @@
    "examples": {
     "success": [
      "TRD-20240913-U-01",
+     "TRD-20240924-MNSO-01",
      "TRD-20241017-PRQR-01",
      "TRD-20250715-CAN-01",
      "TRD-20251009-GPUS-01"
@@ -6335,7 +6396,7 @@
     "Definition: MEDIUM. The day count and the use of Day-1 levels are clear and verified in the originals (R-20240826-001 to -011, R-20240914-003 to -017, R-20241018-002 to -014, R-20250925-028 to -036, R-20251010-002 to -012). But the label covers both directions and several entry types, so \"second day play\" works more as a frame than as one setup.",
     "Conditions: MEDIUM-HIGH. The Day-1 event and the mapped levels are documented on many dates; the direction rule is INFERRED from examples.",
     "Entries: MEDIUM. Stops: UNKNOWN. Exits: MEDIUM.",
-    "Examples: LOW. 4 of 17 of Oliver's trades have a documented result, all wins, one of them at LOW confidence (Unity). No documented loss.",
+    "Examples: LOW. 5 of 17 of Oliver's trades have a documented result, all wins; Unity is at LOW confidence and MNSO is read from the fill marks on his chart. No documented loss.",
     "Timing of the evidence. All of Oliver's items are retrospective, apart from the scanner layout. The PRE_DECISION items are plans told in reviews.",
     "Overlap. Many Day-2 trades are also breakout, breakdown, bouncy-ball or dip-buy entries; their entry and exit rules live in those entries.",
     "<!-- later-evidence:start setup -->"
@@ -6382,12 +6443,14 @@
      "id": "SET-RANGE-SCALP-M1",
      "text": "A visible range with a defined top and bottom; he draws or marks both edges in BBY, PDD and RGTI. [OBSERVED · MEDIUM] IMG-fd4f2fbd1f6c, IMG-59e28a93364a, IMG-d0b140e5faae",
      "later_verdict": "not_seen",
+     "later_strength": null,
      "note": "No trade is labelled a range scalp with drawn edges. DVLT scalps (12 January) faded large moves without stated edges, and on 6 January trading a sideways range lost."
     },
     {
      "id": "SET-RANGE-SCALP-M2",
      "text": "Nothing else is stated. Range width, duration and number of touches are UNKNOWN (searched the digest).",
      "later_verdict": "not_seen",
+     "later_strength": null,
      "note": "Nothing on range width, duration or number of touches for a range scalp."
     }
    ],
@@ -6542,13 +6605,13 @@
    "open_conflicts": [
     {
      "id": "CON-277",
-     "status": "LEANS",
+     "status": "OPEN",
      "conflict": "Range scalps: a low-grade fallback vs a deliberate source of income",
      "via": null
     },
     {
      "id": "CON-301",
-     "status": "LEANS",
+     "status": "OPEN",
      "conflict": "‘Go smaller when there is no opportunity’ versus \"the beauty of sizing up\" three days later",
      "via": null
     }
@@ -6573,18 +6636,21 @@
      "id": "SET-TRAPPED-GAP-M1",
      "text": "A strong day on heavy volume just before the gap. Without it there are no new buyers to trap. [EXPLICIT · LOW] EV-R-20260318-009-a, EV-R-20260320-003-a",
      "later_verdict": "added_later",
+     "later_strength": null,
      "note": "Written after the framework freeze; not tested out of sample."
     },
     {
      "id": "SET-TRAPPED-GAP-M2",
      "text": "An open under their likely stops, and not far under them. [EXPLICIT · LOW] EV-R-20260318-015-a, EV-R-20260320-007-a How far is too far? These are my figures from the charts, taken after the fact; the levels for TME, BMEA and HUMA are approximate. [INFERRED · LOW] | Case | Gap against the prior close | Likely stop or lost level | Open under it by | What he did | |---|---|---|---|---| | TME 2026-03-17 | −15% | \"ST\" at about 13.2 | 3% | shorted | | DVLT 2026-03-19 | −15% | \"ST\" at 0.86 | 8% | shorted | | MSTR 2025-12-01 | −5% | 174.71, prior low | 4% | marked shorts | | HIMS 2025-06-23 | −25% | 50.99, floor of the range | 6% | marked shorts | | BMEA 2025-10-07 | −26% | 2.15, low of the strong day | 8% | marked a short | | HUMA 2025-10-07 | −21% | about 2.18, prior low | 10% | bought at the support below | | PSTG 2025-12-03 | −17% | 90.54, prior low | 13% | bought at the support below | | TME, had it opened at 10 | −34% | \"ST\" at about 13.2 | 24% | his ‘case 2’: holders may wait |",
      "later_verdict": "added_later",
+     "later_strength": null,
      "note": "Written after the framework freeze; not tested out of sample."
     },
     {
      "id": "SET-TRAPPED-GAP-M3",
      "text": "The size of the gap does not separate the cases. The distance between the open and the stops does: 3 to 13% against about 24%. Where the line lies in between is UNKNOWN. [INFERRED · LOW]",
      "later_verdict": "added_later",
+     "later_strength": null,
      "note": "Written after the framework freeze; not tested out of sample."
     }
    ],
