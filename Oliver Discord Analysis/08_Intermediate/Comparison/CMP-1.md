@@ -13,11 +13,13 @@ tags: [oliver-research, comparison]
 | Verdict | Claims |
 |---|---|
 | CONFIRMED | 126 |
-| OVERSTATED | 59 |
-| CONTRADICTED | 19 |
-| FALSE_PRECISION | 10 |
-| NOT_FOUND | 9 |
+| OVERSTATED | 62 |
+| CONTRADICTED | 18 |
+| FALSE_PRECISION | 9 |
+| NOT_FOUND | 8 |
 | OWN_ADDITION | 0 (not used for this document) |
+
+Counts and five records were corrected in the final audit (rows CMP in `P9-AUD-F_edits.jsonl`).
 
 By block (confirmed of total): 1: 16/41; 2: 18/36; 3: 22/29; 4: 16/32; 5: 18/30; 6: 19/29; 7: 17/26. Block 1 is the least reliable.
 
@@ -33,7 +35,7 @@ A repeated weakness: many case-study dates are the Hong Kong posting date, one d
 4. **A 2x volume bar as mandatory (n123, n139).** It is his signal, but he also says relative volume is enough in crowded names and that waiting for x2 can miss the move. EV-R-20250718-028-a, EV-R-20251015-037-a, EV-R-20251015-042-a.
 5. **Daily capitulation needs both a failed opening drive and a trend turn (n6).** He lists them as two alternative cases. EV-R-20241001-012-a.
 6. **Never catch a falling knife (n45).** He teaches the right side of the V but also buys some fast flushes. EV-R-20241113-005-a, EV-R-20241213-005-a, EV-R-20241218-018-a.
-7. **50% off at breakeven, rest on the 2-minute high (n23).** He says this is what Lance would do and that he could not hold it. EV-R-20240906-002-c.
+7. **50% off at breakeven, rest on the 2-minute high (n23).** The rulebook gives it as Lance's rule for ASTS. He says that Lance would do so and that he could not hold it himself. EV-R-20240906-002-c.
 8. **Thematic catalyst: put up to 20% into the beneficiaries (n177).** He bought TSLA itself, 200 shares, his stated maximum, to avoid chasing names already up 10%. EV-R-20251204-030-a.
 9. **Every direct offering as a short toward the offering price (n147).** He also warns that a direct offering with a huge gap down has high odds of going up. EV-R-20251016-084-a.
 10. **DRUG 5 dollar breakout as a high-win-rate buy (n10).** He wrote that it was "actually not easy if do the breakout 5". EV-R-20241016-029-a.

@@ -14,12 +14,13 @@ Claim records are in `CMP-2.jsonl` (cited below as #n). Replay lines are in `CMP
 | Verdict | Claims |
 |---|---|
 | CONFIRMED | 78 |
-| OVERSTATED | 59 |
-| OWN_ADDITION | 35 |
+| OVERSTATED | 60 |
+| OWN_ADDITION | 36 |
 | CONTRADICTED | 23 |
-| NOT_FOUND | 11 |
-| FALSE_PRECISION | 3 |
+| NOT_FOUND | 12 |
 | Total | 209 |
+
+Counts and seven records were corrected in the final audit (rows CMP in `P9-AUD-F_edits.jsonl`, and #116).
 
 Against our reconstruction: same 89, differs 111, missing 9. Several CONTRADICTED verdicts are about example facts (date, direction, context or a note link), not about method. ‘Differs’ also covers claims that neither he nor we make.
 

@@ -19,10 +19,17 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import DATA, METHOD, OUTPUT_DIR, read_jsonl, write_json  # noqa: E402
+from common import DATA, METHOD, OUTPUT_DIR, read_json, read_jsonl, write_json  # noqa: E402
 
 LIVE = ("PRE", "RTH")
 RESULTS = ("win", "loss", "mixed", "scratch")
+# Capitulation trades by direction, without those the researcher read as something else: bounce or breakdown shorts after
+# a fall, ANTI shorts and a student idea on the short side; a pullback in an up-trend ("dip buy") on the long side.
+NOT_UPSIDE_CAPITULATION = {
+    "TRD-20240828-FL-01", "TRD-20240916-REE-01", "TRD-20241106-CPNG-01", "TRD-20241120-ZETA-01", "TRD-20250121-RGTI-01",
+    "TRD-20250121-WBA-01", "TRD-20250129-VFC-02", "TRD-20250130-UPS-01", "TRD-20250207-SMR-01", "TRD-20250228-ACHR-01",
+    "TRD-20250721-OPEN-01", "TRD-20251028-CODX-01"}
+NOT_DOWNSIDE_CAPITULATION = {"TRD-20250929-BYND-02"}
 
 
 def is_num(x) -> bool:
@@ -159,6 +166,7 @@ def build() -> dict:
             "pnl_note_with_number": sum(map(pnl_number, taken)),
             "r_multiple": sum((t.get("outcome") or {}).get("r_multiple") is not None for t in taken),
             "recorded_mistake": sum(bool(t.get("mistakes")) for t in taken),
+            "management_note": sum(bool(t.get("management")) for t in taken),
             "first_entry_time": len(times)},
         "first_entry_time_bands": {k: sum(lo <= m < hi for m in times) for k, lo, hi in bands},
         "taken_by_direction": direction(taken),
@@ -201,12 +209,100 @@ def checks(c: dict) -> list[tuple[str, list[int]]]:
         (rf"training period, n = {num}\)", [n]),
         (rf"numeric stops? appears? in only {num} of", [f["stop_numeric"]]),
         (rf"{num} of the {num} trade records (?:have|are) status `missed`", [st["missed"], c["trades_total"]]),
-        (rf"43 of (?:the )?{num} (?:`missed`|missed-trade|missed) records", [st["missed"]]),
+        (rf"45 of (?:the )?{num} (?:`missed`|missed-trade|missed) records", [st["missed"]]),
+        (rf"Of {num} trade records, {num} are `missed`", [c["trades_total"], st["missed"]]),
+        (rf"`rejected` \({num}\), `watched` \({num}\) and `missed` \({num}\) out of {num}",
+         [st["rejected"], st["watched"], st["missed"], c["trades_total"]]),
+        (rf"evidence records, {num} trades(?:,| and) {num} sessions", [c["trades_total"], c["sessions"]]),
+        (rf"all {num} extracted trades", [c["trades_total"]]),
+        (rf"{num} carry a management note", [f["management_note"]]),
+        (rf"\*\*{num}\*\* of them carry a recorded mistake", [f["recorded_mistake"]]),
         (rf"{num}: {num} taken, {num} missed, {num} rejected, {num} watched, {num} hypothetical, {num} student trades, "
          rf"{num} unclear", [c["trades_total"], n, st["missed"], st["rejected"], st["watched"], st["hypothetical"],
                              st["student_trade"], st["unclear"]]),
         (rf"Results are documented for {num}; {num} have no stated result", [c["results_all_known"], ra["unknown"]]),
     ]
+
+
+# ------------------------------------------------------------ counts on the setup pages
+
+def setup_sets() -> dict[str, dict[str, dict]]:
+    """Page -> {name of a trade set quoted there -> its trades}. A trade belongs to a setup when one of its raw labels
+    matches the setup's patterns in setup_taxonomy.json; a trade can belong to several."""
+    trades = {t["trade_id"]: t for t in read_jsonl(DATA / "Trades.jsonl")}
+    own = {}
+    for s in read_json(METHOD / "setup_taxonomy.json")["setups"]:
+        rx = [re.compile(p, re.I) for p in s["label_patterns"]]
+        own[s["setup_id"]] = {i: t for i, t in trades.items()
+                              if any(r.search(str(x)) for r in rx for x in t.get("setup_labels_raw") or [])}
+    sets = {sid: {"own": rows} for sid, rows in own.items() if rows}
+    sets["SET-BREAKOUT-LONG"] = {"own": own["SET-BREAKOUT-LONG"] | own["SET-RANGE-AT-TOP-BREAKOUT"]}
+    family = own["SET-CAPITULATION"] | own["SET-CAPITULATION-LONG"] | own["SET-CAPITULATION-SHORT"]
+    sets["SET-CAPITULATION"]["family"] = family
+    for side, page, drop in (("long", "SET-CAPITULATION-LONG", NOT_DOWNSIDE_CAPITULATION),
+                             ("short", "SET-CAPITULATION-SHORT", NOT_UPSIDE_CAPITULATION)):
+        sets[page]["classified"] = {i: t for i, t in family.items() if t["direction"] == side and i not in drop}
+    sets["SET-BOUNCY-BALL-SHORT"]["parent"] = {i: t for i, t in own["SET-BOUNCY-BALL"].items() if t["direction"] == "short"}
+    sets["SET-SECOND-DAY-PLAY"]["oliver"] = {i: t for i, t in own["SET-SECOND-DAY-PLAY"].items()
+                                             if t["status"] != "student_trade"}
+    return sets
+
+
+STATUS_ROWS = {  # page -> (where the status counts stand, which set they describe); one row for the page's own set elsewhere
+    "SET-CAPITULATION": [(r"parent digest \d+: ([^.]*)\.", "own"), (r"Family union \d+: ([^|]*)\|", "family")],
+    "SET-CAPITULATION-LONG": [(r"child digest \d+: ([^.]*)\.", "own"), (r"doc_counts\.py`\): \d+: ([^|]*)\|", "classified")],
+    "SET-CAPITULATION-SHORT": [(r"child digest \d+: ([^.]*)\.", "own"), (r"doc_counts\.py`\): \d+: ([^|]*)\|", "classified")],
+    "SET-BOUNCY-BALL-SHORT": [(r"(?m)^\| Trades \(label-matched\) \| (.*) \|$", "own"),
+                              (r"(?m)^\| Short trades under the parent label \| ([^;]*);", "parent")]}
+OWN_ROW = [(r"(?m)^\| Trades(?: by status)?(?: \(\d+\)| \(label-matched\))? \| (.*) \|$", "own")]
+STATUS_RX = re.compile(r"\b(taken|missed|unclear|hypothetical|student(?:_trade)?|third-party|watched|rejected) (\d+)")
+RESULT_RX = re.compile(r"\b(\d+) of (?:Oliver's )?(\d+)(?: of Oliver's)?(?P<what> (?:linked |classified |family )?trades)?(?P<tail>[^.;|]{0,60})")
+NONE_RX = re.compile(r"(?<! of )\b(\d+) have no documented result")
+
+
+def check_setups() -> tuple[int, int]:
+    """Status and result counts quoted on the setup pages against the trade records."""
+    seen = bad = 0
+
+    def compare(page, what, got, want):
+        nonlocal seen, bad
+        seen += 1
+        if got != want:
+            bad += 1
+            print(f"STALE Setups/{page}.md: {what}: page {got}, data {want}")
+
+    for page, sets in setup_sets().items():
+        text = (METHOD / "Setups" / f"{page}.md").read_text(encoding="utf-8").split("\n## 28.")[0]
+        for rx, name in STATUS_ROWS.get(page, OWN_ROW):
+            m = re.search(rx, text)
+            if not m:
+                compare(page, f"row with the status counts ({name})", "not found", "one")
+                continue
+            got = Counter()
+            for word, n in STATUS_RX.findall(m[1].split("Direction:")[0]):
+                got["student" if word[:5] in ("stude", "third") else word] += int(n)
+            want = Counter(t["status"].replace("student_trade", "student") for t in sets[name].values())
+            compare(page, f"trades by status ({name})", {k: v for k, v in sorted(got.items()) if v}, dict(sorted(want.items())))
+        sizes = {len(rows): sum(result(t) != "unknown" for t in rows.values()) for rows in sets.values()}
+        row = re.search(r"(?m)^\| Trades with a documented result[^|]*\| (.*) \|$", text)
+        for part, inside in ((row[1] if row else "", True), (text, False)):
+            for m in RESULT_RX.finditer(part):
+                n, total, tail = int(m[1]), int(m[2]), m["tail"]
+                lead = part[max(0, m.start() - 28):m.start()]
+                if re.search(r"no documented result|without|have none", tail):
+                    kind = "none"
+                elif inside or re.search(r"have a documented result|with any documented result", tail) or "are documented for" in lead:
+                    kind = "known"
+                else:
+                    continue
+                if total not in sizes:
+                    compare(page, f"'{m[0].strip()[:50]}'", total, f"one of the set sizes {sorted(sizes)}")
+                    continue
+                compare(page, f"'{m[0].strip()[:50]}'", n, sizes[total] if kind == "known" else total - sizes[total])
+        for m in NONE_RX.finditer(text):
+            rest = [total - known for total, known in sizes.items()]
+            compare(page, f"'{m[0]}'", int(m[1]), int(m[1]) if int(m[1]) in rest else f"one of {rest}")
+    return seen, bad
 
 
 def check_docs(c: dict) -> int:
@@ -223,8 +319,9 @@ def check_docs(c: dict) -> int:
                     bad += 1
                     line = text.count("\n", 0, m.start()) + 1
                     print(f"STALE {p.relative_to(OUTPUT_DIR).as_posix()}:{line}: '{m.group(0)}' should be {want}")
-    print(f"quoted counts checked: {sum(seen.values())}; stale: {bad}")
-    return bad
+    on_pages, stale = check_setups()
+    print(f"quoted counts checked: {sum(seen.values())} in the documents, {on_pages} on the setup pages; stale: {bad + stale}")
+    return bad + stale
 
 
 def main() -> int:

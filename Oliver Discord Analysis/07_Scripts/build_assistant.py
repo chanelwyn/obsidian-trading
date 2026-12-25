@@ -28,7 +28,7 @@ from extract_principles import EV_RX, IMG_RX, STATUS_RX, blocks, fields, sources
 from integrate_later_evidence import CON_WORD, LATER_LINE, changes, details
 
 AI = ASSISTANT
-VERSION = "1.0"
+VERSION = "1.1"
 TRD_RX = re.compile(r"\bTRD-\d{8}-[A-Z0-9.]+-\d{2}\b")
 MSG_RX = re.compile(r"\b[RS]-\d{8}-\d{3}\b")
 KR_RX = re.compile(r"\bKR-\d{4}\b")
@@ -43,7 +43,7 @@ HINDSIGHT_RX = re.compile(
     r"\bwas (?:wrong|right)\b|\bafterwards\b|\blater (?:ran|dropped|fell|rallied|broke)\b|"
     r"\bthen (?:dropped|ran|fell|rallied|collapsed|squeezed)\b|馬後炮", re.I)
 # review verdict of a contradiction -> its status today
-NOW = {"STILL_OPEN": "OPEN", "NO_NEW_EVIDENCE": "OPEN"}
+NOW = {"STILL_OPEN": "OPEN", "NO_NEW_EVIDENCE": "OPEN", "CORRECTED": "EXPLAINED"}
 # word in the history of changes (P7-EVO) -> verdict
 HISTORY = {"held": "supported", "held, thin": "supported", "held in part": "extended", "moved": "extended",
            "moved, thin": "extended", "not seen": "not_seen"}
@@ -276,8 +276,13 @@ def indirect(rows):
         for kr in masters.get(k, []):
             new = rows[kr].get("new")
             notes.append(f"Its master rule {kr} is {rows[kr]['verdict']}{': ' + clean(new) if new else '.'}")
-        out[k] = {"verdict": verdict, "note": " ".join(notes), "evidence_ids": uniq(ids)}
+        out[k] = tested(verdict, " ".join(notes), uniq(ids))
     return out
+
+
+def tested(verdict, note, ids=(), strength=None):
+    """The field `later_evidence`. Strength: strong, some or thin (three, two or one trading dates); None where only a verdict is known."""
+    return {"verdict": verdict, "strength": None if strength == "none" else strength, "note": note, "evidence_ids": list(ids)}
 
 
 def later(item, rows, is_new, others=None):
@@ -285,19 +290,18 @@ def later(item, rows, is_new, others=None):
         r = rows[item]
         note = r.get("finding", "") + (f" New: {r['new']}" if r.get("new") else "")
         parts = [c for c in changes() if item in c["rules"] and part_contradicted(c)]
-        return {"verdict": r["verdict"], "note": clean(" ".join([note, *map(row_text, parts)])),
-                "evidence_ids": uniq((r.get("support") or []) + (r.get("against") or [])
-                                     + [i for c in parts for i in EV_RX.findall(c["reason"])])}
+        return tested(r["verdict"], clean(" ".join([note, *map(row_text, parts)])),
+                      uniq((r.get("support") or []) + (r.get("against") or []) + [i for c in parts for i in EV_RX.findall(c["reason"])]),
+                      r["strength"])
     if is_new:
-        return {"verdict": "added_later", "note": "Written after the framework freeze; not tested out of sample.",
-                "evidence_ids": []}
+        return tested("added_later", "Written after the framework freeze; not tested out of sample.")
     if item in (others or {}):
         return others[item]
     if item.startswith("CON-"):
         note = "Explained or resolved before the freeze. Only the contradictions still open then were reviewed again."
     else:
         note = "Neither checked itself nor covered by a master rule that was."
-    return {"verdict": "not_checked", "note": note, "evidence_ids": []}
+    return tested("not_checked", note)
 
 
 def conditions(sid, current, frozen_text, rows):
@@ -344,7 +348,8 @@ def build_setups(data, tax, match, frozen, rows):
         sec, fm = sections(text, rel(path)), front(text)
         mandatory, preferences = [], []
         for cid, ctext, lv, listed in conditions(sid, text, frozen.page(rel(path)), rows):
-            entry = {"id": cid, "text": with_parent(ctext, s["parent"]), "later_verdict": lv["verdict"], "note": lv["note"]}
+            entry = {"id": cid, "text": with_parent(ctext, s["parent"]), "later_verdict": lv["verdict"],
+                     "later_strength": lv["strength"], "note": lv["note"]}
             if lv["verdict"] == "contradicted":
                 preferences.append({**entry, "from": "section 9 at the freeze; demoted by later evidence"})
             elif not listed:
@@ -478,9 +483,9 @@ def doc_records(data, frozen, rows, terms, revision, checked_on):
     def con_later(cid, is_new):
         u = updates.get(cid)
         if u:
-            verdict = "not_seen" if u["verdict"] == "NO_NEW_EVIDENCE" else "extended"
+            verdict = "not_seen" if u["verdict"] in ("NO_NEW_EVIDENCE", "CORRECTED") else "extended"
             side = f" (side: {u['side']})" if u.get("side") not in (None, "none") else ""
-            return {"verdict": verdict, "note": clean(f"{u['verdict']}{side}. {u['text']}"), "evidence_ids": u.get("evidence", [])}
+            return tested(verdict, clean(f"{u['verdict']}{side}. {u['text']}"), u.get("evidence", []))
         return later(cid, {}, is_new)
 
     for path in sources():
@@ -606,8 +611,8 @@ def term_records(data, revision):
             date_range=evidence_dates(data, EV_RX.findall(m[2])), evidence_classification=[basis[1]] if basis else [],
             confidence=basis[2] if basis else "UNKNOWN", confidence_reason="Basis line of the glossary entry.",
             retrieval_keywords=[x.strip() for x in re.split(r"[/(),]", m[1]) if x.strip()],
-            later_evidence={"verdict": "not_checked", "note": "Meaning taken from posts up to 30 November 2025. New or "
-                            "shifted terms have their own records.", "evidence_ids": []}))
+            later_evidence=tested("not_checked", "Meaning taken from posts up to 30 November 2025. New or shifted terms have "
+                                  "their own records.")))
     new = text.partition("### New or shifted terms")[2].partition("\n### ")[0]
     for term, meaning, seen in re.findall(r"(?m)^\| ([^|]+) \| ([^|]+) \| (\d{4}-\d\d-\d\d) \|$", new):
         out.append(record(
@@ -615,7 +620,7 @@ def term_records(data, revision):
             applicable_context=[f"First seen {seen}"], related_principle_ids=uniq(KR_RX.findall(meaning)),
             date_range={"first": seen, "last": None}, confidence_reason="No level stated.", holdout_status="added_after_holdout",
             retrieval_keywords=re.findall(r'"([^"]+)"', term),
-            later_evidence={"verdict": "added_later", "note": "New or shifted use, from the later months.", "evidence_ids": []}))
+            later_evidence=tested("added_later", "New or shifted use, from the later months.")))
     return out
 
 
@@ -773,15 +778,18 @@ def counterexamples(data, kb, setups, pages, match, rows):
         status, result = t.get("status"), (t.get("outcome") or {}).get("result")
         if status == "taken" and result == "loss" and tid not in covered:
             kind = "failed_trade"
-        elif status in ("rejected", "watched"):
-            kind = "pass"
+        elif status in ("rejected", "watched") and "Not taken:" in (t.get("selection_rationale") or ""):
+            kind = "pass"  # only with a documented reason against the trade
         else:
             continue
-        why = [*(t.get("mistakes") or []), *(t.get("lessons") or []), t.get("hindsight_notes")]
+        idea = ""
         if kind == "pass":
-            why = [t.get("selection_rationale"), t.get("thesis"), *why]
+            why = ["Not taken:" + t["selection_rationale"].split("Not taken:", 1)[1], *(t.get("lessons") or [])]
+            idea = f". Idea: {t['thesis']}" if t.get("thesis") else ""
+        else:
+            why = [*(t.get("mistakes") or []), *(t.get("lessons") or []), t.get("hindsight_notes")]
         add(kind, tid, data.period[tid] == "after_freeze", setups_of(t.get("setup_labels_raw"), match),
-            f"{t.get('trading_date')} {t.get('ticker')} {t.get('direction')}: {', '.join(t.get('setup_labels_raw') or []) or 'no label'}",
+            f"{t.get('trading_date')} {t.get('ticker')} {t.get('direction')}: {', '.join(t.get('setup_labels_raw') or []) or 'no label'}{idea}",
             " ".join(str(x) for x in uniq(why)) or "UNKNOWN: no reason is documented.", "01_Data/Trades_Holdout.jsonl"
             if data.period[tid] == "after_freeze" else "01_Data/Trades.jsonl",
             trade_ids=[tid], evidence=t.get("evidence_ids") or [], charts=t.get("chart_ids") or [])

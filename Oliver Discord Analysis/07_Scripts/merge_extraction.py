@@ -17,7 +17,9 @@ What it does
   are rewritten. Logged in Merge_Log.json.
 - Trades and sessions described by more than one batch: the review-channel version is primary and the
   others are attached under `other_accounts`.
+- An unknown trade result without a note on profit or loss has no `outcome.basis`.
 - Escalations: status taken from reviewer verdict tables (Agent_Reports/ACR-*.md) where present.
+- Files that would be empty (superseded records or documents of the holdout) are not written.
 
 Outputs (01_Data): Chart_Records.jsonl, Evidence.jsonl, Evidence_Superseded.jsonl, Trades.jsonl,
 Trade_Journal.csv, Sessions.jsonl, Blocks.jsonl, QA_Pairs.jsonl, Documents.jsonl, Escalations.jsonl,
@@ -53,7 +55,10 @@ def jl(path: Path) -> list[dict]:
     return out
 
 
-def wjl(path: Path, rows: list[dict]) -> None:
+def wjl(path: Path, rows: list[dict], skip_empty: bool = False) -> None:
+    if skip_empty and not rows:
+        path.unlink(missing_ok=True)
+        return
     with path.open("w", encoding="utf-8", newline="\n") as fh:
         for r in rows:
             fh.write(json.dumps(r, ensure_ascii=False, sort_keys=False) + "\n")
@@ -232,6 +237,12 @@ def main() -> None:
                 rows = per_batch[m.group(1)].get(kind, [])
                 key = {"evidence": "evidence_id", "trades": "trade_id", "sessions": "session_id",
                        "blocks": "block_id", "qa_pairs": "qa_id", "documents": "document_id"}.get(kind)
+                if c["field"] == "(new record)":  # one record that held two trades is split
+                    rows.append({**copy.deepcopy(c["new"]), "batch_id": m.group(1),
+                                 "corrections_applied": [{"field": "(new record)", "source": cf.name, "reason": (c.get("reason") or "")[:300],
+                                                          "severity": c.get("severity")}]})
+                    log["corrections"]["text_applied"] += 1
+                    continue
                 target = next((r for r in rows if r.get(key) == c["record_id"]), None)
                 if target is None:
                     log["corrections"]["text_skipped"].append({"record": c["record_id"], "field": c["field"],
@@ -289,7 +300,7 @@ def main() -> None:
         ev_sup = [e for e in evidence if e.get("superseded")]
         ev_main.sort(key=lambda e: e["evidence_id"])
         wjl(DATA / f"Evidence{suffix}.jsonl", ev_main)
-        wjl(DATA / f"Evidence_Superseded{suffix}.jsonl", ev_sup)
+        wjl(DATA / f"Evidence_Superseded{suffix}.jsonl", ev_sup, skip_empty=True)
 
         def merge_accounts(kind, key, logname):
             groups = defaultdict(list)
@@ -306,6 +317,11 @@ def main() -> None:
                 out.append(prim)
             return out
 
+        for recs in per_batch.values():
+            for t in recs["trades"]:
+                o = t.get("outcome")
+                if isinstance(o, dict) and o.get("result") in (None, "unknown") and not o.get("pnl_note"):
+                    o["basis"] = None
         trades = merge_accounts("trades", "trade_id", "trade_multi_account")
         sessions = merge_accounts("sessions", "session_id", "session_multi_account")
         wjl(DATA / f"Trades{suffix}.jsonl", trades)
@@ -325,7 +341,7 @@ def main() -> None:
         wjl(DATA / f"Blocks{suffix}.jsonl", unique("blocks", "block_id", "block_duplicates"))
         wjl(DATA / f"QA_Pairs{suffix}.jsonl", unique("qa_pairs", "qa_id", "qa_duplicates"))
         docs = [r for recs in per_batch.values() for r in recs["documents"]]
-        wjl(DATA / f"Documents{suffix}.jsonl", docs)
+        wjl(DATA / f"Documents{suffix}.jsonl", docs, skip_empty=True)
 
         # trade journal CSV
         with (DATA / f"Trade_Journal{suffix}.csv").open("w", encoding="utf-8", newline="") as fh:

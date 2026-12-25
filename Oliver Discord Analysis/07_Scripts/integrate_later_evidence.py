@@ -37,7 +37,8 @@ EV_RX = re.compile(r"\bEV-[RS]-\d{8}-\d{3}-[a-z]{1,2}\b")
 KR_RX = re.compile(r"\bKR-\d{4}\b")
 VERDICT = {"supported": "held", "extended": "held and extended", "contradicted": "contradicted", "not_seen": "not seen"}
 DATES = {"strong": "seen on three or more dates", "some": "seen on two dates", "thin": "seen on one date", "none": ""}
-CON_WORD = {"SETTLED": "settled", "LEANS": "leans to one side", "STILL_OPEN": "still open", "NO_NEW_EVIDENCE": "no new evidence"}
+CON_WORD = {"SETTLED": "settled", "LEANS": "leans to one side", "STILL_OPEN": "still open", "NO_NEW_EVIDENCE": "no new evidence",
+            "CORRECTED": "an extraction error, since corrected"}
 TOPICS = ("Market_Context", "Stock_Selection", "Entry_Logic", "Exit_Logic", "Trade_Management", "Risk_Management",
           "No_Trade_Conditions", "Psychology", "Discretionary_Reasoning", "Decision_Hierarchy")
 RELATED = r"(?m)^## (?:\d+\. )?Related documents"
@@ -359,8 +360,9 @@ def register():
     new = read_jsonl(SYNTH / "P7-CON" / "new_contradictions.jsonl")
     L = [f"## {TITLE}", "",
          f"The {len(ups)} contradictions that were open at the freeze were compared with all later evidence. "
-         f"{n['SETTLED']} are settled, {n['LEANS']} lean to one side, {n['STILL_OPEN']} are still open and "
-         f"{n['NO_NEW_EVIDENCE']} had no new evidence. ‘Settled’ needs a condition that he states himself or keeps to on "
+         f"{n['SETTLED']} are settled, {n['LEANS']} lean to one side, {n['STILL_OPEN']} are still open, "
+         f"{n['NO_NEW_EVIDENCE']} had no new evidence and {n['CORRECTED']} was an extraction error that has since been "
+         "corrected. ‘Settled’ needs a condition that he states himself or keeps to on "
          "several dates; one trade settles nothing. The status line of each block keeps the state at the freeze, and a line "
          "‘Later evidence’ below it gives the new one.", "",
          "| ID | Tension | By June 2026 | Which side, or what decides |", "|---|---|---|---|"]

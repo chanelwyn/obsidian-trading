@@ -152,7 +152,7 @@
  "corrections": {
   "chart_applied": 199,
   "chart_old_mismatch": 0,
-  "text_applied": 85,
+  "text_applied": 728,
   "text_skipped": [
    {
     "record": "TB-R-2025-01-b analysis.md line 6",
@@ -647,7 +647,7 @@
   "capture_timing_downgraded": 226,
   "evidence": 2574,
   "evidence_superseded": 5,
-  "trades": 655,
+  "trades": 656,
   "sessions": 227,
   "qa_pairs": 57,
   "documents": 17,

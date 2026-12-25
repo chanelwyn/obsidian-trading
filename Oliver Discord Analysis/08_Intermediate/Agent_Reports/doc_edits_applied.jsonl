@@ -220,3 +220,32 @@
 {"edit_id": "P6-AUD-C:77", "doc": "02_Methodology/Exceptions_and_Contradictions.md", "claim_id": "KR-1200", "material": false, "reason": "Count after three verdict changes.", "applied_at": "2026-12-24T08:44Z"}
 {"edit_id": "P6-AUD-C:78", "doc": "02_Methodology/Decision_Hierarchy.md", "claim_id": "CON-043", "material": false, "reason": "Follows the verdict change.", "applied_at": "2026-12-24T08:44Z"}
 {"edit_id": "P6-AUD-C:79", "doc": "02_Methodology/Master_Rulebook.md", "claim_id": "CON-122", "material": false, "reason": "Follows the verdict change.", "applied_at": "2026-12-24T08:44Z"}
+{"edit_id": "P9-AUD-D1:0", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "KR-1301", "material": false, "reason": "what the count contains", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:1", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "KR-1305", "material": true, "reason": "the losses behind the lesson were at a daily level", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:2", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "KR-1305", "material": true, "reason": "the restriction is not his; NAK and UAMY contradict it", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:3", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "KR-1307", "material": true, "reason": "0 : 22 is a coding effect", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:4", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "KR-1307", "material": true, "reason": "missing counterexamples", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:5", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "conditions table", "material": true, "reason": "the row reads as if he never bought after a weak premarket", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:6", "doc": "02_Methodology/Later_Evidence.md", "claim_id": "KR-1326", "material": true, "reason": "order of entry against the signal (R-20260325-031)", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:7", "doc": "02_Methodology/Later_Evidence.md", "claim_id": "KR-1327", "material": false, "reason": "a lesson after the loss is told as a broken rule", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:8", "doc": "02_Methodology/Later_Evidence.md", "claim_id": "KR-1323", "material": false, "reason": "his words are stronger than ‘possible’", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:9", "doc": "02_Methodology/Later_Evidence.md", "claim_id": "KR-1338", "material": true, "reason": "‘only’ is contradicted", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:10", "doc": "02_Methodology/Later_Evidence.md", "claim_id": "KR-1338", "material": true, "reason": "he also accepts earlier signs", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:11", "doc": "02_Methodology/Later_Evidence.md", "claim_id": "KR-1338", "material": true, "reason": "missing counterexamples", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:12", "doc": "02_Methodology/Later_Evidence.md", "claim_id": "KR-1339", "material": true, "reason": "contradicted by two cited records", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:13", "doc": "02_Methodology/Later_Evidence.md", "claim_id": "KR-1339", "material": false, "reason": "2025-04-04 and 2025-04-09", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:15", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "scope", "material": false, "reason": "follows from NFE", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:16", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "scope", "material": false, "reason": "follows from NFE", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:17", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "conditions table", "material": false, "reason": "follows from NFE", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:18", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "conditions table", "material": false, "reason": "follows from NFE", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:19", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "conditions table", "material": false, "reason": "follows from NFE", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-D1:20", "doc": "02_Methodology/Support_After_a_Fall.md", "claim_id": "conditions table", "material": false, "reason": "follows from NFE", "applied_at": "2026-12-25T04:37Z"}
+{"edit_id": "P9-AUD-E:1", "doc": "04_Manual_Mastery/Self_Assessment.md", "claim_id": null, "material": true, "reason": "Several keys (C05, C06, C11, C18, C19, C20, C25, C27, C31) call an answer fair that the sheet scores as zero.", "applied_at": "2026-12-25T04:38Z"}
+{"edit_id": "P9-AUD-E:20", "doc": "04_Manual_Mastery/Common_Mistakes.md", "claim_id": null, "material": false, "reason": "KR-0412 holds the split.", "applied_at": "2026-12-25T04:38Z"}
+{"edit_id": "P9-AUD-E:21", "doc": "04_Manual_Mastery/Common_Mistakes.md", "claim_id": null, "material": false, "reason": "The rules blame all three.", "applied_at": "2026-12-25T04:38Z"}
+{"edit_id": "P9-AUD-E:22", "doc": "04_Manual_Mastery/Common_Mistakes.md", "claim_id": null, "material": false, "reason": "KR-0720 is about the same stock.", "applied_at": "2026-12-25T04:38Z"}
+{"edit_id": "P9-AUD-E:23", "doc": "04_Manual_Mastery/Decision_Trees.md", "claim_id": null, "material": false, "reason": "Circular wording; the rule is rated HIGH.", "applied_at": "2026-12-25T04:38Z"}
+{"edit_id": "P9-AUD-E:24", "doc": "04_Manual_Mastery/Decision_Trees.md", "claim_id": null, "material": false, "reason": "Same row in the diagram.", "applied_at": "2026-12-25T04:38Z"}
+{"edit_id": "P9-AUD-F:31", "doc": "02_Methodology/Risk_Management.md", "claim_id": "KR-0611", "material": false, "reason": "CX-0149 has no evidence ID", "applied_at": "2026-12-25T04:39Z"}
+{"edit_id": "P9-AUD-F:32", "doc": "02_Methodology/Setups/SET-OPENING-RANGE-BREAK.md", "claim_id": "CX-0517", "material": false, "reason": "he does not name the feature", "applied_at": "2026-12-25T04:39Z"}
+{"edit_id": "P9-AUD-F:33", "doc": "02_Methodology/Setups/SET-REVERSAL-PATTERN.md", "claim_id": "CX-0541", "material": false, "reason": "the quoted words are about ENVX (R-20241101-003)", "applied_at": "2026-12-25T04:39Z"}

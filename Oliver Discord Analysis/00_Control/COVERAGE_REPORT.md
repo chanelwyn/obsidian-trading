@@ -2,7 +2,7 @@
 title: Coverage Report
 type: control
 generated_by: 07_Scripts/validate.py --coverage
-generated: 2026-12-25T04:03Z
+generated: 2026-12-25T04:54Z
 ---
 # Coverage Report
 
@@ -40,7 +40,7 @@ Uncited Oliver messages are mostly date headers, emoji, greetings, bare links an
 | chart_records | 1,166 |
 | evidence | 2,574 |
 | evidence_superseded | 5 |
-| trades | 655 |
+| trades | 656 |
 | sessions | 227 |
 | qa_pairs | 57 |
 | documents | 17 |
@@ -61,6 +61,6 @@ Evidence by author role: {'oliver': 2310, 'student': 264}
 
 ## Corrections
 - Chart corrections applied: 199 (old-value mismatches 0).
-- Text corrections applied: 85; skipped (free-text analysis notes): 10.
+- Text corrections applied: 728; skipped (free-text analysis notes): 10.
 - Evidence ID remaps (document batches reusing chat anchors): 4.
 - Trades with more than one account (review channel primary): 26.

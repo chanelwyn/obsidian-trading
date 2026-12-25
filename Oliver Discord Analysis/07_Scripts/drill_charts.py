@@ -35,7 +35,7 @@ def chart_paths():
 
 
 def charts(task=None):
-    for spec in sorted(SPECS.glob("*.jsonl")):
+    for spec in sorted(SPECS.glob("P8-DRILL-*.jsonl")):  # the answer keys lie in the same folder
         if task and spec.stem != task:
             continue
         for row in read_jsonl(spec):

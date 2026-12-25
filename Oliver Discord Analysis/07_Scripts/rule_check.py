@@ -3,7 +3,7 @@
 
   rule_check.py --prepare DIR   write the working files for the checking agents:
                                 EVIDENCE.md (all holdout evidence, by trading date) and RULES_RC1.md to RULES_RC4.md
-  rule_check.py                 merge 06_Validation/Rule_Check/RC*.jsonl (and Audit.jsonl) into Holdout_Rule_Check.md
+  rule_check.py                 merge 06_Validation/Rule_Check/RC*.jsonl (and the audit files) into Holdout_Rule_Check.md
   rule_check.py --check         validate the result files and compare the page with a fresh build
   rule_check.py --audit-sample  print the items for the auditor: every 'contradicted' and 'not seen', plus a seeded random draw
   rule_check.py --save-items    write Rule_Check/Items.json (names of all items at the freeze) from the frozen commit
@@ -26,6 +26,7 @@ from common import DATA, OUTPUT_DIRNAME, VALIDATION, git, read_json, write_json
 
 RC = VALIDATION / "Rule_Check"
 PAGE = VALIDATION / "Holdout_Rule_Check.md"
+AUDITS = ("Audit.jsonl", "Audit_Final.jsonl")  # Phase 6 and the final audit (Phase 9)
 ITEMS = RC / "Items.json"
 VERDICTS = ("supported", "extended", "contradicted", "not_seen")
 STRENGTH = ("strong", "some", "thin", "none")
@@ -240,12 +241,18 @@ def load():
                 bad.append(f"{it}: contradicted without a counter item")
             rows[it] = r
     bad += [f"{it}: no verdict" for it in want if it not in rows]
-    audit = {a["item"]: a for a in jl(RC / "Audit.jsonl")} if (RC / "Audit.jsonl").exists() else {}
-    for it, a in audit.items():  # the auditor's verdict and corrected fields replace the first result
-        if it in rows and a.get("verdict") in VERDICTS and not a.get("agree"):
+    audit = {}
+    for name in AUDITS:  # an auditor's verdict and corrected fields replace the first result; the later audit wins
+        for a in jl(RC / name) if (RC / name).exists() else []:
+            it = a["item"]
+            audit[it] = a
+            if it not in rows or a.get("verdict") not in VERDICTS or a.get("agree"):
+                continue
+            first = rows[it].get("first_verdict") or rows[it]["verdict"]
             r = {**rows[it], "verdict": a["verdict"], "corrected": True, **{k: a[k] for k in ("support", "against", "new", "finding", "strength") if a.get(k) is not None}}
-            if a["verdict"] != rows[it]["verdict"]:
-                r["first_verdict"] = rows[it]["verdict"]
+            r.pop("first_verdict", None)
+            if a["verdict"] != first:
+                r["first_verdict"] = first
             rows[it] = r
             bad += [f"{it} (audit): {x} is not a holdout record" for x in (r.get("support") or []) + (r.get("against") or []) if x not in ids]
     return want, rows, audit, bad
@@ -289,7 +296,9 @@ def page():
         out.append(f"| {n} | {len(lst)} | " + " | ".join(str(cnt[n][v]) for v in VERDICTS) + " |")
     changed = [i for i in audit if rows.get(i, {}).get("first_verdict")]
     fixed = [i for i in audit if rows.get(i, {}).get("corrected") and i not in changed]
-    out += ["", f"An independent auditor re-checked {len(audit)} items (marked ✓) against the original messages. The verdict changed in {len(changed)} of them, and details were corrected in {len(fixed)} more." if audit else
+    each = [len(jl(RC / n)) if (RC / n).exists() else 0 for n in AUDITS]
+    out += ["", f"Independent auditors re-checked {len(audit)} items (marked ✓) against the original messages: {each[0]} in Phase 6 and {each[1]} in the final audit, some of them twice. "
+            f"The final verdict differs from the first one in {len(changed)} items, and details were corrected in {len(fixed)} more." if audit else
             "No auditor re-check has been recorded yet.", "", "## Master rules", "", head] + [line(i) for i in mr if i in rows]
     out += ["", "## Mandatory conditions of the setups", ""]
     for s in dict.fromkeys(want[i]["setup"] for i in sc):

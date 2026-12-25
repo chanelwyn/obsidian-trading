@@ -260,7 +260,7 @@ def picture(item, ident):
 
 
 def when_line(item):
-    return f"- **Time now:** {item['time_now']}\n" if item["time_now"] else "- **Time now:** the evening before; you see the daily chart only\n"
+    return f"- **Time now:** {item['time_now']}\n" if item["time_now"] else "- **Time now:** just before the open; you see the daily chart only\n"
 
 
 def drill_identify(cards):
@@ -314,6 +314,7 @@ def drill_pairs(pairs):
     t += ("12 pairs. The two charts of a pair look alike, but Oliver treated them differently. "
           "For each chart write side and action. Then write **one** sentence: what separates the two?\n\n"
           "- The sentence is the point of this drill. A right action with a wrong reason counts as wrong.\n"
+          "- The time given is the start of the last bar shown. That bar is complete.\n"
           "- Names and later bars are hidden. The key is [here](../Answer_Keys/Drill_Look_Alikes_Key.md).\n")
     for p in pairs:
         t += f"\n## {p['pair']}: {cap(tidy(p['theme']))}\n"

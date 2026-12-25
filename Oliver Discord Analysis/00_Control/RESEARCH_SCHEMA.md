@@ -139,6 +139,8 @@ Setup names: during extraction, record Oliver's own labels verbatim in `setup_la
  "evidence_ids":[],"chart_ids":[],"message_ids":[],"confidence":"MEDIUM","confidence_reason":""}
 ```
 
+Rules added in the final audit (December 2026): `market_context`, `selection_rationale`, `thesis` and `plan` hold only what was known at the decision; anything later goes to `hindsight_notes`. A trade that was considered and not taken gives its reason in `selection_rationale` as ‘Not taken: …’. `outcome.basis` is null when the result is unknown and no profit or loss is noted.
+
 - `sessions.jsonl` — one object per trading session touched by the batch:
 
 ```json

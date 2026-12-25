@@ -229,11 +229,16 @@ def short(s, n=300):
     return s if len(s) <= n else s[:n - 1] + "…"
 
 
+def seen(verdict, strength):
+    """Verdict of the later evidence, with the number of trading dates behind it."""
+    return verdict + {"strong": ", three or more dates", "some": ", two dates", "thin": ", one date only"}.get(strength, "")
+
+
 def card(r):
     """One setup on one page: what an answer needs. Everything else is in the --json form."""
     lines = [f"{r['setup_id']} [setup · {r['direction']} · confidence {r['confidence']} · parent {r['parent'] or '-'}] {r['name']}",
              f"  {short(r['definition'], 420)}", f"  why it should work: {short(r['thesis'], 420)}", "conditions:"]
-    lines += [f"  {c['id']} (later evidence: {c['later_verdict']}): {short(c['text'], 260)}" for c in r["mandatory_conditions"]] or ["  none"]
+    lines += [f"  {c['id']} (later evidence: {seen(c['later_verdict'], c['later_strength'])}): {short(c['text'], 260)}" for c in r["mandatory_conditions"]] or ["  none"]
     if r["preferences"]:
         lines += ["preferences, they never fail the setup:"] + [f"  {short(c['id'] + ': ' if c.get('id') else '', 40)}{short(c['text'], 260)}" for c in r["preferences"][:6]]
     for head, key, n in (("trigger", "entry_triggers", 4), ("cancelled by", "invalidation", 4), ("stop", "stop", 3),
@@ -268,7 +273,7 @@ def render(d, with_outcome):
                  f"  evidence: {', '.join((r['evidence_ids'] + r['trade_ids'])[:8]) or '-'} | {r['source_document']}"]
     elif d["type"] == "setup":
         lines = [f"{d['id']} [setup · {r['direction']} · {r['confidence']}] {r['name']}", f"  {short(r['definition'])}"]
-        lines += [f"  {c['id']} ({c['later_verdict']}): {short(c['text'], 200)}" for c in r["mandatory_conditions"]]
+        lines += [f"  {c['id']} ({seen(c['later_verdict'], c['later_strength'])}): {short(c['text'], 200)}" for c in r["mandatory_conditions"]]
         if r["open_conflicts"]:
             lines.append("  open conflicts: " + "; ".join(f"{c['id']} {short(c['conflict'], 90)}" for c in r["open_conflicts"]))
         lines.append(f"  {r['document']}")
@@ -276,7 +281,7 @@ def render(d, with_outcome):
         grade = r["status"] or r["confidence"]
         lines = [f"{d['id']} [{d['type']} · {grade} · stage {r['decision_stage']} · {r['holdout_status']}] {r['title']}",
                  f"  {short(r['principle'], 420)}",
-                 f"  later: {r['later_evidence']['verdict']}. {short(r['later_evidence']['note'], 220)}",
+                 f"  later: {seen(r['later_evidence']['verdict'], r['later_evidence']['strength'])}. {short(r['later_evidence']['note'], 220)}",
                  *([f"  limits: {short('; '.join(r['limitations']), 260)}"] if r["limitations"] and d["type"] != "contradiction" else []),
                  f"  evidence: {', '.join(r['supporting_evidence_ids'][:8]) or 'none cited'} | counter: {', '.join(r['counterexample_ids'][:5]) or '-'}"]
     return "\n".join(lines)
