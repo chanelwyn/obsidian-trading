@@ -119,10 +119,16 @@ def acr_verdicts() -> dict:
     sources += [(Path(r), "{} (synthesis)".format(Path(r).parent.name))
                 for r in sorted(glob.glob(str(INTERMEDIATE / "Synthesis" / "*" / "escalations.md")))]
     for rep, who in sources:
+        columns = None
         for line in rep.read_text(encoding="utf-8").splitlines():
+            if re.fullmatch(r"\|(\s*:?-+:?\s*\|)+", line.strip()):
+                columns = line.count("|") - 1
             m = re.match(r"\|\s*(ESC-\S+?-\d\d)(?=[\s|(])[^|]*\|[^|]*\|\s*([A-Z]+)", line)
             if m:
                 cells = [c.strip() for c in line.strip().strip("|").split("|")]
+                if columns and len(cells) != columns:
+                    raise SystemExit(f"{rep.parent.name}/{rep.name}: the row of {m.group(1)} has {len(cells)} cells, the "
+                                     f"table has {columns}; a '|' inside the text would cut the answer")
                 found.setdefault(m.group(1), []).append(
                     {"verdict": m.group(2), "report": rep.stem, "by": who,
                      "resolution": cells[-1][:1500] if cells else None})

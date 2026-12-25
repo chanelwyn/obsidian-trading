@@ -7,7 +7,7 @@ Usage:
 
 Checks: front matter present; KR/CON headings unique (and inside the given ranges); every EV-, IMG-,
 TRD-, SES- and message ID cited exists in the data; every KR-, CON-, CC-, CX- and SET- ID cited is defined; each KR block carries Classification, Confidence and
-Evidence lines. IDs of the holdout (trading dates from 2025-12-01) are allowed only
+Evidence lines; a sentence that calls an escalation open, unresolved or resolved agrees with 01_Data/Escalations*.jsonl. IDs of the holdout (trading dates from 2025-12-01) are allowed only
   - in documents with `holdout_status: includes_holdout`,
   - in lines that start with "- **Later evidence:**",
   - between <!-- later-evidence:start KEY --> and <!-- later-evidence:end KEY -->.
@@ -36,6 +36,10 @@ DEFINED_RX = {"KR": re.compile(r"\bKR-\d{4}\b"), "CON": re.compile(r"\bCON-\d{3}
               "CX": re.compile(r"\bCX-\d{4}\b"), "SET": re.compile(r"\bSET-[A-Z]+(?:-[A-Z]+)*(?:-M\d+)?\b")}
 LATER = re.compile(r"<!-- later-evidence:start ([\w-]+) -->.*?<!-- later-evidence:end \1 -->|^- \*\*Later evidence:\*\*[^\n]*$", re.S | re.M)
 STATUS = re.compile(r"^holdout_status: (\S+)", re.M)
+ESC_RX = re.compile(r"\bESC-[A-Za-z0-9-]+-\d{2}\b")
+ESC_WORDS = {"UNRESOLVED": re.compile(r"\b(?:unresolved|not (?:yet )?(?:re)?solved|not settled|under escalation|still (?:open|sought)|(?:stays?|remains?|is|are|left) open)\b"
+                                        r"|(?<!the )\bopen(?=\s*[);,.]| escalation| question)", re.I),
+             "RESOLVED": re.compile(r"(?<!un)(?<!not )(?<!not yet )\bresolved\b", re.I)}
 
 
 def ids_from(name, key):
@@ -53,6 +57,8 @@ def load_reference():
                             ("img", "Chart_Records", "img_id"), ("trd", "Trades", "trade_id"), ("ses", "Sessions", "session_id")):
         ref[kind] = ids_from(f"{name}.jsonl", key)
         ref["hold_" + kind] = ids_from(f"{name}_Holdout.jsonl", key) - ref[kind]
+    ref["esc"] = {r["escalation_id"]: r["status"] for name in ("Escalations.jsonl", "Escalations_Holdout.jsonl") if (DATA / name).exists()
+                  for r in map(json.loads, filter(str.strip, (DATA / name).open(encoding="utf-8")))}
     hm = json.loads((OUTPUT_DIR / "06_Validation" / "Holdout_Manifest.json").read_text(encoding="utf-8"))
     ref["hold_msg"] = {m for v in (hm.get("holdout_message_ids") or {}).values() for m in v}
     ref["hold_img"] |= set(hm.get("holdout_image_ids") or [])
@@ -66,6 +72,20 @@ def load_reference():
                       "CX": {r["id"] for r in lines("Counterexamples.jsonl")},
                       "SET": setups | {r["id"] for r in lines("Knowledge_Base.jsonl") if r["record_type"] == "setup_condition"}}
     return ref
+
+
+def wrong_escalations(text, status):
+    """Sentences whose words for the state of an escalation differ from the data. A word belongs to the last escalation ID
+    before it in the sentence, or else to the first one after it."""
+    wrong = []
+    for sentence in re.split(r"(?<=\.)\s+|\n", text):
+        ids = [(m.start(), m[0]) for m in ESC_RX.finditer(sentence)]
+        for said, rx in ESC_WORDS.items() if ids else ():
+            for m in rx.finditer(sentence):
+                esc = ([i for pos, i in ids if pos < m.start()] or [ids[0][1]])[-1]
+                if status.get(esc, said) != said:
+                    wrong.append(f"{esc} is {status[esc]}, the text says '{m[0]}': {sentence.strip()[:120]}")
+    return wrong
 
 
 def rng(s):
@@ -121,6 +141,10 @@ def check(path, ref, kr_range=None, con_range=None):
         unknown = sorted(set(rx.findall(text)) - ref["defined"][label])
         if unknown:
             errors.append(f"{len(unknown)} {label} IDs not defined: {unknown[:10]}")
+    unknown = sorted(set(ESC_RX.findall(text)) - set(ref["esc"]))
+    if unknown:
+        errors.append(f"{len(unknown)} escalation IDs not found: {unknown[:10]}")
+    errors += wrong_escalations(text, ref["esc"])
     print(f"{path.name}: KR {len(krs)}, CON {len(cons)}, EV {len(ev)}, IMG {len(img)}, TRD {len(trd)}, "
           f"SES {len(ses)}, msg {len(msg)}, {len(text):,} chars")
     for e in errors:

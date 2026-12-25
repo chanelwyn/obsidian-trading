@@ -34,10 +34,10 @@ How to read an entry:
 | ↳ [Capitulation long (downside capitulation, buy the turn) (SET-CAPITULATION-LONG)](Setups/SET-CAPITULATION-LONG.md) | long | HIGH | 52 (52) | 40 | 2024-11-06 to 2025-10-23 | 2 | 0 | 1 |
 | [Daily over-extended turn (SET-DAILY-OVEREXTENDED-TURN)](Setups/SET-DAILY-OVEREXTENDED-TURN.md) | either | HIGH | 76 (72) | 53 | 2019-11-06 to 2025-11-13 | 2 | 0 | 3 |
 | [ANTI (SET-ANTI)](Setups/SET-ANTI.md) | either | MEDIUM | 15 (15) | 8 | 2024-08-26 to 2025-10-07 | 2 | 0 | 2 |
-| [Bounce short (SET-BOUNCE-SHORT)](Setups/SET-BOUNCE-SHORT.md) | short | MEDIUM | 37 (35) | 21 | 2024-08-28 to 2025-10-23 | 3 | 0 | 3 |
+| [Bounce short (SET-BOUNCE-SHORT)](Setups/SET-BOUNCE-SHORT.md) | short | MEDIUM | 36 (34) | 20 | 2024-08-28 to 2025-10-23 | 3 | 0 | 3 |
 | [Classic reversal chart pattern (SET-REVERSAL-PATTERN)](Setups/SET-REVERSAL-PATTERN.md) | either | LOW | 12 (11) | 8 | 2024-08-19 to 2025-10-21 | 0 | 2 | 2 |
 | **continuation break** | | | | | | | | |
-| [Bouncy ball (SET-BOUNCY-BALL)](Setups/SET-BOUNCY-BALL.md) | either | MEDIUM | 137 (121) | 72 | 2024-09-05 to 2025-11-13 | 19 | 0 | 5 |
+| [Bouncy ball (SET-BOUNCY-BALL)](Setups/SET-BOUNCY-BALL.md) | either | MEDIUM | 137 (121) | 73 | 2024-09-05 to 2025-11-13 | 19 | 0 | 5 |
 | ↳ [Bouncy ball short (SET-BOUNCY-BALL-SHORT)](Setups/SET-BOUNCY-BALL-SHORT.md) | short | MEDIUM | 18 (15) | 13 | 2024-09-24 to 2025-09-30 | 3 | 0 | 3 |
 | ↳ [Bouncy ball long (SET-BOUNCY-BALL-LONG)](Setups/SET-BOUNCY-BALL-LONG.md) | long | MEDIUM | 17 (17) | 12 | 2024-09-11 to 2025-09-24 | 2 | 2 | 0 |
 | [Breakdown short (SET-BREAKDOWN-SHORT)](Setups/SET-BREAKDOWN-SHORT.md) | short | HIGH | 134 (127) | 108 | 2024-08-20 to 2025-10-23 | 16 | 0 | 5 |

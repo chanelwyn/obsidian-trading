@@ -51,7 +51,7 @@
 ## SET-ANTI · Lower high after the first big break
 **In one look:** a stretched run, a sharp pullback, then a weaker bounce that stalls below the high.
 - **Daily chart:** over-extended too, if possible. With only an intraday stretch he is less keen.
-- **Intraday, before the trigger:** a vertical run; a first large red bar through the fast average; a bounce that stays under the high.
+- **Intraday, before the trigger:** a vertical run; a first large red bar, often through the fast average (on PSKY, IMG-0952f436aae7, price was still above it at his first short); a bounce that stays under the high.
 - **At the trigger:** the bounce stalls under a line on smaller volume, then breaks the prior bar low.
 - **Not visible in the picture:** borrow, the tape at the lower high, and which day of the move it is.
 - **Fooled by:** a bounce after a long fall that is not a fresh lower high (IMG-5d79064f478a), and a tight pause that breaks upwards (IMG-d060b085dc8b; CC-027).
@@ -64,9 +64,9 @@
 - **Intraday, before the trigger:** the level marked before the open; price below it; a bounce back towards it or a row of lower highs.
 - **At the trigger:** the bounce stalls or is rejected at the level, then red bars leave it quickly.
 - **Not visible in the picture:** the refreshing ask he often leans on, borrow, news and the index.
-- **Fooled by:** price resting quietly on the level without rejection (IMG-55781d61384f), and a strong V-shaped bounce that looks like a breakout long (IMG-4e5854170128).
+- **Fooled by:** price resting quietly on the level without rejection (IMG-55781d61384f), and a strong V-shaped bounce that looks like a breakout long: he read BURU that way himself and missed the short (IMG-4e5854170128).
 - **Start with:** IMG-e7a3cb762fff (clean failure at a marked line; CC-004), IMG-3623653f4357 (the two boxes).
-- **How sure:** medium. Five picks. No rejected case is among them.
+- **How sure:** medium. Four picks. No rejected case and no look-alike is among them.
 
 ## SET-MULTIDAY-BREAKOUT · Strong day, quiet day, break
 **In one look:** a very strong high-volume day, a quiet rest, then the break of the rest day's high.
@@ -85,18 +85,18 @@
 - **At the trigger:** a weak bounce fails at the level (short), or price dips to it and reclaims it fast (long). A plan for the break of the day-one high can turn into this dip (IMG-195c5e350ace).
 - **Not visible in the picture:** day one's news, borrow and the plan made the night before.
 - **Fooled by:** a level that held yesterday and breaks today because price arrives sliding (IMG-d403378c0fef against IMG-2645f850466d).
-- **Start with:** IMG-a3d7ee4394ce (day-one low, weak bounce), IMG-f8f61c304f97 (day-one high turns to support).
+- **Start with:** IMG-a3d7ee4394ce (day-one low, weak bounce), IMG-f8f61c304f97 (a small range above the day-one high, then its break).
 - **How sure:** medium. Five picks. No losing day-two trade by him is documented; IMG-c22acfcb196d is poor handling, not a loss.
 
 ## SET-PULLBACK-LONG · Buy the dip inside an up-trend
 **In one look:** a strong up leg, then the first short, contained dip to a place where price paused before or to a rising average.
 - **Daily chart:** strength or a breakout helps; otherwise UNKNOWN from the intraday picture.
 - **Intraday, before the trigger:** rising highs and lows; the dip stays above VWAP or an earlier shelf; volume on the dip eases.
-- **At the trigger:** a small bar or a false break of the shelf that is taken back, giving a near stop. A big-volume dip (IMG-3bb7b127c941) still needs that proof.
+- **At the trigger:** a small bar or a false break of the shelf that is taken back, giving a near stop. A big-volume dip needs that proof: on IMG-3bb7b127c941 the last bar has gone under the shelf and is already back above it.
 - **Not visible in the picture:** buying on the tape, the index and the news.
 - **Fooled by:** the same dip in a falling stock (IMG-08c144b99c35): "don't call it pullback trade, call it on9 trade". A flat top with a weak dip may be a breakout instead (IMG-22572dc2e7d3).
 - **Start with:** IMG-4fff8ff4668c (first pullback to VWAP), IMG-5607d260f69d (two pullbacks in one move).
-- **How sure:** medium. Seven picks. No losing trade meeting every condition is documented; the NAK loss fails the trend condition.
+- **How sure:** medium. Seven picks. No losing trade meeting every condition is documented; the NAK loss (IMG-bd927bbd5595) fails the trend condition and is filed as a look-alike.
 
 ## SET-SUPPORT-LONG · Long at a level that holds
 **In one look:** price reaches a level known beforehand, fails to break it, and turns.

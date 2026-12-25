@@ -507,10 +507,10 @@
     "SET-BOUNCY-BALL-SHORT",
     "SET-OPENING-DRIVE-FAILED"
    ],
-   "evidence_count": 37,
-   "oliver_evidence_count": 35,
-   "trade_count": 21,
-   "chart_count": 33,
+   "evidence_count": 36,
+   "oliver_evidence_count": 34,
+   "trade_count": 20,
+   "chart_count": 32,
    "distinct_dates": 20,
    "first_seen": "2024-08-28",
    "last_seen": "2025-10-23",
@@ -518,10 +518,10 @@
     "unclear": 4,
     "taken": 11,
     "student_trade": 1,
-    "missed": 5
+    "missed": 4
    },
    "trade_direction": {
-    "short": 21
+    "short": 20
    },
    "later": {
     "evidence_count": 3,
@@ -653,7 +653,7 @@
     "2m",
     "1D",
     "1m",
-    "2m (multi-day)"
+    "5m"
    ],
    "related_setups": [
     "SET-BREAKDOWN-SHORT",
@@ -663,22 +663,22 @@
    ],
    "evidence_count": 137,
    "oliver_evidence_count": 121,
-   "trade_count": 72,
-   "chart_count": 103,
+   "trade_count": 73,
+   "chart_count": 104,
    "distinct_dates": 86,
    "first_seen": "2024-09-05",
    "last_seen": "2025-11-13",
    "trade_status": {
     "taken": 22,
     "unclear": 21,
-    "missed": 22,
+    "missed": 23,
     "student_trade": 3,
     "watched": 1,
     "rejected": 2,
     "hypothetical": 1
    },
    "trade_direction": {
-    "short": 42,
+    "short": 43,
     "long": 20,
     "both": 1,
     "unclear": 9
@@ -747,8 +747,8 @@
    "typical_timeframes": [
     "2m",
     "1D",
-    "1d",
-    "1m"
+    "5m",
+    "1d"
    ],
    "related_setups": [
     "SET-DAY-LOW-BREAKDOWN",
@@ -758,7 +758,7 @@
    "evidence_count": 18,
    "oliver_evidence_count": 15,
    "trade_count": 13,
-   "chart_count": 27,
+   "chart_count": 28,
    "distinct_dates": 17,
    "first_seen": "2024-09-24",
    "last_seen": "2025-09-30",
@@ -1191,7 +1191,7 @@
    "evidence_count": 51,
    "oliver_evidence_count": 51,
    "trade_count": 42,
-   "chart_count": 62,
+   "chart_count": 61,
    "distinct_dates": 36,
    "first_seen": "2024-09-11",
    "last_seen": "2025-10-06",
@@ -2088,7 +2088,7 @@
    ],
    "meaning": "Trend structure: higher lows, lower highs, lower lows, with or against the trend ('逆勢' = counter-trend).",
    "key_evidence_ids": [],
-   "label_occurrences": 59
+   "label_occurrences": 57
   },
   {
    "modifier_id": "MOD-SSR",
@@ -2910,10 +2910,10 @@
  ],
  "coverage": {
   "labels_total": 990,
-  "occurrences_total": 2895,
-  "occurrences_mapped_to_setups": 1843,
-  "occurrences_mapped_to_any": 2845,
-  "share_mapped_to_setups": 0.637,
+  "occurrences_total": 2894,
+  "occurrences_mapped_to_setups": 1842,
+  "occurrences_mapped_to_any": 2844,
+  "share_mapped_to_setups": 0.636,
   "share_mapped_to_any": 0.983,
   "labels_ge3_unmapped": 0,
   "unmapped_without_reason": 6

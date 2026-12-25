@@ -110,7 +110,7 @@ Ordered by how much a mistake would matter and how likely it is.
 | 5 | Fields ‘known before the decision’ in `01_Data/Trades.jsonl` | The final audit found hindsight in them, and 272 trades were corrected |
 | 6 | Trades of students counted as his | Eight were found late, by accident |
 | 7 | Cantonese quotes and their translations | They were made by AI models. The original text stands next to each |
-| 8 | Prices and times read from pictures | A second look at chart records found a material error in 1 of 15 (pilot) and 4 of 30 (Phase 6). Those were corrected; most records had no second look |
+| 8 | Prices and times read from pictures | A second look at chart records found a material error in 1 of 15 (pilot) and 4 of 30 (Phase 6). In the chart library, 22 of 140 notes had one. Those were corrected; most of the other records had no second look |
 | 9 | The 17 blind-test cases with a doubtful point | `06_Validation/Blind_Test/Found_Later.json` |
 
 ## A plan that works

@@ -29,7 +29,7 @@ The short form is the original use of the name: after a drop (an opening flush, 
 | Evidence (label-matched) | 18 records (15 Oliver, 3 student) on 16 dates; Oliver's: 11 retrospective, 4 during execution |
 | Trades (label-matched) | 13: taken 6, missed 4, watched 1, rejected 1, student 1 (12 short records; the thirteenth is the NU 2024-11-14 support long, which carries the label) |
 | Trades with a documented result (label-matched) | 3 of 13 (MNSO and ZIM wins; one student win) |
-| Short trades under the parent label | 42: taken 17, missed 11, unclear 9, rejected 2, watched 1, student 1, hypothetical 1; 8 with a result (7 Oliver wins, 1 student win); 34 of 42 without a documented result |
+| Short trades under the parent label | 43: taken 17, missed 12, unclear 9, rejected 2, watched 1, student 1, hypothetical 1; 8 with a result (7 Oliver wins, 1 student win); 35 of 43 without a documented result |
 | Chart records (label-matched) | 28 |
 | Overall confidence | MEDIUM (definition HIGH; selection rule MEDIUM, stated once directly) |
 
@@ -128,7 +128,7 @@ As in the parent entry (section 13): price rejection at the level (GPUS 0.55, NU
 
 - Trail with the 2-minute bar high ("ride with 2 min bar high", APLD). [EXPLICIT · MEDIUM] EV-R-20250416-016-a
 - Lance's split on ASTS: half at breakeven, half with a stop at the 2-minute bar high; Oliver could not hold that stock because of its spread. [EXPLICIT · LOW] EV-R-20240906-002-b, EV-R-20240906-002-c
-- UNKNOWN — initial stop price or distance for any bouncy-ball short (searched: stop fields of the 42 short trade records; topic_risk digest for "bouncy"). The base high or lower high is the natural reference for anticipation entries (SES), but Oliver does not say so.
+- UNKNOWN — initial stop price or distance for any bouncy-ball short (searched: stop fields of the 43 short trade records; topic_risk digest for "bouncy"). The base high or lower high is the natural reference for anticipation entries (SES), but Oliver does not say so.
 
 ## 15. Risk considerations
 
@@ -194,7 +194,7 @@ The bounce short ([SET-BOUNCE-SHORT](SET-BOUNCE-SHORT.md)) enters into the lower
 
 ## 23. Missed opportunities
 
-The short misses with Oliver's words and charts are in the [parent table](SET-BOUNCY-BALL.md#23-missed-opportunities): NIO, APLD, TIGR, TPST, DJT, NU, OKLO, UPS, SERV, BMBL, ABR, GME (direction not stated) and YYAI. The label-matched ones:
+The short misses with Oliver's words and charts are in the [parent table](SET-BOUNCY-BALL.md#23-missed-opportunities): NIO, APLD, TIGR, TPST, DJT, NU, OKLO, UPS, SERV, BMBL, ABR, GME (direction not stated), PLUG and YYAI. The label-matched ones:
 
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
@@ -242,7 +242,7 @@ As in the parent entry (section 24) for the daily, premarket, day-2, index and r
 | Stops and exits | LOW | Only the 2-minute bar trail; no initial stop prices |
 | Examples | MEDIUM | Six documented wins, all chosen by him; failures aggregate or inferred |
 
-- 11 of the 15 label-matched Oliver records are retrospective; of the 42 short trade records under the parent label, 34 have no result.
+- 11 of the 15 label-matched Oliver records are retrospective; of the 43 short trade records under the parent label, 35 have no result.
 - The child's label filter misses most short bouncy balls; read the parent for the full set.
 - The JOBY selection rule is from a single after-hours answer; its scope (does "gap down" include gap-downs into support?) is resolved only by combining it with other dates (CON-229).
 

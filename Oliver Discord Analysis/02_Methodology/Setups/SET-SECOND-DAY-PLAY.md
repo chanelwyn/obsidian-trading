@@ -89,7 +89,7 @@ It was a named playbook item from August 2024 ("Playbook: Seond day play"), and 
 - **Long forms seen on Day 2:**
   - A gap up with a well-trending premarket, then a break of the premarket high (Unity). [EXPLICIT · MEDIUM] EV-R-20240914-004-a
   - A gap above the Day-1 high with the premarket in a small range just below its high (CAPR). [EXPLICIT · MEDIUM] EV-R-20240926-017-a
-  - Consolidation above the Day-1 high (TIGR). On the chart the open dips under the Day-1-high line, reclaims it and steps up. [EXPLICIT · MEDIUM] EV-R-20241005-004-a · IMG-f8f61c304f97
+  - Consolidation above the Day-1 high (TIGR). On the chart the open dips under the Day-1-high line and reclaims it; a small range above the line follows, and its break is the first circle. [EXPLICIT · MEDIUM] EV-R-20241005-004-a · IMG-f8f61c304f97
   - A break of the Day-1 high (PRQR 4.12; the CAN plan, 0.98-0.99). [EXPLICIT · MEDIUM] EV-R-20241018-007-a, EV-R-20250716-004-a
   - A tight opening range on Day 2 of a daily drop, then its breakout (BURU, flat high near 0.38, target 0.40). [EXPLICIT · MEDIUM] EV-R-20251016-043-a
 - **Short forms seen on Day 2:**
@@ -100,7 +100,7 @@ It was a named playbook item from August 2024 ("Playbook: Seond day play"), and 
 
 ## 8. Visual recognition characteristics
 - **IQ 2-minute, 2024-08-23 (inspected).** The prior session ends in the 2.56-2.67 area and the premarket is flat near 2.63-2.66. The 09:30 bar drops to about 2.51. A small bar bounces at a circled red line near 2.50, then long red bars fall to about 2.31 on rising volume. [OBSERVED · HIGH] EV-R-20240826-009-a · IMG-a3d7ee4394ce
-- **TIGR 2-minute, 2024-10-04 (inspected).** A red horizontal line near 9.5 marks the Day-1 high. After hours price spiked to about 10.6 and faded. The Day-2 open dips briefly under 9.5 and reclaims it. Price then steps up through circled small consolidations to about 11.2. [OBSERVED · HIGH] EV-R-20241005-004-a · IMG-f8f61c304f97
+- **TIGR 2-minute, 2024-10-04 (inspected).** A red horizontal line near 9.5 marks the Day-1 high. After hours price spiked to about 10.6 and faded. The Day-2 open dips to about 9.24 and quickly reclaims 9.5. For about forty minutes price then holds between two short red lines at about 9.70 and 9.97. The first circle is the break of 9.97 at about 10:50, on the heaviest bar; the others mark a retest and two later breaks on the way to about 11.2. [OBSERVED · HIGH] EV-R-20241005-004-a · IMG-f8f61c304f97
 - **PRQR 2-minute, 2024-10-17 (inspected).** Day 1 rallies from about 1.9 to the 4.12 line, which is drawn. On Day 2 price opens near 3.4 and spikes through 4.12 (circled) to about 4.6. It then holds just above 4.12 for the rest of the session. [OBSERVED · HIGH] EV-R-20241018-007-a · IMG-c22acfcb196d
 - **Per chart records (not re-inspected):** CAN's 15-minute Day-2 plan chart (IMG-195c5e350ace); GPUS Day 2 on the daily and 15-minute charts (IMG-968b88014eb9, IMG-b96211b304b5); BURU's tight opening range (IMG-f3b5ba03e994). [OBSERVED · MEDIUM]
 

@@ -99,7 +99,7 @@ Oliver's four points (2025-01-21), as stated. Points 1-3 are restated in other w
 
 ## 13. Invalidation conditions
 - No invalidation rule is stated for ANTI itself. UNKNOWN — not documented (searched: ANTI digest; Oliver evidence with "anti", "lower high", "stop", "risk").
-- In the PSKY trade the first short was flattened on a break of the prior bar high and re-entered on the next breakdown (chart reading by the extraction agent; the exact bars are still under escalation ESC-VB-R-2025-08-a-01). [OBSERVED · LOW] TRD-20250813-PSKY-03 · Charts: IMG-0952f436aae7
+- In the PSKY trade he flattened the first short when a bar broke the high of the bar before it ("that break prior bar high so that i flat all") and shorted the next breakdown. On his chart the first short stands near 16.8, the exit bar at 13:28 and the second short near 16.0. [EXPLICIT · MEDIUM] EV-R-20250814-033-a, EV-R-20250814-029-a · Charts: IMG-0952f436aae7
 - A bounce that exceeds the earlier spike high defeats the lower-high idea (RR, 2025-09-25: the bounce passed the first spike high, "then now you think, what am i doing.."). [EXPLICIT · MEDIUM] EV-R-20250925-051-a · Charts: IMG-5d79064f478a
 
 ## 14. Stop placement
@@ -190,7 +190,7 @@ Trades with no documented result (counted, not listed): 5 of 8 — RGTI spots 2-
 - Definition: MEDIUM-HIGH. The four points are explicit and checked in the original messages (R-20250122-022 to R-20250122-040); points 1-3 recur on two later dates.
 - Conditions: MEDIUM. Daily over-extension as a preference rests on one retrospective statement.
 - Entries: MEDIUM. Spot ranking is explicit but from one post; only PSKY shows a planned entry carried out.
-- Exits and stops: LOW. No ANTI-specific stop or target rule; PSKY exits are partly reconstructed from a chart under escalation.
+- Exits and stops: LOW. No ANTI-specific stop or target rule; PSKY exits are partly reconstructed from his chart marks.
 - Examples: LOW. 3 of 8 linked trades have a documented result, one of them (RR) is a disputed member and one (PDD) is a pre-name long mirror.
 - Limits: all 15 Oliver items are retrospective or post-outcome accounts; 5 trading dates; the label "Anti" is ambiguous in titles (CON-215).
 
@@ -241,7 +241,7 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 ## Open questions and evidence gaps
 - What does "Anti" mean in the UAA and RR titles (CON-215)? The UAA review is on Patreon only.
 - No stop, target or size rule specific to ANTI; whether the low-volume bounce (point 4) is checked in practice is not documented.
-- PSKY entry and exit bars remain under ESC-VB-R-2025-08-a-01 and ESC-TB-R-2025-08-a-01 (chart-dependent; for the advanced chart reviewer).
+- The PSKY entries and the first exit were read from his chart marks (ESC-VB-R-2025-08-a-01 and ESC-TB-R-2025-08-a-01, resolved). The exit of the second short is not marked, and no fill is stated.
 - The later months are covered in section 28.
 
 ## Related documents

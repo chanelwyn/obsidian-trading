@@ -86,6 +86,9 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 | P8-LIB-2 | visual-chart-analyst | sonnet | high | custom | 2026-12-24T18:52 | 2026-12-24T23:05 | COMPLETED | draft; ID, quotation, link and privacy checks pass; coordinator review follows |
 | P8-PACK | data-engineer | sonnet | medium | custom | 2026-12-24T23:12 | 2026-12-25T00:00 | COMPLETED | 49 of 49 charts reproduced pixel by pixel |
 | P9-ACR-V | advanced-chart-reviewer | opus |  | custom | 2026-12-25T05:38 | 2026-12-25T06:51 | COMPLETED | 36 of 140 library entries checked on the pictures: 9 pass, 16 minor, 10 partial, 1 fail; 9 material; fixes applied |
+| P9-ACR-V2 | advanced-chart-reviewer | opus |  | custom | 2026-12-25T06:58 | 2026-12-25T11:28 | COMPLETED | 35 of the other 104 library entries: 3 pass, 26 with a detail to fix, 6 partly wrong; 4 material; 109 edits, all checked |
+| P9-ACR-V3 | advanced-chart-reviewer | opus |  | custom | 2026-12-25T06:58 | 2026-12-25T11:28 | COMPLETED | 35 entries: 1 pass, 30 with a detail to fix, 3 partly wrong, 1 on the wrong page; 2 material; 133 edits, all checked by  |
+| P9-ACR-V4 | advanced-chart-reviewer | opus |  | custom | 2026-12-25T06:58 | 2026-12-25T11:28 | COMPLETED | 34 entries: 27 with a detail to fix, 5 partly wrong, 2 on the wrong page; 7 material; 141 edits, all checked by the coor |
 | P9-AUD-D1 | independent-auditor | opus |  | custom | 2026-12-25T04:11 | 2026-12-25T04:23 | COMPLETED |  |
 | P9-AUD-D2 | independent-auditor | opus |  | custom | 2026-12-25T04:11 | 2026-12-25T04:23 | COMPLETED |  |
 | P9-AUD-E | independent-auditor | opus |  | custom | 2026-12-25T04:11 | 2026-12-25T04:23 | COMPLETED |  |
@@ -274,5 +277,5 @@ Generated from `TASK_QUEUE.json`. One row per agent run. `via` = how the agent w
 
 ## Status counts
 
-- COMPLETED: 224
+- COMPLETED: 227
 - VERIFIED: 2

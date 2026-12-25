@@ -24,11 +24,11 @@ The setup: [SET-MULTIDAY-BREAKOUT](../../02_Methodology/Setups/SET-MULTIDAY-BREA
 
 ![DVLT, 25 September 2025, 1D and 60m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-8119ef101822414e.png)
 
-- **Decision point:** The circled break of the line near 0.70 on day three, on the 60-minute panel.
-- **Visible then:** Long daily downtrend, then day one: a tall green bar on the largest volume, closing near its high. Day two: a small bar. The 60-minute shows a flat range under about 0.70.
+- **Decision point:** The circled break of the line near 0.71 on day three, on the 60-minute panel.
+- **Visible then:** Long daily downtrend, then day one: a tall green bar on the largest volume, closing near its high. Day two: a small bar. The 60-minute shows a quiet sag from about 0.69 to 0.61 under his line near 0.71.
 - **Afterwards:** A vertical run to about 0.97, into the falling 200-day average.
 - **Notice:** Count the days: a strong high-volume day, a quiet day, then the break of the quiet day's ceiling.
-- **Caution:** The daily day-three bar is drawn complete. At the break it was short. This is a study chart; no trade or fill is stated.
+- **Caution:** The picture was saved near noon on day three: that daily bar is unfinished and already holds the run. At the break it was short. This is a study chart; no trade or fill is stated.
 - **Record:** TRD-20250925-DVLT-01: the record does not say whether he traded it; result not stated. EV-R-20250926-022-a
 
 ### RXRX, 6 June 2025 · IMG-104c47f649b1
@@ -46,12 +46,12 @@ The setup: [SET-MULTIDAY-BREAKOUT](../../02_Methodology/Setups/SET-MULTIDAY-BREA
 
 ![CAN, 16 July 2025, 1D chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-e0e066b108fd22a9.png)
 
-- **Decision point:** The day-three open just above the 0.93 line.
-- **Visible then:** Long base, a day-one breakout bar to about 0.97 on the largest volume, a red day two with its high at the 0.93 line. Day three opens above it.
+- **Decision point:** The day-three open just above the 0.93 line. His entry is the break of the premarket and opening high at 0.95 ([IMG-72510d69fc4d](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-fe3d2fae83497766.png)).
+- **Visible then:** Long base, a day-one breakout bar to about 0.97 on the largest volume, a red day two with its high at the 0.93 line. Day three gaps up from 0.87 and opens just above it.
 - **Afterwards:** Wick to 0.998, just over the 0.98 line, then a close near 0.964.
 - **Notice:** Two levels are set in advance: the pullback day's high to hold and day one's high as the first target.
 - **Caution:** The third bar is finished in the picture. The break of day one's high did not hold to the close.
-- **Record:** TRD-20250716-CAN-01: the record does not say whether he traded it; result not stated. EV-R-20250717-005-a
+- **Record:** TRD-20250716-CAN-01: the record does not say whether he traded it; result not stated. EV-R-20250717-005-a, EV-R-20250717-008-a, EV-R-20250717-011-a
 
 ## Second day play
 
@@ -64,20 +64,20 @@ The setup: [SET-SECOND-DAY-PLAY](../../02_Methodology/Setups/SET-SECOND-DAY-PLAY
 - **Decision point:** The circled small bounce at 2.50, about 09:34-09:36.
 - **Visible then:** Day one closed weak near 2.6. Premarket flat at 2.62-2.66. The open drops to about 2.51, a small bounce fails at the 2.50 line.
 - **Afterwards:** Long red bars to about 2.31 by 09:46 on rising volume.
-- **Notice:** Alert set at the day-one low; the entry comes when a weak bounce there fails.
+- **Notice:** Alert set at 2.50, just under the day-one low (2.53); the entry comes when a weak bounce there fails.
 - **Caution:** Day one's bad news and daily support break are not visible here. No fill price is stated.
-- **Record:** TRD-20240823-IQ-01: the record does not say whether he traded it; result not stated. EV-R-20240826-007-a, EV-R-20240826-009-a
+- **Record:** TRD-20240823-IQ-01: the record does not say whether he traded it; result not stated. EV-R-20240826-007-a, EV-R-20240826-009-a, EV-R-20240826-006-a
 
 ### PRQR, 17 October 2024 · IMG-c22acfcb196d
 
 ![PRQR, 17 October 2024, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-c03200b3f307bb01.png)
 
-- **Decision point:** He says he bought near 3.75 on day two, below the 4.12 day-one high.
-- **Visible then:** Day one: a run from about 2 closing near 4.12. Day two opens near 3.45 and drives up towards the line.
+- **Decision point:** The circle on the 4.12 day-one high, about 09:53: the "breakout day 1 high entry". He had bought earlier, near 3.75 ([IMG-085d0a5c434e](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-5049a356e4fca1b0.png)).
+- **Visible then:** Day one: a run from about 2 closing near its high of 4.12. Day two opens near 3.45 and drives up towards the line.
 - **Afterwards:** Through 4.12 to about 4.6, back to 4.0, then held above 4.12. He says he earned little.
 - **Notice:** The idea worked; the handling did not. He blamed not trailing with the 2-minute bar low.
 - **Caution:** This is not a losing trade. Two full days on one panel make the bars too small to show a 2-minute trail.
-- **Record:** TRD-20241017-PRQR-01: he traded it; result: win, stated by him. EV-R-20241018-007-a, EV-R-20241018-009-a, EV-R-20241018-012-a
+- **Record:** TRD-20241017-PRQR-01: he traded it; result: win, stated by him. EV-R-20241018-007-a, EV-R-20241018-009-a, EV-R-20241018-012-a, EV-R-20241018-005-a
 
 ### CAN, 15 July 2025 · IMG-195c5e350ace
 

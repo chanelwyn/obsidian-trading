@@ -30,10 +30,10 @@ The setup: [SET-CAPITULATION-LONG](../02_Methodology/Setups/SET-CAPITULATION-LON
 
 - **Decision point:** At about 09:44, the last bar on the drawn line near 1.04.
 - **Visible then:** Fast drive from about 1.21 to 1.04 in seven bars into daily support. Volume up to about 1.3M, then 816K; the last bar is tiny. No doubled final bar.
-- **Afterwards:** Status line (10:22) shows 0.95: the line gave way. He waited for a bouncy ball and graded the short A+.
-- **Notice:** A fast leg into a level can end in a base instead of a bounce. Wait to see the first reaction.
+- **Afterwards:** Status line (10:22) shows 0.95: the line gave way after a base at 1.05-1.07. The real flush came then, to 0.90 at 10:20 on 2.0M ("super capitulation", [IMG-c7c4ac0baac8](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-38ab5ea452a2bbb4.png)). He graded the bouncy ball and the capitulation A+.
+- **Notice:** A fast leg into a level can end in a base instead of a bounce. Wait to see the first reaction. His words here: "too over extended, wait it bouncy ball".
 - **Caution:** The picture stops exactly at support and invites a buy. No fill or result of his short is stated.
-- **Record:** TRD-20260318-NFE-01: the record does not say whether he traded it; result not stated. EV-R-20260319-004-a, EV-R-20260319-006-a, EV-R-20260319-008-a
+- **Record:** TRD-20260318-NFE-01: the record does not say whether he traded it; result not stated. EV-R-20260319-004-a, EV-R-20260319-006-a, EV-R-20260319-008-a, EV-R-20260319-014-a, EV-R-20260319-001-a
 
 ## Bouncy ball
 
@@ -64,9 +64,9 @@ The setup: [SET-BOUNCY-BALL-SHORT](../02_Methodology/Setups/SET-BOUNCY-BALL-SHOR
 
 - **Decision point:** The red arrow on the flat base at ~1.06, about 10:10.
 - **Visible then:** A fast drive from 1.21 to 1.03, then about twelve tiny bars at 1.05-1.07 while the fast average comes down to them and volume dries up.
-- **Afterwards:** Not drawn past the base. The status line shows 10:42 near 0.99.
+- **Afterwards:** Not drawn past the base. [IMG-c7c4ac0baac8](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-38ab5ea452a2bbb4.png) shows the break at 10:12 and a fall to about 0.90 by 10:20. The status line shows 10:42 near 0.99.
 - **Notice:** His best version: the base drifts sideways into the average and volume becomes very small.
-- **Caution:** No VWAP legend on this capture. The status line gives away the break. The daily was a downtrend, with no gap down.
+- **Caution:** No legend here: the line that starts at 09:30 is VWAP, the lowest line is the fast average. The status line gives away the break. The daily was a downtrend, with no gap down.
 - **Record:** TRD-20260318-NFE-01: the record does not say whether he traded it; result not stated. EV-R-20260319-008-a, EV-S-20260319-056-a
 
 ### LAES, 16 March 2026 · IMG-91e0d380bd7d
@@ -75,12 +75,12 @@ The setup: [SET-BOUNCY-BALL-SHORT](../02_Methodology/Setups/SET-BOUNCY-BALL-SHOR
 
 ![LAES, 16 March 2026, 2m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-c4fb5565dfb64cae.png)
 
-- **Decision point:** The red mark at about 13:50, leaving the drawn midday range.
+- **Decision point:** The red mark at about 13:54, leaving the drawn midday range.
 - **Visible then:** A news-day downtrend, then nearly an hour of tiny bars between two drawn lines at about 3.21-3.27 under the averages.
-- **Afterwards:** A break to about 3.04, then a recovery to 3.17.
-- **Notice:** It can form at midday. He called it good but there were no shares to short.
+- **Afterwards:** A break to about 3.04, then a recovery to 3.17. The day closed at 3.20 ([IMG-61876a99cca8](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-97edd39e51d7438f.png)), back at the lower line.
+- **Notice:** It can form at midday. He called it good but there were no shares to short, and repairing a platform update made him miss all trades that day.
 - **Caution:** Borrow is invisible: the picture looks fully tradable. No VWAP is drawn on this platform.
-- **Record:** TRD-20260316-LAES-01: he did not get in; no result to report. EV-R-20260317-021-a
+- **Record:** TRD-20260316-LAES-01: he did not get in; no result to report. EV-R-20260317-021-a, EV-R-20260317-001-a
 
 ## Bouncy ball long
 
@@ -93,11 +93,11 @@ The setup: [SET-BOUNCY-BALL-LONG](../02_Methodology/Setups/SET-BOUNCY-BALL-LONG.
 ![KITT, 9 December 2025, 2m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-5bd8e099fae83354.png)
 
 - **Decision point:** The circled small bar under the 0.97 line, about 09:54.
-- **Visible then:** A fast opening run to 0.97, a pullback to 0.92, one large bar back up, then a tiny pause bar just under the level.
-- **Afterwards:** Nothing: the capture is cut at the decision.
+- **Visible then:** A fast opening run to 0.97, a pullback to 0.92, one large bar back up, then a tiny pause bar just under the level, which is also yesterday's key level.
+- **Afterwards:** Nothing here: the capture is cut at the decision. [IMG-91975b7fc12a](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-03567c6cdf1483a7.png) shows the next bar break 0.97 and price near 1.12 by 10:02.
 - **Notice:** Here the base is one small bar. He calls it the key to setting up the long.
-- **Caution:** Status line shows 18:14 at 1.07, the evening price. The later chart is [IMG-91975b7fc12a](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-03567c6cdf1483a7.png).
-- **Record:** TRD-20251209-KITT-01: the record does not say whether he traded it; result not stated. EV-R-20251210-002-a, EV-R-20251210-007-a
+- **Caution:** Status line shows 18:14 at 1.07, the evening price. He names the setup but states no trade of his own.
+- **Record:** TRD-20251209-KITT-01: the record does not say whether he traded it; result not stated. EV-R-20251210-002-a, EV-R-20251210-007-a, EV-R-20251210-005-a
 
 ## Breakout long
 
@@ -110,11 +110,11 @@ The setup: [SET-BREAKOUT-LONG](../02_Methodology/Setups/SET-BREAKOUT-LONG.md). C
 ![UAMY, 30 January 2026, 2m and daily chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20my-students.txt_Files/image-5d2d838eddba532e.png)
 
 - **Decision point:** The student's up-triangle at about 9:39, above the premarket line near 8.27.
-- **Visible then:** Thin premarket near 7.9-8.1, then a straight climb from the open through the premarket level with no flag or pullback. Daily: fallen from a January peak back towards the average.
+- **Visible then:** Thin premarket near 7.9-8.1, then a straight climb from the open through the premarket level with no flag or pullback. Daily: fallen from a peak near 12.3 to about 8, already under the short average.
 - **Afterwards:** A top near 8.55 at about 9:50, a down-triangle near 8.37, then a slide below 7.85.
-- **Notice:** Oliver rated this low expected value: a straight run into the break with no flag, and nothing on the daily to buy.
+- **Notice:** Oliver rated this low expected value: a straight run into the break with no flag, and nothing on the daily to buy. He rarely chases after one wave up.
 - **Caution:** A student's chart with the student's own notes and markers, not Oliver's trade. The daily panel already includes the day's close.
-- **Record:** TRD-20260130-UAMY-01: a student's trade or idea; result not stated. EV-S-20260131-031-a, EV-S-20260131-033-a
+- **Record:** TRD-20260130-UAMY-01: a student's trade or idea; result not stated. EV-S-20260131-031-a, EV-S-20260131-033-a, EV-S-20260131-032-a
 - **Why here:** A student traded it. Oliver explained why he would not have.
 
 ## Opening range breakout / breakdown
@@ -128,11 +128,11 @@ The setup: [SET-OPENING-RANGE-BREAK](../02_Methodology/Setups/SET-OPENING-RANGE-
 ![OLMA, 9 March 2026, 2m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-f8b83cb0a8997ff6.png)
 
 - **Decision point:** The circled break of 14.0 on the 09:38 bar.
-- **Visible then:** A premarket climb from about 12 to 14, then four bars holding between about 13.4 and 14.1 after the open.
+- **Visible then:** A premarket climb from about 12 to 14, then four bars after the open with bodies between about 13.4 and 13.8 and wicks from 13.0 to 14.1.
 - **Afterwards:** A run to about 15 by 09:42.
-- **Notice:** Long, on a day that gapped down hugely. The side that broke was traded.
+- **Notice:** Long, on a day that gapped down hugely. He had alerts at 14 and 13 and took the side that broke.
 - **Caution:** The daily gap is on [IMG-e41206685fc9](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-6063d85abc51137d.png), not on this panel.
-- **Record:** TRD-20260309-OLMA-01: he traded it; result not stated. EV-R-20260310-020-a, EV-R-20260310-023-a
+- **Record:** TRD-20260309-OLMA-01: he traded it; result not stated. EV-R-20260310-020-a, EV-R-20260310-023-a, EV-R-20260310-014-a, EV-R-20260310-025-a
 
 ### OLMA, 9 March 2026 · IMG-d1df3fb4179e
 
@@ -173,10 +173,10 @@ The setup: [SET-TRAPPED-GAP](../02_Methodology/Setups/SET-TRAPPED-GAP.md). Chart
 
 - **Decision point:** The circled open of 17 March, just under the line.
 - **Visible then:** Known at the open: the price is below the assumed stop line after the breakout day.
-- **Afterwards:** A long red day to about 11.4 on volume several times any earlier bar.
+- **Afterwards:** A long red day to about 11.4 on about 65M shares, nearly three times the biggest earlier bar.
 - **Notice:** The gap lands just under the stops, not far under: his case 1, where holders sell at once.
-- **Caution:** A finished daily bar. No intraday chart, entry price or time exists for this trade.
-- **Record:** TRD-20260317-TME-01: he traded it; result: win, stated by him. EV-R-20260318-015-a, EV-R-20260318-023-a
+- **Caution:** A finished daily bar. No intraday chart or entry price exists. He names only the moment: the NYSE open, about 9:30 to 9:31.
+- **Record:** TRD-20260317-TME-01: he traded it; result: win, stated by him. EV-R-20260318-015-a, EV-R-20260318-023-a, EV-R-20260318-019-a
 
 ### DVLT, 19 March 2026 · IMG-df27c344465e
 
@@ -198,11 +198,11 @@ The setup: [SET-TRAPPED-GAP](../02_Methodology/Setups/SET-TRAPPED-GAP.md). Chart
 ![DVLT, 19 March 2026, 2m chart](../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-6b20d65190b71b12.png)
 
 - **Decision point:** The 09:30 bar through ~0.78.
-- **Visible then:** The same lower highs and flat low as the premarket view, up to the bell.
+- **Visible then:** An evening crash from 0.94 to 0.67, a recovery to 0.91 by 07:00, then falling highs above a floor near 0.78 up to the bell (marked on [IMG-df27c344465e](#dvlt-19-march-2026--img-df27c344465e)).
 - **Afterwards:** One large red bar to about 0.71 and a low near 0.69 by 09:32, on huge volume.
-- **Notice:** The break comes in the first bar with no pause and no opening drive to wait for.
+- **Notice:** The open at 0.79 lies under the breakout day's low of 0.86, where he places the buyers' stops. The break of 0.78 comes in the first bar, with no pause.
 - **Caution:** No entry, stop or cover is marked or stated. He calls it easy money after the fact.
-- **Record:** TRD-20260319-DVLT-01: he traded it; result: win, stated by him. EV-R-20260320-012-a
+- **Record:** TRD-20260319-DVLT-01: he traded it; result: win, stated by him. EV-R-20260320-012-a, EV-R-20260320-007-a, EV-R-20260320-010-a
 
 ## What they add to the guide
 

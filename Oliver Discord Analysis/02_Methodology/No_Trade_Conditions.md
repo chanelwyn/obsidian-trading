@@ -371,7 +371,7 @@ Three contradictions are recorded here. Related ones recorded elsewhere: CON-040
 7. **Day of week:** two remarks ("monday without news"; "星期5無乜選擇", a Friday without much choice) and no rule.
 8. **The November 2025 move towards swing trading**, with a day-trading cap of about 200 USD (KR-0701), sits at the end of the training window. It did not last: by March 2026 he had put swings aside (KR-1333).
 9. **Chart-dependent outcomes:** the after-the-fact column of Table 1 relies on Oliver's words and on chart records; only the PSKY and OPEN images were inspected for this document. Chart-based outcome readings could go to the advanced-chart-reviewer if a principle comes to depend on them.
-10. **Escalations:** ESC-TB-R-2025-02-a-02 and ESC-TB-R-2025-05-a-02 are answered in [escalations.md](../08_Intermediate/Synthesis/P5-NOTRADE/escalations.md); ESC-TB-R-2025-07-a-01 (the CRCL review date) stays open and does not change the broker-restriction reading in KR-0706.
+10. **Escalations:** ESC-TB-R-2025-02-a-02 and ESC-TB-R-2025-05-a-02 are answered in [escalations.md](../08_Intermediate/Synthesis/P5-NOTRADE/escalations.md); ESC-TB-R-2025-07-a-01 (the CRCL review date) is resolved, the review belongs to 24 June 2025, and does not change the broker-restriction reading in KR-0706.
 
 <!-- later-evidence:start topic -->
 ## Later evidence (December 2025 to June 2026)

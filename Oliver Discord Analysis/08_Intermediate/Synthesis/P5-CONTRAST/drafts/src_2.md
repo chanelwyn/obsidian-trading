@@ -113,7 +113,7 @@ Pairs of breakout attempts, mostly on the same ticker and day, where one worked 
 ### CC-013 · FUBO: the first $5 break versus the re-entry after a shallow pullback
 - **Setups:** {{SET-BREAKOUT-LONG}}, {{SET-SUPPORT-LONG}}
 - **Case A — FUBO, trading date 2025-01-08 (successful break: long near the pullback low, added on the $5 break, taken; P&L not stated):** TRD-20250108-FUBO-03 · Evidence: EV-R-20250109-014-a, EV-R-20250109-022-a, EV-R-20250109-026-a · Charts: {{IMG-51ce659ecd45|FUBO 2-minute opening range}}, {{IMG-1af37e0fbabd|FUBO 2-minute $5 break}}
-  - *Decision-time:* Plan: "but i still need to wait $5 key level for signal ... if really stand above $5 ... this is daily false breakdown, support play ... i saw so many time, super strong stock, just break below prior bar low, and can't pullback, then reclaim the support and make a huge upside move". After the first failure: "the pullback only above 4.90 ... weak pullback ... then i try to long near the pullback low, and break $5 add more".
+  - *Decision-time:* Plan: "but i still need to wait $5 key level for signal ... if really stand above $5 ... this is daily false breakdown, support play ... i saw so many time, super strong stock, just break below prior bar low, and can't pullback, then reclaim the support and make a huge upside move". After the first failure: "the pullback only above 4.90 ... weak pullback ... then i try to long near the pullback low, and break $5 add more". In between, price poked above the line twice more, to about 5.14, and came back to lows near 4.91-4.92 each time (chart).
   - *Afterwards:* Price reclaimed 5.01 and ran to about 5.44 (chart); "then hold and out some, until 2min bar break, then out all"; "this is the main trade".
 - **Case B — FUBO, trading date 2025-01-08 (failed break: first $5 break long, taken, stopped out):** TRD-20250108-FUBO-02 · Evidence: EV-R-20250109-019-a · Charts: {{IMG-1af37e0fbabd|FUBO 2-minute $5 break}}
   - *Decision-time:* The same plan, executed on the first push through the 5.01 line out of the 4.6-4.97 opening range.
@@ -145,18 +145,18 @@ Pairs of breakout attempts, mostly on the same ticker and day, where one worked 
 - **Support timing:** pre-decision 1, during 3, post-outcome 1, retrospective 1 (posted from 2025-07-09 22:38 ET).
 
 ### CC-015 · GPUS: an over-extended leg into 5 versus a small range near the top
-- **Setups:** {{SET-RANGE-AT-TOP-BREAKOUT}}, {{SET-OPENING-DRIVE}}, {{SET-BREAKOUT-LONG}}
+- **Setups:** {{SET-RANGE-AT-TOP-BREAKOUT}}, {{SET-BREAKOUT-LONG}}
 - **Case A — GPUS, trading date 2025-05-05 (successful pattern: small range near the top; not traded):** TRD-20250505-GPUS-01 · Evidence: EV-R-20250506-032-a · Charts: {{IMG-787fb974d5da|GPUS 2-minute, small range near the top}}
   - *Decision-time:* After a spike to about 5.3 and a dip to about 4.4, price formed a tight range at about 5.0-5.2 just under the 5.3 high (circled, about 10:45): "hey!!! this is fucking good small range near top !!! ... can you see the difference?" The trade record gives the stop as the higher low (4.9x) or the 2-minute bar.
-  - *Afterwards:* The image ends inside the range. The trade record's context gives a later run to about 7.9; that move is not on the charts linked here.
-- **Case B — GPUS, trading date 2025-05-05 (failed pattern: the opening-drive leg into 5; not traded):** TRD-20250505-GPUS-01 · Evidence: EV-R-20250506-027-a · Charts: {{IMG-f5b6f92d544c|GPUS 2-minute, opening leg into about 4.93}}
-  - *Decision-time:* The opening drive ran from about 3.1 to about 4.93 by 09:48: "this is something i hate also ... too over extended upleg into 5 ... always tends to fail".
-  - *Afterwards:* The leg topped near 4.93 and faded to about 4.0-4.2 before the second leg to about 5.3 (chart).
+  - *Afterwards:* The image ends inside the range. His next picture shows the break at about 10:48 and a run to about 7.9: {{IMG-c47ff6418850|GPUS 2-minute, the break and the run}}.
+- **Case B — GPUS, trading date 2025-05-05 (failed pattern: the steep second leg into 5; not traded):** TRD-20250505-GPUS-01 · Evidence: EV-R-20250506-027-a · Charts: {{IMG-8c19fdddd576|GPUS 2-minute, the leg from 4.1 to 4.85}}, {{IMG-f5b6f92d544c|GPUS 2-minute, the same leg failing at 5.30}}
+  - *Decision-time:* After the opening drive and a base near 4.1, two green bars, the second one very large, went from about 4.1 to 4.85 by 10:22: "this is something i hate also ... too over extended upleg into 5".
+  - *Afterwards:* The leg reached about 5.30 at 10:30 and fell back to about 4.67 with one red bar: "always tends to fail". The small range of case A formed after this failure (charts).
 - **What changed the decision:** The shape of the approach to the level: a vertical leg versus a tight range just under the high.
 - **Missing condition:** For B, a base under the level. The break attempt came at the end of a long leg.
 - **Separating variables:** (1) Extension into the trigger level. (2) A tight range near the top that defines the risk versus no nearby stop.
 - **Dominant signal:** Extension of the leg into a round number.
-- **What invalidated the thesis:** For B, buying dried up at the end of the leg and the round number 5 capped it.
+- **What invalidated the thesis:** For B, the leg ran out at about 5.30, and one red bar took price back under 5.
 - **Recognisable beforehand:** YES — both shapes were visible before any break; this is his stated reading, not a result.
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — a direct contrast by Oliver ("can you see the difference?") in one review; neither side was traded, and "always tends to fail" is a generalisation without counted cases.
 - **Support timing:** retrospective 2 (posted from 2025-05-05 23:43 ET).

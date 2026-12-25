@@ -112,7 +112,7 @@ Shared trades: HIMS 2024-10-03, QBTS 2025-03-20 and OPEN 2025-07-16 also sit in 
 
 Viewed for this entry: QBTS (IMG-536d94e2264c) and TLRY (IMG-aed284037d9d).
 
-- **QBTS 2025-03-20 (2-minute, DAS, Bollinger bands).** Flat premarket at about 10.1-10.4. The open drives from about 10.2 to the black 11.12 line, his prior daily bar high, with a wick to about 11.25 at about 09:46. His red circle sits at about 10.9 on the first large red bar after the top. The stock then falls to about 9.55 by about 10:06, on bars of 2-3.5M shares. [OBSERVED · HIGH] IMG-536d94e2264c, EV-R-20250321-006-a
+- **QBTS 2025-03-20 (2-minute, DAS, Bollinger bands).** The premarket dips to about 9.85 at about 06:20 and then sits at about 10.1-10.4. The open drives from about 10.2 to the black 11.12 line, his prior daily bar high, with a wick to about 11.25 at about 09:46. His red circle sits at about 10.9 on the first large red bar after the top. The stock then falls to about 9.55 by about 10:06, on bars of 2-3.5M shares. [OBSERVED · HIGH] IMG-536d94e2264c, EV-R-20250321-006-a
 - **TLRY 2025-07-29 (2-minute, web platform).** Premarket range about 0.60-0.63, with the 0.60 line drawn and a "T" beside it. The 09:30 bar flushes to about 0.575 (wick about 0.551) on the largest volume of the chart (about 3.5M). A tall green bar from about 0.575 to about 0.62 follows at about 09:36-09:38, with a scribble at its base, and the last price is 0.6001. This matches "buy the break prior bar high" with the premarket range as target. [OBSERVED · MEDIUM] IMG-aed284037d9d, EV-R-20250730-010-a, EV-R-20250730-013-a
 - From the chart records (not viewed by me):
   - HIMS: the opening bar spikes just above about 17.34 and closes red;
@@ -136,7 +136,7 @@ Viewed for this entry: QBTS (IMG-536d94e2264c) and TLRY (IMG-aed284037d9d).
 
 ## 11. Entry triggers
 
-- **Short: break of the prior bar low after the failed drive up.** RZLV: "nothing special , just learn lance short prior bar breakdown"; sold about 7.30 at 09:37. [EXPLICIT · HIGH] EV-R-20250912-025-a, EV-R-20250912-020-a, TRD-20250911-RZLV-01
+- **Short: break of the prior bar low after the failed drive up.** RZLV: "nothing special , just learn lance short prior bar breakdown"; sold about 7.30 at about 09:39, early in the first red bar. [EXPLICIT · HIGH] EV-R-20250912-025-a, EV-R-20250912-020-a, TRD-20250911-RZLV-01
 - **Short at the turn from the level:** QBTS, "lance will short this fking turn with size". The circle on the first big red bar after the 11.12 rejection is consistent with a turn entry. [EXPLICIT · MEDIUM] EV-R-20250321-006-a · Charts: IMG-536d94e2264c
 - **Long: break of the prior bar high after the failed drive down:**
   - TLRY: "just buy the break prior bar high";
@@ -150,7 +150,7 @@ Viewed for this entry: QBTS (IMG-536d94e2264c) and TLRY (IMG-aed284037d9d).
 ## 12. Entry timing
 
 - Within roughly the first 5-15 minutes, on the first turn after the drive:
-  - RZLV short at 09:37;
+  - RZLV short at about 09:39;
   - TLRY reversal bar at about 09:36-09:38;
   - QBTS top at about 09:46, with the circle on the next bar;
   - NIO drive down to about 5.60 at about 09:36 (chart record).
@@ -212,7 +212,7 @@ Viewed for this entry: QBTS (IMG-536d94e2264c) and TLRY (IMG-aed284037d9d).
 |---|---|---|---|---|---|---|
 | 2025-07-29 | TLRY (long) | TRD-20250729-TLRY-01; EV-R-20250730-002-a, EV-R-20250730-010-a, EV-R-20250730-013-a | IMG-aed284037d9d, IMG-852d9921d8a3 | "Classic daily capitulation" down into daily support; premarket range 0.60-0.62; the open flushed below it | Bought the prior-bar-high break; quick scalp towards the premarket range (chart shows sells above buys) | "what i did is stilll easy... but most difficult part for beginners is how to find this stock on time" |
 | 2025-09-04 | ALTS (long) | TRD-20250904-ALTS-01; EV-R-20250905-017-a, EV-R-20250905-019-a | IMG-ef4a069c485b | First opening drive down failed at support | Held towards 4; took profit when 4 "failed really hard" | "I hold it very well" |
-| 2025-09-11 | RZLV (short) | TRD-20250911-RZLV-01; EV-R-20250912-020-a, EV-R-20250912-025-a, EV-R-20250912-026-a | IMG-e09d3889706d | Daily over-extended, three big green days closing at the high; gap up and an opening drive up | Short about 7.30 at 09:37 on the prior-bar break; covers at 7.08 and 6.74; "only play 2400 and earn 1k" | "the pecfect picture daily capi + opening drive failed short"; regrets the size |
+| 2025-09-11 | RZLV (short) | TRD-20250911-RZLV-01; EV-R-20250912-020-a, EV-R-20250912-025-a, EV-R-20250912-026-a | IMG-e09d3889706d | Daily over-extended, three big green days closing at the high; gap up and an opening drive up | Short about 7.30 at about 09:39 on the prior-bar break; covers at 7.08 and 6.74; "only play 2400 and earn 1k" | "the pecfect picture daily capi + opening drive failed short"; regrets the size |
 
 Lance's FUTU short of 2024-10-02 is reported as "he win big", but it is a third party's trade known only second-hand (TRD-20241002-FUTU-01; EV-R-20241003-008-a). [UNVERIFIED · LOW]
 

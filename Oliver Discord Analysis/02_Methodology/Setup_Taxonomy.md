@@ -23,7 +23,7 @@ This document names the trading setups that recur in Oliver's training-period ma
 ## Summary
 
 - 23 setups in 6 families and 61 modifiers.
-- 990 distinct raw labels (2,895 occurrences): 63.7% of occurrences map to a setup and 98.3% to a setup or modifier; 0 labels used three or more times are unmapped.
+- 990 distinct raw labels (2,894 occurrences): 63.6% of occurrences map to a setup and 98.3% to a setup or modifier; 0 labels used three or more times are unmapped.
 - Most used: Capitulation (219), Breakout long (205), Bouncy ball (137), Breakdown short (134), Daily over-extended turn (76), Opening drive (73).
 - Confidence: HIGH 11, MEDIUM 9, LOW 3.
 
@@ -68,15 +68,15 @@ This document names the trading setups that recur in Oliver's training-period ma
 | `SET-CAPITULATION-LONG` | Capitulation long (downside capitulation, buy the bottom or turn) | long | "capitulation long", "capi long", "capi bounce", "capitulation bounce" | 52 | 40 | 86 | 40 | 2024-11-06 to 2025-10-23 | 2 | HIGH |
 | `SET-DAILY-OVEREXTENDED-TURN` | Daily over-extended turn (daily capitulation playbook) | either | "daily over extended", "daily over extended turn", "daily capitulation", "daily capi" | 76 | 53 | 87 | 49 | 2019-11-06 to 2025-11-13 | 2 | HIGH |
 | `SET-ANTI` | ANTI (first lower high / higher low after a capitulation, 關鍵買賣點) | either | "Anti", "Anti setup", "Anti trade", "Anti concept" | 15 | 8 | 9 | 5 | 2024-08-26 to 2025-10-07 | 2 | MEDIUM |
-| `SET-BOUNCE-SHORT` | Bounce short (lower-high short) | short | "bounce short", "lower high short", "short the bounce", "bounce back to EMA short" | 37 | 21 | 33 | 20 | 2024-08-28 to 2025-10-23 | 3 | MEDIUM |
+| `SET-BOUNCE-SHORT` | Bounce short (lower-high short) | short | "bounce short", "lower high short", "short the bounce", "bounce back to EMA short" | 36 | 20 | 32 | 20 | 2024-08-28 to 2025-10-23 | 3 | MEDIUM |
 | `SET-REVERSAL-PATTERN` | Classic reversal chart pattern (double/triple top or bottom, head and shoulders, 123 low) | either | "double top", ‘雙頂 (double top)’, ‘雙底 (double bottom)’, ‘3底 (triple bottom)’ | 12 | 8 | 13 | 8 | 2024-08-19 to 2025-10-21 | 0 | LOW |
-| `SET-BOUNCY-BALL` | Bouncy ball | either | "bouncy ball", "bounce ball", "bouncyball", "bouncey ball" | 137 | 72 | 103 | 86 | 2024-09-05 to 2025-11-13 | 19 | HIGH |
-| `SET-BOUNCY-BALL-SHORT` | Bouncy ball short (weak bounce at support, then breakdown) | short | "bouncy ball short", "bouncy ball breakdown", "bouncy ball at day low", "bouncy ball breakdown short" | 18 | 13 | 27 | 17 | 2024-09-24 to 2025-09-30 | 3 | HIGH |
+| `SET-BOUNCY-BALL` | Bouncy ball | either | "bouncy ball", "bounce ball", "bouncyball", "bouncey ball" | 137 | 73 | 104 | 86 | 2024-09-05 to 2025-11-13 | 19 | HIGH |
+| `SET-BOUNCY-BALL-SHORT` | Bouncy ball short (weak bounce at support, then breakdown) | short | "bouncy ball short", "bouncy ball breakdown", "bouncy ball at day low", "bouncy ball breakdown short" | 18 | 13 | 28 | 17 | 2024-09-24 to 2025-09-30 | 3 | HIGH |
 | `SET-BOUNCY-BALL-LONG` | Bouncy ball long (tight hold near the high, then breakout) | long | "bouncy ball long", ‘bouncy ball 但是long 版本 (bouncy ball, but the long version)’, "bouncy ball but upside", "bouncy ball at high" | 17 | 12 | 19 | 12 | 2024-09-11 to 2025-09-24 | 2 | MEDIUM |
 | `SET-BREAKDOWN-SHORT` | Breakdown short (short the break of a support level) | short | "breakdown short", "breakdown", "short every breakdown", "short every possible break" | 134 | 108 | 189 | 88 | 2024-08-20 to 2025-10-23 | 16 | HIGH |
 | `SET-DAY-LOW-BREAKDOWN` | Day low breakdown | short | "day low breakdown", "breakdown day low", ‘short every break of day low’, "short day low breakdown" | 21 | 13 | 20 | 17 | 2024-08-20 to 2025-10-03 | 2 | HIGH |
 | `SET-BREAKOUT-LONG` | Breakout long (buy the break of resistance) | long | "breakout long", "breakout", "long breakout", "premarket high breakout" | 205 | 143 | 229 | 99 | 2024-08-20 to 2025-11-13 | 27 | HIGH |
-| `SET-RANGE-AT-TOP-BREAKOUT` | Range-at-top breakout (consolidation near the high, flat top, VCP) | long | "small range at top", "range at top", ‘consolidation at high breakout’, "flat top breakout" | 51 | 42 | 62 | 36 | 2024-09-11 to 2025-10-06 | 1 | HIGH |
+| `SET-RANGE-AT-TOP-BREAKOUT` | Range-at-top breakout (consolidation near the high, flat top, VCP) | long | "small range at top", "range at top", ‘consolidation at high breakout’, "flat top breakout" | 51 | 42 | 61 | 36 | 2024-09-11 to 2025-10-06 | 1 | HIGH |
 | `SET-MULTIDAY-BREAKOUT` | Multi-day (daily) breakout or breakdown, day-3 play | either | "multi day breakout", "multiday breakout", "daily breakout", "daily break" | 39 | 24 | 44 | 23 | 2024-09-13 to 2025-10-06 | 3 | MEDIUM |
 | `SET-PULLBACK-LONG` | Pullback long / dip buy (in an uptrending stock) | long | "pullback trade", "first pullback", "low float pullback trade", "dip buy" | 35 | 27 | 56 | 22 | 2024-09-06 to 2025-10-17 | 7 | HIGH |
 | `SET-SUPPORT-LONG` | Support long / false-breakdown long | long | "support play", "support long", "false breakdown", ‘failed breakdown’ | 26 | 18 | 29 | 23 | 2024-10-28 to 2025-10-22 | 2 | MEDIUM |
@@ -187,7 +187,7 @@ This document names the trading setups that recur in Oliver's training-period ma
   - ANTI is the first such short after a capitulation; a bouncy ball short enters on the break of the base instead
 - **Aliases:** "bounce short", "lower high short", "short the bounce", "bounce back to EMA short", "backside short", "premarket resistance short", "LH short"
 - **Related setups:** `SET-ANTI`, `SET-CAPITULATION-SHORT`, `SET-DAILY-OVEREXTENDED-TURN`, `SET-BOUNCY-BALL-SHORT`, `SET-OPENING-DRIVE-FAILED`
-- **Usage:** 37 evidence records (35 Oliver), 21 trades, 33 chart records, 20 dates (2024-08-28 to 2025-10-23). Typical chart timeframes: 2m, 1D, 5m, 15m.
+- **Usage:** 36 evidence records (34 Oliver), 20 trades, 32 chart records, 20 dates (2024-08-28 to 2025-10-23). Typical chart timeframes: 2m, 1D, 5m, 15m.
 - **Key evidence:** EV-R-20250917-021-a, EV-R-20251008-050-a, EV-R-20251008-053-a, EV-R-20250106-014-a, EV-R-20250926-018-a, EV-R-20250107-005-a, EV-R-20250107-007-a, EV-R-20241108-025-a
 - **Confidence:** MEDIUM — Conditions stated directly on 2025-09-17 and 2025-10-07 (checked in the original messages), late in the period; earlier uses include resistance shorts on gap-ups near the daily high; few decision-time accounts.
 - **Notes:** Oliver says the mindset comes from Steven Dux (EV-R-20250107-007-a) and that he rarely plays lower-high shorts (R-20251008-050). Gap-up-near-daily-high shorts (EV-R-20250107-005-a) are matched here because Oliver labelled them bounce shorts.
@@ -220,7 +220,7 @@ This document names the trading setups that recur in Oliver's training-period ma
   - Not the same as price rejection at support, which is a long (EV-R-20251009-029-a)
 - **Aliases:** "bouncy ball", "bounce ball", "bouncyball", "bouncey ball", "classic bouncy ball", "daily bouncy ball"
 - **Related setups:** `SET-BREAKDOWN-SHORT`, `SET-DAY-LOW-BREAKDOWN`, `SET-RANGE-AT-TOP-BREAKOUT`, `SET-SUPPORT-LONG`
-- **Usage:** 137 evidence records (121 Oliver), 72 trades, 103 chart records, 86 dates (2024-09-05 to 2025-11-13). Typical chart timeframes: 2m, 1D, 1m, 2m (multi-day).
+- **Usage:** 137 evidence records (121 Oliver), 73 trades, 104 chart records, 86 dates (2024-09-05 to 2025-11-13). Typical chart timeframes: 2m, 1D, 1m, 5m.
 - **Key evidence:** EV-R-20241015-007-a, EV-R-20240912-004-a, EV-R-20241015-010-a, EV-S-20241231-001-d, EV-S-20241231-001-e, EV-S-20251001-006-a, EV-R-20250208-024-a, EV-R-20251009-029-a, EV-R-20251022-026-a
 - **Confidence:** HIGH — Named on many separate dates with direct descriptions checked in the original messages (R-20241015-007, R-20240912-004, R-20241015-010, S-20251001-006); Oliver built Trade Ideas scans under this name.
 - **Notes:** Parent label: most occurrences are the bare 'bouncy ball' with no direction. Two Trade Ideas scans named 'Bouncy Ball' (EV-S-20241231-001-d/-e). Daily bouncy ball: 'no bounce at the low for days = support not holding' (EV-R-20251022-026-a, short) and 'daily bouncy ball near high' (EV-R-20250724-003-a, long).
@@ -237,7 +237,7 @@ This document names the trading setups that recur in Oliver's training-period ma
   - Enters on the break, unlike the bounce short, which enters into the bounce
 - **Aliases:** "bouncy ball short", "bouncy ball breakdown", "bouncy ball at day low", "bouncy ball breakdown short", "lower high bouncy ball"
 - **Related setups:** `SET-DAY-LOW-BREAKDOWN`, `SET-BREAKDOWN-SHORT`, `SET-BOUNCE-SHORT`
-- **Usage:** 18 evidence records (15 Oliver), 13 trades, 27 chart records, 17 dates (2024-09-24 to 2025-09-30). Typical chart timeframes: 2m, 1D, 1d, 1m.
+- **Usage:** 18 evidence records (15 Oliver), 13 trades, 28 chart records, 17 dates (2024-09-24 to 2025-09-30). Typical chart timeframes: 2m, 1D, 5m, 1d.
 - **Key evidence:** EV-R-20241015-007-a, EV-R-20250131-034-a, EV-R-20250416-009-a, EV-R-20250128-016-a, EV-S-20251001-006-a, EV-R-20250228-002-a, EV-R-20250211-006-a
 - **Confidence:** HIGH — Direct descriptions on separate dates (2024-10-14, 2025-01-30, 2025-09-30), checked in the original messages, plus decision-time use (NVDA 2025-01-27, EV-R-20250128-016-a).
 - **Notes:** Only labels that state the short form are matched; most short bouncy balls carry the bare 'bouncy ball' label (see the parent).
@@ -318,7 +318,7 @@ This document names the trading setups that recur in Oliver's training-period ma
   - Scan approach: strongest stocks from the open, then look for a range at the top and set an alert (EV-R-20250214-012-a)
 - **Aliases:** "small range at top", "range at top", ‘consolidation at high breakout’, "flat top breakout", "flat breakout", "bull flag", "VCP", ‘tight hold at high breakout’
 - **Related setups:** `SET-BREAKOUT-LONG`, `SET-BOUNCY-BALL-LONG`, `SET-MULTIDAY-BREAKOUT`
-- **Usage:** 51 evidence records (51 Oliver), 42 trades, 62 chart records, 36 dates (2024-09-11 to 2025-10-06). Typical chart timeframes: 2m, 1m, 1D.
+- **Usage:** 51 evidence records (51 Oliver), 42 trades, 61 chart records, 36 dates (2024-09-11 to 2025-10-06). Typical chart timeframes: 2m, 1m, 1D.
 - **Key evidence:** EV-R-20240912-003-a, EV-R-20241017-014-a, EV-R-20241017-015-a, EV-R-20250214-012-a, EV-R-20250517-011-a, EV-R-20241227-016-a, EV-R-20240912-001-b
 - **Confidence:** HIGH — Direct descriptions on separate dates (2024-09-11, 2024-10-16, 2025-02-13, 2025-05-16), checked in the original messages, with taken trades.
 - **Notes:** 'DRC breakout' labels (third-party course term) are matched here as tight-base breakouts; check them if the DRC meaning becomes clearer.
@@ -484,7 +484,7 @@ Modifiers are not setups. They describe the context, quality or execution of a s
 | `MOD-LOW-FLOAT` | Low float | Low-float stock; selects the low-float pullback and breakout playbook. | 25 | - |
 | `MOD-RELATIVE-STRENGTH` | Relative strength or weakness of the stock | Strength or weakness of the stock or sector relative to the market, including lists of the strongest movers from the open. | 18 | - |
 | `MOD-MARKET-REGIME` | Market regime and market-wide context | Market-wide condition (trend day, defence day, SPY/QQQ moves, crowded trades) that changes which setups work. | 21 | - |
-| `MOD-TREND-STRUCTURE` | Trend structure (higher lows, lower highs, with or against trend) | Trend structure: higher lows, lower highs, lower lows, with or against the trend ('逆勢' = counter-trend). | 59 | - |
+| `MOD-TREND-STRUCTURE` | Trend structure (higher lows, lower highs, with or against trend) | Trend structure: higher lows, lower highs, lower lows, with or against the trend ('逆勢' = counter-trend). | 57 | - |
 | `MOD-SSR` | Short sale restriction (SSR) | Short sale restriction in force. | 4 | - |
 | `MOD-BIAS` | Directional bias | Directional bias formed before entry (e.g., 'play long first'). | 5 | - |
 | `MOD-DAILY-ALIGNMENT` | Daily chart setup and multi-timeframe alignment | Daily-chart setup, or alignment between the daily, 15-minute, premarket and intraday charts. | 20 | - |

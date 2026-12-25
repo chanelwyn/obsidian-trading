@@ -343,7 +343,7 @@ The bullets below rest on charts I opened myself (ENVX IMG-d75ac0d09e2d, UPS IMG
 
   [EXPLICIT · MEDIUM] EV-R-20241127-016-a, EV-R-20241127-022-a, EV-R-20250117-024-a, EV-R-20250504-008-a
 - **The stock refuses to fall while everything else drops.** FUBO on 2025-01-08: "all dropping, and fubo just breakdown prior daily bar low, and it can't drop anymore? / this tell me : if something should go down, but not going down -> strong". He then waited for the $5 key level: "if really stand above $5 / this is daily false breakdown, support play". This was reasoned during the session and checked in the original messages. [EXPLICIT · HIGH] EV-R-20250109-011-a, EV-R-20250109-014-a
-- **A held bid at the level.** On RR (2025-01-16), per his own screenshot, he shorted the 2.78 breakdown many times and was stopped at 2.80 each time into a "crazy hold bid". The ideal trade was long 2.79, then flip short at 2.77. The screenshot is read from a chart record; a definition of "hold bid" is still sought (ESC-DB-S-02-01). [OBSERVED · MEDIUM] EV-R-20250117-001-b
+- **A held bid at the level.** On RR (2025-01-16), per his own screenshot, he shorted the 2.78 breakdown many times and was stopped at 2.80 each time into a "crazy hold bid". The ideal trade was long 2.79, then flip short at 2.77. The screenshot is read from a chart record; he never defines "hold bid" in the archive; how he trades one is in KR-0310 ([Entry_Logic.md](../Entry_Logic.md), ESC-DB-S-02-01). [OBSERVED · MEDIUM] EV-R-20250117-001-b
 - **The index turns at a daily support.** RGTI: all profit taken and a long opened at 9.2 when "that moment spy turn". [EXPLICIT · MEDIUM] EV-R-20250507-007-a
 
 ## 14. Stop placement
@@ -496,7 +496,7 @@ This table lists Oliver's trades with a documented favourable result. Student tr
 | 2025-02-28 | RUN | TRD-20250228-RUN-01; EV-R-20250301-030-a | IMG-0487b134dff2 | Breakdown; 10k shares | "didn't go immediately, i cut down to 3.6k and eat 7.05" | No grade; reduced size on slow follow-through |
 | 2025-05-06 | RGTI | TRD-20250506-RGTI-01; EV-R-20250507-008-a, EV-R-20250507-007-a | IMG-a7be7ba28d34 | SPY falling hard; "i don't think the support can hold" (R-20250507-014) | Shorted early with huge size; took all profit at the 9.2 daily support as SPY turned; then went long | "today bigger pnl" while doing "same thing as normal day" (trade record) |
 | 2025-07-11 | OPEN | TRD-20250711-OPEN-01; EV-R-20250714-004-a | IMG-b3248715ae31 | Not stated | "before 10:30 I only do this breakdown and made 1k" | None |
-| 2025-08-13 | PSKY | TRD-20250813-PSKY-03; EV-R-20250814-029-a, EV-R-20250814-042-a | IMG-7fb4fbf43641 | Over-extended and turned | "ok, this time is short the breakdown"; two shorts (exact prices still open: ESC-TB-R-2025-08-a-01) | "if second short can hold, that would be 35k"; "if you spot stock over extended, and turn, you can just stupidly short every breakdown" |
+| 2025-08-13 | PSKY | TRD-20250813-PSKY-03; EV-R-20250814-029-a, EV-R-20250814-042-a | IMG-7fb4fbf43641 | Over-extended and turned | "ok, this time is short the breakdown"; two shorts, near 16.8 and near 16.0 by his chart marks (no fills stated; ESC-TB-R-2025-08-a-01) | "if second short can hold, that would be 35k"; "if you spot stock over extended, and turn, you can just stupidly short every breakdown" |
 | 2025-09-11 | RZLV | TRD-20250911-RZLV-01; EV-R-20250912-025-a | IMG-09ae66e0658c | Daily over-extended, three big green days closing at the high, gap up and opening drive up | Short on the prior-bar break at about 7.30; covered 7.08 and 6.74; "only play 2400 and earn 1k" | "pecfect picture daily capi + opening drive failed short"; "the sad thing is, i didn't play big enough" |
 | 2025-10-14 | BURU | TRD-20251014-BURU-01; EV-R-20251015-003-a, EV-R-20251015-006-a | IMG-673a9699e394, IMG-1503fd7b6902 | Daily spike to about 0.85 on 8 October, then lower highs; gap down; 0.43 was both premarket support and the opening-range low | Broke 0.43 and flushed to about 0.38, then a long green bar back to about 0.41 (chart record) | Result inferred: he speaks of "my win again" right after describing this break (R-20251015-012) |
 | 2025-10-20 | HIVE | TRD-20251020-HIVE-01; EV-R-20251021-031-a | IMG-aeacb7811e53 | Short bias; 6.12 premarket support; no tape | Shorted 6.10 with 5k shares; "too fast too dip, eat all near 5.8" | Size kept small because there was no tape |
@@ -536,7 +536,7 @@ This table lists Oliver's trades with a documented favourable result. Student tr
 | KSS 2024-11-26; NU 2024-11-14; SNAP 2025-04-30; XYZ 2025-05-02 | Day-low or support breakdown | The break failed: green prints, no follow-through, strong rejection. The trade became the long ([SET-SUPPORT-LONG](SET-SUPPORT-LONG.md)) | EV-R-20241127-016-a, EV-R-20241115-017-a, EV-R-20250501-055-a, EV-R-20250504-008-a |
 | FUBO 2025-01-08: first break of the prior daily bar low | Daily breakdown short | It would not fall while the market dropped; his signal was a reclaim of $5, a "daily false breakdown, support play" | EV-R-20250109-011-a, EV-R-20250109-014-a |
 | UAMY 2025-10-21: ‘first breakdown ... second breakdown’ | Repeated breakdown shorts | Both breaks failed at once, so the sellers were exhausted: a 123 low long ([SET-REVERSAL-PATTERN](SET-REVERSAL-PATTERN.md)) | EV-R-20251022-013-a, EV-R-20251022-020-a |
-| BURU 2025-10-22 | Second breakdown short | False breakdown near 0.32, so he went long; the exact sequence is still open (ESC-TB-R-2025-10-b-01) | EV-R-20251023-019-a |
+| BURU 2025-10-22 | Second breakdown short | False breakdown near 0.32, so he went long and was out on a one-second spike; the result is not stated (ESC-TB-R-2025-10-b-01) | EV-R-20251023-019-a |
 | QBTS and RGTI 2025-03-19: opening-range breakdowns | [Opening range breakdown](SET-OPENING-RANGE-BREAK.md) | Oliver folds it in: ‘actually just short every intraday support breakdown’ | EV-R-20250320-007-a |
 | HTZ 2024-11-13, ZETA 2024-11-20: capitulation then a bar-low break | Breakdown short | The move before was a capitulation spike: a short at the turn of the [capitulation short](SET-CAPITULATION-SHORT.md), using the same 1-minute bar-low entry | EV-R-20241114-048-a, EV-R-20241122-003-a |
 | Over-extended gap-down names (March 2025) | Gap-down breakdown short | Down-extended before the gap, so read as exhaustion and a reversal candidate unless "really really bouncy ball at low" (CON-101) | EV-R-20250312-010-a |
@@ -662,7 +662,7 @@ Limitations:
 - 93 of 127 Oliver records are after the fact.
 - Many records are hindsight lists of "easy money", which overweight successes.
 - Lance's charts are teaching material, not Oliver's trades.
-- Several trade reconstructions rest on unclear chart marks (ESC-VB-R-2024-09-b-01, ESC-TB-R-2025-08-a-01).
+- Some reconstructions rest on marks on his charts, not on stated prices: MNSO on his fill marks (ESC-VB-R-2024-09-b-01), PSKY on his hand-drawn letters (ESC-TB-R-2025-08-a-01).
 - Records shared with the bouncy-ball digest are counted in both.
 
 <!-- later-evidence:start setup -->

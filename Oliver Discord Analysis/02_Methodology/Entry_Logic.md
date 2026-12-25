@@ -297,7 +297,7 @@ Conventions:
 - **Type:** practice (descriptive count)
 - **Classification:** OBSERVED · **Confidence:** LOW — 33 of 288 is a small, non-random sample. Times are recorded where a chart or a message gives them, which favours charted opening trades.
 - **Applies when:** describing when he enters; **Does not apply / limits:** the sample says nothing about which hours work better.
-- **Evidence:** EV-R-20250912-020-a, EV-R-20241227-009-a, EV-R-20250607-009-a, EV-R-20250708-014-a · **Trades:** TRD-20250911-RZLV-01 (09:37), TRD-20241226-KULR-01 (09:43:51), TRD-20250707-WULF-01 (about 09:42), TRD-20250606-RXRX-01 (10:56:04), TRD-20241107-NIO-03 (12:24)
+- **Evidence:** EV-R-20250912-020-a, EV-R-20241227-009-a, EV-R-20250607-009-a, EV-R-20250708-014-a · **Trades:** TRD-20250911-RZLV-01 (about 09:39), TRD-20241226-KULR-01 (09:43:51), TRD-20250707-WULF-01 (about 09:42), TRD-20250606-RXRX-01 (10:56:04), TRD-20241107-NIO-03 (12:24)
 - **Counterexamples / exceptions:** not applicable.
 - **Support timing:** decision-time accounts 3, after the fact 1, posted live 0, on 4 dates · **Period:** 2024-12-26 to 2025-09-11
 

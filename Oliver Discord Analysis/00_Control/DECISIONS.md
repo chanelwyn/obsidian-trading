@@ -167,5 +167,13 @@ Each decision records what was chosen, why, and the evidence. Later decisions ma
 - The `%PRC` of the DAS status line compares with the last daily close before the picture was saved. It is not used as the change of the day unless the picture was saved on that day.
 
 ## D-039 The chart library checks itself against the trade records (2026-12-25)
-- A reviewer opened 36 of the 140 pictures again. One entry was on the wrong page and nine findings were material (`08_Intermediate/Agent_Reports/P9-ACR-V.md`).
+- A reviewer opened 36 of the 140 pictures again. One entry was on the wrong page and nine findings were material (`08_Intermediate/Agent_Reports/P9-ACR-V.md`). That was too many for a sample, so three more reviewers opened the other 104. They found 13 more, and six entries moved (`P9-ACR-V2.md`).
 - `build_chart_library.py` now compares the kind and the setup of each entry with the status, result and labels of its trade. An entry that differs for a good reason says so in `why_here`, and the page shows the line. Otherwise the build stops.
+- A wrong reading is corrected where it was made: in the logged corrections of the chart or text record, and in every document that repeats it.
+
+## D-040 PLUG on 7 October 2025 is a bouncy ball (2026-12-25)
+- The record called it a lower-high short. In his list of plays (IMG-dfd2f9a574d4) he underlines ‘bouncy ball’, and the next post says "this is the case of plug". The remarks about lower highs just before are about RR and DVLT.
+- Counts follow the new label: 73 bouncy-ball trades instead of 72, 20 bounce shorts instead of 21.
+
+## D-041 Words for the state of an escalation (2026-12-25)
+- A sentence that names an escalation and calls it open, unresolved or resolved must agree with `01_Data/Escalations*.jsonl`. `check_methodology.py` checks it. About 18 sentences were out of date.

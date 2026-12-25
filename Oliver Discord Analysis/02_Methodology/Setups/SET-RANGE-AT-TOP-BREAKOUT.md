@@ -145,7 +145,7 @@ I examined these images myself.
   The "Strong Upmove" in his text can only be this rise into 7.00 (my reading; see ESC-VB-R-2024-09-a-01). [OBSERVED · MEDIUM] EV-R-20240912-001-a
 - **GPUS, 2025-05-05, the same morning in two frames.**
   - The bad frame (IMG-f5b6f92d544c, about 10:33): a second leg from the 4.1 base to 5.0-5.3 in a few large bars. He calls it "too over extended upleg into 5 ... always tends to fail".
-  - The good frame (IMG-787fb974d5da, about 10:45): after a dip, four small bars sit at 5.05-5.15 just under the 5.3 high on lighter volume, circled: "hey!!! this is fucking good small range near top !!! can you see the difference?" (R-20250506-027 to R-20250506-033, checked).
+  - The good frame (IMG-787fb974d5da, about 10:45): after a dip, one long bar returns to about 5.05 and three small bars hold at about 5.0-5.2, just under the 5.3 high, on lighter volume, circled: "hey!!! this is fucking good small range near top !!! can you see the difference?" (R-20250506-027 to R-20250506-033, checked).
   - The difference is a pause of small bars under the high, against a vertical leg into a round number.
 
   [OBSERVED · MEDIUM] EV-R-20250506-027-a, EV-R-20250506-032-a
@@ -262,7 +262,7 @@ As in the parent entry, plus:
   - BITF: "Yesterday I didn't trade any good opp".
 
   [EXPLICIT · MEDIUM] EV-R-20241115-023-a, EV-R-20250911-008-a, EV-R-20250925-019-a, EV-R-20250910-002-a
-- **Chasing the opening-drive leg instead of waiting for the base** (GPUS). [EXPLICIT · MEDIUM] EV-R-20250506-023-a, EV-R-20250506-027-a
+- **Chasing a steep leg, the opening drive or the second leg into 5, instead of waiting for the base** (GPUS). [EXPLICIT · MEDIUM] EV-R-20250506-023-a, EV-R-20250506-027-a
 - **Missing later flat tops after the first.** WOLF: "even if you missed 0.95, 1 ... it form another easy flat top 1.05". "0.95 to 1.4 ... real money there and i m not here". [EXPLICIT · MEDIUM] EV-R-20250522-032-a, EV-R-20250522-034-a
 
 ## 20. Successful historical examples
@@ -384,7 +384,7 @@ The ‘known before’ column comes from retrospective reviews.
 - **Retrospective share.** 45 of 51 records are retrospective reviews, and 37 of 42 trades have no documented result.
 - **Shared label.** The bouncy-ball long covers the same price action, so the counts split one practice across two setups.
 - **Undefined third-party terms.** "DRC" is not defined in the training material. Lance's "long consolidation" principle reaches Oliver second-hand.
-- **Open escalations.** Which leg is RLAY's "strong upmove" (ESC-TB-R-2024-09-a-02). The SMR circle mapping (ESC-VB-R-2024-10-b-01).
+- **Two chart questions, both answered.** RLAY's "strong upmove" is the leg from the open to just above 7.00, 09:30 to 09:34 (ESC-TB-R-2024-09-a-02). The SMR circles are an opening range breakout, two bull-flag breakouts and the break of the midday base (ESC-VB-R-2024-10-b-01).
 - **Open questions.**
   - How long must a base last, and does that depend on the size of the up-move? Only PSKY speaks to this.
   - Did he size these after 10:30 differently from opening breakouts? Only SOUN speaks to this.

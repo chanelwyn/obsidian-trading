@@ -35,11 +35,11 @@ The setup: [SET-PULLBACK-LONG](../../02_Methodology/Setups/SET-PULLBACK-LONG.md)
 
 ![BMRA, 16 January 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-15ecf46d5a29729c.png)
 
-- **Decision point:** The circle marked 3 on the line near 0.96, a few minutes after the open.
-- **Visible then:** Numbered 1: steep premarket rise from about 0.34 to 1.2. 2: sharp red drop from about 1.27. 3: price at the earlier shelf near 0.96. The falling bars carry the biggest volume.
-- **Afterwards:** Nothing. The picture stops at the decision.
-- **Notice:** An earlier shelf gives the pullback a place to stop. The false break and reclaim he wants have not yet appeared.
-- **Caution:** A teaching sketch with no fill. Heavy volume on the fall is visible; whether buyers then appear is a tape matter the picture cannot show.
+- **Decision point:** The circle marked 3 on the line near 0.96, about 09:38.
+- **Visible then:** Numbered 1: steep premarket rise from about 0.34 to 1.2. 2: sharp red drop from about 1.27. 3: price at the earlier shelf near 0.96. The long red bar has about 10M volume, second only to the opening bar.
+- **Afterwards:** Not here. [IMG-78ae8219a5e8](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-f6af0bf9e5fb8fbc.png) shows that bar closing green near 1.02 and the next one running to about 1.16.
+- **Notice:** An earlier shelf gives the pullback a place to stop. Circle 3 is the false break he wants: the wick dips to about 0.94, under the line, and price is already back at 0.96.
+- **Caution:** A teaching sketch with no fill; the last bar is unfinished. Heavy volume on the fall is visible; whether buyers then appear is a tape matter the picture cannot show.
 - **Record:** TRD-20250116-BMRA-01: his example, not a trade; no result to report. EV-R-20250117-005-a
 
 ### ICCT, 31 March 2025 · IMG-5607d260f69d
@@ -49,7 +49,7 @@ The setup: [SET-PULLBACK-LONG](../../02_Methodology/Setups/SET-PULLBACK-LONG.md)
 - **Decision point:** Two circled pauses: about 10:34 near 0.95 and about 10:46 near 1.03.
 - **Visible then:** Premarket range topped near 0.83. A break of the drawn 0.79 line about 10:30, then two steep legs. Each pause is short, holds above the rising 10 EMA, and volume eases.
 - **Afterwards:** By the right edge price is about 1.28 to 1.32, above the second circle.
-- **Notice:** Count legs and pauses. A pause after a strong leg stays high and near the fast average.
+- **Notice:** His point: the easiest dip to buy is the first pullback after a strong up leg. Each pause here stays high and near the fast average.
 - **Caution:** Posted as review, with later bars in view. The recorded ICCT trade is a breakout long; these circles are teaching marks, not documented entries.
 - **Record:** TRD-20250331-ICCT-01: he traded it; result: win, stated by him. EV-R-20250401-039-a
 - **Why here:** His recorded trade that day is the breakout. He circled these two pullbacks in the review as easy entries.
@@ -75,7 +75,7 @@ The setup: [SET-SUPPORT-LONG](../../02_Methodology/Setups/SET-SUPPORT-LONG.md). 
 
 - **Decision point:** About 10:18, on the flat lows near 7.49-7.50, before the two large green bars.
 - **Visible then:** Premarket fades from 7.95. An open spike to 7.98 fails, price slides under all averages to about 7.47, then small flat bars hold while volume stays high.
-- **Afterwards:** Two large green bars to about 7.69. He states he held to about 7.68.
+- **Afterwards:** Two large green bars to about 7.65, then a wick to 7.69. He states he held to about 7.68.
 - **Notice:** Heavy volume with no further progress down: a break of the low that does not follow through.
-- **Caution:** No support line is drawn. The big ask and buying tape he relied on cannot be seen.
-- **Record:** TRD-20250430-SNAP-02: he traded it; result: win, stated by him. EV-R-20250501-055-a, EV-R-20250501-060-a
+- **Caution:** The support is 7.50, a daily level he watched from before the open; no line is drawn. The big ask, the buying tape and the uptrend in SPY he relied on cannot be seen.
+- **Record:** TRD-20250430-SNAP-02: he traded it; result: win, stated by him. EV-R-20250501-055-a, EV-R-20250501-060-a, EV-R-20250501-008-a, EV-R-20250501-053-a

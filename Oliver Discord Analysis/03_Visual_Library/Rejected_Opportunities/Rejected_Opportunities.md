@@ -25,11 +25,11 @@ The setup: [SET-CAPITULATION-SHORT](../../02_Methodology/Setups/SET-CAPITULATION
 ![PSKY, 13 August 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-0e3de404780057af.png)
 
 - **Decision point:** The right edge about 13:10, near 17.0-17.5; he did not short.
-- **Visible then:** Flat premarket at 11.2, a climb all day, steepening after 12:40 to about 17.5, far above VWAP, first red bar last. Volume about 1-2M, below the 09:50 peak near 4.5M.
+- **Visible then:** Flat premarket at 11.2, a run to 14.2 by 10:04, a two-hour range at 13.1-13.9, then a climb that steepens after 12:40 to about 17.5, far above VWAP. The last bar is the first big red one. Volume about 1-2M, below the 09:50 peak near 4.5M.
 - **Afterwards:** Status line (13:38) shows about 15.46.
 - **Notice:** He wanted very large green bars and volume times two or three; without them he waited for the turn ([CC-020](../Comparative_Cases/Taken_vs_Rejected.md#cc-020--psky-the-capitulation-short-he-rejected-versus-the-turn-short-he-took)).
 - **Caution:** It looks like a textbook parabola and it did fall afterwards. The last green bars are larger than the earlier ones, so size is a judgement.
-- **Record:** TRD-20250813-PSKY-02: he passed; no result to report. EV-R-20250814-016-a, EV-R-20250814-017-a, EV-R-20250814-018-a
+- **Record:** TRD-20250813-PSKY-02: he passed; no result to report. EV-R-20250814-016-a, EV-R-20250814-017-a, EV-R-20250814-018-a, EV-R-20250814-015-a, EV-R-20250814-022-a
 
 ## Capitulation long
 
@@ -69,10 +69,10 @@ The setup: [SET-BOUNCY-BALL-LONG](../../02_Methodology/Setups/SET-BOUNCY-BALL-LO
 
 ![RGTI, 16 July 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-c451544841d7a381.png)
 
-- **Decision point:** The morning, about 09:30-11:00, where he wanted a base and saw none.
-- **Visible then:** A first bar that drives from 13.8 through 14.23, then large overlapping bars and long wicks on the way up, no flat pause at a high.
-- **Afterwards:** A rise to the 15.24 line.
-- **Notice:** Going up is not enough. He wanted a quiet consolidation at the high.
+- **Decision point:** The morning up to about 11:54, at 14.2 and again at 15.3, where he wanted a base and saw none.
+- **Visible then:** A first bar that drives from 13.8 through 14.23, then large overlapping bars and long wicks on the way up. Under the 15.24 line price swings between 14.7 and 15.3: no flat pause at the high.
+- **Afterwards:** Not on this picture. [IMG-a7db4f5285f7](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-a1fcda5bbcc20fe1.png) shows the next bar break the high at 15.37 and three small bars hold above it.
+- **Notice:** Going up is not enough. He saw "no clear consolidation at high" and adds "i need bouncy ball breakout long ideally".
 - **Caution:** The status line shows 16.59 at 15:24, but he judged this after the session, and names a later entry above 15.37 ([IMG-a7db4f5285f7](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-a1fcda5bbcc20fe1.png)).
 - **Record:** TRD-20250716-RGTI-01: he did not get in; no result to report. EV-R-20250717-027-a, EV-R-20250717-029-a, EV-R-20250717-023-a, EV-R-20250717-031-a
 - **Why here:** He found no entry on this stretch of the chart. The record counts the whole day as missed, because a later entry existed.
@@ -117,9 +117,9 @@ The setup: [SET-OPENING-DRIVE](../../02_Methodology/Setups/SET-OPENING-DRIVE.md)
 ![RR, 25 September 2025, 2m chart](../../../Oliver%20Discord%20Achive/Oliver%20MTJ%20-%20Trading%20-%20oliver-review.txt_Files/image-36b564a424b8c25e.png)
 
 - **Decision point:** The drive below the premarket low after 09:30.
-- **Visible then:** Premarket lower highs, a gap under yesterday's low, then an opening drive to 3.97 on heavy volume. On this panel alone it looks like a short.
-- **Afterwards:** Not drawn past about 09:44. Status line shows 11:10 near 4.22.
+- **Visible then:** Premarket lower highs, a gap under yesterday's low, a first spike to 4.24, then an opening drive down through the premarket low of 4.02 on heavy volume. On this panel alone it looks like a short.
+- **Afterwards:** The bar that breaks 4.00 dips to 3.97 and closes back above. Not drawn past about 09:42. Status line shows 11:10 near 4.22.
 - **Notice:** Count the day: this was day 3 of an over-extended fall. He says not to chase it.
 - **Caution:** Nothing on the 2-minute panel shows the day count. He lost that day on a related bounce short.
-- **Record:** TRD-20250925-RR-01: he traded it; result: loss, stated by him. EV-R-20250925-047-a, EV-R-20250926-019-a
+- **Record:** TRD-20250925-RR-01: he traded it; result: loss, stated by him. EV-R-20250925-047-a, EV-R-20250926-019-a, EV-R-20250925-044-a
 - **Why here:** He warns against shorting this drive. The trade in the record is another one from the same day: a bounce short that lost.

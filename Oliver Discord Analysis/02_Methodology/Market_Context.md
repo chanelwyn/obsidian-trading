@@ -573,7 +573,7 @@ These are pairwise observations, not a strict ranking; no single statement order
 5. **15-minute chart:** a late-2025 change or an older habit? The evidence covers only September and October 2025.
 6. **VWAP:** his own stance on VWAP as a filter, apart from the rules he attributes to lance, is UNKNOWN.
 7. **Undefined terms:** "strong", "weak" and "over-extended" on the daily are used without numeric definitions. A chart-based study (advanced-chart-reviewer) could test whether the cases share measurable features.
-8. **Open escalations:** ESC-TB-S-2024-12-a-01 (premarket "only") and ESC-TB-R-2025-07-a-02 (source of the day-3 patterns) remain open; see `08_Intermediate/Synthesis/P5-CTX/escalations.md`.
+8. **Two escalations, both answered:** ESC-TB-S-2024-12-a-01 (premarket "only" means that the same price-action reading applies before the open, not that daily chart and news do not count) and ESC-TB-R-2025-07-a-02 (the day-3 patterns come from another trader's method that he was studying).
 9. **Late-period shift:** in November 2025 he judged swing trading of high-beta stocks to have better EV than his day trading (EV-R-20251125-009-a). It did not last: by March 2026 he had put swings aside (KR-1333, [Later_Evidence.md](Later_Evidence.md)).
 
 <!-- later-evidence:start topic -->

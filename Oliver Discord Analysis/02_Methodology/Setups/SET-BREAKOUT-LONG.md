@@ -102,7 +102,7 @@ Counts come from `setup_BREAKOUT-LONG.tsv` and `setup_RANGE-AT-TOP-BREAKOUT.tsv`
 
 I examined these images myself.
 
-- **QUBT, 2025-05-16, 2-minute (IMG-206b1b0c6b67).** A premarket step from about 9.5 to 10.5, then a 09:30 spike bar on the session's largest volume (about 6M). About 40 minutes of small bars follow at roughly 11.0-11.25, above rising EMAs, on shrinking volume. The breakout is circled near 11.4 as volume expands again, and price reaches about 12.4 by 10:24. **QUBT daily (IMG-6ccbc8913bfb):** a four-month base, then a breakout bar on the highest volume in months. Oliver offers QUBT as the reference: "if you don't know how to define A+ breakout, then please save this QUBT". [OBSERVED · MEDIUM] EV-R-20250517-010-a, EV-R-20250517-013-a
+- **QUBT, 2025-05-16, 2-minute (IMG-206b1b0c6b67).** A premarket step from about 9.5 to 10.5, then a 09:30 spike bar on the session's largest volume (about 6M). About 30 minutes of sideways bars follow between roughly 10.8 and 11.2, around VWAP, on shrinking volume. Price then pushes to about 11.35 and rests there for four small bars. The breakout is circled near 11.4 as volume expands again, and price reaches about 12.4 by 10:24. **QUBT daily (IMG-6ccbc8913bfb):** a four-month base, then a breakout bar on the highest volume in months. Oliver offers QUBT as the reference: "if you don't know how to define A+ breakout, then please save this QUBT". [OBSERVED · MEDIUM] EV-R-20250517-010-a, EV-R-20250517-013-a
 - **RXRX, 2025-06-06, 2-minute web chart with executions (IMG-f1552cd160b9).** An opening drive to a high near 5.10 and a pullback to VWAP. Higher lows then press under 5.05-5.10 on quiet volume. One buy marker sits at the 5.10 break (about 10:56) as volume expands, and sell markers cluster at 5.37-5.42 in the spike. His ideal schematic (IMG-b57afcfbe59f) shows four higher lows under a flat line and expanding volume on the break. [OBSERVED · MEDIUM] EV-R-20250607-010-a, EV-R-20250607-022-a
 - **UPST, 2024-11-08, 1-minute (IMG-0ed66f4da09d).** An opening drive to about 71 and a few small bars under a flat top. An arrow marks the breakout bar, and an X just below its low marks the stop. [OBSERVED · MEDIUM] EV-R-20241111-012-a
 - **SMR, 2024-10-16 (IMG-f1e95786874b).** Four circled breakout bars on one trend day:
@@ -110,7 +110,7 @@ I examined these images myself.
   - two pauses on the ramp, at about 10:06 and 10:47;
   - about 15:01, out of a four-hour base under the 18.6 day high, with volume rising on the break.
 
-  The mapping of circles to his three named patterns is my reading. It is not cropped, and ESC-VB-R-2024-10-b-01 remains open. [INFERRED · LOW]
+  The circles carry no labels. By shape, and by the order of his list, the first is the opening range breakout, the next two are bull-flag breakouts and the last is the break of the base near the day high (ESC-VB-R-2024-10-b-01, resolved on the enlarged picture). [INFERRED · MEDIUM] EV-R-20241017-012-a
 - **What the examples share.** A drawn horizontal level (premarket high, flat top or round number), small bars or higher lows beneath it, and a breakout bar that closes through it on rising volume. The breakout bar is usually circled. [OBSERVED · MEDIUM] (the four charts above and IMG-66c27c00c79f)
 - **On the tape**, he expects the ask at the level to be held and then taken, "all green print hitting huge ask, and the ask become small". [EXPLICIT · MEDIUM] EV-R-20250708-009-a, EV-R-20250925-014-a · Charts: IMG-f11c7e42e224, IMG-312ce91f8338
 
@@ -396,7 +396,7 @@ Three records have no trading date. Trades by month follow the same shape (peak 
 - **Retrospective share.** 171 of 222 Oliver records are retrospective reviews. Decision-time accounts are 32 during-execution and 11 pre-decision records.
 - **Missing outcomes.** 118 of 150 trades have no documented result, and wins are reported far more often than losses. Win counts here say nothing about expectancy.
 - **Label noise.** The label patterns catch every "breakout" word, including breakout triggers inside reversal setups (section 22) and third-party examples (Lance, SMB). Those were separated by reading, not by rule.
-- **Extraction uncertainties.** "min bar low" has no stated timeframe (ESC-TB-R-2025-05-b-01). The NIO/XPEV 8k breakout of 2024-12-09 is ambiguous (ESC-TB-R-2024-12-a-01). Whether SOUN 2025-02-18 was taken is unclear (ESC-TB-R-2025-02-a-02). The SMR circle mapping is unconfirmed (ESC-VB-R-2024-10-b-01).
+- **Extraction uncertainties.** "min bar low" has no stated timeframe (ESC-TB-R-2025-05-b-01). The 8k breakout of 2024-12-09 is most likely NIO, not XPEV (ESC-TB-R-2024-12-a-01). SOUN 2025-02-18 is read as taken at a reduced size (ESC-TB-R-2025-02-a-02). The SMR circles are mapped by shape and order, not by labels (ESC-VB-R-2024-10-b-01).
 - **Open questions.**
   - Does the bouncy-ball exception explain QBTS 2024-12-10 (CON-249)?
   - When does he hold with the bar low, and when does he sell the spike (CON-250)?

@@ -103,13 +103,14 @@ def measured() -> list[dict]:
     library = sum(len(read_jsonl(p)) for p in (INTERMEDIATE / "Visual_Library").glob("P8-LIB-*_picks.jsonl"))
     gap_charts = {r["img_id"] for p in INTERMEDIATE.glob("**/Chart_Analysis/corrections_P9-GAP.jsonl") for r in read_jsonl(p)}
     gap_records = {r["record_id"] for r in read_jsonl(REPORTS / "P9-GAP_corrections.jsonl")}
+    looked = {r["claim_id"].split("/")[0] for p in REPORTS.glob("P9-ACR-V*_verdicts.jsonl") for r in read_jsonl(p)}
     images = {f["image_id"] for f in files if f.get("image_id")}
     seen = {c["img_id"] for c in charts if c.get("inspected") is True}
     rows = [
         ("Coverage", f"All {len(msgs):,} messages of the two chat logs were read.", "COVERAGE_MESSAGES.csv",
          "python run_all.py build --from-source, then validate.py --all-batches", "HIGH", ""),
         ("Coverage", f"{len(images & seen):,} of {len(images):,} different images have a record made by looking at the picture.",
-         "COVERAGE_MATRIX.csv", "validate.py --all-batches", "HIGH", "A record says what an AI model saw. 30 chart records and 36 library entries had a second look."),
+         "COVERAGE_MATRIX.csv", "validate.py --all-batches", "HIGH", f"A record says what an AI model saw. 30 records in Phase 6 and the {len(looked)} pictures of the chart library had a second look."),
         ("Coverage", "One file could not be read: a voice message of 91 seconds (ATT-da12e19ae371f56d).", "00_Control/OPEN_QUESTIONS.md",
          "listen to the file", "HIGH", "What it says is unknown."),
         ("Coverage", f"The {len(files):,} files of the archive are unchanged since the work began.", "00_Control/SOURCE_REVISION.json",
@@ -141,9 +142,9 @@ def measured() -> list[dict]:
          "05_AI_Assistant/Knowledge_Base.jsonl", "build_assistant.py --check", "HIGH", ""),
         ("Knowledge base", "State of the conflicts: " + ", ".join(f"{n} {k.lower()}" for k, n in con.most_common()) + ".",
          "05_AI_Assistant/Knowledge_Base.jsonl", "build_assistant.py --check", "MEDIUM", "‘Settled’ and ‘leans’ rest on posts after the freeze."),
-        ("Audit", "Chart library compared with the pictures, " + audit_text("P9-ACR-V_verdicts.jsonl", f"of {library} entries"),
-         "08_Intermediate/Agent_Reports/P9-ACR-V.md", "count verdicts in P9-ACR-V_verdicts.jsonl", "MEDIUM",
-         "One reviewer, an AI agent of the same model family. The other entries were only compared with the trade records, by script."),
+        ("Audit", "Chart library compared with the pictures, " + audit_text("P9-ACR-V*_verdicts.jsonl", f"of {library} entries"),
+         "08_Intermediate/Agent_Reports/P9-ACR-V.md, P9-ACR-V2.md", "count verdicts in P9-ACR-V*_verdicts.jsonl", "MEDIUM",
+         "The four reviewers are AI agents of the same model family. The coordinator checked their material findings on the pictures."),
         ("Audit", f"The word ‘gap’ was wrong in the notes of {len(gap_charts)} charts and in {len(gap_records)} trade and evidence records. It was corrected.",
          "08_Intermediate/Agent_Reports/P9-GAP.md", "count the records in the P9-GAP correction files", "MEDIUM", "Checked by the coordinator, in part by measuring the pictures."),
     ]
@@ -212,10 +213,8 @@ def coverage() -> tuple[list[dict], list[dict]]:
     second = defaultdict(list)
     for i in read_json(VALIDATION / "Audit_Sample.json")["CHARTS"]["images"]:
         second[i].append("second look in Phase 6")
-    final = INTERMEDIATE / "Agent_Reports" / "P9-ACR-V_verdicts.jsonl"
-    if final.exists():
-        for r in read_jsonl(final):
-            second[str(r["claim_id"]).split("/")[0]].append("second look in the final check of the library")
+    for i in sorted({r["claim_id"].split("/")[0] for p in REPORTS.glob("P9-ACR-V*_verdicts.jsonl") for r in read_jsonl(p)}):
+        second[i].append("second look in the final check of the library")
     posting = {a: m["message_id"] for m in msgs for a in (x["attachment_id"] if isinstance(x, dict) else x for x in m.get("attachments") or [])}
     n = Counter(m["channel_code"] for m in msgs)
     rows = []

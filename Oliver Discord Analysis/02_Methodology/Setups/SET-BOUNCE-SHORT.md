@@ -20,16 +20,16 @@ A bounce short sells a bounce that stalls at resistance in a stock that has alre
 
 | Fact | Value |
 |---|---|
-| Direction | short (21 of 21 linked trades) |
+| Direction | short (20 of 20 linked trades) |
 | Family | reversal |
 | Parent / children | none / none |
 | Related setups | [SET-ANTI](SET-ANTI.md), [SET-CAPITULATION-SHORT](SET-CAPITULATION-SHORT.md), [SET-DAILY-OVEREXTENDED-TURN](SET-DAILY-OVEREXTENDED-TURN.md), [SET-BOUNCY-BALL-SHORT](SET-BOUNCY-BALL-SHORT.md), [SET-OPENING-DRIVE-FAILED](SET-OPENING-DRIVE-FAILED.md), [SET-BREAKDOWN-SHORT](SET-BREAKDOWN-SHORT.md) |
 | Period seen | 2024-08-28 to 2025-10-23 |
-| Oliver evidence / all evidence | 35 / 37 (20 trading dates) |
-| Trades by status | taken 11, missed 5, rejected 0, unclear 4, student 1 |
-| Trades with a documented result | 6 of 21: Oliver 4 wins (results inferred in the trade records from his exit wording) and 1 loss; 1 student win. PLRX: losing shorts stated without amount |
-| Chart records | 33; viewed for this entry: IMG-3623653f4357 (AIIO), IMG-8d8ec410db5e (DVLT) |
-| Support timing (Oliver items) | retrospective 27, post-outcome 4, pre-decision 3, during execution 1 |
+| Oliver evidence / all evidence | 34 / 36 (20 trading dates) |
+| Trades by status | taken 11, missed 4, rejected 0, unclear 4, student 1 |
+| Trades with a documented result | 6 of 20: Oliver 4 wins (results inferred in the trade records from his exit wording) and 1 loss; 1 student win. PLRX: losing shorts stated without amount |
+| Chart records | 32; viewed for this entry: IMG-3623653f4357 (AIIO), IMG-8d8ec410db5e (DVLT) |
+| Support timing (Oliver items) | retrospective 27, post-outcome 3, pre-decision 3, during execution 1 |
 | Overall confidence | MEDIUM |
 
 ## 1. Setup name
@@ -133,7 +133,7 @@ A bounce short sells a bounce that stalls at resistance in a stock that has alre
 - Shorting normal bounces on Day 3 without the big picture (RR). [EXPLICIT · MEDIUM] EV-R-20250925-057-a, EV-R-20250926-019-a
 - Cutting a good short too fast (PONY). [EXPLICIT · MEDIUM] EV-R-20250426-015-a
 - Thinking long at resistance in a weak stock: BURU "we think long rather than short"; "what wrong witt you want to wait buy breakout 0.43 and meet another resistance at 0.44 0.45". [EXPLICIT · MEDIUM] EV-R-20251015-047-a, EV-R-20251015-054-a
-- Not watching: PLUG ("i turn off my computer already"), BYND ("regret i didn't watch"). [EXPLICIT · MEDIUM] EV-R-20251008-057-a, EV-R-20251023-026-a
+- Not watching: BYND ("regret i didn't watch"). [EXPLICIT · MEDIUM] EV-R-20251023-026-a
 
 ## 20. Successful historical examples
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
@@ -143,7 +143,7 @@ A bounce short sells a bounce that stalls at resistance in a stock that has alre
 | 2025-01-30 | UPS | TRD-20250130-UPS-01; EV-R-20250131-005-a, EV-R-20250131-021-a | IMG-21b47209825b, IMG-c6eda1960a33 | Gap down about 136 to 113, premarket bounce to about 118; plan 1 was a bounce to premarket resistance, then short | Entered instead on the 117 breakdown with a bad fill; covered about 116 (stop 118) | "this is so scary for me, to have a bad entry price" |
 | 2025-10-20 | HIVE | TRD-20251020-HIVE-01; EV-R-20251021-023-a, EV-R-20251021-031-a, EV-R-20251021-036-a | IMG-95b1991d36a3, IMG-6f84e6ae69a2 | Backside stock bounced fast into the 6.02-6.3 area; premarket support 6.12; no tape signal | Shorted the 6.10 break, covered all near 5.8 | "too fast too dip, eat all near 5.8" |
 
-All four results are inferred in the trade records from his exit wording; no P&L figures. Trades with no documented result (counted, not listed): 15 of 21, including the AIIO short at 2.15 ("only shit", meaning unclear) and both PONY lower-high shorts.
+All four results are inferred in the trade records from his exit wording; no P&L figures. Trades with no documented result (counted, not listed): 14 of 20, including the AIIO short at 2.15 ("only shit", meaning unclear) and both PONY lower-high shorts.
 
 ## 21. Failed historical examples
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
@@ -154,7 +154,7 @@ All four results are inferred in the trade records from his exit wording; no P&L
 ## 22. Similar-looking counterexamples
 - BURU, 2025-10-14: the bounce to 0.43 looked like a breakout long; with a weak daily and a weak open it was a bounce short. "that bounce strong, only happened because the over extended move at the oepning". [EXPLICIT · MEDIUM] EV-R-20251015-047-a, EV-R-20251015-049-a · Charts: IMG-4e5854170128
 - After a very fast two-to-three-day drop with no bounce, the first trade was the opening-drive long, not a bounce short. [EXPLICIT · MEDIUM] EV-R-20251021-016-a
-- A bouncy ball short enters on the break of a weak base at support rather than into resistance; see [SET-BOUNCY-BALL-SHORT](SET-BOUNCY-BALL-SHORT.md). [INFERRED · LOW] EV-R-20251008-062-a
+- A bouncy ball short enters on the break of a weak base at support rather than into resistance; see [SET-BOUNCY-BALL-SHORT](SET-BOUNCY-BALL-SHORT.md). PLUG on 7 October 2025 is the example. His list of plays names both, "bouncy ball, or bounce short"; he underlines the first and adds "this is the case of plug". [EXPLICIT · MEDIUM] EV-R-20251008-062-a · Charts: IMG-dfd2f9a574d4, IMG-8e0f6a140f06
 - Capitulation shorts at the top come before the turn; see [SET-CAPITULATION-SHORT](SET-CAPITULATION-SHORT.md). Oliver: "top capi short the top ... 就好似我咁miss 左, 唔識short 個頂" (like me, I missed it; I can't short the top). [EXPLICIT · MEDIUM] EV-R-20251021-016-a
 
 ## 23. Missed opportunities
@@ -162,7 +162,6 @@ All four results are inferred in the trade records from his exit wording; no P&L
 |---|---|---|---|---|---|---|
 | 2025-10-07 | RR | TRD-20251007-RR-01; EV-R-20251008-043-a, EV-R-20251008-046-a | IMG-e158020890af | Daily and intraday over-extended; first big red bar after the opening run | UNKNOWN after the chart | good trade not taken |
 | 2025-10-07 | DVLT | TRD-20251007-DVLT-01; EV-R-20251008-049-a | IMG-8d8ec410db5e | Spike to about 3.10, pullback, low-volume bounce under about 2.88 | UNKNOWN after the chart | good trade not taken; "lesson learned" on daily over-extension |
-| 2025-10-07 | PLUG | TRD-20251007-PLUG-01; EV-R-20251008-057-a | IMG-8e0f6a140f06 | Alert set long before; lower high about 3.94-3.96 | Large red bar through about 3.90 near 10:47, low about 3.68 by about 11:55 (chart record) | "i turn off my computer already when plug breakdown" |
 | 2025-10-14 | BURU | TRD-20251014-BURU-03; EV-R-20251015-047-a, EV-R-20251015-054-a | IMG-4e5854170128 | Weak daily, weak open, bounce into former support 0.43 | Resistance at 0.43-0.45 held, per his account | "we think long rather than short" |
 | 2025-10-22 | BYND | TRD-20251022-BYND-01; EV-R-20251023-026-a | IMG-ebc392c05fcf | Huge premarket run; printed "LH" and "Backside short" marks on his chart | Fall below VWAP to a low near 2.6 (chart record) | "I little bit regret i didn't watch BYND today ... because BYND is big money" |
 
@@ -176,7 +175,7 @@ All four results are inferred in the trade records from his exit wording; no P&L
 - 2025-04 to 2025-05: lower-high shorts on PONY with the stop at the lower high. [EXPLICIT · MEDIUM] EV-R-20250426-009-a, EV-R-20250508-024-a
 - 2025-09: the two Dux keys restated (AIIO); the RR Day-3 loss adds a "big picture" limit. [EXPLICIT · MEDIUM] EV-R-20250917-021-a, EV-R-20250926-019-a
 - 2025-10: daily over-extension preference ("lesson learned"), the area concept, and a backside watchlist; most evidence is from this month. Looks partly like a new principle and partly a regime effect (many over-extended names turning at once). [EXPLICIT · MEDIUM] EV-R-20251008-053-a, EV-R-20251021-023-a, EV-R-20251021-019-a
-- Oliver evidence by trading month: 2024-08 2, 2024-10 1, 2025-01 6, 2025-02 2, 2025-04 1, 2025-05 1, 2025-09 6, 2025-10 15, undated 1.
+- Oliver evidence by trading month: 2024-08 2, 2024-10 1, 2025-01 6, 2025-02 2, 2025-04 1, 2025-05 1, 2025-09 6, 2025-10 14, undated 1.
 
 ## 26. Supporting evidence references
 - EV-R-20250917-021-a — the two keys (big up-move, then a crash), Steven Dux.
@@ -198,7 +197,7 @@ All four results are inferred in the trade records from his exit wording; no P&L
 - Conditions: MEDIUM. The keys are stated on two dates; the daily over-extension preference once.
 - Entries and stops: MEDIUM. Several explicit entries and stops on separate dates.
 - Exits: LOW-MEDIUM. Targets are supports or daily levels; management is criticised in his own reviews.
-- Examples: LOW-MEDIUM. 5 of Oliver's taken trades have a result, four of them inferred from exit wording; 15 of 21 linked trades have none.
+- Examples: LOW-MEDIUM. 5 of Oliver's taken trades have a result, four of them inferred from exit wording; 14 of 20 linked trades have none.
 - Limits: 27 of 35 Oliver items are retrospective; 15 come from October 2025; the student question is used only as context for Oliver's answer.
 
 <!-- later-evidence:start setup -->

@@ -250,7 +250,7 @@ Sections 1 to 27 rest on evidence up to 30 November 2025. This section adds what
 - When does the tape justify buying the exact low rather than the turn bar (CON-208)?
 - Whether a news gap with daily support (HUMA) is a regular exception to "no news" (parent CON-204).
 - The SSR variant ("SSR Capi Bounce", DELL 2024-11-27): rules UNKNOWN.
-- INDO 2025-06-16 "failed and eat near 4.13": sign of the result unknown (ESC-TB-R-2025-06-a-01).
+- INDO 2025-06-16 "failed and eat near 4.13": best read as a small profit taken after the 4.30 target failed, because "eat" means taking profit in his other posts (ESC-TB-R-2025-06-a-01, MEDIUM). He states no result, so the record keeps it as unknown.
 
 ## Related documents
 - Parent: [SET-CAPITULATION](SET-CAPITULATION.md); sibling: [SET-CAPITULATION-SHORT](SET-CAPITULATION-SHORT.md).

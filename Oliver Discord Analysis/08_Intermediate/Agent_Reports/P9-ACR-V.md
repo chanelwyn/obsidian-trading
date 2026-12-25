@@ -54,11 +54,11 @@ Error types (an entry can have more than one): chart 15, numeric 7, evidence 7, 
 ## What was done
 
 - All 44 proposed edits to the notes are in. The eight edits to source records (AIIO, DJT, RGTI) are covered by `P9-GAP`.
-- The other 104 entries were compared with their trade records by script. PRQR (IMG-c22acfcb196d) stood under ‘failed’ although he made money; it moved to the good examples.
+- The other 104 entries were first compared with their trade records by script. PRQR (IMG-c22acfcb196d) stood under ‘failed’ although he made money; it moved to the good examples.
 - Eleven entries differ from the trade record for a good reason, for example a chart he refused on a day when he traded the same stock differently. Each now says so in a line ‘Why here’.
 - `build_chart_library.py` compares kind, setup, status and result of every entry with the trade record. It stops if one does not fit and does not explain itself.
 
 ## Limits
 
-- 104 entries were compared with the records, not opened again on the picture by a second reader. The rate of the sample (9 material findings in 36) says that faults of detail will remain among them.
+- This part covers 36 entries. Because of its rate (9 material findings in 36), three more reviewers opened the other 104 on the same day: [P9-ACR-V2.md](P9-ACR-V2.md).
 - The weakest kind was the look-alikes. They are the notes that rest most on judgement.

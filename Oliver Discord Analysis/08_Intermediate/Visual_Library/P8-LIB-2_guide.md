@@ -20,7 +20,7 @@
 - **Not visible in the picture:** why a neat box does not go (IMG-d301aa9c18f7), news, tape.
 - **Fooled by:** a vertical leg with no pause (IMG-f5b6f92d544c), wide overlapping swings (IMG-d780fed339fa), and a tidy box that never breaks (IMG-d301aa9c18f7). See CC-015 and CC-016.
 - **Start with:** IMG-689360b89373 (long quiet range), IMG-628829bd70ac (cut at the decision, no answer shown).
-- **How sure:** seven charts. The failed WOLF box looks like a good one in the picture. The GPUS leg he would not buy trades higher on the status line.
+- **How sure:** seven charts. The failed WOLF box looks like a good one in the picture. The GPUS leg he would not buy (IMG-f5b6f92d544c) fell back first; the later rise came out of the small range that followed (IMG-787fb974d5da).
 
 ## SET-BREAKDOWN-SHORT · Breakdown short
 
@@ -43,20 +43,20 @@
 - **At the trigger:** a bar closes under the low, with volume picking up.
 - **Not visible in the picture:** borrow and fills (IMG-314690fd11e5), buyers on the tape (IMG-1b82df226adb).
 - **Fooled by:** a break that snaps straight back (IMG-cf9c08e88e6e). The separating feature is the very fast reclaim. A large volume bar at the low with no follow-through is the warning on IMG-1b82df226adb.
-- **Start with:** IMG-e68100da775b (the full shape), IMG-4dea6c7085f6 (the same shape in about fifteen minutes; recorded as hypothetical).
+- **Start with:** IMG-e68100da775b (the full shape), IMG-4dea6c7085f6 (the same shape in about twenty minutes; recorded as hypothetical).
 - **How sure:** six charts. No rejected day-low break with a chart was found.
 
 ## SET-BOUNCY-BALL · Bouncy ball
 
 **In one look:** after a hard move, the counter-move is so weak that small bars sit on a flat edge until it gives way.
 
-- **Daily chart:** UNKNOWN on most. A daily support just below can spoil the short form (IMG-7b3f3136016f).
+- **Daily chart:** UNKNOWN on most. A daily support just below can spoil the short form (IMG-7b3f3136016f, and NU on IMG-acdf674f0b2a).
 - **Intraday, before the trigger:** a large first move, then clearly smaller bars, a flat low touched more than once, averages pressing down.
 - **At the trigger:** the flat edge breaks and volume returns.
 - **Not visible in the picture:** borrow, fills, and whether a drawn path is a plan or price (IMG-ee8c8561e393).
 - **Fooled by:** a shelf that holds (IMG-acdf674f0b2a). A hard flush into daily support that reverses with no base (IMG-7b3f3136016f). See CC-003.
 - **Start with:** IMG-00c00bbc796c (bar size shrinking, chart cut at the decision), IMG-7b3a44720a70 (a base inside a downtrend).
-- **How sure:** six charts with one failed case. Before its last bars the failed case looks like the good ones.
+- **How sure:** six charts with one failed case. On the 2-minute chart alone the failed case looks like the good ones. Its daily chart does not: a strong stock over support at 14, which he says he forgot.
 
 ## SET-BOUNCY-BALL-LONG · Bouncy ball, long
 
@@ -80,7 +80,7 @@
 - **Not visible in the picture:** borrow (IMG-91e0d380bd7d), tape bids, fills.
 - **Fooled by:** a flush into daily support that turns straight up with no base (IMG-7b3f3136016f). A hard wick at support that is bought: "this is not bouncy ball", he says, "this is price rejection" (IMG-2645f850466d). One deep bar into the low is not the base yet (IMG-ee8c8561e393). See CC-021 for a refused and a taken OPEN short.
 - **Start with:** IMG-67a183fa48b7 (drying volume into the average), IMG-1e166b12cc45 (lower highs, then the base low).
-- **How sure:** eight charts. No failed short with a price chart was found, so the look of a failure is UNKNOWN. Later status lines show NIO back above its broken level.
+- **How sure:** nine charts. No failed short with a price chart was found, so the look of a failure is UNKNOWN. Later status lines show NIO back above its broken level.
 
 ## SET-OPENING-DRIVE · Opening drive
 
@@ -102,7 +102,7 @@
 - **Intraday, before the trigger:** a level known before the open (premarket high or low, prior-day high) and a fast run into it.
 - **At the trigger:** a large opposite bar, or a break of the prior bar's low (short) or high (long).
 - **Not visible in the picture:** news, tape, fills.
-- **Fooled by:** a drive that touches the level and keeps going (IMG-db5c78ba0dec). HIMS (IMG-c0a29d385726) met a level the same way and was thrown back; only the bar's close tells them apart. See CC-002 and CC-007.
+- **Fooled by:** a drive that touches the level and keeps going (IMG-db5c78ba0dec). HIMS (IMG-c0a29d385726) met a level the same way and was thrown back. On the pictures only the bar's close tells them apart; he blames the ZONE news he had not read. See CC-002 and CC-007.
 - **Start with:** IMG-e09d3889706d (spike and immediate return), IMG-536d94e2264c (level drawn, poke, large bar).
 - **How sure:** six charts. The only losing case is a short taken before the failure showed. No rejected case with a chart was found.
 

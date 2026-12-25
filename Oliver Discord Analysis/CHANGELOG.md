@@ -86,7 +86,9 @@ Of 133 frozen rules and conditions, the later posts support 49, extend 67 and co
 - **Trade directions** that did not match the text (CON-228) were put right.
 - **Posting times** in US Eastern were wrong in 200 evidence records and are recomputed.
 - **‘Gap’ where there was none:** 131 chart notes and 71 trade and evidence records called a long first bar a gap, or gave the change of the whole day as its size. The two contexts he names for the bouncy-ball short (gap down, over-extended daily) therefore fit fewer of his early examples than the files said. ABR, his "perfect example", had neither. This agrees with the later posts: a preference, not a condition.
-- **Chart library:** 44 notes corrected after a check on the pictures, and five entries moved to the right page or setup.
+- **Chart library:** a second reader opened the picture of every one of the 140 entries. 426 corrections went in, and eleven entries moved to the right page or setup. The same wrong readings were corrected in the setup pages, the comparisons and the records.
+- **PLUG on 7 October 2025** is a bouncy ball, not a lower-high short. He underlines the name in his own list of plays.
+- **Settled questions called open:** about 18 sentences. A script now compares every such sentence with the escalation records.
 - **Final audit:** of 225 claims written after the freeze, 36 were partly right and 3 wrong. The faults were corrected wherever they occurred ([Quality report](06_Validation/Quality_Report.md)).
 - **Blind-test material:** 17 of the 34 cases have a doubtful point, found after the test. Answers and scores were left as they are; the effect is calculated in the [evaluation](06_Validation/Holdout_Evaluation.md#found-after-the-test).
 - **One second-hand rule** that no record held was added: a student says how stops are taught in class (EV-S-20260131-044-a).

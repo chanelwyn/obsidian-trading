@@ -84,7 +84,7 @@ This document reconstructs how Oliver describes and manages his own behaviour: o
 - **Classification:** EXPLICIT · **Confidence:** MEDIUM — the label and trigger come from Oliver on 4 dates. Loss sizes are his own statements (VSAT about -1000, BITF -700) and only partly visible in images.
 - **Applies when:** a strong daily directional bias meets an intraday move that has already happened; or immediately after missing a related move. **Does not apply / limits:** only 5 trades of 86 with a recorded mistake. That is not evidence of high frequency, and many chases may not be reviewed.
 - **Evidence:** EV-R-20250212-002-a, EV-R-20250212-004-a, EV-R-20250405-026-a, EV-R-20250926-019-a, EV-R-20250925-039-a, EV-R-20251016-014-a, EV-R-20251016-017-a, EV-R-20251016-020-a, EV-R-20251016-033-a · **Charts:** IMG-4a9bf0860a9b, IMG-d6efbf8a7953, IMG-e305b7a1a0bc, IMG-1627a1814520
-- **Counterexamples / exceptions:** EV-R-20250122-036-a (entering RGTI at spots 2 and 3 after the leg had extended; not labelled "chase"). ESC-VB-R-2025-10-e-01 (the CRML chart marks and alert level) remains OPEN but does not change the FOMO reading, which rests on text.
+- **Counterexamples / exceptions:** EV-R-20250122-036-a (entering RGTI at spots 2 and 3 after the leg had extended; not labelled "chase"). ESC-VB-R-2025-10-e-01 (the CRML chart marks and alert level) is RESOLVED and does not change the FOMO reading, which rests on text.
 - **Support timing:** decision-time accounts 3, after the fact 6, posted live 2, on 4 dates · **Period:** 2025-02-11 to 2025-10-15
 
 ### KR-0805 · Missed trades: accepted when outside the playbook or requiring a chase, criticised when an easy in-playbook setup was missed through inattention
@@ -387,7 +387,7 @@ Denominators: **trades** = taken trades with a recorded mistake (86 of 288 taken
 - **Whether the holding problem improved** cannot be measured. Exit-quality data are hindsight-based and P&L figures are self-reported.
 - **Win-rate and P&L figures** are Oliver's own (journal-app screenshots, round numbers in text) and cannot be verified against executions.
 - **Overtrading frequency** cannot be counted at trade level, because the overtrades are not itemised.
-- ESC-VB-R-2025-10-e-01 (CRML chart marks and alert level 26.2 vs 26.5) is still OPEN. It does not affect KR-0804, which rests on text.
+- ESC-VB-R-2025-10-e-01 (CRML chart marks, alert level 26.2 or 26.5) is RESOLVED: the alert was 26.5, as he states, and the line he drew marks the low near 26.2. It does not affect KR-0804, which rests on text.
 
 <!-- later-evidence:start topic -->
 ## Later evidence (December 2025 to June 2026)

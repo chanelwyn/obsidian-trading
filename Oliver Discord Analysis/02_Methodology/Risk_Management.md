@@ -67,7 +67,7 @@ Counting method: `../07_Scripts/doc_counts.py`. The ‘stop rule stated’ count
 - **Statement:** Oliver lets the grade of the opportunity set the size. "Easy but not A+" trades are taken small. An A+ trade is one where he can "Size very aggressively and hold longer". When one appears he wants to switch to "killer mode" (higher alertness, larger size, longer hold). A good day needs only one such opportunity, sized up.
 - **Type:** discretionary judgement (core sizing principle)
 - **Classification:** EXPLICIT · **Confidence:** HIGH. Direct statements on at least six separate review dates (2024-09-12 to 2025-11-13), consistent with the sizes he reports for A+ versus "C setup" trades.
-- **Applies when:** grading an opportunity before entry; **Does not apply / limits:** the grade itself is discretionary (the grading scale is still open, ESC-TB-R-2025-03-a-02). Liquidity caps size independently (KR-0602).
+- **Applies when:** grading an opportunity before entry; **Does not apply / limits:** the grade itself is discretionary; his scale is in KR-1004 ([Discretionary_Reasoning.md](Discretionary_Reasoning.md)). Liquidity caps size independently (KR-0602).
 - **Evidence:** EV-R-20240913-001-a ("Today not many A+ opp for me to really size big"), EV-R-20240913-016-a, EV-R-20250307-015-a, EV-R-20250307-022-a, EV-R-20241220-044-a, EV-R-20251114-015-a, EV-R-20250201-008-a, EV-R-20250522-005-a, EV-R-20250916-008-a, EV-R-20250917-038-a · **Charts:** IMG-79dcf1a0a44b
 - **Counterexamples / exceptions:** he often fails to apply it, under-sizing A+ trades (KR-0628). On 2025-03-20 he played "super small size in every C setup" and still made 1.2k from many small trades (EV-R-20250321-015-a, EV-R-20250321-031-a), so C setups are traded, only small.
 - **Support timing:** decision-time accounts 0, after the fact 10, posted live 0, on 8 dates · **Period:** 2024-09-12 to 2025-11-13
@@ -379,7 +379,7 @@ All entries are Oliver's own descriptions in reviews (RETROSPECTIVE or POST_OUTC
 | 19 | 2025-05-20 | (day) | OVER | Very tired; traded "out of control"; no big loss | Avoid trading very tired days; rest | EV-R-20250521-002-a, EV-R-20250521-008-a |
 | 20 | 2025-05-22 | ENPH | SIZE | Wrong-ticker 20k short; closed in 2 s; about -1k | (luck within bad luck) | EV-R-20250523-003-a, EV-R-20250523-006-a, EV-R-20250523-007-a |
 | 21 | 2025-06 (3 days to 06-13) | various, GME | CONT | Day 1: -400 at 10:30, kept trading to 11:30, -1,000 | Know when the strategy does not work; size down | EV-R-20250614-004-a, EV-R-20250614-008-a |
-| 22 | 2025-06-25 | (BBAI context) | unclassified | -1.4k on a "goose play" (term undefined, ESC-TB-R-2025-06-a-02) | (none stated) | EV-R-20250626-001-a |
+| 22 | 2025-06-25 | (BBAI context) | unclassified | -1.4k on a "goose play" (never defined; best read as range trading in the style of an outside trader he studies, ESC-TB-R-2025-06-a-02) | (none stated) | EV-R-20250626-001-a |
 | 23 | 2025-07-17 | NAK | HOPE | Bought 1.45 early, sat hoping; -400 in a flash | Wait for the x2 capitulation bar | EV-R-20250718-024-a, EV-R-20250718-035-a |
 | 24 | 2025-07-23 | IXHL | UNDER | Sized down a lot "because of yesterday" | (regret: usual size "20k day") | EV-R-20250724-040-a |
 | 25 | 2025-07-25 | ABSI | UNDER | Cut size too quickly | Hold winning size longer | EV-R-20250728-015-a, EV-R-20250728-020-a |
@@ -439,7 +439,7 @@ Counts by category (32 items; #11, #17 and #18 carry two categories): SIZE 8, UN
 6. **1-minute versus 2-minute trailing bar** has no stated condition (CON-041; ESC-TB-R-2025-05-b-01).
 7. **Daily session length** after the July 2025 experiment is unresolved (CON-040).
 8. **Swing and overnight sizing** is undocumented (KR-0630).
-9. **Escalations touched:** ESC-TB-R-2025-05-b-01, ESC-TB-R-2025-02-a-02 and ESC-TB-R-2025-07-b-02 remain unresolved; see `08_Intermediate/Synthesis/P5-RISK/escalations.md`.
+9. **Escalations touched:** ESC-TB-R-2025-05-b-01 and ESC-TB-R-2025-07-b-02 remain unresolved (see `08_Intermediate/Synthesis/P5-RISK/escalations.md`). ESC-TB-R-2025-02-a-02 is resolved: the SOUN 11.40 breakout is read as taken at a reduced size (MEDIUM).
 10. **Temporal limitation:** nearly all support is post-session review. Items posted during a session are few: the FUTU review (posted the next morning, 2024-12-10), the max-stop screenshot (2025-04-29 RTH), student-room answers (2025-08-21, 2025-10-14), and the 2025-09-30 watchlist screenshot. Rules here describe how Oliver explains his risk control after the fact. Real-time compliance is largely unobserved.
 
 <!-- later-evidence:start topic -->

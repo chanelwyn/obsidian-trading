@@ -2208,6 +2208,90 @@
       ]
     },
     {
+      "task_id": "P9-ACR-V2",
+      "kind": "audit",
+      "role": "advanced-chart-reviewer",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Visual library, remaining pictures (V2)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T11:28:07+00:00",
+          "status": "COMPLETED",
+          "note": "35 of the other 104 library entries: 3 pass, 26 with a detail to fix, 6 partly wrong; 4 material; 109 edits, all checked by the coordinator"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "advanced-chart-reviewer",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T06:58:56+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T11:28:07+00:00",
+          "note": "35 of the other 104 library entries: 3 pass, 26 with a detail to fix, 6 partly wrong; 4 material; 109 edits, all checked by the coordinator"
+        }
+      ]
+    },
+    {
+      "task_id": "P9-ACR-V3",
+      "kind": "audit",
+      "role": "advanced-chart-reviewer",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Visual library, remaining pictures (V3)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T11:28:07+00:00",
+          "status": "COMPLETED",
+          "note": "35 entries: 1 pass, 30 with a detail to fix, 3 partly wrong, 1 on the wrong page; 2 material; 133 edits, all checked by the coordinator"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "advanced-chart-reviewer",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T06:58:56+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T11:28:07+00:00",
+          "note": "35 entries: 1 pass, 30 with a detail to fix, 3 partly wrong, 1 on the wrong page; 2 material; 133 edits, all checked by the coordinator"
+        }
+      ]
+    },
+    {
+      "task_id": "P9-ACR-V4",
+      "kind": "audit",
+      "role": "advanced-chart-reviewer",
+      "status": "COMPLETED",
+      "depends_on": [],
+      "description": "Visual library, remaining pictures (V4)",
+      "attempts": 1,
+      "history": [
+        {
+          "ts": "2026-12-25T11:28:07+00:00",
+          "status": "COMPLETED",
+          "note": "34 entries: 27 with a detail to fix, 5 partly wrong, 2 on the wrong page; 7 material; 141 edits, all checked by the coordinator"
+        }
+      ],
+      "runs": [
+        {
+          "agent": "advanced-chart-reviewer",
+          "model": "opus",
+          "effort": "",
+          "via": "custom",
+          "started": "2026-12-25T06:58:56+00:00",
+          "status": "COMPLETED",
+          "finished": "2026-12-25T11:28:07+00:00",
+          "note": "34 entries: 27 with a detail to fix, 5 partly wrong, 2 on the wrong page; 7 material; 141 edits, all checked by the coordinator"
+        }
+      ]
+    },
+    {
       "task_id": "P9-AUD-D1",
       "kind": "audit",
       "role": "independent-auditor",
@@ -7429,5 +7513,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-25T06:51:05+00:00"
+  "updated_at": "2026-12-25T11:28:07+00:00"
 }

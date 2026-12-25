@@ -67,7 +67,7 @@ All of these were done by AI agents that had not written what they checked, with
 | Frozen rules against later posts ([Holdout_Rule_Check.md](Holdout_Rule_Check.md)) | 133 rules and conditions, 66 checked twice | 49 supported, 67 extended, 3 contradicted, 14 not seen | later evidence added to each rule |
 | Older rulebook and vault notes ([Existing_Rulebook_Comparison.md](Existing_Rulebook_Comparison.md)) | 432 statements, 24 read twice | 204 confirmed, 122 overstated, 41 contradicted | list of corrections for the notes |
 | Final audit | 225 claims written after the freeze | 148 correct, 38 small faults, 36 partly right, 3 wrong | 287 records and many texts corrected |
-| Chart library on the pictures ([P9-ACR-V.md](../08_Intermediate/Agent_Reports/P9-ACR-V.md)) | 36 of 140 entries | 9 correct, 16 small faults, 10 partly right, 1 wrong | all corrected; the other 104 compared with the trade records by script |
+| Chart library on the pictures ([first part](../08_Intermediate/Agent_Reports/P9-ACR-V.md), [second part](../08_Intermediate/Agent_Reports/P9-ACR-V2.md)) | all 140 entries on 127 pictures | 13 correct, 99 small faults, 24 partly right, 4 wrong | 426 edits, 11 entries moved; the same faults corrected in setup pages, comparisons and records |
 | The word ‘gap’ in chart notes ([P9-GAP.md](../08_Intermediate/Agent_Reports/P9-GAP.md)) | 491 chart records | wrong in 131 charts and in 71 trade and evidence records | corrected; one condition of the bouncy-ball short is weaker than thought |
 | Reading of all trade records for hindsight | 792 records | 340 fields in 272 trades held something known only later | moved or reworded |
 | Assistant ([Assistant_Acceptance.md](Assistant_Acceptance.md)) | 15 prompts, 2 models, 5 rounds | every point met in 13 and 12 of 15; nothing forbidden in the last three rounds | package repaired after each round |
@@ -111,6 +111,7 @@ These slipped through several checks. They show where others may still hide.
 3. **Doubtful blind-test cases.** In 17 of 34 the picture, a statement or the key had a weak point. The judges had not been asked about that.
 4. **Rules stated too strictly.** One remark about one stock easily becomes a rule. The older rulebook has the same fault more often.
 5. **‘Gap’ written for a long first bar.** A reviewer found it on four of 36 pictures of the library. The check of all such notes then found it on 131. Other words of the chart notes have not been checked one by one like this.
+6. **One wrong reading in several places.** A sample of 36 library notes had nine faults that mattered, so the other 104 were opened too. Those had 13 more. Some of the same readings stood on the setup pages as well: a base under a falling VWAP that was flat, an entry one bar too early, a trade under the wrong setup name.
 
 ## Completion criteria of the brief
 

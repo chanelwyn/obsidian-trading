@@ -22,13 +22,13 @@ tags: [oliver-research, setup]
 
 | Fact | Value |
 |---|---|
-| Direction | either; short far more often (42 short, 20 long, 1 both, 9 unclear trade records; at least five of the "long" records are support, gap-down or capitulation longs, section 27) |
+| Direction | either; short far more often (43 short, 20 long, 1 both, 9 unclear trade records; at least five of the "long" records are support, gap-down or capitulation longs, section 27) |
 | Family | continuation_break |
 | Parent / children | parent; children [SET-BOUNCY-BALL-SHORT](SET-BOUNCY-BALL-SHORT.md), [SET-BOUNCY-BALL-LONG](SET-BOUNCY-BALL-LONG.md) |
 | Period seen | trading dates 2024-09-05 to 2025-11-13 (no record in August 2025) |
 | Evidence | 137 records (121 Oliver, 16 student) on 84 dates; Oliver's records: 91 retrospective, 12 pre-decision, 14 during execution, 4 post-outcome |
-| Trades by status | 72: taken 22, missed 22, unclear 21, hypothetical 1, watched 1, student 3, rejected 2 |
-| Trades with a documented result | 11 of 72: 9 of Oliver's taken trades (eight stated wins, and MNSO read from the fill marks on his chart) and 2 student trades (1 win, 1 mixed); 61 of 72 have no documented result |
+| Trades by status | 73: taken 22, missed 23, unclear 21, hypothetical 1, watched 1, student 3, rejected 2 |
+| Trades with a documented result | 11 of 73: 9 of Oliver's taken trades (eight stated wins, and MNSO read from the fill marks on his chart) and 2 student trades (1 win, 1 mixed); 62 of 73 have no documented result |
 | Chart records | 104 (I viewed 12 images myself, listed in section 8) |
 | Overall confidence | MEDIUM (definition HIGH; conditions MEDIUM; exits LOW) |
 
@@ -179,7 +179,7 @@ Only conditions Oliver states as necessary are listed here; preferences are in s
 - Add on a fresh bouncy ball in the trade's direction (NFE 1.60 add; QBTS add "expect to breakdown"). See KR-0614. [EXPLICIT · MEDIUM] EV-R-20250909-003-a, EV-S-20241226-003-a
 - Once the daily bias is set, repeat the entry on every bouncy ball (ENVX; Lance). See KR-0112 in [Market_Context.md](../Market_Context.md). [EXPLICIT · MEDIUM] EV-R-20241101-005-a, EV-R-20250111-007-a
 - Hold both sides when the read is unclear (SNAP, 50/50). [EXPLICIT · LOW] EV-R-20250501-034-a
-- UNKNOWN — scaling-out rules specific to this setup beyond the items above (searched: exit and management fields of all 72 trades; topic_exit digest for "bouncy").
+- UNKNOWN — scaling-out rules specific to this setup beyond the items above (searched: exit and management fields of all 73 trades; topic_exit digest for "bouncy").
 
 ## 18. Disqualifying conditions
 
@@ -210,7 +210,7 @@ Only trades with a documented result. All nine are Oliver's own selections for r
 | Trading date | Ticker | Trade / evidence IDs | Charts | What was known before the decision | What happened | Oliver's own assessment |
 |---|---|---|---|---|---|---|
 | 2024-09-24 | MNSO | TRD-20240924-MNSO-01; EV-R-20240925-002-a, EV-R-20240925-003-a, EV-R-20240925-012-a | IMG-6ca4108f9054 | Day 2; premarket spike near 13.65, sell-off from the open to about 12.82, weak bounce to about 13.0 (chart record) | Broke the day low about 10:06; sold about 12.79 and covered about 12.63 on the same bar (fill marks on his chart; no amount stated) | "Bouncy ball short again"; "Every day I take same trade" |
-| 2024-10-04 | ZIM | TRD-20241004-ZIM-01; EV-R-20241005-009-a, EV-R-20241005-010-a | IMG-7b3a44720a70 | Downtrend through after-hours and premarket; flat base about 18.85-19.1 after the open under a falling VWAP (chart record) | Two breakdown legs to about 18.2 (chart); "help me earn 1.7k" | "好簡單既setup" (‘a very simple setup’) |
+| 2024-10-04 | ZIM | TRD-20241004-ZIM-01; EV-R-20241005-009-a, EV-R-20241005-010-a | IMG-7b3a44720a70 | Downtrend through after-hours and premarket; flat base about 18.85-19.1 after the open, on both sides of a flat VWAP (chart) | Two breakdown legs to about 18.2 (chart); "help me earn 1.7k" | "好簡單既setup" (‘a very simple setup’) |
 | 2024-10-21 | LUMN | TRD-20241021-LUMN-01; EV-R-20241022-005-a, EV-R-20241022-008-a, EV-R-20241022-011-a, EV-R-20241022-013-a | IMG-1e166b12cc45 | Open flush to about 7.12, lower high, flat line at 7.22; he had lost the first half hour and sized down | Shorted the 7.22 breakdown "with size"; it dropped straight to $7; took profit first; $480 | "好明顯既bouncy ball" (‘a very obvious bouncy ball’) |
 | 2024-10-23 | SMR | TRD-20241023-SMR-01; EV-R-20241024-010-a, EV-R-20241024-030-a, EV-R-20241024-032-a | IMG-688bd24f7f0f | Opening spike to about 18.55, rolled under VWAP and the EMA10, base about 17.39-17.6 for about 50 minutes (chart record) | Break of 17.39 to about 16.85 (chart); his only profitable trade that day | "classic easy stupid money"; "太簡單亦都每日做" (‘too simple, and I do it every day’) |
 | 2024-10-31 | ENVX | TRD-20241031-ENVX-01; EV-R-20241101-003-a, EV-R-20241101-005-a, EV-R-20241101-007-a | IMG-4ddeba1fc785, IMG-d75ac0d09e2d | Daily read: room down to 8.2-8.5 | Shorted every breakdown and every bouncy ball; profitable (no amount) | "luckily it very weak and work" |
@@ -261,9 +261,10 @@ Outcomes in this table come from Oliver's charts and words after the fact; his m
 | 2025-02-19 | BMBL | TRD-20250219-BMBL-02; EV-R-20250220-012-a | IMG-62ad5d28e7e7 | Failed bounce near 6.28 after the fade from the open | One-way drop to about 5.77 (chart); his two other shorts that day lost 1k and 1.8k | "i missed some good short bouncy ball ... messy day" |
 | 2025-02-21 | ABR | TRD-20250221-ABR-01; EV-R-20250222-006-a, EV-R-20250222-009-a | IMG-f3b98217ae6f | Collapse on earnings day (no gap at the open), weak bounce about 10:30-11:00 | Slide to about 12.0 (chart); he had lost 1.2k at the open and only scalped back to breakeven | "Easy layup ... ABR bouncy ball short is perfect example" |
 | 2025-06-12 | GME | TRD-20250612-GME-01; EV-R-20250613-001-a, EV-R-20250613-002-a | — | Stock stayed near the low on high volume | UNKNOWN (no chart, no prices) | "The best trade is gme bouncy ball at low which I missed because I turn off my computer already" |
+| 2025-10-07 | PLUG | TRD-20251007-PLUG-01; EV-R-20251008-057-a, EV-R-20251008-062-a | IMG-8e0f6a140f06, IMG-dfd2f9a574d4 | Spike and fast drop at the open, lower highs, a base at about 3.90; alert set long before | Break about 10:47, low about 3.68 by about 11:55 (chart) | "i turn off my computer already when plug breakdown"; a bouncy ball by his own list of plays |
 | 2025-10-08 | YYAI | TRD-20251009-YYAI-01; EV-R-20251010-054-a | IMG-63786794df03 | Rejection, then a base above about 0.242 | Break at 10:00 on 12M+ volume to about 0.20 (chart) | "good bouncy ball", but unsure his broker could short it |
 
-Twenty-two trade records in the digest are "missed"; the rows above are those with Oliver's own words and a chart or stated reason.
+Twenty-three trade records in the digest are "missed"; the rows above are those with Oliver's own words and a chart or stated reason.
 
 ## 24. Exceptions and discretionary variations
 
@@ -323,7 +324,7 @@ Oliver's bouncy-ball records by trading month (label digest, 121 records): 2024-
 | Examples | MEDIUM | Nine documented results, all wins chosen by him; failures are aggregate or inferred |
 
 - 91 of Oliver's 121 records are retrospective review posts; only 14 are during execution and 12 pre-decision. Reviews describe plans after the outcome was known.
-- 61 of 72 trades have no documented result. The 9 documented results on his own trades are all wins posted as teaching examples: selection bias is strong, and no frequency or win-rate claim can be made.
+- 62 of 73 trades have no documented result. The 9 documented results on his own trades are all wins posted as teaching examples: selection bias is strong, and no frequency or win-rate claim can be made.
 - Labels are loose by his own account ("i don't care the name"). The label digest includes records where "bouncy" is a passing word (for example DJT "also the bouncy"), and it misses related records without the word (MBOT 2025-02-10, AIIO review of 2025-09-28).
 - Four extracted trade directions that conflicted with the text or chart were corrected (CON-228). The 20 "long" trade records still overstate the long form: at least five are support, gap-down or capitulation longs (NU 2024-11-14, ARBE, TDOC, VTRS, ASAN).
 - Visual thresholds (base length, bar size, volume ratio) are not documented; section 8 rests on my reading of twelve images and the chart records.
